@@ -37,7 +37,7 @@
    }
   ],
   "jp": "私が拾われたのは{half}、赤{kata}{full}ン坊{hira}の時だから{nl}何も{hsp}覚えてるはずないのに{ellip}{nl}へんね？{hsp}なんだかなつかしいの",
-  "en": "",
+  "en": "I was just a baby when I was found, so there's no way I could remember anything… Funny. It all feels so familiar.",
   "status": "todo"
  },
  {
@@ -57,7 +57,7 @@
    }
   ],
   "jp": "それに塔の中にあった{hsp}天使の像{half}、{nl}{full}どことなく私に{hsp}似てませんでしたか？{nl}もしかすると{hsp}私って{ellip}",
-  "en": "",
+  "en": "And that angel statue inside the tower, didn't it look a little like me? Maybe I'm really…",
   "status": "todo"
  },
  {
@@ -77,7 +77,7 @@
    }
   ],
   "jp": "生まれる前は{half}、天使{full}だったのかも{ellip}",
-  "en": "",
+  "en": "Maybe I was an angel before I was born…",
   "status": "todo"
  },
  {
@@ -97,7 +97,7 @@
    }
   ],
   "jp": "「{kata}フェンネル{half}、心{hira}{full}が浮ついてるぞ！{nl}　地に足がついてない！」って{half}、{nl}司祭様{full}に{hsp}しかられるのは{ellip}",
-  "en": "",
+  "en": "You know how Father always scolds me? \"Fennel, your head's in the clouds! Your feet aren't on the ground!\"",
   "status": "todo"
  },
  {
@@ -117,7 +117,7 @@
    }
   ],
   "jp": "きっと{hsp}そうよ！{nl}昔々{hsp}私に翼があった時の{nl}{kata}クセ{hira}なんですよ！",
-  "en": "",
+  "en": "I bet that's why! It's a habit left over from when I had wings, ages and ages ago!",
   "status": "todo"
  },
  {
@@ -137,7 +137,7 @@
    }
   ],
   "jp": "「そうか{half}、{full}だったら仕方ないなあ」って{nl}司祭様は{half}、{full}おっしゃって{ellip}",
-  "en": "",
+  "en": "And then Father will say, \"I see. Well, in that case, it can't be helped,\" and…",
   "status": "todo"
  },
  {
@@ -157,7 +157,7 @@
    }
   ],
   "jp": "{kata}ウフフ{ellip}{hsp}{hira}くれるわけませんよね？",
-  "en": "",
+  "en": "Heehee… He'd never let me off that easy, would he?",
   "status": "todo"
  },
  {
@@ -529,7 +529,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}天界{full}からの便りは{half}、{full}いつも白い{kata}ハト{hira}が{nl}運んでくるんですよ{half}、面白{full}いでしょ？",
-  "en": "",
+  "en": "Prince {prince}, the letters from heaven are always delivered by a white dove. Isn't that fun?",
   "status": "todo"
  },
  {
@@ -549,7 +549,7 @@
    }
   ],
   "jp": "あっ{ellip}？{hsp}{kata}ヤ{hira}だ！{hsp}どうしよう{ellip}！{nl}私{half}、{full}もしかして{kata}ハト{hira}を飼ってる子供に{nl}からかわれてるだけかも{ellip}？",
-  "en": "",
+  "en": "Huh…? Oh no! What do I do…!? Maybe it's just some kid who keeps doves, playing a joke on me…?",
   "status": "todo"
  },
  {
@@ -569,7 +569,7 @@
    }
   ],
   "jp": "あ{ellip}！{hsp}あ{ellip}！{hsp}あ{ellip}！{nl}そういえば{half}、手紙{full}の字{half}、{nl}子供{full}みたいに{hsp}{kata}ヘタ{hira}だったかも{ellip}？",
-  "en": "",
+  "en": "Ah…! Ah…! Ah…! Come to think of it, the handwriting was kind of bad, like a kid's…?",
   "status": "todo"
  },
  {
@@ -589,7 +589,7 @@
    }
   ],
   "jp": "とにかく{hsp}一番上まで昇れば{half}、{nl}確{full}かめられるはずです",
-  "en": "",
+  "en": "Anyway, if we climb all the way to the top, we should be able to find out for sure.",
   "status": "todo"
  },
  {
@@ -609,7 +609,7 @@
    }
   ],
   "jp": "最後の手紙には「塔の上に天界へ{nl}昇るための{hsp}『純潔の翼』を{nl}置いておく」って書いてあったから",
-  "en": "",
+  "en": "The last letter said, \"We will leave the 'Wings of Purity' atop the tower, so that you may ascend to heaven.\"",
   "status": "todo"
  },
  {
@@ -629,7 +629,7 @@
    }
   ],
   "jp": "{ellip}{ellip}{kata}ヘタクソ{hira}な字でね",
-  "en": "",
+  "en": "……In really awful handwriting.",
   "status": "todo"
  },
  {
@@ -649,7 +649,7 @@
    }
   ],
   "jp": "お待ちしてました{kata}ゼ！{nl}次期女王{hira}の最有力候補{half}、{kata}{full}フェンネル様",
-  "en": "",
+  "en": "Been waitin' for ya! Lady Fennel, top candidate to be the next queen!",
   "status": "todo"
  },
  {
@@ -669,7 +669,7 @@
    }
   ],
   "jp": "しかしまあ{half}、地上{full}の虫{kata}ケラ{hira}の中に{nl}お隠れに{hsp}なっているとはねぇ{nl}王家の誇りも{hsp}泥まみれだ",
-  "en": "",
+  "en": "But man, to think you were hidin' among the worms down on the ground. So much for royal pride, all caked in mud.",
   "status": "todo"
  },
  {
@@ -689,7 +689,7 @@
    }
   ],
   "jp": "俺は{half}、{kata}{full}セルリアック将軍！{nl}{hira}あんたの両親を{hsp}殺した張本人の{nl}名くらい{hsp}覚えておいてもらおうか！",
-  "en": "",
+  "en": "I'm General Celeriac! I'm the very one who killed your parents, so ya might at least remember my name!",
   "status": "todo"
  },
  {
@@ -709,7 +709,7 @@
    }
   ],
   "jp": "ここ数年{half}、俺{full}の軍は{hsp}旗色が悪くてね{nl}今{half}、女王{full}の名の下に{hsp}むこうの力が{nl}集まったら{half}、{kata}{full}マジ{hira}に{kata}ヤバ{hira}いんだ",
-  "en": "",
+  "en": "My army's been losin' ground these past few years. If the other side rallies behind a queen now, I'm in real trouble.",
   "status": "todo"
  },
  {
@@ -729,7 +729,7 @@
    }
   ],
   "jp": "だから{hsp}{kata}フェンネル{hira}ちゃんよ{kata}ォ{half}、{nl}{hira}{full}あんたを{hsp}天界に戻すわけには{nl}いかねぇんだよお∥{half}!",
-  "en": "",
+  "en": "So ya see, Fennel-chan, I can't have ya goin' back to heaven!!!",
   "status": "todo"
  },
  {
@@ -749,7 +749,7 @@
    }
   ],
   "jp": "また来やがったのか{nl}しつこい女は{half}、{full}もてない{kata}ゼ！",
-  "en": "",
+  "en": "You again!? Men don't go for clingy women, ya know!",
   "status": "todo"
  },
  {
@@ -790,7 +790,7 @@
    }
   ],
   "jp": "{kata}ハト好{hira}きの子供の{hsp}いたずらなら{nl}よかったんだけどな{ellip}",
-  "en": "",
+  "en": "I wish it had just been a prank by some kid who likes doves…",
   "status": "todo"
  },
  {
@@ -810,7 +810,7 @@
    }
   ],
   "jp": "ねぇ{half}、{prince}{macro:00}、{nl}私{full}が{hsp}天界の女王候補だって{nl}聞いた時{half}、{kata}{full}ビックリ{hira}したでしょ？",
-  "en": "",
+  "en": "Say, Prince {prince}, weren't you surprised when you heard I'm a candidate for queen of heaven?",
   "status": "todo"
  },
  {
@@ -830,7 +830,7 @@
    }
   ],
   "jp": "二十年ほど前{half}、天界{full}に反乱が起きたの{nl}王家の血を引いていると{hsp}いうだけで{nl}女も子供も命を{hsp}ねらわれたそうよ",
-  "en": "",
+  "en": "About twenty years ago, heaven had a revolt. Even women and children were hunted, just for having royal blood.",
   "status": "todo"
  },
  {
@@ -850,7 +850,7 @@
    }
   ],
   "jp": "私も少しだけ{hsp}ゆかりがあるらしいの{nl}だから{hsp}生まれたばかりだったのに{nl}急いで地上に{hsp}逃がされたんだって",
-  "en": "",
+  "en": "It seems I'm distantly related too. So they rushed me down to earth to escape, even though I was only just born.",
   "status": "todo"
  },
  {
@@ -870,7 +870,7 @@
    }
   ],
   "jp": "あ[7E]あ{half}、{nl}勝手{full}に{hsp}捨てたくせに{nl}いきなり{hsp}帰って来いだもん{ellip}",
-  "en": "",
+  "en": "Ohhh, honestly. They go and abandon me, and then out of nowhere, it's \"come home\"…",
   "status": "todo"
  },
  {
@@ -890,7 +890,7 @@
    }
   ],
   "jp": "まいっちゃうよね{ellip}{nl}まいっちゃうよ{ellip}",
-  "en": "",
+  "en": "It's just too much, you know…? It's too much…",
   "status": "todo"
  },
  {
@@ -910,7 +910,7 @@
    }
   ],
   "jp": "あ[7E]あ{half}、{full}なんか泣けてきちゃった{ellip}",
-  "en": "",
+  "en": "Ohhh, now I'm starting to cry…",
   "status": "todo"
  },
  {
@@ -930,7 +930,7 @@
    }
   ],
   "jp": "もう{ellip}",
-  "en": "",
+  "en": "I should…",
   "status": "todo"
  },
  {
@@ -950,7 +950,7 @@
    }
   ],
   "jp": "もう{half}、行{full}くね",
-  "en": "",
+  "en": "I should get going now.",
   "status": "todo"
  },
  {
@@ -970,7 +970,7 @@
    }
   ],
   "jp": "待ちな{ellip}",
-  "en": "",
+  "en": "Hold it…",
   "status": "todo"
  },
  {
@@ -1023,7 +1023,7 @@
    }
   ],
   "jp": "大好きな{macro:00}と{ellip}{nl}本当は離れたく{hsp}ねぇんだろ{ellip}",
-  "en": "",
+  "en": "Ya don't really wanna leave… your precious prince… do ya…?",
   "status": "todo"
  },
  {
@@ -1043,7 +1043,7 @@
    }
   ],
   "jp": "地上にそんな{ellip}{hsp}未練を残しちゃ{ellip}{nl}立派な女王様には{ellip}{hsp}なれねぇ{kata}ゼ{ellip}",
-  "en": "",
+  "en": "Leave regrets like that… down on the ground… and you'll never make… a proper queen…",
   "status": "todo"
  },
  {
@@ -1063,7 +1063,7 @@
    }
   ],
   "jp": "旅立ちの{hsp}{kata}ハナムケ{hira}に{ellip}{nl}{kata}オレ{hira}が{hsp}その未練{ellip}{nl}断ち切って{ellip}{hsp}やるよ{ellip}",
-  "en": "",
+  "en": "So as a farewell gift… I'll cut those regrets loose… for ya…",
   "status": "todo"
  },
  {
@@ -1083,7 +1083,7 @@
    }
   ],
   "jp": "ここから落ちりゃ{ellip}{hsp}男前も台なし{ellip}{nl}百年の恋も{hsp}一秒で冷めらあ{ellip}{nl}{kata}グヘヘヘヘヘ{ellip}",
-  "en": "",
+  "en": "Fall from here… and so much for that handsome face… The love of a lifetime'll go cold in a second… Gehehehehe…",
   "status": "todo"
  },
  {
@@ -1103,7 +1103,7 @@
    }
   ],
   "jp": "あばよ{half}、{macro:00}{full}！",
-  "en": "",
+  "en": "So long, Prince!",
   "status": "todo"
  },
  {
@@ -1123,7 +1123,7 @@
    }
   ],
   "jp": "{kata}グハハハハハハハ{ellip}{nl}オレ{hira}の名は{hsp}{kata}セルリアック！{nl}{hira}もうすぐ{hsp}天界の王となるものだ！",
-  "en": "",
+  "en": "Gwahahahahahaha… My name is Celeriac! I am he who shall soon be king of heaven!",
   "status": "todo"
  },
  {
@@ -1143,7 +1143,7 @@
    }
   ],
   "jp": "地上にはいまわる{hsp}虫のごとき人間よ！{nl}よーく{hsp}聞くがいい！",
-  "en": "",
+  "en": "You humans, who crawl upon the earth like worms! Listen, and listen well!",
   "status": "todo"
  },
  {
@@ -1163,7 +1163,7 @@
    }
   ],
   "jp": "おまえたちの中に{hsp}天界を裏切り{nl}この地に{hsp}ひとり逃れて来た女が{nl}隠れ住んでいる{hsp}はずだ！",
-  "en": "",
+  "en": "Somewhere among you hides a woman who betrayed heaven and fled to this land, alone!",
   "status": "todo"
  },
  {
@@ -1183,7 +1183,7 @@
    }
   ],
   "jp": "そいつを{hsp}捜しだせ！{nl}そして{hsp}この塔のてっぺんまで{nl}連れて来い！",
-  "en": "",
+  "en": "Hunt her down! Then bring her to the very top of this tower!",
   "status": "todo"
  },
  {
@@ -1203,7 +1203,7 @@
    }
   ],
   "jp": "かくまうなら{hsp}その女ともども{nl}この国を{hsp}焼き払うのみ！{nl}{kata}グハハハハハハハ{ellip}",
-  "en": "",
+  "en": "Shelter her, and I shall burn this land to the ground, and the woman with it! Gwahahahahahaha…",
   "status": "todo"
  },
  {
@@ -1223,7 +1223,7 @@
    }
   ],
   "jp": "土の上をはう{hsp}虫{kata}ケラ{hira}め！{nl}退屈しのぎに{hsp}遊んでやろう！",
-  "en": "",
+  "en": "Worms, crawling in the dirt! I shall toy with you to pass the time!",
   "status": "todo"
  },
  {
@@ -1243,7 +1243,7 @@
    }
   ],
   "jp": "めざわりな{hsp}虫{kata}ケラ{hira}め！{nl}ひねりつぶして{hsp}くれよう！",
-  "en": "",
+  "en": "Worms, you are an eyesore! I shall crush you between my fingers!",
   "status": "todo"
  },
  {
@@ -1284,7 +1284,7 @@
    }
   ],
   "jp": "いやだ{ellip}{hsp}虫{kata}ケラ{hira}のはいまわる{nl}地面の上でなんか{ellip}{nl}死にたくねえええ{ellip}∥",
-  "en": "",
+  "en": "No… Not on the ground, where the worms crawl… I don't wanna diiie…!!",
   "status": "todo"
  },
  {

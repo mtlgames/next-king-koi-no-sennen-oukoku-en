@@ -2,6 +2,7 @@
 ; Adds width mode 3 (control code 0x17). In mode 3:
 ;   0x20..0x80  proportional glyph from the font appended to DATAMAIN.BIN[2]
 ;   0x81..0x83  two-byte Shift-JIS, drawn from the 12x12 font
+;               (second byte below 0x40: one of 189 more dictionary entries)
 ;   0x84..0xff  dictionary entry (text appended after the font)
 ; All other modes draw exactly what the original did, through the same blitter.
 ; Everything lives in the space of the routines it replaces.
@@ -31,7 +32,7 @@ HALF_FONT    equ 0x80067058   ; pointer to DATAMAIN.BIN[2]
 ; appended to DATAMAIN.BIN[2] by tools/font.py
 F_WIDTH      equ 0xc00        ; 97 advances, padded to 100
 F_GLYPH      equ 0xc64        ; 97 glyphs, 12 big-endian rows
-F_DICT       equ 0x157c       ; 124 u16 offsets from F_DICT, then the strings
+F_DICT       equ 0x157c       ; 316 u16 offsets from F_DICT, then the strings
 
 ; ---- control codes -------------------------------------------------------------------------------
 .org 0x80010ac0 + (0x0a - 1) * 4
@@ -352,6 +353,8 @@ str_char:
     beqz v0, @@dictionary
     lbu v0, 0(s0)
     addiu s0, s0, 1
+    sltiu v1, v0, 0x40             ; no Shift-JIS trail byte: 0x81..0x83, n = entry 124 + 64 * lead + n
+    bnez v1, @@extended
     sll a0, a1, 8
     jal FULL_GLYPH
     or a0, a0, v0
@@ -360,6 +363,11 @@ str_char:
     li a2, 1
     b @@draw
     li a3, 12
+@@extended:
+    addiu a1, a1, -0x81
+    sll a1, a1, 6
+    addu a1, a1, v0
+    addiu a1, a1, 0x84 + 124
 @@dictionary:
     addiu t0, t0, F_DICT
     addiu a1, a1, -0x84

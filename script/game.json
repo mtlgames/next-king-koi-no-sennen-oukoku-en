@@ -700,7 +700,7 @@
    }
   ],
   "jp": "{cx:04}{choice}通常{kata}ゲーム{nl}{cx:04}{choice}戦闘",
-  "en": "",
+  "en": "{cx:04}{choice}Normal Game{nl}{cx:04}{choice}Battle",
   "status": "todo"
  },
  {
@@ -783,7 +783,7 @@
    }
   ],
   "jp": "{delay:00}{cx:01}『{str}』を{nl}{cx:01}足しますか？",
-  "en": "",
+  "en": "{delay:00}Add \"{str}\"?",
   "status": "todo"
  },
  {
@@ -803,7 +803,7 @@
    }
   ],
   "jp": "{page}{cx:01}{int:00}＋{int:00}個振る／残り{int:02}個",
-  "en": "",
+  "en": "{page}{cx:01}Roll {int:00}+{int:00} / Left: {int:02}",
   "status": "todo"
  },
  {
@@ -823,7 +823,7 @@
    }
   ],
   "jp": "{choice}{cx:02}速い{nl}{choice}{cx:02}普通{nl}{choice}{cx:02}遅い",
-  "en": "",
+  "en": "{choice}{cx:02}Fast{nl}{choice}{cx:02}Normal{nl}{choice}{cx:02}Slow",
   "status": "todo"
  },
  {
@@ -843,7 +843,7 @@
    }
   ],
   "jp": "{choice}{cx:02}{kata}ステレオ{nl}{choice}{cx:02}モノラル",
-  "en": "",
+  "en": "{choice}{cx:02}Stereo{nl}{choice}{cx:02}Mono",
   "status": "todo"
  },
  {
@@ -883,7 +883,7 @@
    }
   ],
   "jp": "{kata}サイコロ{hira}の数{nl}{cx:04}{idxint:02}",
-  "en": "",
+  "en": "Number of dice: {idxint:02}",
   "status": "todo"
  },
  {
@@ -903,7 +903,7 @@
    }
   ],
   "jp": "移動できません{wait}",
-  "en": "",
+  "en": "You can't move.{wait}",
   "status": "todo"
  },
  {
@@ -923,7 +923,7 @@
    }
   ],
   "jp": "{kata}アイテム使{hira}えません{wait}",
-  "en": "",
+  "en": "You can't use items.{wait}",
   "status": "todo"
  },
  {
@@ -942,7 +942,7 @@
    }
   ],
   "jp": "{prince}{macro:01}の番です{nl}用意は{hsp}いいですか{half}!?",
-  "en": "",
+  "en": "Prince {prince}'s turn.{nl}Are you ready!?",
   "status": "todo"
  },
  {
@@ -961,7 +961,7 @@
    }
   ],
   "jp": "{prince}{macro:01}{half}、{nl}{full}ご出陣です∥",
-  "en": "",
+  "en": "Prince {prince}{nl}rides forth!!",
   "status": "todo"
  },
  {
@@ -980,7 +980,7 @@
    }
   ],
   "jp": "{prince}{macro:01}{half}、{nl}{kata}{full}ドーン{hira}といってみよう∥",
-  "en": "",
+  "en": "Prince {prince},{nl}go out there with a bang!!",
   "status": "todo"
  },
  {
@@ -999,7 +999,7 @@
    }
   ],
   "jp": "さあ{half}、{full}どうぞ{nl}{prince}{macro:01}∥",
-  "en": "",
+  "en": "And now, over to you,{nl}Prince {prince}!!",
   "status": "todo"
  },
  {
@@ -1018,7 +1018,7 @@
    }
   ],
   "jp": "お待たせしました{half}、{nl}{prince}{macro:01}∥",
-  "en": "",
+  "en": "Thank you for waiting,{nl}Prince {prince}!!",
   "status": "todo"
  },
  {
@@ -1037,7 +1037,7 @@
    }
   ],
   "jp": "{prince}{macro:01}{half}、{nl}{kata}{full}ガンガン{hira}いきましょう∥",
-  "en": "",
+  "en": "Prince {prince},{nl}let's go full steam ahead!!",
   "status": "todo"
  },
  {
@@ -1056,7 +1056,7 @@
    }
   ],
   "jp": "{prince}{macro:01}{half}、{nl}{full}あなたの{hsp}出番です∥",
-  "en": "",
+  "en": "Prince {prince},{nl}you're on!!",
   "status": "todo"
  },
  {
@@ -1075,7 +1075,7 @@
    }
   ],
   "jp": "{prince}{macro:01}{half}、{nl}{full}はりきって{hsp}どうぞ∥",
-  "en": "",
+  "en": "Prince {prince},{nl}show us your spirit!!",
   "status": "todo"
  },
  {
@@ -1184,7 +1184,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "{idxint:02}月{idxint:02}日{half}({c14}){nl}{kata}{full}スタート",
-  "en": "",
+  "en": "{idxint:02}/{idxint:02} ({c14}){nl}Start",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },
@@ -1204,7 +1204,7 @@
    }
   ],
   "jp": "探求心",
-  "en": "",
+  "en": "Curiosity",
   "status": "todo"
  },
  {
@@ -1223,7 +1223,7 @@
    }
   ],
   "jp": "洞察力",
-  "en": "",
+  "en": "Insight",
   "status": "todo"
  },
  {
@@ -1242,7 +1242,7 @@
    }
   ],
   "jp": "社交性",
-  "en": "",
+  "en": "Sociability",
   "status": "todo"
  },
  {
@@ -1261,7 +1261,7 @@
    }
   ],
   "jp": "忍耐力",
-  "en": "",
+  "en": "Patience",
   "status": "todo"
  },
  {
@@ -1280,7 +1280,7 @@
    }
   ],
   "jp": "運勢",
-  "en": "",
+  "en": "Luck",
   "status": "todo"
  },
  {
@@ -1299,7 +1299,7 @@
    }
   ],
   "jp": "勇気",
-  "en": "",
+  "en": "Courage",
   "status": "todo"
  },
  {
@@ -1318,7 +1318,7 @@
    }
   ],
   "jp": "道徳心",
-  "en": "",
+  "en": "Morality",
   "status": "todo"
  },
  {
@@ -1337,7 +1337,7 @@
    }
   ],
   "jp": "指導力",
-  "en": "",
+  "en": "Leadership",
   "status": "todo"
  },
  {
@@ -1356,7 +1356,7 @@
    }
   ],
   "jp": "気品",
-  "en": "",
+  "en": "Grace",
   "status": "todo"
  },
  {
@@ -1375,7 +1375,7 @@
    }
   ],
   "jp": "芸術性",
-  "en": "",
+  "en": "Artistry",
   "status": "todo"
  },
  {
@@ -1394,7 +1394,7 @@
    }
   ],
   "jp": "正義",
-  "en": "",
+  "en": "Justice",
   "status": "todo"
  },
  {
@@ -1413,7 +1413,7 @@
    }
   ],
   "jp": "知識",
-  "en": "",
+  "en": "Knowledge",
   "status": "todo"
  },
  {
@@ -1426,7 +1426,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "{delay:01}{choice}{cx:02}移動{nl}{choice}{cx:02}{kata}アイテム{nl}{choice}{cx:02}{half}すてーたす{nl}{choice}{cx:02}{full}システム{nl}{choice}{cx:02}{c14}",
-  "en": "",
+  "en": "{delay:01}{choice}{cx:02}Move{nl}{choice}{cx:02}Items{nl}{choice}{cx:02}Status{nl}{choice}{cx:02}System{nl}{choice}{cx:02}{c14}",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },
@@ -1446,7 +1446,7 @@
    }
   ],
   "jp": "終了",
-  "en": "",
+  "en": "End",
   "status": "todo"
  },
  {
@@ -1465,7 +1465,7 @@
    }
   ],
   "jp": "休養",
-  "en": "",
+  "en": "Rest",
   "status": "todo"
  },
  {
@@ -1485,7 +1485,7 @@
    }
   ],
   "jp": "{delay:01}{choice}{cx:02}日付変更{nl}{choice}{cx:02}{half}さいころ{full}の数{nl}{choice}{cx:02}{half}さい{full}の目{half}いんちき{nl}{choice}{cx:02}いんちき西部てすと{nl}{choice}{cx:02}{full}お好み焼き■{nl}{choice}{cx:02}盗升{half}([67]ゅー)",
-  "en": "",
+  "en": "{delay:01}{choice}{cx:02}Change Date{nl}{choice}{cx:02}Dice Count{nl}{choice}{cx:02}Rigged Dice{nl}{choice}{cx:02}Fake West Test{nl}{choice}{cx:02}Okonomiyaki♥{nl}{choice}{cx:02}Sake Thief (Ju)",
   "status": "todo"
  },
  {
@@ -1498,7 +1498,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "{delay:01}{choice}{cx:02}{macro:01}{nl}{choice}{cx:02}女の子{nl}{choice}{cx:02}{half}かれん[6B]ー",
-  "en": "",
+  "en": "{delay:01}{choice}{cx:02}Princes{nl}{choice}{cx:02}Girls{nl}{choice}{cx:02}Calendar",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },
@@ -1512,7 +1512,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "{delay:00}{cx:04}知識　{nl}{cx:04}　　　{nl}{cx:04}正義　{nl}{cx:04}　　　{nl}{cx:04}芸術性{nl}{cx:04}　　　{nl}{cx:04}　　　{nl}{cx:04}気品　{nl}{cx:04}　　　{nl}{cx:04}指導力{nl}{cx:04}　　　{nl}{cx:04}道徳心{nl}",
-  "en": "",
+  "en": "{delay:00}{cx:04}Knowledge{nl}{cx:04}{nl}{cx:04}Justice{nl}{cx:04}{nl}{cx:04}Artistry{nl}{cx:04}{nl}{cx:04}{nl}{cx:04}Grace{nl}{cx:04}{nl}{cx:04}Leadership{nl}{cx:04}{nl}{cx:04}Morality{nl}",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },
@@ -1526,7 +1526,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "{delay:00}{cx:04}勇気　{nl}{cx:04}　　　{nl}{cx:04}運勢　{nl}{cx:04}　　　{nl}{cx:04}社交性{nl}{cx:04}　　　{nl}{cx:04}　　　{nl}{cx:04}探求心{nl}{cx:04}　　　{nl}{cx:04}洞察力{nl}{cx:04}　　　{nl}{cx:04}忍耐力{nl}",
-  "en": "",
+  "en": "{delay:00}{cx:04}Courage{nl}{cx:04}{nl}{cx:04}Luck{nl}{cx:04}{nl}{cx:04}Sociability{nl}{cx:04}{nl}{cx:04}{nl}{cx:04}Curiosity{nl}{cx:04}{nl}{cx:04}Insight{nl}{cx:04}{nl}{cx:04}Patience{nl}",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },
@@ -1547,7 +1547,7 @@
    }
   ],
   "jp": "{choice}{cx:02}{half}{kata}{full}メッセージ{full}速度",
-  "en": "",
+  "en": "{choice}{cx:02}Message Speed",
   "status": "todo"
  },
  {
@@ -1567,7 +1567,7 @@
    }
   ],
   "jp": "{choice}{cx:02}速い{nl}{choice}{cx:02}普通{nl}{choice}{cx:02}遅い",
-  "en": "",
+  "en": "{choice}{cx:02}Fast{nl}{choice}{cx:02}Normal{nl}{choice}{cx:02}Slow",
   "status": "todo"
  },
  {
@@ -1587,7 +1587,7 @@
    }
   ],
   "jp": "{kata}サウンド設定",
-  "en": "",
+  "en": "Sound Settings",
   "status": "todo"
  },
  {
@@ -1607,7 +1607,7 @@
    }
   ],
   "jp": "{cx:02}{choice}{kata}ステレオ　{choice}モノラル",
-  "en": "",
+  "en": "{cx:02}{choice}Stereo  {choice}Mono",
   "status": "todo"
  },
  {
@@ -1627,7 +1627,7 @@
    }
   ],
   "jp": "その他",
-  "en": "",
+  "en": "Other",
   "status": "todo"
  },
  {
@@ -1647,7 +1647,7 @@
    }
   ],
   "jp": "{cx:02}{choice}{kata}ゲーム{hira}の終了",
-  "en": "",
+  "en": "{cx:02}{choice}Quit Game",
   "status": "todo"
  },
  {
@@ -1706,7 +1706,7 @@
    }
   ],
   "jp": "{kata}チコリ",
-  "en": "",
+  "en": "Chicory",
   "status": "todo"
  },
  {
@@ -1725,7 +1725,7 @@
    }
   ],
   "jp": "{kata}ジンジャー",
-  "en": "",
+  "en": "Ginger",
   "status": "todo"
  },
  {
@@ -1744,7 +1744,7 @@
    }
   ],
   "jp": "{kata}ローズマリー",
-  "en": "",
+  "en": "Rosemary",
   "status": "todo"
  },
  {
@@ -1763,7 +1763,7 @@
    }
   ],
   "jp": "{kata}クミン",
-  "en": "",
+  "en": "Cumin",
   "status": "todo"
  },
  {
@@ -1782,7 +1782,7 @@
    }
   ],
   "jp": "{kata}サフラン",
-  "en": "",
+  "en": "Saffron",
   "status": "todo"
  },
  {
@@ -1801,7 +1801,7 @@
    }
   ],
   "jp": "{kata}マレイン",
-  "en": "",
+  "en": "Myeline",
   "status": "todo"
  },
  {
@@ -1820,7 +1820,7 @@
    }
   ],
   "jp": "{kata}フェンネル",
-  "en": "",
+  "en": "Fennel",
   "status": "todo"
  },
  {
@@ -1839,7 +1839,7 @@
    }
   ],
   "jp": "{kata}ディル",
-  "en": "",
+  "en": "Dill",
   "status": "todo"
  },
  {
@@ -1858,7 +1858,7 @@
    }
   ],
   "jp": "{kata}アニス",
-  "en": "",
+  "en": "Anise",
   "status": "todo"
  },
  {
@@ -1877,7 +1877,7 @@
    }
   ],
   "jp": "{kata}コリアンダー",
-  "en": "",
+  "en": "Coriander",
   "status": "todo"
  },
  {
@@ -1896,7 +1896,7 @@
    }
   ],
   "jp": "{kata}キャラウェイ",
-  "en": "",
+  "en": "Caraway",
   "status": "todo"
  },
  {
@@ -1915,7 +1915,7 @@
    }
   ],
   "jp": "{kata}カモミール",
-  "en": "",
+  "en": "Chamomile",
   "status": "todo"
  },
  {
@@ -1934,7 +1934,7 @@
    }
   ],
   "jp": "日",
-  "en": "",
+  "en": "Sun",
   "status": "todo"
  },
  {
@@ -1953,7 +1953,7 @@
    }
   ],
   "jp": "土",
-  "en": "",
+  "en": "Sat",
   "status": "todo"
  },
  {
@@ -1972,7 +1972,7 @@
    }
   ],
   "jp": "金",
-  "en": "",
+  "en": "Fri",
   "status": "todo"
  },
  {
@@ -1991,7 +1991,7 @@
    }
   ],
   "jp": "木",
-  "en": "",
+  "en": "Thu",
   "status": "todo"
  },
  {
@@ -2010,7 +2010,7 @@
    }
   ],
   "jp": "水",
-  "en": "",
+  "en": "Wed",
   "status": "todo"
  },
  {
@@ -2029,7 +2029,7 @@
    }
   ],
   "jp": "火",
-  "en": "",
+  "en": "Tue",
   "status": "todo"
  },
  {
@@ -2048,7 +2048,7 @@
    }
   ],
   "jp": "月",
-  "en": "",
+  "en": "Mon",
   "status": "todo"
  },
  {
@@ -2061,7 +2061,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "{cx:04}{choice}妖精の森春{nl}{cx:04}{choice}妖精の森夏{nl}{cx:04}{choice}妖精の森秋{nl}{cx:04}{choice}妖精の森冬{nl}{cx:04}{choice}天空の塔{nl}{cx:04}{choice}{kata}サボリー鉱山{nl}{cx:04}{choice}マジョラム{hira}の館{nl}{cx:04}{choice}{kata}アニス上水路{nl}{cx:04}{choice}灼熱{hira}のほこら{nl}{cx:04}{choice}人魚の島{nl}{cx:04}{choice}{kata}ステビア{hira}の墓{nl}{cx:04}{choice}呪いの大聖堂{nl}{cx:04}{choice}{kata}ネプチョン号",
-  "en": "",
+  "en": "{cx:04}{choice}Fairy Forest 1{nl}{cx:04}{choice}Fairy Forest 2{nl}{cx:04}{choice}Fairy Forest 3{nl}{cx:04}{choice}Fairy Forest 4{nl}{cx:04}{choice}Sky Tower{nl}{cx:04}{choice}Savory Mine{nl}{cx:04}{choice}Marjoram's Manor{nl}{cx:04}{choice}Anise Waterworks{nl}{cx:04}{choice}Scorching Shrine{nl}{cx:04}{choice}Mermaid Island{nl}{cx:04}{choice}Stevia's Tomb{nl}{cx:04}{choice}Cursed Cathedral{nl}{cx:04}{choice}Neptoon",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },
@@ -2075,7 +2075,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "{cx:04}{choice}通常{nl}{cx:04}{choice}笑い{nl}{cx:04}{choice}泣き{nl}{cx:04}{choice}不愉快{nl}{cx:04}{choice}欲情{nl}{cx:04}{choice}真剣{nl}{cx:04}{choice}顔[82][4F]{nl}{cx:04}{choice}顔[82][50]",
-  "en": "",
+  "en": "{cx:04}{choice}OK{nl}{cx:04}{choice}Joy{nl}{cx:04}{choice}Sad{nl}{cx:04}{choice}Mad{nl}{cx:04}{choice}Lust{nl}{cx:04}{choice}Firm{nl}{cx:04}{choice}0{nl}{cx:04}{choice}1",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },
@@ -2089,7 +2089,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "{cx:04}{choice}通常{kata}ゲーム{nl}{cx:04}{choice}戦闘",
-  "en": "",
+  "en": "{cx:04}{choice}Game{nl}{cx:04}{choice}Duel",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },
@@ -2114,7 +2114,7 @@
    }
   ],
   "jp": "　{color:02}土　　{color:03}日{color:01}　　月　　火　　水　　木　　金",
-  "en": "",
+  "en": "  {color:02}Sat   {color:03}Sun{color:01}   Mon    Tue   Wed   Thu    Fri",
   "status": "todo"
  },
  {
@@ -2133,7 +2133,7 @@
    }
   ],
   "jp": "　水　　木　　金　　{color:02}土　　{color:03}日{color:01}　　月　　火",
-  "en": "",
+  "en": " Wed   Thu    Fri     {color:02}Sat    {color:03}Sun{color:01}   Mon  Tue",
   "status": "todo"
  },
  {
@@ -2152,7 +2152,7 @@
    }
   ],
   "jp": "　金　　{color:02}土　　{color:03}日{color:01}　　月　　火　　水　　木",
-  "en": "",
+  "en": "  Fri    {color:02}Sat    {color:03}Sun{color:01}   Mon    Tue   Wed  Thu",
   "status": "todo"
  },
  {
@@ -2171,7 +2171,7 @@
    }
   ],
   "jp": "　火　　水　　木　　金　　{color:02}土　　{color:03}日{color:01}　　月",
-  "en": "",
+  "en": " Tue   Wed    Thu    Fri    {color:02}Sat    {color:03}Sun{color:01}  Mon",
   "status": "todo"
  },
  {
@@ -2195,7 +2195,7 @@
    }
   ],
   "jp": "　{color:03}日{color:01}　　月　　火　　水　　木　　金　　{color:02}土",
-  "en": "",
+  "en": " {color:03}Sun{color:01}   Mon    Tue   Wed   Thu    Fri    {color:02}Sat",
   "status": "todo"
  },
  {
@@ -2224,7 +2224,7 @@
    }
   ],
   "jp": "　木　　金　　{color:02}土　　{color:03}日{color:01}　　月　　火　　水",
-  "en": "",
+  "en": " Thu    Fri     {color:02}Sat    {color:03}Sun{color:01}   Mon   Tue  Wed",
   "status": "todo"
  },
  {
@@ -2248,7 +2248,7 @@
    }
   ],
   "jp": "　月　　火　　水　　木　　金　　{color:02}土　　{color:03}日",
-  "en": "",
+  "en": " Mon   Tue   Wed   Thu    Fri     {color:02}Sat   {color:03}Sun",
   "status": "todo"
  },
  {
@@ -2268,7 +2268,7 @@
    }
   ],
   "jp": "{choice}{cx:01}{str}いざ{half}、出陣∥{nl}{choice}{cx:01}{str}{kata}{full}アイテム{nl}{choice}{cx:01}{color:01}情報{kata}{half}ちぇっく{nl}{choice}{cx:01}{hira}{full}お好み設定{nl}{choice}{cx:01}{str}",
-  "en": "",
+  "en": "{choice}{cx:01}{str}Sally Forth!!{nl}{choice}{cx:01}{str}Items{nl}{choice}{cx:01}{color:01}Check Info{nl}{choice}{cx:01}Preferences{nl}{choice}{cx:01}{str}",
   "status": "todo"
  },
  {
@@ -2288,7 +2288,7 @@
    }
   ],
   "jp": "今日は終わり",
-  "en": "",
+  "en": "End the Day",
   "status": "todo"
  },
  {
@@ -2308,7 +2308,7 @@
    }
   ],
   "jp": "休養をとる",
-  "en": "",
+  "en": "Take a Rest",
   "status": "todo"
  },
  {
@@ -2328,7 +2328,7 @@
    }
   ],
   "jp": "{choice}{cx:01}{kata}ナウ{hira}な{macro:01}たち{nl}{choice}{cx:01}女の子の秘密■{nl}{choice}{cx:01}{kata}{half}うきうき・かれん[6B]ー{nl}{choice}{cx:01}{full}マップ{hira}を見渡す",
-  "en": "",
+  "en": "{choice}{cx:01}With-It Princes{nl}{choice}{cx:01}Girls' Secrets♥{nl}{choice}{cx:01}Fun Calendar{nl}{choice}{cx:01}View the Map",
   "status": "todo"
  },
  {
@@ -2348,7 +2348,7 @@
    }
   ],
   "jp": "{choice}{cx:02}{kata}メッセージ速度{nl}{choice}{cx:02}サウンド{nl}{choice}{cx:02}ナレーション",
-  "en": "",
+  "en": "{choice}{cx:02}Text Speed{nl}{choice}{cx:02}Sound{nl}{choice}{cx:02}Narration",
   "status": "todo"
  },
  {
@@ -2368,7 +2368,7 @@
    }
   ],
   "jp": "{half}[装備中]",
-  "en": "",
+  "en": "[Equipped]",
   "status": "todo"
  },
  {
@@ -2435,7 +2435,7 @@
    }
   ],
   "jp": "{page}{delay:00}『{str}』を捨てます{nl}よろしいですか？",
-  "en": "",
+  "en": "{page}{delay:00}You are about to throw away \"{str}\". Are you sure?",
   "status": "todo"
  },
  {
@@ -2455,7 +2455,7 @@
    }
   ],
   "jp": "あげます",
-  "en": "",
+  "en": "given away",
   "status": "todo"
  },
  {
@@ -2475,7 +2475,7 @@
    }
   ],
   "jp": "使います",
-  "en": "",
+  "en": "used",
   "status": "todo"
  },
  {
@@ -2495,7 +2495,7 @@
    }
   ],
   "jp": "奪います",
-  "en": "",
+  "en": "stolen",
   "status": "todo"
  },
  {
@@ -2515,7 +2515,7 @@
    }
   ],
   "jp": "{page}{delay:00}『{str}』を{str}{nl}よろしいですか？",
-  "en": "",
+  "en": "{page}{delay:00}\"{str}\" will be {str}. Are you sure?",
   "status": "todo"
  },
  {
@@ -2535,7 +2535,7 @@
    }
   ],
   "jp": "{page}{delay:00}これ以上{kata}アイテム{hira}を持つ事が出来ません{nl}何か捨てますか{half}?",
-  "en": "",
+  "en": "{page}{delay:00}You can't carry any more items. Throw something away?",
   "status": "todo"
  },
  {
@@ -2555,7 +2555,7 @@
    }
   ],
   "jp": "{page}{delay:00}捨てる{kata}アイテム{hira}を選んで下さい{half}。",
-  "en": "",
+  "en": "{page}{delay:00}Please choose an item to throw away.",
   "status": "todo"
  },
  {
@@ -2575,7 +2575,7 @@
    }
   ],
   "jp": "{page}{delay:00}{str}をあきらめますか{half}?",
-  "en": "",
+  "en": "{page}{delay:00}Give up on \"{str}\"?",
   "status": "todo"
  },
  {
@@ -2595,7 +2595,7 @@
    }
   ],
   "jp": "{page}{delay:00}{kata}アイテム{hira}が{hsp}ありません{wait}",
-  "en": "",
+  "en": "{page}{delay:00}You have no items.{wait}",
   "status": "todo"
  },
  {
@@ -2627,7 +2627,7 @@
    }
   ],
   "jp": "{page}{delay:00}{kata}アイテム{hira}がありません{half}。{wait}",
-  "en": "",
+  "en": "{page}{delay:00}You have no items.{wait}",
   "status": "todo"
  },
  {
@@ -2647,7 +2647,7 @@
    }
   ],
   "jp": "{page}{delay:00}{str}を使いました{half}。{wait}",
-  "en": "",
+  "en": "{page}{delay:00}You used \"{str}\".{wait}",
   "status": "todo"
  },
  {
@@ -2667,7 +2667,7 @@
    }
   ],
   "jp": "{int:02}月{int:02}日{half}({str})、{nl}{kata}{full}スタート{hira}です∥",
-  "en": "",
+  "en": "Start!! {int:02}-{int:02} {str}",
   "status": "todo"
  },
  {
@@ -2687,7 +2687,7 @@
    }
   ],
   "jp": "依頼画面からにしますか？",
-  "en": "",
+  "en": "Start from the request screen?",
   "status": "todo"
  },
  {
@@ -2728,7 +2728,7 @@
    }
   ],
   "jp": "{page}{delay:00}{choice}{kata}キャラウェイ[82][4F]{nl}{choice}キャラウェイ[82][50]{nl}{choice}コリアンダー{nl}{choice}クミン{nl}{choice}ディル{nl}{choice}ジンジャー[82][4F]{nl}{choice}ジンジャー[82][50]{nl}{choice}ローズマリゐ[82][4F]{nl}{choice}ローズマリゐ[82][50]{nl}{choice}サフラン",
-  "en": "",
+  "en": "{page}{delay:00}{choice}Caraway 0{nl}{choice}Caraway 1{nl}{choice}Coriander{nl}{choice}Cumin{nl}{choice}Dill{nl}{choice}Ginger 0{nl}{choice}Ginger 1{nl}{choice}Rosemary 0{nl}{choice}Rosemary 1{nl}{choice}Saffron",
   "status": "todo"
  },
  {
@@ -2748,7 +2748,7 @@
    }
   ],
   "jp": "{page}{delay:00}{choice}つかう{nl}{choice}すてる{nl}{choice}もらう{nl}{choice}戦闘用{nl}{choice}あげる{nl}{choice}お好焼{nl}{choice}{kata}ジュー{nl}{choice}{hira}もち■{nl}{choice}{half}い[73]んと",
-  "en": "",
+  "en": "{page}{delay:00}{choice}Use{nl}{choice}Toss{nl}{choice}Take{nl}{choice}Battle{nl}{choice}Give{nl}{choice}Grill{nl}{choice}Ju{nl}{choice}Moti♥{nl}{choice}Event",
   "status": "todo"
  },
  {
@@ -5798,7 +5798,7 @@
    }
   ],
   "jp": "王子",
-  "en": "",
+  "en": "Prince %s",
   "status": "todo"
  },
  {
@@ -5818,7 +5818,7 @@
    }
   ],
   "jp": "レベル[81][40][81][40][81][40]攻撃補正",
-  "en": "",
+  "en": "Level        Attack",
   "status": "todo"
  },
  {
@@ -5838,7 +5838,7 @@
    }
   ],
   "jp": "体力[81][40][81][40][81][40][81][40]防御補正",
-  "en": "",
+  "en": "HP          Defense",
   "status": "todo"
  },
  {
@@ -7027,7 +7027,7 @@
    }
   ],
   "jp": "{str}{macro:01}は{nl}これ以上{half}、{kata}{full}アイテム{hira}を持てません{nl}何か{hsp}捨ててください{wait}",
-  "en": "",
+  "en": "Prince {str} can't carry any more items. Please throw something away.{wait}",
   "status": "todo"
  },
  {
@@ -7047,7 +7047,7 @@
    }
   ],
   "jp": "{str}{macro:01}は{nl}これ以上{half}、{kata}{full}アイテム{hira}を持てません{nl}何か{hsp}捨てますか？",
-  "en": "",
+  "en": "Prince {str} can't carry any more items. Throw something away?",
   "status": "todo"
  },
  {
@@ -7067,7 +7067,7 @@
    }
   ],
   "jp": "『{str}』をあきらめますか？",
-  "en": "",
+  "en": "Give up on \"{str}\"?",
   "status": "todo"
  },
  {
@@ -7179,7 +7179,7 @@
    }
   ],
   "jp": "ヤロ[81][5B]族[82][CC]村",
-  "en": "",
+  "en": "Yarrow Village",
   "status": "todo"
  },
  {
@@ -7198,7 +7198,7 @@
    }
   ],
   "jp": "運動会",
-  "en": "",
+  "en": "Sports Day",
   "status": "todo"
  },
  {
@@ -7217,7 +7217,7 @@
    }
   ],
   "jp": "ネプチョン号",
-  "en": "",
+  "en": "Neptoon",
   "status": "todo"
  },
  {
@@ -7236,7 +7236,7 @@
    }
   ],
   "jp": "呪[82][A2][82][CC]大聖堂",
-  "en": "",
+  "en": "Cursed Cathedral",
   "status": "todo"
  },
  {
@@ -7255,7 +7255,7 @@
    }
   ],
   "jp": "ステビア[82][CC]墓",
-  "en": "",
+  "en": "Stevia's Tomb",
   "status": "todo"
  },
  {
@@ -7274,7 +7274,7 @@
    }
   ],
   "jp": "人魚[82][CC]島",
-  "en": "",
+  "en": "Mermaid Island",
   "status": "todo"
  },
  {
@@ -7293,7 +7293,7 @@
    }
   ],
   "jp": "灼熱[82][CC][82][D9][82][B1][82][E7]",
-  "en": "",
+  "en": "Scorching Shrine",
   "status": "todo"
  },
  {
@@ -7312,7 +7312,7 @@
    }
   ],
   "jp": "アニス上水路",
-  "en": "",
+  "en": "Anise Waterworks",
   "status": "todo"
  },
  {
@@ -7331,7 +7331,7 @@
    }
   ],
   "jp": "マジョラム[82][CC]館",
-  "en": "",
+  "en": "Marjoram's Manor",
   "status": "todo"
  },
  {
@@ -7350,7 +7350,7 @@
    }
   ],
   "jp": "サボリ[81][5B]鉱山",
-  "en": "",
+  "en": "Savory Mine",
   "status": "todo"
  },
  {
@@ -7369,7 +7369,7 @@
    }
   ],
   "jp": "天空[82][CC]塔",
-  "en": "",
+  "en": "Sky Tower",
   "status": "todo"
  },
  {
@@ -7403,7 +7403,7 @@
    }
   ],
   "jp": "妖精[82][CC]森",
-  "en": "",
+  "en": "Fairy Forest",
   "status": "todo"
  },
  {
@@ -7677,7 +7677,7 @@
    }
   ],
   "jp": "{kata}マレイン{hira}の妹",
-  "en": "",
+  "en": "Myeline's Sister",
   "status": "todo"
  },
  {
@@ -7696,7 +7696,7 @@
    }
   ],
   "jp": "{half}みのねっと=ふらっくす",
-  "en": "",
+  "en": "Mignonette Flax",
   "status": "todo"
  },
  {
@@ -7715,7 +7715,7 @@
    }
   ],
   "jp": "{kata}ミノネット",
-  "en": "",
+  "en": "Mignonette",
   "status": "todo"
  },
  {
@@ -7734,7 +7734,7 @@
    }
   ],
   "jp": "隣国の王女",
-  "en": "",
+  "en": "Neighboring Princess",
   "status": "todo"
  },
  {
@@ -7753,7 +7753,7 @@
    }
   ],
   "jp": "{half}あん[69]りか",
-  "en": "",
+  "en": "Angelica",
   "status": "todo"
  },
  {
@@ -7772,7 +7772,7 @@
    }
   ],
   "jp": "{kata}アンゼリカ",
-  "en": "",
+  "en": "Angelica",
   "status": "todo"
  },
  {
@@ -7791,7 +7791,7 @@
    }
   ],
   "jp": "探求心",
-  "en": "",
+  "en": "Curiosity",
   "status": "todo"
  },
  {
@@ -7810,7 +7810,7 @@
    }
   ],
   "jp": "金製品",
-  "en": "",
+  "en": "Gold Items",
   "status": "todo"
  },
  {
@@ -7829,7 +7829,7 @@
    }
   ],
   "jp": "水着",
-  "en": "",
+  "en": "Swimsuits",
   "status": "todo"
  },
  {
@@ -7848,7 +7848,7 @@
    }
   ],
   "jp": "七大秘宝",
-  "en": "",
+  "en": "Seven Treasures",
   "status": "todo"
  },
  {
@@ -7867,7 +7867,7 @@
    }
   ],
   "jp": "秘宝{kata}コレクター",
-  "en": "",
+  "en": "Treasure Collector",
   "status": "todo"
  },
  {
@@ -7886,7 +7886,7 @@
    }
   ],
   "jp": "職人の娘",
-  "en": "",
+  "en": "Artisan's Daughter",
   "status": "todo"
  },
  {
@@ -7905,7 +7905,7 @@
    }
   ],
   "jp": "{half}ちこり=わーむうっ[6F]",
-  "en": "",
+  "en": "Chicory Wormwood",
   "status": "todo"
  },
  {
@@ -7924,7 +7924,7 @@
    }
   ],
   "jp": "{kata}チコリ",
-  "en": "",
+  "en": "Chicory",
   "status": "todo"
  },
  {
@@ -7943,7 +7943,7 @@
    }
   ],
   "jp": "商才",
-  "en": "",
+  "en": "Enterprise",
   "status": "todo"
  },
  {
@@ -7962,7 +7962,7 @@
    }
   ],
   "jp": "金目[82][CC]物",
-  "en": "",
+  "en": "Valuables",
   "status": "todo"
  },
  {
@@ -8001,7 +8001,7 @@
    }
   ],
   "jp": "かわいい守銭奴",
-  "en": "",
+  "en": "Cute Little Miser",
   "status": "todo"
  },
  {
@@ -8020,7 +8020,7 @@
    }
   ],
   "jp": "商人の娘",
-  "en": "",
+  "en": "Merchant's Daughter",
   "status": "todo"
  },
  {
@@ -8039,7 +8039,7 @@
    }
   ],
   "jp": "{half}[67]ん[67]ゃー=[71]ー[70]ーむ",
-  "en": "",
+  "en": "Ginger Beebalm",
   "status": "todo"
  },
  {
@@ -8058,7 +8058,7 @@
    }
   ],
   "jp": "{kata}ジンジャー",
-  "en": "",
+  "en": "Ginger",
   "status": "todo"
  },
  {
@@ -8077,7 +8077,7 @@
    }
   ],
   "jp": "社交性",
-  "en": "",
+  "en": "Sociability",
   "status": "todo"
  },
  {
@@ -8096,7 +8096,7 @@
    }
   ],
   "jp": "古[82][A2]物",
-  "en": "",
+  "en": "Old Items",
   "status": "todo"
  },
  {
@@ -8115,7 +8115,7 @@
    }
   ],
   "jp": "下着",
-  "en": "",
+  "en": "Underwear",
   "status": "todo"
  },
  {
@@ -8134,7 +8134,7 @@
    }
   ],
   "jp": "花[82][A8][82][E6][82][D1]花柄",
-  "en": "",
+  "en": "Flowers & Florals",
   "status": "todo"
  },
  {
@@ -8173,7 +8173,7 @@
    }
   ],
   "jp": "踊る拡声器",
-  "en": "",
+  "en": "Dancing Loudspeaker",
   "status": "todo"
  },
  {
@@ -8192,7 +8192,7 @@
    }
   ],
   "jp": "酒場の娘",
-  "en": "",
+  "en": "Barman's Daughter",
   "status": "todo"
  },
  {
@@ -8211,7 +8211,7 @@
    }
   ],
   "jp": "{half}ろー[68]まりー=きゃっとにっ[77]",
-  "en": "",
+  "en": "Rosemary Catnip",
   "status": "todo"
  },
  {
@@ -8230,7 +8230,7 @@
    }
   ],
   "jp": "{kata}ローズマリー",
-  "en": "",
+  "en": "Rosemary",
   "status": "todo"
  },
  {
@@ -8249,7 +8249,7 @@
    }
   ],
   "jp": "忍耐力",
-  "en": "",
+  "en": "Patience",
   "status": "todo"
  },
  {
@@ -8268,7 +8268,7 @@
    }
   ],
   "jp": "緑色[82][CC]物",
-  "en": "",
+  "en": "Green Items",
   "status": "todo"
  },
  {
@@ -8287,7 +8287,7 @@
    }
   ],
   "jp": "指輪",
-  "en": "",
+  "en": "Rings",
   "status": "todo"
  },
  {
@@ -8306,7 +8306,7 @@
    }
   ],
   "jp": "カギ",
-  "en": "",
+  "en": "Keys",
   "status": "todo"
  },
  {
@@ -8325,7 +8325,7 @@
    }
   ],
   "jp": "弱虫く{kata}ノ一",
-  "en": "",
+  "en": "Cowardly Kunoichi",
   "status": "todo"
  },
  {
@@ -8344,7 +8344,7 @@
    }
   ],
   "jp": "{kata}ニンジャ{hira}の娘",
-  "en": "",
+  "en": "Ninja's Daughter",
   "status": "todo"
  },
  {
@@ -8363,7 +8363,7 @@
    }
   ],
   "jp": "{half}くみん=けい[75]ー[72]っしゅ",
-  "en": "",
+  "en": "Cumin Caperbush",
   "status": "todo"
  },
  {
@@ -8382,7 +8382,7 @@
    }
   ],
   "jp": "{kata}クミン",
-  "en": "",
+  "en": "Cumin",
   "status": "todo"
  },
  {
@@ -8401,7 +8401,7 @@
    }
   ],
   "jp": "運勢",
-  "en": "",
+  "en": "Luck",
   "status": "todo"
  },
  {
@@ -8420,7 +8420,7 @@
    }
   ],
   "jp": "クツ",
-  "en": "",
+  "en": "Shoes",
   "status": "todo"
  },
  {
@@ -8439,7 +8439,7 @@
    }
   ],
   "jp": "水晶関係",
-  "en": "",
+  "en": "Crystal Items",
   "status": "todo"
  },
  {
@@ -8458,7 +8458,7 @@
    }
   ],
   "jp": "丸[82][A2]物[81][45]球体",
-  "en": "",
+  "en": "Round Items & Orbs",
   "status": "todo"
  },
  {
@@ -8497,7 +8497,7 @@
    }
   ],
   "jp": "恋の水先案内人",
-  "en": "",
+  "en": "Pilot on the Sea of Love",
   "status": "todo"
  },
  {
@@ -8516,7 +8516,7 @@
    }
   ],
   "jp": "占い師の娘",
-  "en": "",
+  "en": "Fortune-Teller's Child",
   "status": "todo"
  },
  {
@@ -8535,7 +8535,7 @@
    }
   ],
   "jp": "{half}さふらん=[67][77]しーわー[6F]",
-  "en": "",
+  "en": "Saffron Gypsywort",
   "status": "todo"
  },
  {
@@ -8554,7 +8554,7 @@
    }
   ],
   "jp": "{kata}サフラン",
-  "en": "",
+  "en": "Saffron",
   "status": "todo"
  },
  {
@@ -8573,7 +8573,7 @@
    }
   ],
   "jp": "勇気",
-  "en": "",
+  "en": "Courage",
   "status": "todo"
  },
  {
@@ -8592,7 +8592,7 @@
    }
   ],
   "jp": "人形[81][45]像",
-  "en": "",
+  "en": "Dolls & Statues",
   "status": "todo"
  },
  {
@@ -8631,7 +8631,7 @@
    }
   ],
   "jp": "熱き肉弾",
-  "en": "",
+  "en": "Red-Hot Cannonball",
   "status": "todo"
  },
  {
@@ -8650,7 +8650,7 @@
    }
   ],
   "jp": "武闘家の娘",
-  "en": "",
+  "en": "Fighter's Daughter",
   "status": "todo"
  },
  {
@@ -8669,7 +8669,7 @@
    }
   ],
   "jp": "{half}まれいん=ふらっくす",
-  "en": "",
+  "en": "Myeline Flax",
   "status": "todo"
  },
  {
@@ -8688,7 +8688,7 @@
    }
   ],
   "jp": "{kata}マレイン",
-  "en": "",
+  "en": "Myeline",
   "status": "todo"
  },
  {
@@ -8707,7 +8707,7 @@
    }
   ],
   "jp": "道徳心",
-  "en": "",
+  "en": "Morality",
   "status": "todo"
  },
  {
@@ -8726,7 +8726,7 @@
    }
   ],
   "jp": "銀製品",
-  "en": "",
+  "en": "Silver Items",
   "status": "todo"
  },
  {
@@ -8745,7 +8745,7 @@
    }
   ],
   "jp": "聖[82][C8][82][E9]物",
-  "en": "",
+  "en": "Holy Items",
   "status": "todo"
  },
  {
@@ -8764,7 +8764,7 @@
    }
   ],
   "jp": "ずっこけ{kata}シスター",
-  "en": "",
+  "en": "Slapstick Sister",
   "status": "todo"
  },
  {
@@ -8783,7 +8783,7 @@
    }
   ],
   "jp": "僧侶の娘",
-  "en": "",
+  "en": "Priest's Daughter",
   "status": "todo"
  },
  {
@@ -8802,7 +8802,7 @@
    }
   ],
   "jp": "{half}ふぇんねる=なすたちうむ",
-  "en": "",
+  "en": "Fennel Nasturtium",
   "status": "todo"
  },
  {
@@ -8821,7 +8821,7 @@
    }
   ],
   "jp": "{kata}フェンネル",
-  "en": "",
+  "en": "Fennel",
   "status": "todo"
  },
  {
@@ -8840,7 +8840,7 @@
    }
   ],
   "jp": "指導力",
-  "en": "",
+  "en": "Leadership",
   "status": "todo"
  },
  {
@@ -8859,7 +8859,7 @@
    }
   ],
   "jp": "黒[82][A2]物",
-  "en": "",
+  "en": "Black Items",
   "status": "todo"
  },
  {
@@ -8878,7 +8878,7 @@
    }
   ],
   "jp": "ドラゴン関係",
-  "en": "",
+  "en": "Dragon Items",
   "status": "todo"
  },
  {
@@ -8897,7 +8897,7 @@
    }
   ],
   "jp": "鞭[82][C8][82][C7]長[82][A2]物",
-  "en": "",
+  "en": "Whips & Long Items",
   "status": "todo"
  },
  {
@@ -8916,7 +8916,7 @@
    }
   ],
   "jp": "人間嫌いの{kata}ディル",
-  "en": "",
+  "en": "Dill the People-Hater",
   "status": "todo"
  },
  {
@@ -8935,7 +8935,7 @@
    }
   ],
   "jp": "魔物使いの娘",
-  "en": "",
+  "en": "Tamer's Daughter",
   "status": "todo"
  },
  {
@@ -8954,7 +8954,7 @@
    }
   ],
   "jp": "{half}[6E]ぃる=[75]ーすれいん",
-  "en": "",
+  "en": "Dill Purslane",
   "status": "todo"
  },
  {
@@ -8973,7 +8973,7 @@
    }
   ],
   "jp": "{kata}ディル",
-  "en": "",
+  "en": "Dill",
   "status": "todo"
  },
  {
@@ -8992,7 +8992,7 @@
    }
   ],
   "jp": "気品",
-  "en": "",
+  "en": "Grace",
   "status": "todo"
  },
  {
@@ -9011,7 +9011,7 @@
    }
   ],
   "jp": "薬品",
-  "en": "",
+  "en": "Potions",
   "status": "todo"
  },
  {
@@ -9030,7 +9030,7 @@
    }
   ],
   "jp": "ダイヤモンド",
-  "en": "",
+  "en": "Diamonds",
   "status": "todo"
  },
  {
@@ -9054,7 +9054,7 @@
    }
   ],
   "jp": "赤[82][A2]物",
-  "en": "",
+  "en": "Red Items",
   "status": "todo"
  },
  {
@@ -9073,7 +9073,7 @@
    }
   ],
   "jp": "{kata}ミス・ワガママ",
-  "en": "",
+  "en": "Miss Selfish",
   "status": "todo"
  },
  {
@@ -9092,7 +9092,7 @@
    }
   ],
   "jp": "貴族の娘",
-  "en": "",
+  "en": "Noble's Daughter",
   "status": "todo"
  },
  {
@@ -9111,7 +9111,7 @@
    }
   ],
   "jp": "{half}あにす=[6B]ん[6E]らいおん",
-  "en": "",
+  "en": "Anise Dandelion",
   "status": "todo"
  },
  {
@@ -9130,7 +9130,7 @@
    }
   ],
   "jp": "{kata}アニス",
-  "en": "",
+  "en": "Anise",
   "status": "todo"
  },
  {
@@ -9149,7 +9149,7 @@
    }
   ],
   "jp": "芸術性",
-  "en": "",
+  "en": "Artistry",
   "status": "todo"
  },
  {
@@ -9168,7 +9168,7 @@
    }
   ],
   "jp": "指輪以外[82][CC]装飾品",
-  "en": "",
+  "en": "Non-Ring Jewelry",
   "status": "todo"
  },
  {
@@ -9187,7 +9187,7 @@
    }
   ],
   "jp": "楽器",
-  "en": "",
+  "en": "Instruments",
   "status": "todo"
  },
  {
@@ -9211,7 +9211,7 @@
    }
   ],
   "jp": "青[82][A2]物",
-  "en": "",
+  "en": "Blue Items",
   "status": "todo"
  },
  {
@@ -9255,7 +9255,7 @@
    }
   ],
   "jp": "沈黙の歌姫",
-  "en": "",
+  "en": "Silent Songstress",
   "status": "todo"
  },
  {
@@ -9274,7 +9274,7 @@
    }
   ],
   "jp": "音楽家の娘",
-  "en": "",
+  "en": "Musician's Daughter",
   "status": "todo"
  },
  {
@@ -9293,7 +9293,7 @@
    }
   ],
   "jp": "{half}こりあん[6B]ー=うぉーたーくれす",
-  "en": "",
+  "en": "Coriander Watercress",
   "status": "todo"
  },
  {
@@ -9312,7 +9312,7 @@
    }
   ],
   "jp": "{kata}コリアンダー",
-  "en": "",
+  "en": "Coriander",
   "status": "todo"
  },
  {
@@ -9331,7 +9331,7 @@
    }
   ],
   "jp": "正義",
-  "en": "",
+  "en": "Justice",
   "status": "todo"
  },
  {
@@ -9350,7 +9350,7 @@
    }
   ],
   "jp": "ドレス",
-  "en": "",
+  "en": "Dresses",
   "status": "todo"
  },
  {
@@ -9369,7 +9369,7 @@
    }
   ],
   "jp": "防具",
-  "en": "",
+  "en": "Armor",
   "status": "todo"
  },
  {
@@ -9388,7 +9388,7 @@
    }
   ],
   "jp": "武器",
-  "en": "",
+  "en": "Weapons",
   "status": "todo"
  },
  {
@@ -9432,7 +9432,7 @@
    }
   ],
   "jp": "仮面の美女",
-  "en": "",
+  "en": "Masked Beauty",
   "status": "todo"
  },
  {
@@ -9451,7 +9451,7 @@
    }
   ],
   "jp": "騎士の娘",
-  "en": "",
+  "en": "Knight's Daughter",
   "status": "todo"
  },
  {
@@ -9470,7 +9470,7 @@
    }
   ],
   "jp": "{half}きゃらうぇい=[65]ーる[6E]んろっ[6F]",
-  "en": "",
+  "en": "Caraway Goldenrod",
   "status": "todo"
  },
  {
@@ -9489,7 +9489,7 @@
    }
   ],
   "jp": "{kata}キャラウェイ",
-  "en": "",
+  "en": "Caraway",
   "status": "todo"
  },
  {
@@ -9508,7 +9508,7 @@
    }
   ],
   "jp": "知識",
-  "en": "",
+  "en": "Knowledge",
   "status": "todo"
  },
  {
@@ -9527,7 +9527,7 @@
    }
   ],
   "jp": "呪[82][ED][82][EA][82][BD]物",
-  "en": "",
+  "en": "Cursed Items",
   "status": "todo"
  },
  {
@@ -9546,7 +9546,7 @@
    }
   ],
   "jp": "薬[82][CC]素材[81][45]化粧品",
-  "en": "",
+  "en": "Reagents & Makeup",
   "status": "todo"
  },
  {
@@ -9565,7 +9565,7 @@
    }
   ],
   "jp": "魔法関係[81][45]巻物",
-  "en": "",
+  "en": "Magic & Scrolls",
   "status": "todo"
  },
  {
@@ -9629,7 +9629,7 @@
    }
   ],
   "jp": "恐怖の人体実験娘",
-  "en": "",
+  "en": "Human Experiment Terror",
   "status": "todo"
  },
  {
@@ -9648,7 +9648,7 @@
    }
   ],
   "jp": "学者の娘",
-  "en": "",
+  "en": "Scholar's Daughter",
   "status": "todo"
  },
  {
@@ -9667,7 +9667,7 @@
    }
   ],
   "jp": "{half}かもみーる=あんてぃちょーく",
-  "en": "",
+  "en": "Chamomile Artichoke",
   "status": "todo"
  },
  {
@@ -9686,7 +9686,7 @@
    }
   ],
   "jp": "{kata}カモミール",
-  "en": "",
+  "en": "Chamomile",
   "status": "todo"
  },
  {
@@ -9720,7 +9720,7 @@
    }
   ],
   "jp": "{kata}ドッペル{hira}くん",
-  "en": "",
+  "en": "Doppel-kun",
   "status": "todo"
  },
  {
@@ -9739,7 +9739,7 @@
    }
   ],
   "jp": "{kata}タラゴソ船長",
-  "en": "",
+  "en": "Captain Tarragom",
   "status": "todo"
  },
  {
@@ -9758,7 +9758,7 @@
    }
   ],
   "jp": "{kata}タラゴン船長",
-  "en": "",
+  "en": "Captain Tarragon",
   "status": "todo"
  },
  {
@@ -9777,7 +9777,7 @@
    }
   ],
   "jp": "{kata}コーン＆コックル",
-  "en": "",
+  "en": "Corn & Cockle",
   "status": "todo"
  },
  {
@@ -9796,7 +9796,7 @@
    }
   ],
   "jp": "用心棒{kata}アシタバ",
-  "en": "",
+  "en": "Bouncer Ashitaba",
   "status": "todo"
  },
  {
@@ -9815,7 +9815,7 @@
    }
   ],
   "jp": "悪霊{kata}チャービル",
-  "en": "",
+  "en": "Evil Spirit Chervil",
   "status": "todo"
  },
  {
@@ -9834,7 +9834,7 @@
    }
   ],
   "jp": "{kata}ニゲラ{macro:01}",
-  "en": "",
+  "en": "Prince Nigella",
   "status": "todo"
  },
  {
@@ -9853,7 +9853,7 @@
    }
   ],
   "jp": "{kata}ベトニー男爵",
-  "en": "",
+  "en": "Baron Betony",
   "status": "todo"
  },
  {
@@ -9872,7 +9872,7 @@
    }
   ],
   "jp": "怪盗{kata}ヒソップ",
-  "en": "",
+  "en": "Phantom Thief Hyssop",
   "status": "todo"
  },
  {
@@ -9891,7 +9891,7 @@
    }
   ],
   "jp": "{kata}セルリアック",
-  "en": "",
+  "en": "Celeriac",
   "status": "todo"
  },
  {
@@ -9910,7 +9910,7 @@
    }
   ],
   "jp": "{kata}マジョラム",
-  "en": "",
+  "en": "Marjoram",
   "status": "todo"
  },
  {
@@ -9929,7 +9929,7 @@
    }
   ],
   "jp": "黒竜{kata}マンダー",
-  "en": "",
+  "en": "Black Dragon Mander",
   "status": "todo"
  },
  {
@@ -9948,7 +9948,7 @@
    }
   ],
   "jp": "青竜{kata}ウォー",
-  "en": "",
+  "en": "Blue Dragon Woad",
   "status": "todo"
  },
  {
@@ -9967,7 +9967,7 @@
    }
   ],
   "jp": "赤竜{kata}ルダー",
-  "en": "",
+  "en": "Red Dragon Ruddar",
   "status": "todo"
  },
  {
@@ -9986,7 +9986,7 @@
    }
   ],
   "jp": "{kata}コブラ",
-  "en": "",
+  "en": "Cobra",
   "status": "todo"
  },
  {
@@ -10005,7 +10005,7 @@
    }
   ],
   "jp": "{kata}サイコロ大魔王",
-  "en": "",
+  "en": "Dice Overlord",
   "status": "todo"
  },
  {
@@ -10024,7 +10024,7 @@
    }
   ],
   "jp": "{kata}ダイスゴーレム",
-  "en": "",
+  "en": "Dice Golem",
   "status": "todo"
  },
  {
@@ -10043,7 +10043,7 @@
    }
   ],
   "jp": "半魚人",
-  "en": "",
+  "en": "Fishman",
   "status": "todo"
  },
  {
@@ -10062,7 +10062,7 @@
    }
   ],
   "jp": "{kata}バーサクナイト",
-  "en": "",
+  "en": "Berserk Knight",
   "status": "todo"
  },
  {
@@ -10081,7 +10081,7 @@
    }
   ],
   "jp": "巨人{kata}パラクレス",
-  "en": "",
+  "en": "Giant Paracles",
   "status": "todo"
  },
  {
@@ -10100,7 +10100,7 @@
    }
   ],
   "jp": "{kata}オーガ",
-  "en": "",
+  "en": "Ogre",
   "status": "todo"
  },
  {
@@ -10119,7 +10119,7 @@
    }
   ],
   "jp": "{kata}ミイラ男",
-  "en": "",
+  "en": "Mummy",
   "status": "todo"
  },
  {
@@ -10138,7 +10138,7 @@
    }
   ],
   "jp": "がいこつ騎士",
-  "en": "",
+  "en": "Skeleton Knight",
   "status": "todo"
  },
  {
@@ -10157,7 +10157,7 @@
    }
   ],
   "jp": "{kata}スケルトン",
-  "en": "",
+  "en": "Skeleton",
   "status": "todo"
  },
  {
@@ -10176,7 +10176,7 @@
    }
   ],
   "jp": "魔法使い",
-  "en": "",
+  "en": "Wizard",
   "status": "todo"
  },
  {
@@ -10195,7 +10195,7 @@
    }
   ],
   "jp": "{kata}シーフ",
-  "en": "",
+  "en": "Thief",
   "status": "todo"
  },
  {
@@ -10214,7 +10214,7 @@
    }
   ],
   "jp": "{kata}パイレーツ",
-  "en": "",
+  "en": "Pirate",
   "status": "todo"
  },
  {
@@ -10233,7 +10233,7 @@
    }
   ],
   "jp": "いたずら妖精",
-  "en": "",
+  "en": "Impish Fairy",
   "status": "todo"
  },
  {
@@ -10252,7 +10252,7 @@
    }
   ],
   "jp": "{kata}ゴブリンキング",
-  "en": "",
+  "en": "Goblin King",
   "status": "todo"
  },
  {
@@ -10271,7 +10271,7 @@
    }
   ],
   "jp": "{kata}ゴブリン",
-  "en": "",
+  "en": "Goblin",
   "status": "todo"
  },
  {
@@ -10290,7 +10290,7 @@
    }
   ],
   "jp": "いわゆる義理{kata}チョコ{half}、{full}ＨＰ少{hira}し回復",
-  "en": "",
+  "en": "\"Obligation\" chocolate, restores some HP",
   "status": "todo"
  },
  {
@@ -10309,7 +10309,7 @@
    }
   ],
   "jp": "{kata}チロノレチョコ",
-  "en": "",
+  "en": "Tiroll Choco",
   "status": "todo"
  },
  {
@@ -10328,7 +10328,7 @@
    }
   ],
   "jp": "手作りの本命{kata}チョコ{half}、{full}ＨＰ回復",
-  "en": "",
+  "en": "Handmade with true love, restores HP",
   "status": "todo"
  },
  {
@@ -10347,7 +10347,7 @@
    }
   ],
   "jp": "いびつな{kata}チョコ",
-  "en": "",
+  "en": "Lopsided Chocolate",
   "status": "todo"
  },
  {
@@ -10366,7 +10366,7 @@
    }
   ],
   "jp": "さまざまな巻物の効果が出る",
-  "en": "",
+  "en": "Works like all sorts of scrolls",
   "status": "todo"
  },
  {
@@ -10385,7 +10385,7 @@
    }
   ],
   "jp": "白紙の巻物",
-  "en": "",
+  "en": "Blank Scroll",
   "status": "todo"
  },
  {
@@ -10404,7 +10404,7 @@
    }
   ],
   "jp": "迷宮内の通路{kata}マス{hira}の開閉が逆転する",
-  "en": "",
+  "en": "Swaps open and closed dungeon paths",
   "status": "todo"
  },
  {
@@ -10423,7 +10423,7 @@
    }
   ],
   "jp": "{kata}オセロ{hira}の巻物",
-  "en": "",
+  "en": "Othello Scroll",
   "status": "todo"
  },
  {
@@ -10442,7 +10442,7 @@
    }
   ],
   "jp": "王家の紋章",
-  "en": "",
+  "en": "Royal Crest",
   "status": "todo"
  },
  {
@@ -10461,7 +10461,7 @@
    }
   ],
   "jp": "月の薬",
-  "en": "",
+  "en": "Potion of the Moon",
   "status": "todo"
  },
  {
@@ -10480,7 +10480,7 @@
    }
   ],
   "jp": "{macro:02}の誘いを断られやすくなる",
-  "en": "",
+  "en": "Girls refuse adventures more often",
   "status": "todo"
  },
  {
@@ -10499,7 +10499,7 @@
    }
   ],
   "jp": "{kata}アニス{hira}の色紙",
-  "en": "",
+  "en": "Anise's Autograph",
   "status": "todo"
  },
  {
@@ -10518,7 +10518,7 @@
    }
   ],
   "jp": "銅{kata}メダル",
-  "en": "",
+  "en": "Bronze Medal",
   "status": "todo"
  },
  {
@@ -10537,7 +10537,7 @@
    }
   ],
   "jp": "銀{kata}メダル",
-  "en": "",
+  "en": "Silver Medal",
   "status": "todo"
  },
  {
@@ -10556,7 +10556,7 @@
    }
   ],
   "jp": "金{kata}メダル",
-  "en": "",
+  "en": "Gold Medal",
   "status": "todo"
  },
  {
@@ -10575,7 +10575,7 @@
    }
   ],
   "jp": "純潔の翼",
-  "en": "",
+  "en": "Wings of Purity",
   "status": "todo"
  },
  {
@@ -10594,7 +10594,7 @@
    }
   ],
   "jp": "徐々にすべての女の子の■ＤＯＷＮ",
-  "en": "",
+  "en": "Every girl's ♥ gradually goes DOWN",
   "status": "todo"
  },
  {
@@ -10613,7 +10613,7 @@
    }
   ],
   "jp": "太陽のたまご",
-  "en": "",
+  "en": "Egg of the Sun",
   "status": "todo"
  },
  {
@@ -10632,7 +10632,7 @@
    }
   ],
   "jp": "自分に対する■増減が{kata}ライバル{hira}に影響",
-  "en": "",
+  "en": "Changes in your ♥ affect rivals too",
   "status": "todo"
  },
  {
@@ -10651,7 +10651,7 @@
    }
   ],
   "jp": "雨の杯",
-  "en": "",
+  "en": "Cup of Rain",
   "status": "todo"
  },
  {
@@ -10670,7 +10670,7 @@
    }
   ],
   "jp": "{kata}カギ{hira}のかかった扉を開く{half}(消費{full}しない{half})",
-  "en": "",
+  "en": "Opens locked doors (never used up)",
   "status": "todo"
  },
  {
@@ -10689,7 +10689,7 @@
    }
   ],
   "jp": "楽園の小枝",
-  "en": "",
+  "en": "Twig of Paradise",
   "status": "todo"
  },
  {
@@ -10708,7 +10708,7 @@
    }
   ],
   "jp": "宝箱から{kata}トラップ{hira}がなくなる",
-  "en": "",
+  "en": "No more traps in treasure chests",
   "status": "todo"
  },
  {
@@ -10727,7 +10727,7 @@
    }
   ],
   "jp": "秩序の{kata}オーブ",
-  "en": "",
+  "en": "Orb of Order",
   "status": "todo"
  },
  {
@@ -10746,7 +10746,7 @@
    }
   ],
   "jp": "宝箱から{kata}アイテム{hira}が出なくなる",
-  "en": "",
+  "en": "No more items in treasure chests",
   "status": "todo"
  },
  {
@@ -10765,7 +10765,7 @@
    }
   ],
   "jp": "{kata}ラキア{hira}の瞳",
-  "en": "",
+  "en": "Eye of Rakia",
   "status": "todo"
  },
  {
@@ -10784,7 +10784,7 @@
    }
   ],
   "jp": "{macro:02}中移動時{half}、魔物{full}が現れやすくなる",
-  "en": "",
+  "en": "When moving: monsters appear more",
   "status": "todo"
  },
  {
@@ -10803,7 +10803,7 @@
    }
   ],
   "jp": "道徳の毛皮",
-  "en": "",
+  "en": "Pelt of Virtue",
   "status": "todo"
  },
  {
@@ -10822,7 +10822,7 @@
    }
   ],
   "jp": "{macro:02}中{half}、戦闘{full}の{kata}サイコロ{hira}すべて[82][50]",
-  "en": "",
+  "en": "On adventures: battle dice all roll 1",
   "status": "todo"
  },
  {
@@ -10841,7 +10841,7 @@
    }
   ],
   "jp": "女神の牙",
-  "en": "",
+  "en": "Goddess's Fang",
   "status": "todo"
  },
  {
@@ -10860,7 +10860,7 @@
    }
   ],
   "jp": "舶来{kata}ドレス",
-  "en": "",
+  "en": "Imported Dress",
   "status": "todo"
  },
  {
@@ -10879,7 +10879,7 @@
    }
   ],
   "jp": "{kata}レッドストーン",
-  "en": "",
+  "en": "Redstone",
   "status": "todo"
  },
  {
@@ -10898,7 +10898,7 @@
    }
   ],
   "jp": "{kata}ブルーストーン",
-  "en": "",
+  "en": "Bluestone",
   "status": "todo"
  },
  {
@@ -10917,7 +10917,7 @@
    }
   ],
   "jp": "夜店の指輪",
-  "en": "",
+  "en": "Festival Stall Ring",
   "status": "todo"
  },
  {
@@ -10936,7 +10936,7 @@
    }
   ],
   "jp": "{half}H{full}な布切れ",
-  "en": "",
+  "en": "Naughty Bit of Cloth",
   "status": "todo"
  },
  {
@@ -10955,7 +10955,7 @@
    }
   ],
   "jp": "古代の{half}T{kata}{full}バック",
-  "en": "",
+  "en": "Ancient Thong",
   "status": "todo"
  },
  {
@@ -10974,7 +10974,7 @@
    }
   ],
   "jp": "{kata}バラ{hira}の花束",
-  "en": "",
+  "en": "Rose Bouquet",
   "status": "todo"
  },
  {
@@ -10993,7 +10993,7 @@
    }
   ],
   "jp": "舞踏会の{kata}クツ",
-  "en": "",
+  "en": "Ballroom Shoes",
   "status": "todo"
  },
  {
@@ -11012,7 +11012,7 @@
    }
   ],
   "jp": "竜のぬいぐるみ",
-  "en": "",
+  "en": "Dragon Plushie",
   "status": "todo"
  },
  {
@@ -11031,7 +11031,7 @@
    }
   ],
   "jp": "葬送の{kata}リボン",
-  "en": "",
+  "en": "Funeral Ribbon",
   "status": "todo"
  },
  {
@@ -11050,7 +11050,7 @@
    }
   ],
   "jp": "空色の{kata}リボン",
-  "en": "",
+  "en": "Sky-Blue Ribbon",
   "status": "todo"
  },
  {
@@ -11069,7 +11069,7 @@
    }
   ],
   "jp": "{kata}チラシ{hira}の腕輪",
-  "en": "",
+  "en": "Paper Flyer Bracelet",
   "status": "todo"
  },
  {
@@ -11088,7 +11088,7 @@
    }
   ],
   "jp": "るり色の耳飾り",
-  "en": "",
+  "en": "Lapis Lazuli Earrings",
   "status": "todo"
  },
  {
@@ -11107,7 +11107,7 @@
    }
   ],
   "jp": "年代物の{kata}ドレス",
-  "en": "",
+  "en": "Vintage Dress",
   "status": "todo"
  },
  {
@@ -11126,7 +11126,7 @@
    }
   ],
   "jp": "{macro:02}中{half}、移動{full}の{kata}サイコロ{hira}すべて[82][50]",
-  "en": "",
+  "en": "On adventures: move dice all roll 1",
   "status": "todo"
  },
  {
@@ -11145,7 +11145,7 @@
    }
   ],
   "jp": "大地の背骨",
-  "en": "",
+  "en": "Spine of the Earth",
   "status": "todo"
  },
  {
@@ -11164,7 +11164,7 @@
    }
   ],
   "jp": "緑の指輪",
-  "en": "",
+  "en": "Green Ring",
   "status": "todo"
  },
  {
@@ -11183,7 +11183,7 @@
    }
   ],
   "jp": "{kata}カギ{hira}のかかった扉を開く{half}(自動消費)",
-  "en": "",
+  "en": "Opens a locked door (used up by itself)",
   "status": "todo"
  },
  {
@@ -11202,7 +11202,7 @@
    }
   ],
   "jp": "盗賊の{kata}カギ",
-  "en": "",
+  "en": "Thief's Key",
   "status": "todo"
  },
  {
@@ -11221,7 +11221,7 @@
    }
   ],
   "jp": "移動{half}・攻撃{full}の{kata}サイコロ{hira}の個数を増",
-  "en": "",
+  "en": "More dice for moving and attacking",
   "status": "todo"
  },
  {
@@ -11240,7 +11240,7 @@
    }
   ],
   "jp": "気合の{kata}サイコロ",
-  "en": "",
+  "en": "Spirit Dice",
   "status": "todo"
  },
  {
@@ -11259,7 +11259,7 @@
    }
   ],
   "jp": "先祖の指輪",
-  "en": "",
+  "en": "Ancestor's Ring",
   "status": "todo"
  },
  {
@@ -11278,7 +11278,7 @@
    }
   ],
   "jp": "花柄の下着",
-  "en": "",
+  "en": "Floral Underwear",
   "status": "todo"
  },
  {
@@ -11297,7 +11297,7 @@
    }
   ],
   "jp": "金{kata}ピカ{hira}の指輪",
-  "en": "",
+  "en": "Gaudy Gold Ring",
   "status": "todo"
  },
  {
@@ -11316,7 +11316,7 @@
    }
   ],
   "jp": "黄金の{kata}バラ",
-  "en": "",
+  "en": "Golden Rose",
   "status": "todo"
  },
  {
@@ -11335,7 +11335,7 @@
    }
   ],
   "jp": "踊り子の仕事着",
-  "en": "",
+  "en": "Dancer's Work Outfit",
   "status": "todo"
  },
  {
@@ -11354,7 +11354,7 @@
    }
   ],
   "jp": "若草の水着",
-  "en": "",
+  "en": "Leaf-Green Swimsuit",
   "status": "todo"
  },
  {
@@ -11373,7 +11373,7 @@
    }
   ],
   "jp": "花柄の水着",
-  "en": "",
+  "en": "Floral Swimsuit",
   "status": "todo"
  },
  {
@@ -11392,7 +11392,7 @@
    }
   ],
   "jp": "{kata}シルバーオーブ",
-  "en": "",
+  "en": "Silver Orb",
   "status": "todo"
  },
  {
@@ -11411,7 +11411,7 @@
    }
   ],
   "jp": "金の玉",
-  "en": "",
+  "en": "Golden Ball",
   "status": "todo"
  },
  {
@@ -11430,7 +11430,7 @@
    }
   ],
   "jp": "{kata}ペルシャ{hira}の{kata}クツ",
-  "en": "",
+  "en": "Persian Shoes",
   "status": "todo"
  },
  {
@@ -11449,7 +11449,7 @@
    }
   ],
   "jp": "{kata}ガラス{hira}の指輪",
-  "en": "",
+  "en": "Glass Ring",
   "status": "todo"
  },
  {
@@ -11468,7 +11468,7 @@
    }
   ],
   "jp": "{kata}ギヤマン{hira}の水着",
-  "en": "",
+  "en": "Cut-Glass Swimsuit",
   "status": "todo"
  },
  {
@@ -11487,7 +11487,7 @@
    }
   ],
   "jp": "{kata}シンデレラ{hira}の靴",
-  "en": "",
+  "en": "Cinderella's Slippers",
   "status": "todo"
  },
  {
@@ -11506,7 +11506,7 @@
    }
   ],
   "jp": "{kata}ビードロ人形",
-  "en": "",
+  "en": "Blown-Glass Doll",
   "status": "todo"
  },
  {
@@ -11525,7 +11525,7 @@
    }
   ],
   "jp": "成金{kata}オヤジ{hira}の像",
-  "en": "",
+  "en": "Rich Geezer Statue",
   "status": "todo"
  },
  {
@@ -11544,7 +11544,7 @@
    }
   ],
   "jp": "ざくろ石の指輪",
-  "en": "",
+  "en": "Garnet Ring",
   "status": "todo"
  },
  {
@@ -11563,7 +11563,7 @@
    }
   ],
   "jp": "鋼鉄の{half}T{kata}{full}バック",
-  "en": "",
+  "en": "Steel Thong",
   "status": "todo"
  },
  {
@@ -11582,7 +11582,7 @@
    }
   ],
   "jp": "喪中の{kata}ビキニ",
-  "en": "",
+  "en": "Mourning Bikini",
   "status": "todo"
  },
  {
@@ -11601,7 +11601,7 @@
    }
   ],
   "jp": "右青左赤の{kata}クツ",
-  "en": "",
+  "en": "Blue-and-Red Shoes",
   "status": "todo"
  },
  {
@@ -11620,7 +11620,7 @@
    }
   ],
   "jp": "{kata}ヒスイ{hira}の像",
-  "en": "",
+  "en": "Jade Statue",
   "status": "todo"
  },
  {
@@ -11639,7 +11639,7 @@
    }
   ],
   "jp": "{kata}ホーリーリング",
-  "en": "",
+  "en": "Holy Ring",
   "status": "todo"
  },
  {
@@ -11658,7 +11658,7 @@
    }
   ],
   "jp": "聖火の{kata}ビキニ",
-  "en": "",
+  "en": "Sacred Flame Bikini",
   "status": "todo"
  },
  {
@@ -11677,7 +11677,7 @@
    }
   ],
   "jp": "天使の水晶",
-  "en": "",
+  "en": "Angel's Crystal",
   "status": "todo"
  },
  {
@@ -11696,7 +11696,7 @@
    }
   ],
   "jp": "教会の黒竜像",
-  "en": "",
+  "en": "Black Dragon Statue",
   "status": "todo"
  },
  {
@@ -11715,7 +11715,7 @@
    }
   ],
   "jp": "銀の指輪",
-  "en": "",
+  "en": "Silver Ring",
   "status": "todo"
  },
  {
@@ -11734,7 +11734,7 @@
    }
   ],
   "jp": "月光の{kata}バラ",
-  "en": "",
+  "en": "Moonlight Rose",
   "status": "todo"
  },
  {
@@ -11753,7 +11753,7 @@
    }
   ],
   "jp": "銀糸のくつした",
-  "en": "",
+  "en": "Silver-Thread Socks",
   "status": "todo"
  },
  {
@@ -11772,7 +11772,7 @@
    }
   ],
   "jp": "闇に咲く{kata}バラ",
-  "en": "",
+  "en": "Dark-Blooming Rose",
   "status": "todo"
  },
  {
@@ -11791,7 +11791,7 @@
    }
   ],
   "jp": "金{kata}ラメ{hira}の水着",
-  "en": "",
+  "en": "Gold Glitter Swimsuit",
   "status": "todo"
  },
  {
@@ -11810,7 +11810,7 @@
    }
   ],
   "jp": "ひらひら{kata}パンツ",
-  "en": "",
+  "en": "Frilly Panties",
   "status": "todo"
  },
  {
@@ -11829,7 +11829,7 @@
    }
   ],
   "jp": "女王様のかかと",
-  "en": "",
+  "en": "Queen's Heels",
   "status": "todo"
  },
  {
@@ -11848,7 +11848,7 @@
    }
   ],
   "jp": "{macro:02}中{half}、{kata}{full}パートナー{hira}のおねだり増",
-  "en": "",
+  "en": "On adventures: partner begs for more",
   "status": "todo"
  },
  {
@@ -11867,7 +11867,7 @@
    }
   ],
   "jp": "涙の{kata}クリスタル",
-  "en": "",
+  "en": "Crystal of Tears",
   "status": "todo"
  },
  {
@@ -11886,7 +11886,7 @@
    }
   ],
   "jp": "鋼鉄の{kata}ドレス",
-  "en": "",
+  "en": "Steel Dress",
   "status": "todo"
  },
  {
@@ -11905,7 +11905,7 @@
    }
   ],
   "jp": "竜の指輪",
-  "en": "",
+  "en": "Dragon Ring",
   "status": "todo"
  },
  {
@@ -11924,7 +11924,7 @@
    }
   ],
   "jp": "赤竜の{kata}パンティ",
-  "en": "",
+  "en": "Red Dragon Panties",
   "status": "todo"
  },
  {
@@ -11943,7 +11943,7 @@
    }
   ],
   "jp": "{kata}ドラゴンビキニ",
-  "en": "",
+  "en": "Dragon Bikini",
   "status": "todo"
  },
  {
@@ -11962,7 +11962,7 @@
    }
   ],
   "jp": "竜の腕輪",
-  "en": "",
+  "en": "Dragon Bracelet",
   "status": "todo"
  },
  {
@@ -11981,7 +11981,7 @@
    }
   ],
   "jp": "いばらの鞭",
-  "en": "",
+  "en": "Bramble Whip",
   "status": "todo"
  },
  {
@@ -12000,7 +12000,7 @@
    }
   ],
   "jp": "金の鞭",
-  "en": "",
+  "en": "Gold Whip",
   "status": "todo"
  },
  {
@@ -12019,7 +12019,7 @@
    }
   ],
   "jp": "殉教者の鞭",
-  "en": "",
+  "en": "Martyr's Whip",
   "status": "todo"
  },
  {
@@ -12038,7 +12038,7 @@
    }
   ],
   "jp": "{kata}ドス黒{hira}い鞭",
-  "en": "",
+  "en": "Murky Black Whip",
   "status": "todo"
  },
  {
@@ -12057,7 +12057,7 @@
    }
   ],
   "jp": "{kata}ルビー{hira}の指輪",
-  "en": "",
+  "en": "Ruby Ring",
   "status": "todo"
  },
  {
@@ -12076,7 +12076,7 @@
    }
   ],
   "jp": "真っ赤な{kata}バラ",
-  "en": "",
+  "en": "Bright Red Rose",
   "status": "todo"
  },
  {
@@ -12095,7 +12095,7 @@
    }
   ],
   "jp": "{kata}{half}いけいけ{full}Ｔバック",
-  "en": "",
+  "en": "Go-Go Thong",
   "status": "todo"
  },
  {
@@ -12114,7 +12114,7 @@
    }
   ],
   "jp": "真っ赤な{kata}ビキニ",
-  "en": "",
+  "en": "Bright Red Bikini",
   "status": "todo"
  },
  {
@@ -12133,7 +12133,7 @@
    }
   ],
   "jp": "{kata}レッドシューズ",
-  "en": "",
+  "en": "Red Shoes",
   "status": "todo"
  },
  {
@@ -12152,7 +12152,7 @@
    }
   ],
   "jp": "錆びた彫像",
-  "en": "",
+  "en": "Rusty Statue",
   "status": "todo"
  },
  {
@@ -12171,7 +12171,7 @@
    }
   ],
   "jp": "紅{kata}レン{hira}の鞭",
-  "en": "",
+  "en": "Crimson Lotus Whip",
   "status": "todo"
  },
  {
@@ -12190,7 +12190,7 @@
    }
   ],
   "jp": "{macro:02}中移動時使用{half}、{full}ＨＰが増減する",
-  "en": "",
+  "en": "Use when moving: HP goes up or down",
   "status": "todo"
  },
  {
@@ -12209,7 +12209,7 @@
    }
   ],
   "jp": "命の薬",
-  "en": "",
+  "en": "Potion of Life",
   "status": "todo"
  },
  {
@@ -12228,7 +12228,7 @@
    }
   ],
   "jp": "{macro:02}中戦闘時使用{half}、効果{full}？",
-  "en": "",
+  "en": "Use in battle: effect…?",
   "status": "todo"
  },
  {
@@ -12247,7 +12247,7 @@
    }
   ],
   "jp": "光の薬",
-  "en": "",
+  "en": "Potion of Light",
   "status": "todo"
  },
  {
@@ -12266,7 +12266,7 @@
    }
   ],
   "jp": "{macro:02}中移動時使用{half}、集合{full}などの効果",
-  "en": "",
+  "en": "Use when moving: gathers all, and more",
   "status": "todo"
  },
  {
@@ -12285,7 +12285,7 @@
    }
   ],
   "jp": "闇の薬",
-  "en": "",
+  "en": "Potion of Darkness",
   "status": "todo"
  },
  {
@@ -12304,7 +12304,7 @@
    }
   ],
   "jp": "{macro:02}中移動時使用{half}、別{full}の場所へ{kata}ワープ",
-  "en": "",
+  "en": "Use when moving: warps you elsewhere",
   "status": "todo"
  },
  {
@@ -12323,7 +12323,7 @@
    }
   ],
   "jp": "水の薬",
-  "en": "",
+  "en": "Potion of Water",
   "status": "todo"
  },
  {
@@ -12342,7 +12342,7 @@
    }
   ],
   "jp": "{macro:02}中移動時使用{half}、移動{full}の{kata}サイコロ増減",
-  "en": "",
+  "en": "Use when moving: more or fewer dice",
   "status": "todo"
  },
  {
@@ -12361,7 +12361,7 @@
    }
   ],
   "jp": "火の薬",
-  "en": "",
+  "en": "Potion of Fire",
   "status": "todo"
  },
  {
@@ -12380,7 +12380,7 @@
    }
   ],
   "jp": "{kata}ダイヤ{hira}の指輪",
-  "en": "",
+  "en": "Diamond Ring",
   "status": "todo"
  },
  {
@@ -12399,7 +12399,7 @@
    }
   ],
   "jp": "{kata}ダイヤ{hira}の{kata}バラ",
-  "en": "",
+  "en": "Diamond Rose",
   "status": "todo"
  },
  {
@@ -12418,7 +12418,7 @@
    }
   ],
   "jp": "金剛像",
-  "en": "",
+  "en": "Adamantine Statue",
   "status": "todo"
  },
  {
@@ -12437,7 +12437,7 @@
    }
   ],
   "jp": "{kata}ブルーダイヤ",
-  "en": "",
+  "en": "Blue Diamond",
   "status": "todo"
  },
  {
@@ -12456,7 +12456,7 @@
    }
   ],
   "jp": "[82][51]{kata}トン{hira}の{kata}ダイヤ",
-  "en": "",
+  "en": "2-Ton Diamond",
   "status": "todo"
  },
  {
@@ -12475,7 +12475,7 @@
    }
   ],
   "jp": "折花の首飾り",
-  "en": "",
+  "en": "Cut-Flower Necklace",
   "status": "todo"
  },
  {
@@ -12494,7 +12494,7 @@
    }
   ],
   "jp": "[82][50][82][57]金の首飾り",
-  "en": "",
+  "en": "18K Gold Necklace",
   "status": "todo"
  },
  {
@@ -12513,7 +12513,7 @@
    }
   ],
   "jp": "真珠の首飾り",
-  "en": "",
+  "en": "Pearl Necklace",
   "status": "todo"
  },
  {
@@ -12532,7 +12532,7 @@
    }
   ],
   "jp": "銀の首飾り",
-  "en": "",
+  "en": "Silver Necklace",
   "status": "todo"
  },
  {
@@ -12551,7 +12551,7 @@
    }
   ],
   "jp": "{kata}ウォー{hira}の首飾り",
-  "en": "",
+  "en": "Woad's Necklace",
   "status": "todo"
  },
  {
@@ -12570,7 +12570,7 @@
    }
   ],
   "jp": "{kata}ルビー{hira}の首飾り",
-  "en": "",
+  "en": "Ruby Necklace",
   "status": "todo"
  },
  {
@@ -12589,7 +12589,7 @@
    }
   ],
   "jp": "{kata}ダイヤ{hira}の首飾り",
-  "en": "",
+  "en": "Diamond Necklace",
   "status": "todo"
  },
  {
@@ -12608,7 +12608,7 @@
    }
   ],
   "jp": "賛美歌の{kata}ハープ",
-  "en": "",
+  "en": "Hymn Harp",
   "status": "todo"
  },
  {
@@ -12627,7 +12627,7 @@
    }
   ],
   "jp": "特定の魔物への攻撃にやや効果的",
-  "en": "",
+  "en": "Fairly strong against certain monsters",
   "status": "todo"
  },
  {
@@ -12646,7 +12646,7 @@
    }
   ],
   "jp": "{kata}シルバーナイフ",
-  "en": "",
+  "en": "Silver Knife",
   "status": "todo"
  },
  {
@@ -12665,7 +12665,7 @@
    }
   ],
   "jp": "聖なる森の鞭",
-  "en": "",
+  "en": "Sacred Forest Whip",
   "status": "todo"
  },
  {
@@ -12684,7 +12684,7 @@
    }
   ],
   "jp": "花柄の{kata}ドレス",
-  "en": "",
+  "en": "Floral Dress",
   "status": "todo"
  },
  {
@@ -12703,7 +12703,7 @@
    }
   ],
   "jp": "未亡人の{kata}ドレス",
-  "en": "",
+  "en": "Widow's Dress",
   "status": "todo"
  },
  {
@@ -12722,7 +12722,7 @@
    }
   ],
   "jp": "銀{kata}モールドレス",
-  "en": "",
+  "en": "Silver Tinsel Dress",
   "status": "todo"
  },
  {
@@ -12741,7 +12741,7 @@
    }
   ],
   "jp": "金らんどんす",
-  "en": "",
+  "en": "Gold Brocade",
   "status": "todo"
  },
  {
@@ -12760,7 +12760,7 @@
    }
   ],
   "jp": "花柄の鎧",
-  "en": "",
+  "en": "Floral Armor",
   "status": "todo"
  },
  {
@@ -12779,7 +12779,7 @@
    }
   ],
   "jp": "{kata}クリスタル{hira}の鎧",
-  "en": "",
+  "en": "Crystal Armor",
   "status": "todo"
  },
  {
@@ -12798,7 +12798,7 @@
    }
   ],
   "jp": "羊飼いの鎧",
-  "en": "",
+  "en": "Shepherd's Armor",
   "status": "todo"
  },
  {
@@ -12817,7 +12817,7 @@
    }
   ],
   "jp": "{kata}ドラゴン系{hira}の魔物からの攻撃を弱める",
-  "en": "",
+  "en": "Weakens attacks by dragon monsters",
   "status": "todo"
  },
  {
@@ -12836,7 +12836,7 @@
    }
   ],
   "jp": "{kata}ドラゴンガード",
-  "en": "",
+  "en": "Dragon Guard",
   "status": "todo"
  },
  {
@@ -12855,7 +12855,7 @@
    }
   ],
   "jp": "{kata}アイアンメイル",
-  "en": "",
+  "en": "Iron Mail",
   "status": "todo"
  },
  {
@@ -12884,7 +12884,7 @@
    }
   ],
   "jp": "特定の魔物からの攻撃を弱める",
-  "en": "",
+  "en": "Weakens attacks by certain monsters",
   "status": "todo"
  },
  {
@@ -12903,7 +12903,7 @@
    }
   ],
   "jp": "{kata}シルバーメイル",
-  "en": "",
+  "en": "Silver Mail",
   "status": "todo"
  },
  {
@@ -12922,7 +12922,7 @@
    }
   ],
   "jp": "{kata}ゴールドメイル",
-  "en": "",
+  "en": "Gold Mail",
   "status": "todo"
  },
  {
@@ -12941,7 +12941,7 @@
    }
   ],
   "jp": "{kata}アンデッド系{hira}の魔物への攻撃に効果的",
-  "en": "",
+  "en": "Strong against undead monsters",
   "status": "todo"
  },
  {
@@ -12960,7 +12960,7 @@
    }
   ],
   "jp": "{kata}ゾンビキラー",
-  "en": "",
+  "en": "Zombie Killer",
   "status": "todo"
  },
  {
@@ -12979,7 +12979,7 @@
    }
   ],
   "jp": "{kata}ドラゴン系{hira}の魔物への攻撃に効果的",
-  "en": "",
+  "en": "Strong against dragon monsters",
   "status": "todo"
  },
  {
@@ -12998,7 +12998,7 @@
    }
   ],
   "jp": "{kata}ドラゴンキラー",
-  "en": "",
+  "en": "Dragon Killer",
   "status": "todo"
  },
  {
@@ -13017,7 +13017,7 @@
    }
   ],
   "jp": "{kata}アイアンソード",
-  "en": "",
+  "en": "Iron Sword",
   "status": "todo"
  },
  {
@@ -13041,7 +13041,7 @@
    }
   ],
   "jp": "特定の魔物への攻撃に効果的",
-  "en": "",
+  "en": "Strong against certain monsters",
   "status": "todo"
  },
  {
@@ -13060,7 +13060,7 @@
    }
   ],
   "jp": "{kata}シルバーソード",
-  "en": "",
+  "en": "Silver Sword",
   "status": "todo"
  },
  {
@@ -13079,7 +13079,7 @@
    }
   ],
   "jp": "{kata}ゴールドソード",
-  "en": "",
+  "en": "Gold Sword",
   "status": "todo"
  },
  {
@@ -13098,7 +13098,7 @@
    }
   ],
   "jp": "青緑の{kata}ルージュ",
-  "en": "",
+  "en": "Teal Lipstick",
   "status": "todo"
  },
  {
@@ -13117,7 +13117,7 @@
    }
   ],
   "jp": "真紅の{kata}ルージュ",
-  "en": "",
+  "en": "Crimson Lipstick",
   "status": "todo"
  },
  {
@@ -13136,7 +13136,7 @@
    }
   ],
   "jp": "{kata}プレゼント時{half}、■{full}ＵＰ増",
-  "en": "",
+  "en": "Bigger ♥ UP when you give presents",
   "status": "todo"
  },
  {
@@ -13155,7 +13155,7 @@
    }
   ],
   "jp": "魔法の{kata}ルージュ",
-  "en": "",
+  "en": "Magic Lipstick",
   "status": "todo"
  },
  {
@@ -13174,7 +13174,7 @@
    }
   ],
   "jp": "{macro:02}の誘いがＯＫされやすくなる",
-  "en": "",
+  "en": "Girls accept adventures more often",
   "status": "todo"
  },
  {
@@ -13193,7 +13193,7 @@
    }
   ],
   "jp": "魔法の指輪",
-  "en": "",
+  "en": "Magic Ring",
   "status": "todo"
  },
  {
@@ -13212,7 +13212,7 @@
    }
   ],
   "jp": "{macro:02}中移動時{half}、{full}ＨＰ回復",
-  "en": "",
+  "en": "When moving: restores HP",
   "status": "todo"
  },
  {
@@ -13231,7 +13231,7 @@
    }
   ],
   "jp": "魔女の{kata}パンティ",
-  "en": "",
+  "en": "Witch's Panties",
   "status": "todo"
  },
  {
@@ -13250,7 +13250,7 @@
    }
   ],
   "jp": "{kata}レベルアップ時{half}、{full}ＵＰ項目増",
-  "en": "",
+  "en": "More stats go UP when you level up",
   "status": "todo"
  },
  {
@@ -13269,7 +13269,7 @@
    }
   ],
   "jp": "魔女の水着",
-  "en": "",
+  "en": "Witch's Swimsuit",
   "status": "todo"
  },
  {
@@ -13288,7 +13288,7 @@
    }
   ],
   "jp": "{macro:02}中毎日{half}、{kata}{full}パートナー{hira}の■ＵＰ",
-  "en": "",
+  "en": "On adventures: partner's ♥ UP daily",
   "status": "todo"
  },
  {
@@ -13307,7 +13307,7 @@
    }
   ],
   "jp": "魔法の{kata}クツ",
-  "en": "",
+  "en": "Magic Shoes",
   "status": "todo"
  },
  {
@@ -13326,7 +13326,7 @@
    }
   ],
   "jp": "宝箱から魔物が現れない",
-  "en": "",
+  "en": "No monsters come out of chests",
   "status": "todo"
  },
  {
@@ -13345,7 +13345,7 @@
    }
   ],
   "jp": "魔法の首飾り",
-  "en": "",
+  "en": "Magic Necklace",
   "status": "todo"
  },
  {
@@ -13364,7 +13364,7 @@
    }
   ],
   "jp": "戦闘敗北時{half}、■{full}ＤＯＷＮ減",
-  "en": "",
+  "en": "Smaller ♥ DOWN when you lose a battle",
   "status": "todo"
  },
  {
@@ -13383,7 +13383,7 @@
    }
   ],
   "jp": "{kata}マジックメイル",
-  "en": "",
+  "en": "Magic Mail",
   "status": "todo"
  },
  {
@@ -13402,7 +13402,7 @@
    }
   ],
   "jp": "戦闘勝利時{half}、■{full}ＵＰ増",
-  "en": "",
+  "en": "Bigger ♥ UP when you win a battle",
   "status": "todo"
  },
  {
@@ -13421,7 +13421,7 @@
    }
   ],
   "jp": "{kata}マジックソード",
-  "en": "",
+  "en": "Magic Sword",
   "status": "todo"
  },
  {
@@ -13440,7 +13440,7 @@
    }
   ],
   "jp": "{macro:02}中移動時使用{half}、木曜日{full}になる",
-  "en": "",
+  "en": "Use when moving: it becomes Thursday",
   "status": "todo"
  },
  {
@@ -13459,7 +13459,7 @@
    }
   ],
   "jp": "ざんげの巻物",
-  "en": "",
+  "en": "Penitence Scroll",
   "status": "todo"
  },
  {
@@ -13478,7 +13478,7 @@
    }
   ],
   "jp": "{macro:02}中移動時使用{half}、■{full}ＵＰ[82][53]倍増",
-  "en": "",
+  "en": "Use when moving: ♥ UP is quadrupled",
   "status": "todo"
  },
  {
@@ -13497,7 +13497,7 @@
    }
   ],
   "jp": "祝福の巻物",
-  "en": "",
+  "en": "Blessing Scroll",
   "status": "todo"
  },
  {
@@ -13516,7 +13516,7 @@
    }
   ],
   "jp": "{macro:02}中移動時使用{half}、{full}ＨＰ全快",
-  "en": "",
+  "en": "Use when moving: fully restores HP",
   "status": "todo"
  },
  {
@@ -13535,7 +13535,7 @@
    }
   ],
   "jp": "大地の巻物",
-  "en": "",
+  "en": "Earth Scroll",
   "status": "todo"
  },
  {
@@ -13554,7 +13554,7 @@
    }
   ],
   "jp": "{macro:02}中移動時使用{half}、魔物{full}をすり抜ける",
-  "en": "",
+  "en": "Use when moving: slips past monsters",
   "status": "todo"
  },
  {
@@ -13573,7 +13573,7 @@
    }
   ],
   "jp": "精霊の巻物",
-  "en": "",
+  "en": "Elemental Scroll",
   "status": "todo"
  },
  {
@@ -13592,7 +13592,7 @@
    }
   ],
   "jp": "戦闘中使用{half}、攻撃{full}の{kata}サイコロ{hira}すべて[82][55]",
-  "en": "",
+  "en": "Use in battle: attack dice all roll 6",
   "status": "todo"
  },
  {
@@ -13611,7 +13611,7 @@
    }
   ],
   "jp": "火柱の巻物",
-  "en": "",
+  "en": "Pillar of Fire Scroll",
   "status": "todo"
  },
  {
@@ -13630,7 +13630,7 @@
    }
   ],
   "jp": "{macro:02}中移動時{half}、宝箱{full}が出やすくなる",
-  "en": "",
+  "en": "When moving: chests appear more",
   "status": "todo"
  },
  {
@@ -13649,7 +13649,7 @@
    }
   ],
   "jp": "先駆者の{kata}クツ",
-  "en": "",
+  "en": "Pioneer's Shoes",
   "status": "todo"
  },
  {
@@ -13668,7 +13668,7 @@
    }
   ],
   "jp": "{macro:02}中移動時{half}、{full}ＨＰがＤＯＷＮ",
-  "en": "",
+  "en": "When moving: HP goes DOWN",
   "status": "todo"
  },
  {
@@ -13687,7 +13687,7 @@
    }
   ],
   "jp": "真綿の首飾り",
-  "en": "",
+  "en": "Silk-Floss Necklace",
   "status": "todo"
  },
  {
@@ -13706,7 +13706,7 @@
    }
   ],
   "jp": "{macro:02}の誘いが断られやすくなる",
-  "en": "",
+  "en": "Girls refuse adventures more often",
   "status": "todo"
  },
  {
@@ -13725,7 +13725,7 @@
    }
   ],
   "jp": "孤独な{kata}ダイヤ像",
-  "en": "",
+  "en": "Lone Diamond Statue",
   "status": "todo"
  },
  {
@@ -13744,7 +13744,7 @@
    }
   ],
   "jp": "{macro:02}中毎日{half}、同行者以外{full}の■ＤＯＷＮ",
-  "en": "",
+  "en": "On adventures: others' ♥ DOWN daily",
   "status": "todo"
  },
  {
@@ -13763,7 +13763,7 @@
    }
   ],
   "jp": "火遊びの首飾り",
-  "en": "",
+  "en": "Fiery Fling Necklace",
   "status": "todo"
  },
  {
@@ -13782,7 +13782,7 @@
    }
   ],
   "jp": "{macro:02}中{half}、魔物{full}におそわれやすくなる",
-  "en": "",
+  "en": "On adventures: monsters attack more",
   "status": "todo"
  },
  {
@@ -13801,7 +13801,7 @@
    }
   ],
   "jp": "誘惑の{kata}ハープ",
-  "en": "",
+  "en": "Harp of Temptation",
   "status": "todo"
  },
  {
@@ -13820,7 +13820,7 @@
    }
   ],
   "jp": "戦闘勝利時{half}、■{full}ＵＰなし",
-  "en": "",
+  "en": "No ♥ UP when you win a battle",
   "status": "todo"
  },
  {
@@ -13839,7 +13839,7 @@
    }
   ],
   "jp": "血まみれの鎧",
-  "en": "",
+  "en": "Blood-Soaked Armor",
   "status": "todo"
  },
  {
@@ -13858,7 +13858,7 @@
    }
   ],
   "jp": "戦闘勝利時{half}、■{full}ＵＰ減",
-  "en": "",
+  "en": "Smaller ♥ UP when you win a battle",
   "status": "todo"
  },
  {
@@ -13877,7 +13877,7 @@
    }
   ],
   "jp": "魔王の剣",
-  "en": "",
+  "en": "Demon King's Sword",
   "status": "todo"
  },
  {
@@ -13896,7 +13896,7 @@
    }
   ],
   "jp": "{kata}ヘビスミレ",
-  "en": "",
+  "en": "Snake Violet",
   "status": "todo"
  },
  {
@@ -13915,7 +13915,7 @@
    }
   ],
   "jp": "{kata}ブタスミレ",
-  "en": "",
+  "en": "Pig Violet",
   "status": "todo"
  },
  {
@@ -13934,7 +13934,7 @@
    }
   ],
   "jp": "{kata}ヘビアカネ",
-  "en": "",
+  "en": "Snake Madder",
   "status": "todo"
  },
  {
@@ -13953,7 +13953,7 @@
    }
   ],
   "jp": "食品",
-  "en": "",
+  "en": "Food",
   "status": "todo"
  },
  {
@@ -13972,7 +13972,7 @@
    }
   ],
   "jp": "{kata}カギ",
-  "en": "",
+  "en": "Keys",
   "status": "todo"
  },
  {
@@ -13991,7 +13991,7 @@
    }
   ],
   "jp": "薬品",
-  "en": "",
+  "en": "Potions",
   "status": "todo"
  },
  {
@@ -14010,7 +14010,7 @@
    }
   ],
   "jp": "巻物",
-  "en": "",
+  "en": "Scrolls",
   "status": "todo"
  },
  {
@@ -14029,7 +14029,7 @@
    }
   ],
   "jp": "防具",
-  "en": "",
+  "en": "Armor",
   "status": "todo"
  },
  {
@@ -14048,7 +14048,7 @@
    }
   ],
   "jp": "武器",
-  "en": "",
+  "en": "Weapon",
   "status": "todo"
  },
  {
@@ -14067,7 +14067,7 @@
    }
   ],
   "jp": "日用品",
-  "en": "",
+  "en": "Goods",
   "status": "todo"
  },
  {
@@ -14086,7 +14086,7 @@
    }
   ],
   "jp": "その他",
-  "en": "",
+  "en": "Other",
   "status": "todo"
  },
  {
@@ -14105,7 +14105,7 @@
    }
   ],
   "jp": "{kata}サイコロ",
-  "en": "",
+  "en": "Dice",
   "status": "todo"
  },
  {
@@ -14124,7 +14124,7 @@
    }
   ],
   "jp": "大事な物",
-  "en": "",
+  "en": "Valued",
   "status": "todo"
  },
  {
@@ -14143,7 +14143,7 @@
    }
   ],
   "jp": "像",
-  "en": "",
+  "en": "Statues",
   "status": "todo"
  },
  {
@@ -14162,7 +14162,7 @@
    }
   ],
   "jp": "鞭",
-  "en": "",
+  "en": "Whips",
   "status": "todo"
  },
  {
@@ -14181,7 +14181,7 @@
    }
   ],
   "jp": "球体",
-  "en": "",
+  "en": "Orbs",
   "status": "todo"
  },
  {
@@ -14200,7 +14200,7 @@
    }
   ],
   "jp": "{kata}クツ",
-  "en": "",
+  "en": "Shoes",
   "status": "todo"
  },
  {
@@ -14219,7 +14219,7 @@
    }
   ],
   "jp": "水着",
-  "en": "",
+  "en": "Swimsuits",
   "status": "todo"
  },
  {
@@ -14238,7 +14238,7 @@
    }
   ],
   "jp": "下着",
-  "en": "",
+  "en": "Underwear",
   "status": "todo"
  },
  {
@@ -14257,7 +14257,7 @@
    }
   ],
   "jp": "人形",
-  "en": "",
+  "en": "Dolls",
   "status": "todo"
  },
  {
@@ -14276,7 +14276,7 @@
    }
   ],
   "jp": "楽器",
-  "en": "",
+  "en": "Instruments",
   "status": "todo"
  },
  {
@@ -14295,7 +14295,7 @@
    }
   ],
   "jp": "指輪",
-  "en": "",
+  "en": "Rings",
   "status": "todo"
  },
  {
@@ -14314,7 +14314,7 @@
    }
   ],
   "jp": "化粧品",
-  "en": "",
+  "en": "Makeup",
   "status": "todo"
  },
  {
@@ -14333,7 +14333,7 @@
    }
   ],
   "jp": "銀製品",
-  "en": "",
+  "en": "Silver Items",
   "status": "todo"
  },
  {
@@ -14352,7 +14352,7 @@
    }
   ],
   "jp": "金製品",
-  "en": "",
+  "en": "Gold Items",
   "status": "todo"
  },
  {
@@ -14371,7 +14371,7 @@
    }
   ],
   "jp": "古い物",
-  "en": "",
+  "en": "Old Items",
   "status": "todo"
  },
  {
@@ -14390,7 +14390,7 @@
    }
   ],
   "jp": "丸い物",
-  "en": "",
+  "en": "Round Items",
   "status": "todo"
  },
  {
@@ -14409,7 +14409,7 @@
    }
   ],
   "jp": "{kata}ドレス",
-  "en": "",
+  "en": "Dresses",
   "status": "todo"
  },
  {
@@ -14428,7 +14428,7 @@
    }
   ],
   "jp": "黒い物",
-  "en": "",
+  "en": "Black Items",
   "status": "todo"
  },
  {
@@ -14447,7 +14447,7 @@
    }
   ],
   "jp": "青い物",
-  "en": "",
+  "en": "Blue Items",
   "status": "todo"
  },
  {
@@ -14466,7 +14466,7 @@
    }
   ],
   "jp": "赤い物",
-  "en": "",
+  "en": "Red Items",
   "status": "todo"
  },
  {
@@ -14485,7 +14485,7 @@
    }
   ],
   "jp": "緑色の物",
-  "en": "",
+  "en": "Green Items",
   "status": "todo"
  },
  {
@@ -14504,7 +14504,7 @@
    }
   ],
   "jp": "七大秘宝",
-  "en": "",
+  "en": "Seven Treasures",
   "status": "todo"
  },
  {
@@ -14523,7 +14523,7 @@
    }
   ],
   "jp": "魔法関係",
-  "en": "",
+  "en": "Magic Items",
   "status": "todo"
  },
  {
@@ -14542,7 +14542,7 @@
    }
   ],
   "jp": "薬の素材",
-  "en": "",
+  "en": "Reagents",
   "status": "todo"
  },
  {
@@ -14561,7 +14561,7 @@
    }
   ],
   "jp": "水晶関係",
-  "en": "",
+  "en": "Crystal Items",
   "status": "todo"
  },
  {
@@ -14580,7 +14580,7 @@
    }
   ],
   "jp": "聖なる物",
-  "en": "",
+  "en": "Holy Items",
   "status": "todo"
  },
  {
@@ -14599,7 +14599,7 @@
    }
   ],
   "jp": "呪われた物",
-  "en": "",
+  "en": "Cursed Items",
   "status": "todo"
  },
  {
@@ -14618,7 +14618,7 @@
    }
   ],
   "jp": "{kata}ダイヤモンド",
-  "en": "",
+  "en": "Diamonds",
   "status": "todo"
  },
  {
@@ -14637,7 +14637,7 @@
    }
   ],
   "jp": "{kata}ドラゴン関係",
-  "en": "",
+  "en": "Dragon Items",
   "status": "todo"
  },
  {
@@ -14656,7 +14656,7 @@
    }
   ],
   "jp": "花および花柄",
-  "en": "",
+  "en": "Flowers",
   "status": "todo"
  },
  {
@@ -14675,7 +14675,7 @@
    }
   ],
   "jp": "指輪以外の装飾品",
-  "en": "",
+  "en": "Jewelry (no rings)",
   "status": "todo"
  },
  {
@@ -15141,7 +15141,7 @@
    }
   ],
   "jp": "美少女{kata}キラー",
-  "en": "",
+  "en": "Pretty-Girl Killer",
   "status": "todo"
  },
  {
@@ -15160,7 +15160,7 @@
    }
   ],
   "jp": "{kata}モテモテ{half}・{full}プリンス",
-  "en": "",
+  "en": "Prince Popular",
   "status": "todo"
  },
  {
@@ -15179,7 +15179,7 @@
    }
   ],
   "jp": "恋の風来坊",
-  "en": "",
+  "en": "Drifter of Love",
   "status": "todo"
  },
  {
@@ -15198,7 +15198,7 @@
    }
   ],
   "jp": "伝説の浮気者",
-  "en": "",
+  "en": "Legendary Philanderer",
   "status": "todo"
  },
  {
@@ -15217,7 +15217,7 @@
    }
   ],
   "jp": "悩殺{kata}ダイナマイト",
-  "en": "",
+  "en": "Knockout Dynamite",
   "status": "todo"
  },
  {
@@ -15236,7 +15236,7 @@
    }
   ],
   "jp": "燃える益荒男",
-  "en": "",
+  "en": "Blazing He-Man",
   "status": "todo"
  },
  {
@@ -15255,7 +15255,7 @@
    }
   ],
   "jp": "愛の核弾頭",
-  "en": "",
+  "en": "Love's Nuclear Warhead",
   "status": "todo"
  },
  {
@@ -15274,7 +15274,7 @@
    }
   ],
   "jp": "{kata}セクシー{half}・{full}ハリケーン",
-  "en": "",
+  "en": "Sexy Hurricane",
   "status": "todo"
  },
  {
@@ -15293,7 +15293,7 @@
    }
   ],
   "jp": "{kata}フェロモン王",
-  "en": "",
+  "en": "Pheromone King",
   "status": "todo"
  },
  {
@@ -15312,7 +15312,7 @@
    }
   ],
   "jp": "{kata}ハーレム{half}・{full}マスター",
-  "en": "",
+  "en": "Harem Master",
   "status": "todo"
  },
  {
@@ -15331,7 +15331,7 @@
    }
   ],
   "jp": "愛の狩人",
-  "en": "",
+  "en": "Hunter of Love",
   "status": "todo"
  },
  {
@@ -15350,7 +15350,7 @@
    }
   ],
   "jp": "{kata}インチキ美少年",
-  "en": "",
+  "en": "Phony Pretty Boy",
   "status": "todo"
  },
  {
@@ -15369,7 +15369,7 @@
    }
   ],
   "jp": "紅顔の{kata}ペテン師",
-  "en": "",
+  "en": "Rosy-Cheeked Swindler",
   "status": "todo"
  },
  {
@@ -15388,7 +15388,7 @@
    }
   ],
   "jp": "究極の遊び人",
-  "en": "",
+  "en": "Ultimate Playboy",
   "status": "todo"
  },
  {
@@ -15407,7 +15407,7 @@
    }
   ],
   "jp": "下町の{kata}プレイボーイ",
-  "en": "",
+  "en": "Downtown Casanova",
   "status": "todo"
  },
  {
@@ -15426,7 +15426,7 @@
    }
   ],
   "jp": "心くばりの帝王",
-  "en": "",
+  "en": "Emperor of Kindness",
   "status": "todo"
  },
  {
@@ -15445,7 +15445,7 @@
    }
   ],
   "jp": "恋の武闘派",
-  "en": "",
+  "en": "Love's Brawler",
   "status": "todo"
  },
  {
@@ -15464,7 +15464,7 @@
    }
   ],
   "jp": "暴れん坊{kata}プリンス",
-  "en": "",
+  "en": "Rowdy Prince",
   "status": "todo"
  },
  {
@@ -15483,7 +15483,7 @@
    }
   ],
   "jp": "地獄の寝{kata}ワザ師",
-  "en": "",
+  "en": "Hell's Mat Wrestler",
   "status": "todo"
  },
  {
@@ -15502,7 +15502,7 @@
    }
   ],
   "jp": "{kata}プレゼント{hira}の達人",
-  "en": "",
+  "en": "Master of Presents",
   "status": "todo"
  },
  {
@@ -15564,7 +15564,7 @@
    }
   ],
   "jp": "{c16:05}の{hsp}好感度が{nl}{kata}サイコロ{int:00}個分{hsp}ＵＰ{hira}した！{wait}",
-  "en": "",
+  "en": "{c16:05}'s affection went UP! (Dice: {int:00}){wait}",
   "status": "todo"
  },
  {
@@ -15584,7 +15584,7 @@
    }
   ],
   "jp": "{c16:05}の{hsp}好感度が{nl}{int:00}{kata}ポイント{hsp}ＵＰ{hira}した！{wait}",
-  "en": "",
+  "en": "{c16:05}'s affection went UP! (Points: {int:00}){wait}",
   "status": "todo"
  },
  {
@@ -15604,7 +15604,7 @@
    }
   ],
   "jp": "{c16:05}の{hsp}好感度が{nl}{kata}サイコロ{int:00}個分{hsp}ＤＯＷＮ{hira}した！{wait}",
-  "en": "",
+  "en": "{c16:05}'s affection went DOWN! (Dice: {int:00}){wait}",
   "status": "todo"
  },
  {
@@ -15624,7 +15624,7 @@
    }
   ],
   "jp": "{prince}{macro:01}への{nl}{c16:05}の{hsp}好感度が{nl}{kata}サイコロ{int:00}個分{hsp}ＤＯＷＮ{hira}した！{wait}",
-  "en": "",
+  "en": "{c16:05}'s affection for Prince {prince} went DOWN! (Dice: {int:00}){wait}",
   "status": "todo"
  },
  {
@@ -15644,7 +15644,7 @@
    }
   ],
   "jp": "{prince}{macro:01}は{nl}{c16:05}に『{c16:0E}』を{nl}{kata}プレゼント{hira}した！{wait}",
-  "en": "",
+  "en": "Prince {prince} gave {c16:05} \"{c16:0E}\" as a present!{wait}",
   "status": "todo"
  },
  {
@@ -15664,7 +15664,7 @@
    }
   ],
   "jp": "{prince}{macro:01}の「{c16:06}」が{nl}{int:00}{kata}ポイントＤＯＷＮ∥{wait}",
-  "en": "",
+  "en": "Prince {prince}'s \"{c16:06}\" DOWN by {int:00}!!{wait}",
   "status": "todo"
  },
  {
@@ -15684,7 +15684,7 @@
    }
   ],
   "jp": "{prince}{macro:01}の「{c16:06}」が{nl}{int:00}{kata}ポイントＵＰ∥{wait}",
-  "en": "",
+  "en": "Prince {prince}'s \"{c16:06}\" UP by {int:00}!!{wait}",
   "status": "todo"
  },
  {
@@ -15704,7 +15704,7 @@
    }
   ],
   "jp": "{prince}{macro:01}は{nl}『{str}』を{nl}受け取った！{wait}",
-  "en": "",
+  "en": "Prince {prince} received \"{str}\"!{wait}",
   "status": "todo"
  },
  {
@@ -15724,7 +15724,7 @@
    }
   ],
   "jp": "{prince}{macro:01}は{nl}『{str}』を{nl}手に入れた！{wait}",
-  "en": "",
+  "en": "Prince {prince} obtained \"{str}\"!{wait}",
   "status": "todo"
  },
  {
@@ -15744,7 +15744,7 @@
    }
   ],
   "jp": "{kata}アイテム{hira}が{hsp}ありません{wait}",
-  "en": "",
+  "en": "You have no items.{wait}",
   "status": "todo"
  },
  {
@@ -15764,7 +15764,7 @@
    }
   ],
   "jp": "格闘大会",
-  "en": "",
+  "en": "tournament",
   "status": "todo"
  },
  {
@@ -15784,7 +15784,7 @@
    }
   ],
   "jp": "冒険",
-  "en": "",
+  "en": "adventure",
   "status": "todo"
  },
  {
@@ -15804,7 +15804,7 @@
    }
   ],
   "jp": "{str}は{nl}{str}{macro:01}との{nl}約束を{hsp}忘れてしまった{ellip}{wait}",
-  "en": "",
+  "en": "{str} forgot all about her promise to Prince {str}…{wait}",
   "status": "todo"
  },
  {
@@ -15824,7 +15824,7 @@
    }
   ],
   "jp": "{prince}{macro:01}は{nl}{c16:05}と{hsp}週末の{str}に{nl}一緒に行く{hsp}約束をした{wait}",
-  "en": "",
+  "en": "Prince {prince} and {c16:05} agreed to visit {str} this weekend.{wait}",
   "status": "todo"
  },
  {
@@ -15844,7 +15844,7 @@
    }
   ],
   "jp": "{prince}{macro:01}は{nl}{c16:05}を{hsp}週末の{str}に{nl}誘ったが{hsp}断られてしまった{ellip}{wait}",
-  "en": "",
+  "en": "Prince {prince} asked {c16:05} to {str} this weekend. She said no…{wait}",
   "status": "todo"
  },
  {
@@ -15864,7 +15864,7 @@
    }
   ],
   "jp": "{prince}{macro:01}は{nl}{c16:05}の誘いを{hsp}断った{wait}",
-  "en": "",
+  "en": "Prince {prince} declined {c16:05}'s invitation.{wait}",
   "status": "todo"
  },
  {
@@ -15883,7 +15883,7 @@
    }
   ],
   "jp": "{c16:05}は{nl}{prince}の耳元に{nl}なにごとか{half}、{full}ささやいている{ellip}{wait}",
-  "en": "",
+  "en": "{c16:05} is whispering something in {prince}'s ear…{wait}",
   "status": "todo"
  },
  {
@@ -15907,7 +15907,7 @@
    }
   ],
   "jp": "{prince}{macro:01}と{nl}{c16:05}は{nl}{kata}イチャ{hira}ついているようだ{ellip}{wait}",
-  "en": "",
+  "en": "Prince {prince} and {c16:05} seem to be getting awfully cozy…{wait}",
   "status": "todo"
  },
  {
@@ -15926,7 +15926,7 @@
    }
   ],
   "jp": "{c16:05}は{hsp}険しい表情で{nl}{prince}{macro:01}に{nl}何か{hsp}訴えているようだ{ellip}{wait}",
-  "en": "",
+  "en": "With a grim look, {c16:05} seems to be pleading with Prince {prince} about something…{wait}",
   "status": "todo"
  },
  {
@@ -15950,7 +15950,7 @@
    }
   ],
   "jp": "{prince}{macro:01}と{nl}{c16:05}は{nl}楽しそうに{hsp}笑っている{wait}",
-  "en": "",
+  "en": "Prince {prince} and {c16:05} are having a merry old laugh.{wait}",
   "status": "todo"
  },
  {
@@ -15969,7 +15969,7 @@
    }
   ],
   "jp": "{c16:05}は{nl}{prince}{macro:01}に{nl}何か大事な話を{hsp}しているようだ{ellip}{wait}",
-  "en": "",
+  "en": "{c16:05} seems to be telling Prince {prince} something important…{wait}",
   "status": "todo"
  },
  {
@@ -15988,7 +15988,7 @@
    }
   ],
   "jp": "{c16:05}は{nl}{prince}{macro:01}に{nl}なにやら相談を{hsp}もちかけている{wait}",
-  "en": "",
+  "en": "{c16:05} has come to Prince {prince} for advice of some sort.{wait}",
   "status": "todo"
  },
  {
@@ -16007,7 +16007,7 @@
    }
   ],
   "jp": "{prince}{macro:01}と{nl}{c16:05}は{nl}{kata}ヒソヒソ話{hira}をしている{ellip}{wait}",
-  "en": "",
+  "en": "Prince {prince} and {c16:05} are talking in hushed voices…{wait}",
   "status": "todo"
  },
  {
@@ -16026,7 +16026,7 @@
    }
   ],
   "jp": "{prince}{macro:01}と{nl}{c16:05}は{nl}立ち話を{hsp}始めた{ellip}{wait}",
-  "en": "",
+  "en": "Prince {prince} and {c16:05} have stopped for a chat…{wait}",
   "status": "todo"
  },
  {
@@ -16045,7 +16045,7 @@
    }
   ],
   "jp": "{prince}{macro:01}と{nl}{c16:05}は{hsp}いい雰囲気で{nl}見つめ合っている{ellip}{wait}",
-  "en": "",
+  "en": "There's a certain mood in the air as Prince {prince} and {c16:05} gaze at each other…{wait}",
   "status": "todo"
  },
  {
@@ -16064,7 +16064,7 @@
    }
   ],
   "jp": "{prince}{macro:01}は{nl}{c16:05}から{nl}何か{hsp}受け取ったようだ{ellip}{wait}",
-  "en": "",
+  "en": "Prince {prince} seems to have received something from {c16:05}…{wait}",
   "status": "todo"
  },
  {
@@ -16084,7 +16084,7 @@
    }
   ],
   "jp": "{prince}{macro:01}は{nl}{c16:05}に{nl}『{str}』を奪われた！{wait}",
-  "en": "",
+  "en": "Prince {prince} was robbed of \"{str}\" by {c16:05}!{wait}",
   "status": "todo"
  },
  {

@@ -439,7 +439,7 @@
    }
   ],
   "jp": "{delay:00}{cx:02}{choice}はい{nl}{cx:02}{choice}いいえ",
-  "en": "",
+  "en": "{delay:00}{cx:02}{choice}Yes{nl}{cx:02}{choice}No",
   "status": "todo"
  },
  {
@@ -459,7 +459,7 @@
    }
   ],
   "jp": "{page}{delay:00}{choice}{kata}メモリーカード[82][50]{nl}{choice}メモリーカード[82][51]",
-  "en": "",
+  "en": "{page}{delay:00}{choice}Memory Card 1{nl}{choice}Memory Card 2",
   "status": "todo"
  },
  {
@@ -479,7 +479,7 @@
    }
   ],
   "jp": "{page}{kata}メモリーカード{hira}を{hsp}{kata}チェック中{hira}です{nl}ちょっと待ってね！",
-  "en": "",
+  "en": "{page}Checking the memory card. Just a moment!",
   "status": "todo"
  },
  {
@@ -499,7 +499,7 @@
    }
   ],
   "jp": "{page}{kata}セーブ{hira}する{hsp}{kata}ファイル{hira}は{nl}どれにする？",
-  "en": "",
+  "en": "{page}Which file do you want to save to?",
   "status": "todo"
  },
  {
@@ -594,7 +594,7 @@
    }
   ],
   "jp": "ネクストキング[81][40]％べ月％べ日[81][40]ファイル％べ",
-  "en": "",
+  "en": "Next King %s/%s File %s",
   "status": "todo"
  },
  {
@@ -677,7 +677,7 @@
    }
   ],
   "jp": "ネクストキング[81][40]システムデ[81][5B]タ",
-  "en": "",
+  "en": "Next King System Data",
   "status": "todo"
  },
  {
@@ -718,7 +718,7 @@
    }
   ],
   "jp": "{page}ちょっと待ってて{half}、{nl}{full}すぐ{hsp}{kata}フォーマット{hira}するからね{nl}{kata}メモリーカード{hira}に{hsp}触っちゃ{kata}ダメ{hira}よ{half}!",
-  "en": "",
+  "en": "{page}Hang on, I'll have it formatted in no time. No touching the memory card!",
   "status": "todo"
  },
  {
@@ -738,7 +738,7 @@
    }
   ],
   "jp": "{page}はーい{half}、{nl}{kata}{full}フォーマット{hira}を{hsp}完了しました{half}!{wait}",
-  "en": "",
+  "en": "{page}Okaaay, all formatted!{wait}",
   "status": "todo"
  },
  {
@@ -758,7 +758,7 @@
    }
   ],
   "jp": "{page}{kata}ファイル{int:00}{hira}に{hsp}{kata}セーブ{hira}すると{nl}前回の{kata}データ{hira}が{hsp}消えちゃうけど{half}、{nl}上書{full}きして{hsp}いいのかなあ{half}?",
-  "en": "",
+  "en": "{page}Saving to File {int:00} will erase the old data. Sure you want to overwrite it?",
   "status": "todo"
  },
  {
@@ -778,7 +778,7 @@
    }
   ],
   "jp": "{page}今日は{kata}セーブ{hira}しなくて{hsp}いいよね{half}?",
-  "en": "",
+  "en": "{page}No need to save today, right?",
   "status": "todo"
  },
  {
@@ -798,7 +798,7 @@
    }
   ],
   "jp": "{page}{kata}セーブ{hira}は{hsp}来週でいいよね{half}?",
-  "en": "",
+  "en": "{page}Saving can wait till next week, right?",
   "status": "todo"
  },
  {
@@ -818,7 +818,7 @@
    }
   ],
   "jp": "{page}早く続きを{hsp}やりたいでしょ{nl}{kata}セーブ{hira}しないよね{half}?",
-  "en": "",
+  "en": "{page}You can't wait to play on, can you? So no saving, right?",
   "status": "todo"
  },
  {
@@ -838,7 +838,7 @@
    }
   ],
   "jp": "{page}これから先{hsp}何が起こるか{nl}わかんないけど{half}、{kata}{full}セーブ{hira}しないよね{half}?",
-  "en": "",
+  "en": "{page}Who knows what might happen from here on, but you won't save, right?",
   "status": "todo"
  },
  {
@@ -858,7 +858,7 @@
    }
   ],
   "jp": "{page}{kata}チマチマ{hsp}記録{hira}を残すなんて{nl}面倒くさいから{half}、{kata}{full}セーブ{hira}しないよね{half}?",
-  "en": "",
+  "en": "{page}Keeping fiddly little records is such a bother, so you won't save, right?",
   "status": "todo"
  },
  {
@@ -905,7 +905,7 @@
    }
   ],
   "jp": "{page}{kata}セーブ{hira}する{hsp}{kata}メモリーカード{hira}を{nl}教えてくれる{half}?",
-  "en": "",
+  "en": "{page}Which memory card should I save to?",
   "status": "todo"
  },
  {
@@ -925,7 +925,7 @@
    }
   ],
   "jp": "{page}{delay:00}今{half}、一所懸命{kata}{full}セーブ{hira}してるから{nl}ちょっと{hsp}待っててくれる{half}?{nl}{kata}{full}メモリーカード{hira}に{hsp}触っちゃ{kata}ダメ{hira}よ{half}!",
-  "en": "",
+  "en": "{page}{delay:00}I'm saving as hard as I can, so wait just a bit, okay? No touching the memory card!",
   "status": "todo"
  },
  {
@@ -945,7 +945,7 @@
    }
   ],
   "jp": "{page}{delay:00}{kata}メモリーカード{hira}が{hsp}いっぱいだよ{nl}{kata}ファイル{hira}を消すか{nl}他の{kata}メモリーカード{hira}を{hsp}使ってね{half}!{wait}",
-  "en": "",
+  "en": "{page}{delay:00}The memory card is full! Delete a file or use another memory card!{wait}",
   "status": "todo"
  },
  {
@@ -965,7 +965,7 @@
    }
   ],
   "jp": "{page}{delay:00}はい{half}、{full}お待たせ{half}!{nl}{full}ちゃんと{hsp}{kata}セーブ{hira}したから{nl}安心して{hsp}続きを楽しんでね∥{wait}",
-  "en": "",
+  "en": "{page}{delay:00}There, all done! It's safely saved, so relax and enjoy the rest!!{wait}",
   "status": "todo"
  },
  {
@@ -985,7 +985,7 @@
    }
   ],
   "jp": "{page}{delay:00}{kata}イイ{hira}ことも{hsp}悪いことも{nl}みーんなまとめて{hsp}{kata}セーブ{hira}しました{nl}さ{kata}ッ{half}、続{hira}{full}きを始めましょ∥{wait}",
-  "en": "",
+  "en": "{page}{delay:00}The good, the bad, I saved it aaall together. Now, on with the game!!{wait}",
   "status": "todo"
  },
  {
@@ -1005,7 +1005,7 @@
    }
   ],
   "jp": "{page}{delay:00}はい{half}、{full}お待たせ{half}! {kata}{full}セーブ完了{half}!{nl}{hira}{full}この{kata}ゲーム{hira}は{hsp}ここから先が{nl}{kata}スゴイ{hira}のよ{half}、楽{full}しみにしててね{half}!{wait}",
-  "en": "",
+  "en": "{page}{delay:00}Thanks for waiting! Save complete! The game gets amazing from here, so look forward to it!{wait}",
   "status": "todo"
  },
  {
@@ -1025,7 +1025,7 @@
    }
   ],
   "jp": "{page}とっても嬉しい{hsp}記録専用の{nl}{kata}ファイル{hira}を{hsp}作成しますか？{nl}すぐ済みますよ∥",
-  "en": "",
+  "en": "{page}Shall I create a very handy file just for records? It'll only take a second!!",
   "status": "todo"
  },
  {
@@ -1045,7 +1045,7 @@
    }
   ],
   "jp": "{page}また次に{hsp}みんなで遊ぶときのために{nl}今{half}、設定{full}した{hsp}{kata}コントローラ{hira}の{nl}割り当てを{hsp}保存しておくと便利よ∥",
-  "en": "",
+  "en": "{page}Save the controller setup you just made, and it'll be ready the next time you all play!!",
   "status": "todo"
  },
  {
@@ -1065,7 +1065,7 @@
    }
   ],
   "jp": "{page}どの{kata}メモリーカード{hira}に{nl}記録しますか？{hsp}選んでください",
-  "en": "",
+  "en": "{page}Which memory card should I record it on? Please choose.",
   "status": "todo"
  },
  {
@@ -1085,7 +1085,7 @@
    }
   ],
   "jp": "{page}{kata}メモリーカード{hira}を{hsp}{kata}チェック中{hira}です",
-  "en": "",
+  "en": "{page}Checking the memory card.",
   "status": "todo"
  },
  {
@@ -1126,7 +1126,7 @@
    }
   ],
   "jp": "{page}あの{kata}ォ{half}、{full}メモリーカード{hira}は{nl}ちゃんと{hsp}差し込まれてますか{ellip}？{wait}{page}{kata}ナン{hira}か{hsp}調子が悪いみたいです{nl}記録専用の{hsp}{kata}ファイル{hira}が{nl}作れませんでした{half}、{ellip}{kata}{full}ゴメン∥{wait}",
-  "en": "",
+  "en": "{page}Um, is the memory card in properly…?{wait}{page}Something seems to be wrong. I couldn't create the record file… Sorry!!{wait}",
   "status": "todo"
  },
  {
@@ -1146,7 +1146,7 @@
    }
   ],
   "jp": "{page}この{kata}メモリーカード{hira}は{nl}{kata}フォーマット{hira}されていません{nl}{kata}フォーマット{hira}して{half}、{full}いいですよね？",
-  "en": "",
+  "en": "{page}This memory card isn't formatted. I can format it, right?",
   "status": "todo"
  },
  {
@@ -1166,7 +1166,7 @@
    }
   ],
   "jp": "{page}ただいま{half}、{kata}{full}フォーマット中{hira}です{nl}{kata}メモリーカード{hira}には{nl}{kata}ゼッタイ{hsp}{hira}さわらないでください",
-  "en": "",
+  "en": "{page}Formatting now. Please do NOT touch the memory card.",
   "status": "todo"
  },
  {
@@ -1186,7 +1186,7 @@
    }
   ],
   "jp": "{page}{kata}ナン{hira}か{hsp}調子が悪いみたいです{nl}記録専用の{hsp}{kata}ファイル{hira}が{nl}作れませんでした{half}、{ellip}{kata}{full}ゴメン∥{wait}",
-  "en": "",
+  "en": "{page}Something seems to be wrong. I couldn't create the record file… Sorry!!{wait}",
   "status": "todo"
  },
  {
@@ -1212,7 +1212,7 @@
    }
   ],
   "jp": "{page}ただいま{half}、記録専用{kata}{full}ファイル{hira}を作成中{nl}{kata}メモリーカード{hira}には{nl}{kata}ゼッタイ{hsp}{hira}さわらないでください",
-  "en": "",
+  "en": "{page}Creating the record file now. Please do NOT touch the memory card.",
   "status": "todo"
  },
  {
@@ -1232,7 +1232,7 @@
    }
   ],
   "jp": "{page}ただいま{half}、{kata}{full}データ{hira}を保存中です{nl}{kata}メモリーカード{hira}には{nl}{kata}ゼッタイ{hsp}{hira}さわらないでください",
-  "en": "",
+  "en": "{page}Saving data now. Please do NOT touch the memory card.",
   "status": "todo"
  },
  {
@@ -1252,7 +1252,7 @@
    }
   ],
   "jp": "{page}{delay:00}ただいま{half}、{full}ふたりの幸せの一瞬を{nl}永遠に変えています{nl}{kata}メモリーカード{hira}には{hsp}触れぬように",
-  "en": "",
+  "en": "{page}{delay:00}Turning a moment of happiness for two into forever. Pray do not touch the memory card.",
   "status": "todo"
  },
  {
@@ -1293,7 +1293,7 @@
    }
   ],
   "jp": "{page}この{kata}メモリーカード{hira}には{nl}もう{hsp}空きがないようです{ellip}{nl}困りましたねえ{ellip}{wait}",
-  "en": "",
+  "en": "{page}There seems to be no room left on this memory card… Oh dear, what to do…{wait}",
   "status": "todo"
  },
  {
@@ -1313,7 +1313,7 @@
    }
   ],
   "jp": "{page}はい{half}、{full}お待たせしました∥{nl}ちゃんと{hsp}記録しましたから{nl}もう安心です{wait}",
-  "en": "",
+  "en": "{page}Thanks for waiting!! It's all recorded, so you can rest easy.{wait}",
   "status": "todo"
  },
  {
@@ -1332,7 +1332,7 @@
    }
   ],
   "jp": "対戦モ[81][5B]ド[81][40][81][40]",
-  "en": "",
+  "en": "Versus Mode ",
   "status": "todo"
  },
  {
@@ -1351,7 +1351,7 @@
    }
   ],
   "jp": "シナリオモ[81][5B]ド",
-  "en": "",
+  "en": "Scenario Mode",
   "status": "todo"
  },
  {
@@ -1392,7 +1392,7 @@
    }
   ],
   "jp": "空[82][AB]ファイル[82][C5][82][B7]",
-  "en": "",
+  "en": "Empty file",
   "status": "todo"
  },
  {
@@ -1433,7 +1433,7 @@
    }
   ],
   "jp": "[81][69]％べ月％べ日[81][6A]",
-  "en": "",
+  "en": "(%s/%s)",
   "status": "todo"
  },
  {
@@ -1465,7 +1465,7 @@
    }
   ],
   "jp": "ファイル％べ",
-  "en": "",
+  "en": "File %s",
   "status": "todo"
  },
  {
@@ -1506,7 +1506,7 @@
    }
   ],
   "jp": "{page}{kata}ウフフ{ellip}{hsp}{hira}やーねぇ{ellip}{nl}{kata}メモリーカード{hira}を{hsp}差し込むのを{nl}忘れてるよ∥{wait}",
-  "en": "",
+  "en": "{page}Teehee… Oh, you… You forgot to put in the memory card!!{wait}",
   "status": "todo"
  },
  {
@@ -1526,7 +1526,7 @@
    }
   ],
   "jp": "{page}{kata}メモリーカード{hira}が{hsp}壊れてるみたい{ellip}{nl}他の{kata}カード{hira}を{hsp}試してみてくれる{half}?{wait}",
-  "en": "",
+  "en": "{page}The memory card seems to be broken… Could you try another one?{wait}",
   "status": "todo"
  },
  {
@@ -1546,7 +1546,7 @@
    }
   ],
   "jp": "{page}この{kata}メモリーカード{hira}は{nl}{kata}フォーマット{hira}できてないわ{nl}私が{hsp}準備しちゃっていいかなあ{half}?",
-  "en": "",
+  "en": "{page}This memory card isn't formatted. Shall I get it ready for you?",
   "status": "todo"
  },
  {
@@ -1671,7 +1671,7 @@
    }
   ],
   "jp": "{page}{kata}ファイル{int:00}{hira}の続きから{nl}{kata}スタート{hira}で{hsp}いいのね{half}?",
-  "en": "",
+  "en": "{page}So we pick up from File {int:00}, right?",
   "status": "todo"
  },
  {
@@ -1691,7 +1691,7 @@
    }
   ],
   "jp": "{page}ただいま{hsp}{kata}ロード{hira}してまーす{nl}{kata}ワクワク{hira}しながら{hsp}お待ちください{nl}{kata}メモリーカード{hira}に{hsp}触っちゃ{kata}ダメ{hira}よ{half}!",
-  "en": "",
+  "en": "{page}Now loadiiing! Sit tight and get excited. No touching the memory card!",
   "status": "todo"
  },
  {
@@ -1711,7 +1711,7 @@
    }
   ],
   "jp": "{page}{kata}ロード{hira}する{hsp}{kata}メモリーカード{hira}を{nl}教えてくれる{half}?",
-  "en": "",
+  "en": "{page}Which memory card should I load from?",
   "status": "todo"
  },
  {
@@ -1731,7 +1731,7 @@
    }
   ],
   "jp": "{page}{kata}セーブデータ{hira}がありません{wait}",
-  "en": "",
+  "en": "{page}There is no save data.{wait}",
   "status": "todo"
  },
  {
@@ -1751,7 +1751,7 @@
    }
   ],
   "jp": "{page}{kata}セーブ{hira}した{kata}ファイル{hira}は{hsp}全部で{int:00}個よ{nl}どれの続きを{hsp}遊びましょうか{half}?{nl}方向{kata}{full}キー{hira}の左右で{hsp}選んでね",
-  "en": "",
+  "en": "{page}Saved files: {int:00}. Which one shall we continue? Press left or right to choose.",
   "status": "todo"
  },
  {
@@ -1770,7 +1770,7 @@
    }
   ],
   "jp": "{cx:01}{kata}タラゴン船長",
-  "en": "",
+  "en": "Captain Tarragon",
   "status": "todo"
  },
  {
@@ -1789,7 +1789,7 @@
    }
   ],
   "jp": "{cx:01}{kata}{half}やろー{hira}{full}の村酋長",
-  "en": "",
+  "en": "Yarrow Village Chief",
   "status": "todo"
  },
  {
@@ -1808,7 +1808,7 @@
    }
   ],
   "jp": "{cx:01}{kata}セルリアック",
-  "en": "",
+  "en": "Celeriac",
   "status": "todo"
  },
  {
@@ -1827,7 +1827,7 @@
    }
   ],
   "jp": "{cx:02}{kata}ニゲラ{macro:01}",
-  "en": "",
+  "en": "Prince Nigella",
   "status": "todo"
  },
  {
@@ -1851,7 +1851,7 @@
    }
   ],
   "jp": "{cx:01}{kata}マジョラム",
-  "en": "",
+  "en": "Marjoram",
   "status": "todo"
  },
  {
@@ -1870,7 +1870,7 @@
    }
   ],
   "jp": "{kata}{half}きん[63]へんりー王",
-  "en": "",
+  "en": "King Henry",
   "status": "todo"
  },
  {
@@ -1889,7 +1889,7 @@
    }
   ],
   "jp": "{cx:01}怪盗{kata}ヒソップ",
-  "en": "",
+  "en": "Phantom Thief Hyssop",
   "status": "todo"
  },
  {
@@ -1908,7 +1908,7 @@
    }
   ],
   "jp": "{cx:02}青竜{kata}ウォー",
-  "en": "",
+  "en": "Blue Dragon Woad",
   "status": "todo"
  },
  {
@@ -1927,7 +1927,7 @@
    }
   ],
   "jp": "{cx:02}赤竜{kata}ルダー",
-  "en": "",
+  "en": "Red Dragon Ruddar",
   "status": "todo"
  },
  {
@@ -1946,7 +1946,7 @@
    }
   ],
   "jp": "{cx:01}黒竜{kata}マンダー",
-  "en": "",
+  "en": "Black Dragon Mander",
   "status": "todo"
  },
  {
@@ -1965,7 +1965,7 @@
    }
   ],
   "jp": "{cx:01}{kata}{half}こりあん[6B]ー{hira}{full}の母",
-  "en": "",
+  "en": "Coriander's Mother",
   "status": "todo"
  },
  {
@@ -1984,7 +1984,7 @@
    }
   ],
   "jp": "{cx:04}{kata}{half}ちこり{hira}{full}の母",
-  "en": "",
+  "en": "Chicory's Mother",
   "status": "todo"
  },
  {
@@ -2003,7 +2003,7 @@
    }
   ],
   "jp": "{cx:02}{kata}チャービル",
-  "en": "",
+  "en": "Chervil",
   "status": "todo"
  },
  {
@@ -2022,7 +2022,7 @@
    }
   ],
   "jp": "{cx:02}{kata}{half}かもみーる{hira}{full}の父",
-  "en": "",
+  "en": "Chamomile's Father",
   "status": "todo"
  },
  {
@@ -2041,7 +2041,7 @@
    }
   ],
   "jp": "{cx:01}{kata}ベトニー男爵",
-  "en": "",
+  "en": "Baron Betony",
   "status": "todo"
  },
  {
@@ -2060,7 +2060,7 @@
    }
   ],
   "jp": "{kata}{half}あるかねっと女王",
-  "en": "",
+  "en": "Queen Alkanet",
   "status": "todo"
  },
  {
@@ -2079,7 +2079,7 @@
    }
   ],
   "jp": "{cx:01}{kata}{half}ちこり{hira}{full}の祖母",
-  "en": "",
+  "en": "Chicory's Grandmother",
   "status": "todo"
  },
  {
@@ -2098,7 +2098,7 @@
    }
   ],
   "jp": "{cx:01}{kata}{half}[67]ん[67]ゃー{hira}{full}の母",
-  "en": "",
+  "en": "Ginger's Mother",
   "status": "todo"
  },
  {
@@ -2117,7 +2117,7 @@
    }
   ],
   "jp": "{cx:00}{kata}{half}ろー[68]まりー{hira}{full}の父",
-  "en": "",
+  "en": "Rosemary's Father",
   "status": "todo"
  },
  {
@@ -2136,7 +2136,7 @@
    }
   ],
   "jp": "{cx:01}{kata}{half}くみん{hira}{full}の養父",
-  "en": "",
+  "en": "Cumin's Foster Father",
   "status": "todo"
  },
  {
@@ -2155,7 +2155,7 @@
    }
   ],
   "jp": "{cx:00}{kata}{half}さふらん{hira}{full}の養母",
-  "en": "",
+  "en": "Saffron's Foster Mother",
   "status": "todo"
  },
  {
@@ -2174,7 +2174,7 @@
    }
   ],
   "jp": "{cx:02}{kata}{half}まれいん{hira}{full}の父",
-  "en": "",
+  "en": "Myeline's Father",
   "status": "todo"
  },
  {
@@ -2193,7 +2193,7 @@
    }
   ],
   "jp": "{kata}{half}ふぇんねる{hira}{full}の養父",
-  "en": "",
+  "en": "Fennel's Foster Father",
   "status": "todo"
  },
  {
@@ -2212,7 +2212,7 @@
    }
   ],
   "jp": "{cx:03}{kata}{half}[6E]ぃる{hira}{full}の父",
-  "en": "",
+  "en": "Dill's Father",
   "status": "todo"
  },
  {
@@ -2231,7 +2231,7 @@
    }
   ],
   "jp": "{cx:03}{kata}{half}あにす{hira}{full}の父",
-  "en": "",
+  "en": "Anise's Father",
   "status": "todo"
  },
  {
@@ -2250,7 +2250,7 @@
    }
   ],
   "jp": "{cx:00}{kata}{half}こりあん[6B]ー{hira}{full}の父",
-  "en": "",
+  "en": "Coriander's Father",
   "status": "todo"
  },
  {
@@ -2269,7 +2269,7 @@
    }
   ],
   "jp": "{cx:00}{kata}{half}きゃらうぇい{hira}{full}の父",
-  "en": "",
+  "en": "Caraway's Father",
   "status": "todo"
  },
  {
@@ -2288,7 +2288,7 @@
    }
   ],
   "jp": "{cx:01}{kata}{half}かもみーる{hira}{full}の母",
-  "en": "",
+  "en": "Chamomile's Mother",
   "status": "todo"
  },
  {
@@ -2307,7 +2307,7 @@
    }
   ],
   "jp": "{cx:02}{kata}ミノネット",
-  "en": "",
+  "en": "Mignonette",
   "status": "todo"
  },
  {
@@ -2326,7 +2326,7 @@
    }
   ],
   "jp": "{cx:01}{kata}ステビア女王",
-  "en": "",
+  "en": "Queen Stevia",
   "status": "todo"
  },
  {
@@ -2345,7 +2345,7 @@
    }
   ],
   "jp": "{cx:02}{kata}アンゼリカ",
-  "en": "",
+  "en": "Angelica",
   "status": "todo"
  },
  {
@@ -2364,7 +2364,7 @@
    }
   ],
   "jp": "{cx:02}{kata}ジンジャー",
-  "en": "",
+  "en": "Ginger",
   "status": "todo"
  },
  {
@@ -2383,7 +2383,7 @@
    }
   ],
   "jp": "{cx:01}{kata}ローズマリー",
-  "en": "",
+  "en": "Rosemary",
   "status": "todo"
  },
  {
@@ -2402,7 +2402,7 @@
    }
   ],
   "jp": "{cx:02}{kata}フェンネル",
-  "en": "",
+  "en": "Fennel",
   "status": "todo"
  },
  {
@@ -2426,7 +2426,7 @@
    }
   ],
   "jp": "{cx:01}{kata}コリアンダー",
-  "en": "",
+  "en": "Coriander",
   "status": "todo"
  },
  {
@@ -2445,7 +2445,7 @@
    }
   ],
   "jp": "{cx:01}{kata}キャラウェイ",
-  "en": "",
+  "en": "Caraway",
   "status": "todo"
  },
  {
@@ -2464,7 +2464,7 @@
    }
   ],
   "jp": "{cx:02}{kata}カモミール",
-  "en": "",
+  "en": "Chamomile",
   "status": "todo"
  },
  {
@@ -2956,7 +2956,7 @@
    }
   ],
   "jp": "王座[82][CC]間",
-  "en": "",
+  "en": "Throne Room",
   "status": "todo"
  },
  {
@@ -3015,7 +3015,7 @@
    }
   ],
   "jp": "呪[82][A2][82][CC]大聖堂",
-  "en": "",
+  "en": "Cursed Cathedral",
   "status": "todo"
  },
  {
@@ -3054,7 +3054,7 @@
    }
   ],
   "jp": "ステビア[82][CC]墓",
-  "en": "",
+  "en": "Stevia's Tomb",
   "status": "todo"
  },
  {
@@ -3093,7 +3093,7 @@
    }
   ],
   "jp": "人魚[82][CC]島",
-  "en": "",
+  "en": "Mermaid Island",
   "status": "todo"
  },
  {
@@ -3132,7 +3132,7 @@
    }
   ],
   "jp": "灼熱[82][CC][82][D9][82][B1][82][E7]",
-  "en": "",
+  "en": "Scorching Shrine",
   "status": "todo"
  },
  {
@@ -3171,7 +3171,7 @@
    }
   ],
   "jp": "アニス上水",
-  "en": "",
+  "en": "Anise Waterworks",
   "status": "todo"
  },
  {
@@ -3210,7 +3210,7 @@
    }
   ],
   "jp": "マジョラム[82][CC]館",
-  "en": "",
+  "en": "Marjoram's Manor",
   "status": "todo"
  },
  {
@@ -3249,7 +3249,7 @@
    }
   ],
   "jp": "サボリ[81][5B]鉱山",
-  "en": "",
+  "en": "Savory Mine",
   "status": "todo"
  },
  {
@@ -3288,7 +3288,7 @@
    }
   ],
   "jp": "天空[82][CC]塔",
-  "en": "",
+  "en": "Sky Tower",
   "status": "todo"
  },
  {
@@ -3402,7 +3402,7 @@
    }
   ],
   "jp": "妖精[82][CC]森",
-  "en": "",
+  "en": "Fairy Forest",
   "status": "todo"
  },
  {
@@ -9237,7 +9237,7 @@
    }
   ],
   "jp": "冒険",
-  "en": "",
+  "en": "adventure",
   "status": "todo"
  },
  {
@@ -9256,7 +9256,7 @@
    }
   ],
   "jp": "王子",
-  "en": "",
+  "en": "Prince",
   "status": "todo"
  },
  {
@@ -9275,7 +9275,7 @@
    }
   ],
   "jp": "王子様",
-  "en": "",
+  "en": "Prince",
   "status": "todo"
  },
  {
@@ -9358,7 +9358,7 @@
    }
   ],
   "jp": "％べ王子",
-  "en": "",
+  "en": "Prince %s",
   "status": "todo"
  },
  {
@@ -9377,7 +9377,7 @@
    }
   ],
   "jp": "{cx:05}{kata}チコリ",
-  "en": "",
+  "en": "Chicory",
   "status": "todo"
  },
  {
@@ -9396,7 +9396,7 @@
    }
   ],
   "jp": "{cx:05}{kata}クミン",
-  "en": "",
+  "en": "Cumin",
   "status": "todo"
  },
  {
@@ -9415,7 +9415,7 @@
    }
   ],
   "jp": "{cx:04}{kata}サフラン",
-  "en": "",
+  "en": "Saffron",
   "status": "todo"
  },
  {
@@ -9434,7 +9434,7 @@
    }
   ],
   "jp": "{cx:04}{kata}マレイン",
-  "en": "",
+  "en": "Myeline",
   "status": "todo"
  },
  {
@@ -9453,7 +9453,7 @@
    }
   ],
   "jp": "{cx:05}{kata}ディル",
-  "en": "",
+  "en": "Dill",
   "status": "todo"
  },
  {
@@ -9477,7 +9477,7 @@
    }
   ],
   "jp": "{cx:05}{kata}アニス",
-  "en": "",
+  "en": "Anise",
   "status": "todo"
  },
  {
@@ -9496,7 +9496,7 @@
    }
   ],
   "jp": "海賊船",
-  "en": "",
+  "en": "Pirate Ship",
   "status": "todo"
  },
  {
@@ -9530,7 +9530,7 @@
    }
   ],
   "jp": "城下町",
-  "en": "",
+  "en": "Castle Town",
   "status": "todo"
  }
 ]

@@ -58,7 +58,7 @@
    }
   ],
   "jp": "{delay:00}{cx:02}{choice}{kata}マップマス移動{nl}{cx:02}{choice}コマテスト表示{nl}{cx:02}{choice}ＢＧＭテスト{nl}{cx:02}{choice}ムービーテスト{nl}{cx:02}{choice}ナレテスト{nl}{cx:02}{choice}デバッグメニュー{nl}{cx:02}{choice}タイトルデバッグ{nl}{cx:02}{choice}パッドテスト{nl}{cx:02}{choice}顔テスト",
-  "en": "",
+  "en": "{delay:00}{cx:02}{choice}Map move{nl}{cx:02}{choice}Piece display test{nl}{cx:02}{choice}BGM test{nl}{cx:02}{choice}Movie test{nl}{cx:02}{choice}Narration test{nl}{cx:02}{choice}Debug menu{nl}{cx:02}{choice}Title debug{nl}{cx:02}{choice}Pad test{nl}{cx:02}{choice}Face test",
   "status": "todo"
  },
  {
@@ -71,7 +71,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "{delay:00}{choice}{kata}シナリオモード{nl}{choice}対戦モード",
-  "en": "",
+  "en": "{delay:00}{choice}Scenario Mode{nl}{choice}Versus Mode",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },
@@ -105,7 +105,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "{delay:00}{kata}ファイル追加",
-  "en": "",
+  "en": "{delay:00}Add file",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },
@@ -119,7 +119,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "{delay:00}{kata}ファイル削除",
-  "en": "",
+  "en": "{delay:00}Delete file",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },
@@ -140,7 +140,7 @@
    }
   ],
   "jp": "{page}{delay:00}{kata}シナリオモード{nl}プレイ時間　[82][50]年間",
-  "en": "",
+  "en": "{page}{delay:00}Scenario Mode{nl}Length: 1 year",
   "status": "todo"
  },
  {
@@ -160,7 +160,7 @@
    }
   ],
   "jp": "{page}{delay:00}対戦{kata}モード{nl}プレイ時間　{c14}",
-  "en": "",
+  "en": "{page}{delay:00}Versus Mode Length: {c14}",
   "status": "todo"
  },
  {
@@ -173,7 +173,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "{delay:14}{page}{cx:02}{choice}初めから{nl}{cx:02}{choice}つづきから",
-  "en": "",
+  "en": "{delay:14}{page}{cx:02}{choice}New{nl}{cx:02}{choice}Load",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },
@@ -194,7 +194,7 @@
    }
   ],
   "jp": "{delay:14}{page}はじめまして{half}、王様候補{full}の{nl}お兄ちゃんたち∥{wait}",
-  "en": "",
+  "en": "{delay:14}{page}Hello, big brothers who would be king!!{wait}",
   "status": "todo"
  },
  {
@@ -213,7 +213,7 @@
    }
   ],
   "jp": "{delay:14}{page}がんばってね{half}、王様候補{full}の{nl}お兄ちゃんたち∥{wait}",
-  "en": "",
+  "en": "{delay:14}{page}Good luck, all you king-to-be big brothers!!{wait}",
   "status": "todo"
  },
  {
@@ -232,7 +232,7 @@
    }
   ],
   "jp": "{delay:14}{page}さてさて{half}、誰{full}が王様に{nl}選ばれるのかしら{kata}ネ{half}?{wait}",
-  "en": "",
+  "en": "{delay:14}{page}Well, well, who'll be chosen as king, hmm?{wait}",
   "status": "todo"
  },
  {
@@ -251,7 +251,7 @@
    }
   ],
   "jp": "{delay:14}{page}全員{half}、王様{full}になれると{nl}いいのにね{wait}",
-  "en": "",
+  "en": "{delay:14}{page}Wouldn't it be nice if you could all be king?{wait}",
   "status": "todo"
  },
  {
@@ -270,7 +270,7 @@
    }
   ],
   "jp": "{delay:14}{page}{kata}アンゼリカ{hira}は{nl}誰を応援しようか{kata}ナ{half}?{wait}",
-  "en": "",
+  "en": "{delay:14}{page}Now, who should Angelica cheer for?{wait}",
   "status": "todo"
  },
  {
@@ -289,7 +289,7 @@
    }
   ],
   "jp": "{delay:14}{page}立派な王様を目指して{nl}みんながんばってね{half}!{wait}",
-  "en": "",
+  "en": "{delay:14}{page}Good luck becoming a fine king, everyone!{wait}",
   "status": "todo"
  },
  {
@@ -308,7 +308,7 @@
    }
   ],
   "jp": "{delay:14}{page}[82][50][82][51]人の女神は{half}、{full}いったい{nl}誰に微笑むのか{kata}ナ{half}?{wait}",
-  "en": "",
+  "en": "{delay:14}{page}Just who will the twelve goddesses smile upon?{wait}",
   "status": "todo"
  },
  {
@@ -327,7 +327,7 @@
    }
   ],
   "jp": "{delay:14}{page}気まぐれな女神たちの{nl}ご機嫌は{half}、{full}いかがかしら{wait}",
-  "en": "",
+  "en": "{delay:14}{page}How are those fickle goddesses feeling?{wait}",
   "status": "todo"
  },
  {
@@ -346,7 +346,7 @@
    }
   ],
   "jp": "{delay:14}{page}みんなで遊ぼう{half}!{nl}清潔{full}で明るい選挙∥{wait}",
-  "en": "",
+  "en": "{delay:14}{page}Let's all play! A clean and cheerful election!!{wait}",
   "status": "todo"
  },
  {
@@ -366,7 +366,7 @@
    }
   ],
   "jp": "{page}{kata}テレビ{hira}の前に{macro:00}は{nl}何人いるかしら{half}?",
-  "en": "",
+  "en": "{page}How many princes are there in front of the TV?",
   "status": "todo"
  },
  {
@@ -386,7 +386,7 @@
    }
   ],
   "jp": "{page}{delay:00}{cx:02}{choice}[82][50]人{nl}{cx:02}{choice}[82][51]人{nl}{cx:02}{choice}[82][52]人{nl}{cx:02}{choice}[82][53]人",
-  "en": "",
+  "en": "{page}{delay:00}{cx:02}{choice}1{nl}{cx:02}{choice}2{nl}{cx:02}{choice}3{nl}{cx:02}{choice}4",
   "status": "todo"
  },
  {
@@ -406,7 +406,7 @@
    }
   ],
   "jp": "{page}{delay:00}{cx:02}{choice}[82][50]{kata}ヶ月{nl}{cx:02}{choice}[82][51]ヶ月{nl}{cx:02}{choice}[82][52]ヶ月",
-  "en": "",
+  "en": "{page}{delay:00}{cx:02}{choice}1 month{nl}{cx:02}{choice}2 months{nl}{cx:02}{choice}3 months",
   "status": "todo"
  },
  {
@@ -426,7 +426,7 @@
    }
   ],
   "jp": "{delay:14}{page}じゃ{half}、選挙運動{full}の期間を{nl}みんなで決めて{kata}ネ{half}?",
-  "en": "",
+  "en": "{delay:14}{page}Now decide together how long to campaign, okay?",
   "status": "todo"
  },
  {
@@ -445,7 +445,7 @@
    }
   ],
   "jp": "{delay:14}{page}私は{half}、{kata}{full}アンゼリカ{half}!{nl}{hira}{full}あなたの名前も教えて",
-  "en": "",
+  "en": "{delay:14}{page}I'm Angelica! Tell me your name, too.",
   "status": "todo"
  },
  {
@@ -464,7 +464,7 @@
    }
   ],
   "jp": "{delay:14}{page}じゃ{half}、次{full}の方は友だちに{nl}何て呼ばれてますか{half}?",
-  "en": "",
+  "en": "{delay:14}{page}Next! What do your friends call you?",
   "status": "todo"
  },
  {
@@ -483,7 +483,7 @@
    }
   ],
   "jp": "{delay:14}{page}はい{half}、次{full}の方も{nl}名前を教えてね{half}!",
-  "en": "",
+  "en": "{delay:14}{page}Okay, next one! Tell me your name, too!",
   "status": "todo"
  },
  {
@@ -502,7 +502,7 @@
    }
   ],
   "jp": "{delay:14}{page}はい{half}、次{full}の方も名前を{nl}間違えずに入れてね{half}!",
-  "en": "",
+  "en": "{delay:14}{page}Okay, next! Enter your name, and no mistakes!",
   "status": "todo"
  },
  {
@@ -521,7 +521,7 @@
    }
   ],
   "jp": "{delay:14}{page}{ellip}次の方{half}、大丈夫{full}ですか{half}?{nl}自分{full}の名前{half}、覚{full}えてる{half}?",
-  "en": "",
+  "en": "{delay:14}{page}…Next one, you okay? Remember your name?",
   "status": "todo"
  },
  {
@@ -540,7 +540,7 @@
    }
   ],
   "jp": "{delay:14}{page}次の方は{half}、{c14}{full}さん{half}?{nl}違{full}ってたらごめん{kata}ネ{half}!",
-  "en": "",
+  "en": "{delay:14}{page}Next is… {c14}-san? Sorry if I'm wrong!",
   "status": "todo"
  },
  {
@@ -553,7 +553,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "{delay:14}{page}次はこの国でのあなたの{nl}姿を決めなきゃ{kata}ネ{half}!",
-  "en": "",
+  "en": "{delay:14}{page}Now let's pick your look!",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },
@@ -573,7 +573,7 @@
    }
   ],
   "jp": "{delay:14}{page}次はこの国でのあなたの{nl}姿を決めなきゃ{kata}ネ{half}!",
-  "en": "",
+  "en": "{delay:14}{page}Next we have to pick your look in this land!",
   "status": "todo"
  },
  {
@@ -592,7 +592,7 @@
    }
   ],
   "jp": "{delay:14}{page}はーい{half}、次{full}の方は{nl}どの姿にしますか{half}?",
-  "en": "",
+  "en": "{delay:14}{page}Okaaay, next! Which look would you like?",
   "status": "todo"
  },
  {
@@ -611,7 +611,7 @@
    }
   ],
   "jp": "{delay:14}{page}はい{half}、次{full}の方{half}!{nl}{c14}{full}の姿が勝てそうね",
-  "en": "",
+  "en": "{delay:14}{page}Okay, next! {c14} looks like a winner.",
   "status": "todo"
  },
  {
@@ -630,7 +630,7 @@
    }
   ],
   "jp": "{delay:14}{page}最後の方は{half}、１番{kata}{full}ステキ{hira}な{c14}色の{macro:00}ね{half}!",
-  "en": "",
+  "en": "{delay:14}{page}Last, the prince in the nicest color, {c14}!",
   "status": "todo"
  },
  {
@@ -649,7 +649,7 @@
    }
   ],
   "jp": "{delay:14}{page}{c14}{macro:00}は{nl}どの姿にしますか{half}?",
-  "en": "",
+  "en": "{delay:14}{page}Prince {c14}, which look will you have?",
   "status": "todo"
  },
  {
@@ -668,7 +668,7 @@
    }
   ],
   "jp": "{delay:14}{page}{c14}{macro:00}は{nl}どの姿がお気に入り{half}?",
-  "en": "",
+  "en": "{delay:14}{page}Prince {c14}, which look is your favorite?",
   "status": "todo"
  },
  {
@@ -687,7 +687,7 @@
    }
   ],
   "jp": "{delay:14}{page}{c14}{macro:00}{half}!{nl}{c14}{full}の姿が勝てそうね",
-  "en": "",
+  "en": "{delay:14}{page}Prince {c14}! {c14} could win it.",
   "status": "todo"
  },
  {
@@ -706,7 +706,7 @@
    }
   ],
   "jp": "{delay:14}{page}{c14}{macro:00}は{nl}{c14}色がとてもお似合い{half}!",
-  "en": "",
+  "en": "{delay:14}{page}Prince {c14}, {c14} is so you!",
   "status": "todo"
  },
  {
@@ -732,7 +732,7 @@
    }
   ],
   "jp": "{delay:14}{page}では{half}、{full}お兄ちゃんたちの{nl}この国での名前と{wait}{delay:14}{page}[82][50]週目の{kata}スタート{hira}の{nl}順番を発表しまーす∥{wait}{delay:14}{page}呼ばれた方から元気よく{nl}出て来てくださいね∥{wait}",
-  "en": "",
+  "en": "{delay:14}{page}Now for my big brothers' names in this land,{wait}{delay:14}{page}and the starting order for week ooone!!{wait}{delay:14}{page}When I call you, come on out, full of pep!!{wait}",
   "status": "todo"
  },
  {
@@ -758,7 +758,7 @@
    }
   ],
   "jp": "{delay:14}{page}[82][50]番∥",
-  "en": "",
+  "en": "{delay:14}{page}Number one!!",
   "status": "todo"
  },
  {
@@ -784,7 +784,7 @@
    }
   ],
   "jp": "{page}{delay:00}[82][50]番∥{nl}{delay:14}{c10:3C}{c14}{macro:00}∥{wait}",
-  "en": "",
+  "en": "{page}{delay:00}Number one!! {delay:14}{c10:3C}Prince {c14}!!{wait}",
   "status": "todo"
  },
  {
@@ -810,7 +810,7 @@
    }
   ],
   "jp": "{delay:14}{page}[82][51]番∥{full}",
-  "en": "",
+  "en": "{delay:14}{page}Number two!!",
   "status": "todo"
  },
  {
@@ -836,7 +836,7 @@
    }
   ],
   "jp": "{page}{delay:00}[82][51]番∥{nl}{delay:14}{c10:3C}{c14}{macro:00}∥{wait}",
-  "en": "",
+  "en": "{page}{delay:00}Number two!! {delay:14}{c10:3C}Prince {c14}!!{wait}",
   "status": "todo"
  },
  {
@@ -862,7 +862,7 @@
    }
   ],
   "jp": "{delay:14}{page}[82][52]番∥",
-  "en": "",
+  "en": "{delay:14}{page}Number three!!",
   "status": "todo"
  },
  {
@@ -888,7 +888,7 @@
    }
   ],
   "jp": "{page}{delay:00}[82][52]番∥{nl}{delay:14}{c10:3C}{c14}{macro:00}∥{wait}",
-  "en": "",
+  "en": "{page}{delay:00}Number three!! {delay:14}{c10:3C}Prince {c14}!!{wait}",
   "status": "todo"
  },
  {
@@ -914,7 +914,7 @@
    }
   ],
   "jp": "{delay:14}{page}そして{half}、{kata}{full}ラスト{hira}を飾るのは",
-  "en": "",
+  "en": "{delay:14}{page}And our grand finale is…",
   "status": "todo"
  },
  {
@@ -940,7 +940,7 @@
    }
   ],
   "jp": "{page}{delay:00}そして{half}、{kata}{full}ラスト{hira}を飾るのは{nl}{delay:14}{c10:3C}{c14}{macro:00}∥{wait}",
-  "en": "",
+  "en": "{page}{delay:00}And our grand finale is… {delay:14}{c10:3C}Prince {c14}!!{wait}",
   "status": "todo"
  },
  {
@@ -966,7 +966,7 @@
    }
   ],
   "jp": "{delay:14}{page}じゃ{half}、王様{full}がお呼びだから{nl}大広間に急いで{half}!{wait}{delay:14}{page}{full}またあとでね{half}、{nl}{full}お兄ちゃんたち∥{wait}",
-  "en": "",
+  "en": "{delay:14}{page}Now hurry to the great hall, the king's calling!{wait}{delay:14}{page}See you later, big brothers!!{wait}",
   "status": "todo"
  },
  {
@@ -992,7 +992,7 @@
    }
   ],
   "jp": "{delay:14}{page}どこを直しますか{half}?",
-  "en": "",
+  "en": "{delay:14}{page}What should we fix?",
   "status": "todo"
  },
  {
@@ -1011,7 +1011,7 @@
    }
   ],
   "jp": "{delay:14}{page}どなたの名前を{nl}変えましょうか{half}?",
-  "en": "",
+  "en": "{delay:14}{page}Whose name shall we change?",
   "status": "todo"
  },
  {
@@ -1030,7 +1030,7 @@
    }
   ],
   "jp": "{delay:14}{page}どなたの名前が{nl}お気に召さないかしら{half}?",
-  "en": "",
+  "en": "{delay:14}{page}And whose name isn't to his liking?",
   "status": "todo"
  },
  {
@@ -1049,7 +1049,7 @@
    }
   ],
   "jp": "{delay:14}{page}この国での自分の名前に{nl}なじめない方はどなた{half}?",
-  "en": "",
+  "en": "{delay:14}{page}Who can't get used to his name in this land?",
   "status": "todo"
  },
  {
@@ -1068,7 +1068,7 @@
    }
   ],
   "jp": "{delay:14}{page}もっと{kata}ヘンテコ{hira}な名前に{nl}変えたいのは{half}、{full}どなた{half}?",
-  "en": "",
+  "en": "{delay:14}{page}Who wants to switch to an even sillier name?",
   "status": "todo"
  },
  {
@@ -1088,7 +1088,7 @@
    }
   ],
   "jp": "{delay:00}{cx:02}{choice}名前{nl}{cx:02}{choice}姿{nl}{cx:02}{choice}全部やり直す",
-  "en": "",
+  "en": "{delay:00}{cx:02}{choice}Name{nl}{cx:02}{choice}Look{nl}{cx:02}{choice}Start over",
   "status": "todo"
  },
  {
@@ -1108,7 +1108,7 @@
    }
   ],
   "jp": "{delay:00}{cx:02}{choice}名前{nl}{cx:02}{choice}姿{nl}{cx:02}{choice}{kata}プレイ期間{nl}{cx:02}{choice}全部{hira}やり直す",
-  "en": "",
+  "en": "{delay:00}{cx:02}{choice}Name{nl}{cx:02}{choice}Look{nl}{cx:02}{choice}Length{nl}{cx:02}{choice}Start over",
   "status": "todo"
  },
  {
@@ -1128,7 +1128,7 @@
    }
   ],
   "jp": "{delay:00}{kata}{cx:02}{choice}{half}[77]れいやー１{nl}{cx:02}{choice}[77]れいやー２{nl}{cx:02}{choice}[77]れいやー３{nl}{cx:02}{choice}[77]れいやー４",
-  "en": "",
+  "en": "{delay:00}{cx:02}{choice}Player 1{nl}{cx:02}{choice}Player 2{nl}{cx:02}{choice}Player 3{nl}{cx:02}{choice}Player 4",
   "status": "todo"
  },
  {
@@ -1148,7 +1148,7 @@
    }
   ],
   "jp": "{delay:00}{kata}{cx:02}{choice}{half}[77]れいやー１{nl}{cx:02}{choice}[77]れいやー２{nl}{cx:02}{choice}[77]れいやー３",
-  "en": "",
+  "en": "{delay:00}{cx:02}{choice}Player 1{nl}{cx:02}{choice}Player 2{nl}{cx:02}{choice}Player 3",
   "status": "todo"
  },
  {
@@ -1168,7 +1168,7 @@
    }
   ],
   "jp": "{delay:00}{kata}{cx:02}{choice}{half}[77]れいやー１{nl}{cx:02}{choice}[77]れいやー２",
-  "en": "",
+  "en": "{delay:00}{cx:02}{choice}Player 1{nl}{cx:02}{choice}Player 2",
   "status": "todo"
  },
  {
@@ -1194,7 +1194,7 @@
    }
   ],
   "jp": "{page}{delay:14}最後の確認です{half}!{wait}",
-  "en": "",
+  "en": "{page}{delay:14}One last check!{wait}",
   "status": "todo"
  },
  {
@@ -1220,7 +1220,7 @@
    }
   ],
   "jp": "{page}{delay:14}ＯＫなら{kata}スタート順{hira}を{nl}変えて{half}、{kata}{full}ゲーム開始{hira}よ{half}!",
-  "en": "",
+  "en": "{page}{delay:14}If it's OK, I'll shuffle the order and we'll start!",
   "status": "todo"
  },
  {
@@ -1240,7 +1240,7 @@
    }
   ],
   "jp": "{page}{delay:14}女の子の紹介{kata}デモ{hira}を{nl}見ますか{half}?",
-  "en": "",
+  "en": "{page}{delay:14}Do you want to see the girls' introductions?",
   "status": "todo"
  },
  {
@@ -1260,7 +1260,7 @@
    }
   ],
   "jp": "{page}{delay:00}{cx:02}{choice}見る{nl}{cx:02}{choice}見ない",
-  "en": "",
+  "en": "{page}{delay:00}{cx:02}{choice}Yes{nl}{cx:02}{choice}No",
   "status": "todo"
  },
  {
@@ -1280,7 +1280,7 @@
    }
   ],
   "jp": "{delay:00}{kata}{choice}{half}あ{choice}い{choice}う{choice}え{choice}お {choice}ま{choice}み{choice}む{choice}め{choice}も {choice}[6B]{choice}[6C]{choice}[6D]{choice}[6E]{choice}[6F]{nl}{choice}か{choice}き{choice}く{choice}け{choice}こ {choice}や {choice}ゆ {choice}よ {choice}[70]{choice}[71]{choice}[72]{choice}[73]{choice}[74]{nl}{choice}さ{choice}し{choice}す{choice}せ{choice}そ {choice}ら{choice}り{choice}る{choice}れ{choice}ろ {choice}[75]{choice}[76]{choice}[77]{choice}[78]{choice}[79]{nl}{choice}た{choice}ち{choice}つ{choice}て{choice}と {choice}わ {choice}を {choice}ん {choice}ぁ{choice}ぃ{choice}ぅ{choice}ぇ{choice}ぉ{nl}{choice}な{choice}に{choice}ぬ{choice}ね{choice}の {choice}[61]{choice}[62]{choice}[63]{choice}[64]{choice}[65] {choice}ゃ{choice}ゅ{choice}ょ{choice}っ{nl}{choice}は{choice}ひ{choice}ふ{choice}へ{choice}ほ {choice}[66]{choice}[67]{choice}[68]{choice}[69]{choice}[6A] {choice}[7C]{choice}[7E]{choice}・{choice}<{choice}^",
-  "en": "",
+  "en": "{delay:00}{choice}A{choice}B{choice}C{choice}D{choice}E {choice}F{choice}G{choice}H{choice}I{choice}J {choice}K{choice}L{choice}M{choice}N{choice}O{nl}{choice}P{choice}Q{choice}R{choice}S{choice}T {choice}U {choice}V {choice}W {choice}X{choice}Y{choice}Z{choice}'{choice}-{nl}{choice}a{choice}b{choice}c{choice}d{choice}e {choice}f{choice}g{choice}h{choice}i{choice}j {choice}k{choice}l{choice}m{choice}n{choice}o{nl}{choice}p{choice}q{choice}r{choice}s{choice}t {choice}u {choice}v {choice}w {choice}x{choice}y{choice}z{choice}.{choice},{nl}{choice}0{choice}1{choice}2{choice}3{choice}4 {choice}5{choice}6{choice}7{choice}8{choice}9 {choice}!{choice}?{choice}&{choice}+{nl}{choice}({choice}){choice}:{choice};{choice}= {choice}*{choice}#{choice}%{choice}@{choice}$ {choice}_{choice}~{choice}\"{choice}<{choice}^",
   "status": "todo"
  },
  {
@@ -1300,7 +1300,7 @@
    }
   ],
   "jp": "{delay:02}{cx:04}{choice}{kata}カモミール　　　{choice}キャラウェイ　　{choice}コリアンダー{nl}{cx:04}{choice}アニス　　　　　{choice}ディル　　　　　{choice}フェンネル{nl}{cx:04}{choice}マレイン　　　　{choice}サフラン　　　　{choice}クミン{nl}{cx:04}{choice}ローズマリー　　{choice}ジンジャー　　　{choice}チコリ{nl}{cx:04}{choice}アンゼリカ　　　{choice}{macro:01}[82][50]　{choice}{macro:01}[82][51]　{choice}{macro:01}[82][52]　{choice}{macro:01}[82][53]{nl}{cx:04}{choice}{macro:01}[82][54]　　　　　{choice}ヘンリー　　　　{choice}カモミール{hira}の父{nl}{cx:04}{choice}{kata}チコリ{hira}の母　　　{choice}{kata}コリアン母　　　{choice}マジョラム{nl}{cx:04}{choice}ミノネット　　　{choice}ステビア　　　　{choice}ヤロー族{hira}の村長{nl}{cx:04}{choice}{kata}ウォー　　　　　{choice}ルダー　　　　　{choice}マンダー{nl}{cx:04}{choice}チャービル　　　{choice}ベトニー　　　　{choice}ヒソップ{nl}{cx:04}{choice}ニゲラ　　　　　{choice}セルリアック　　{choice}タラゴン{nl}{cx:04}{choice}ガヤ集[82][50]　　　　{choice}ガヤ集[82][51]　　　　{choice}ガヤ集[82][52]{nl}{cx:04}{choice}アルカネット　　{choice}ＳＥ　　　　　　{choice}{macro:01}[82][55]",
-  "en": "",
+  "en": "{delay:02}{cx:04}{choice}Chamomile  {choice}Caraway  {choice}Coriander{nl}{cx:04}{choice}Anise  {choice}Dill  {choice}Fennel{nl}{cx:04}{choice}Myeline  {choice}Saffron  {choice}Cumin{nl}{cx:04}{choice}Rosemary  {choice}Ginger  {choice}Chicory{nl}{cx:04}{choice}Angelica {choice}Prince 1  {choice}Prince 2  {choice}Prince 3  {choice}Prince 4{nl}{cx:04}{choice}Prince 5  {choice}Henry  {choice}Chamomile's Dad{nl}{cx:04}{choice}Chicory's Mom  {choice}Coriander's Mom  {choice}Marjoram{nl}{cx:04}{choice}Mignonette  {choice}Stevia  {choice}Yarrow Village Chief{nl}{cx:04}{choice}Woad  {choice}Ruddar  {choice}Mander{nl}{cx:04}{choice}Chervil  {choice}Betony  {choice}Hyssop{nl}{cx:04}{choice}Nigella  {choice}Celeriac  {choice}Tarragon{nl}{cx:04}{choice}Crowd 1  {choice}Crowd 2  {choice}Crowd 3{nl}{cx:04}{choice}Alkanet  {choice}SE  {choice}Prince 6",
   "status": "todo"
  },
  {
@@ -1320,7 +1320,7 @@
    }
   ],
   "jp": "{kata}プレイ中",
-  "en": "",
+  "en": "Now playing",
   "status": "todo"
  },
  {
@@ -1403,7 +1403,7 @@
    }
   ],
   "jp": "{delay:02}{cx:04}{choice}{half}かもみーる    {idxint:02}{nl}{cx:04}{choice}きゃらうぇい   {idxint:02}{nl}{cx:04}{choice}こりあん[6B]ー   {idxint:02}{nl}{cx:04}{choice}あにす      {idxint:02}{nl}{cx:04}{choice}[6E]ぃる      {idxint:02}{nl}{cx:04}{choice}ふぇんねる    {idxint:02}{nl}",
-  "en": "",
+  "en": "{delay:02}{cx:04}{choice}Chamomile  {idxint:02}{nl}{cx:04}{choice}Caraway  {idxint:02}{nl}{cx:04}{choice}Coriander  {idxint:02}{nl}{cx:04}{choice}Anise  {idxint:02}{nl}{cx:04}{choice}Dill  {idxint:02}{nl}{cx:04}{choice}Fennel  {idxint:02}{nl}",
   "status": "todo"
  },
  {
@@ -1423,7 +1423,7 @@
    }
   ],
   "jp": "{delay:02}{cx:04}{choice}{half}まれいん     {idxint:02}{nl}{cx:04}{choice}さふらん     {idxint:02}{nl}{cx:04}{choice}くみん      {idxint:02}{nl}{cx:04}{choice}ろー[68]まりー   {idxint:02}{nl}{cx:04}{choice}[67]ん[67]ゃー    {idxint:02}{nl}{cx:04}{choice}ちこり      {idxint:02}{nl}{cx:04}{choice}あん[69]りか    {idxint:02}",
-  "en": "",
+  "en": "{delay:02}{cx:04}{choice}Myeline  {idxint:02}{nl}{cx:04}{choice}Saffron  {idxint:02}{nl}{cx:04}{choice}Cumin  {idxint:02}{nl}{cx:04}{choice}Rosemary  {idxint:02}{nl}{cx:04}{choice}Ginger  {idxint:02}{nl}{cx:04}{choice}Chicory  {idxint:02}{nl}{cx:04}{choice}Angelica  {idxint:02}",
   "status": "todo"
  },
  {
@@ -1483,7 +1483,7 @@
    }
   ],
   "jp": "{c14}{cx:02}{choice}画面[82][50]{nl}{cx:02}{choice}画面[82][51]{nl}{cx:02}{choice}画面[82][52]{nl}{cx:02}{choice}画面[82][53]",
-  "en": "",
+  "en": "{c14}{cx:02}{choice}Screen 1{nl}{cx:02}{choice}Screen 2{nl}{cx:02}{choice}Screen 3{nl}{cx:02}{choice}Screen 4",
   "status": "todo"
  },
  {
@@ -5252,7 +5252,7 @@
    }
   ],
   "jp": "{delay:00}{page}{kata}プレイヤー{int:00}{hira}の方∥{nl}　{half}({kata}{full}コントローラ{str}{half})",
-  "en": "",
+  "en": "{delay:00}{page}Player {int:00}!!{nl} (Controller {str})",
   "status": "todo"
  },
  {
@@ -5335,7 +5335,7 @@
    }
   ],
   "jp": "{delay:00}{cx:02}{choice}{kata}テーマ{nl}{cx:02}{choice}マップ移動{nl}{cx:02}{choice}戦闘{nl}{cx:02}{choice}{half}{full}キャラクタテーマ{full}{nl}{cx:02}{choice}イベント演出{nl}{cx:02}{choice}女{hira}の子感情表現{nl}{cx:02}{choice}投票{nl}{cx:02}{choice}結果発表　{nl}{cx:02}{choice}お妃選び{nl}{cx:02}{choice}{kata}エンディング{nl}{cx:02}{choice}{half}SE {choice}SE2{nl}{cx:02}{choice}{full}ジングル{nl}{cx:02}{choice}キー{half}SE",
-  "en": "",
+  "en": "{delay:00}{cx:02}{choice}Themes{nl}{cx:02}{choice}Map movement{nl}{cx:02}{choice}Battle{nl}{cx:02}{choice}Character themes{nl}{cx:02}{choice}Event scenes{nl}{cx:02}{choice}Girls' emotions{nl}{cx:02}{choice}Voting{nl}{cx:02}{choice}Results{nl}{cx:02}{choice}Choosing a bride{nl}{cx:02}{choice}Ending{nl}{cx:02}{choice}SE {choice}SE2{nl}{cx:02}{choice}Jingles{nl}{cx:02}{choice}Key SE",
   "status": "todo"
  },
  {
@@ -5354,7 +5354,7 @@
    }
   ],
   "jp": "{delay:00}○○{kata}テーマ○○{nl}{cx:02}{choice}{half}7E{full}タイトル{hira}その他{nl}{cx:02}{choice}{half}6M_N{full}名前入力、設定",
-  "en": "",
+  "en": "{delay:00}-- Themes --{nl}{cx:02}{choice}7E Title, other{nl}{cx:02}{choice}6M_N Name entry, setup",
   "status": "todo"
  },
  {
@@ -5373,7 +5373,7 @@
    }
   ],
   "jp": "{delay:00}○○{kata}マップ移動○○{nl}{cx:02}{choice}{half}3A{full}城下町・女{hira}の子の家{nl}{cx:02}{choice}{half}3B{full}呪いの大聖堂{nl}{cx:02}{choice}{half}3C{full}{kata}ネプチョン号{nl}{cx:02}{choice}{half}3D{full}マジョラム{hira}の館{nl}{cx:02}{choice}{half}3E{full}{kata}サボリー鉱山{nl}{cx:02}{choice}{half}3F{full}灼熱{hira}のほこら{nl}{cx:02}{choice}{half}3G{full}妖精の森{nl}{cx:02}{choice}{half}3H{full}天空の塔{nl}{cx:02}{choice}{half}3I{full}人魚の島{nl}{cx:02}{choice}{half}3J{full}{kata}アニス上水路{nl}{cx:02}{choice}{half}3K{full}ステビア{hira}の墓　　　{choice}{half}3L{full}王宮{nl}{cx:02}{choice}{half}3M{full}最終週の町　　　　{choice}{half}7E{full}女の子依頼",
-  "en": "",
+  "en": "{delay:00}-- Map movement --{nl}{cx:02}{choice}3A Castle Town, girls' homes{nl}{cx:02}{choice}3B Cursed Cathedral{nl}{cx:02}{choice}3C Neptoon{nl}{cx:02}{choice}3D Marjoram's Manor{nl}{cx:02}{choice}3E Savory Mine{nl}{cx:02}{choice}3F Scorching Shrine{nl}{cx:02}{choice}3G Fairy Forest{nl}{cx:02}{choice}3H Sky Tower{nl}{cx:02}{choice}3I Mermaid Island{nl}{cx:02}{choice}3J Anise Waterworks{nl}{cx:02}{choice}3K Stevia's Tomb  {choice}3L Palace{nl}{cx:02}{choice}3M Final week town  {choice}7E Girl's request",
   "status": "todo"
  },
  {
@@ -5392,7 +5392,7 @@
    }
   ],
   "jp": "{delay:00}○○戦闘○○{nl}{cx:02}{choice}{half}4A {full}{kata}ザコ戦闘{nl}{cx:02}{choice}{half}4B {full}ボス戦闘{nl}{cx:02}{choice}{half}4C {full}{macro:01}同士{hira}の戦闘{nl}{cx:02}{choice}{half}4D {full}闘技場戦闘{nl}{cx:02}{choice}{half}6I {full}{kata}チコリＶＳヒソップ",
-  "en": "",
+  "en": "{delay:00}-- Battle --{nl}{cx:02}{choice}4A Minor enemy battle{nl}{cx:02}{choice}4B Boss battle{nl}{cx:02}{choice}4C Prince vs. prince{nl}{cx:02}{choice}4D Arena battle{nl}{cx:02}{choice}6I Chicory vs. Hyssop",
   "status": "todo"
  },
  {
@@ -5411,7 +5411,7 @@
    }
   ],
   "jp": "{delay:00}○○{kata}キャラクタテーマ○○{nl}{cx:02}{choice}{half}6A{full}カモミール　　{choice}{half}6B{full}キャラウェイ{full}{nl}{cx:02}{choice}{half}6C{full}コリアンダー　{choice}{half}6D{full}アニス{full}{nl}{cx:02}{choice}{half}6E{full}フェンネル　　{choice}{half}6F{full}ディル{full}{nl}{cx:02}{choice}{half}6G{full}サフラン　　　{choice}{half}6H1{full}マレイン{full}{nl}{cx:02}{choice}{half}6I2{full}チコリ　　　　{choice}{half}6J{full}ローズマリー{full}{nl}{cx:02}{choice}{half}6K{full}ジンジャー　　{choice}{half}6L2{full}クミン{full}{nl}{cx:02}{choice}{half}6M_N{full}アンゼリカ{choice}{half}3L{full}キングヘンリー{full}{nl}{cx:02}{choice}{half}6O{full}ニゲラ　　　　{choice}{half}6P{full}ステビア？{full}{nl}{cx:02}{choice}{half}6H2{full}ミノネット　{choice}{half}6I{full}チコリアレンジ{full}{nl}{cx:02}{choice}{half}6L1{full}ピナータ{full}",
-  "en": "",
+  "en": "{delay:00}-- Character themes --{nl}{cx:02}{choice}6A Chamomile  {choice}6B Caraway{nl}{cx:02}{choice}6C Coriander  {choice}6D Anise{nl}{cx:02}{choice}6E Fennel  {choice}6F Dill{nl}{cx:02}{choice}6G Saffron  {choice}6H1 Myeline{nl}{cx:02}{choice}6I2 Chicory  {choice}6J Rosemary{nl}{cx:02}{choice}6K Ginger  {choice}6L2 Cumin{nl}{cx:02}{choice}6M_N Angelica  {choice}3L King Henry{nl}{cx:02}{choice}6O Nigella  {choice}6P Stevia?{nl}{cx:02}{choice}6H2 Mignonette  {choice}6I Chicory arr.{nl}{cx:02}{choice}6L1 Pinata",
   "status": "todo"
  },
  {
@@ -5430,7 +5430,7 @@
    }
   ],
   "jp": "{delay:00}○○{kata}イベント演出○○{nl}{cx:02}{choice}{half}7A_B{full}競技中{nl}{cx:02}{choice}{half}7B1{full}ヤロー族{hira}の村{kata}テーマ{nl}{cx:02}{choice}{half}7C1{full}誕生日{nl}{cx:02}{choice}{half}7C2{full}評価発表{nl}{cx:02}{choice}{half}7C3{full}決{hira}め　{nl}{cx:02}{choice}{half}7D {full}{half}{kata}{full}バレンタインデー{full}{nl}{cx:02}{choice}{half}7F {full}{half}{full}クリスマスイヴ{full}",
-  "en": "",
+  "en": "{delay:00}-- Event scenes --{nl}{cx:02}{choice}7A_B Contest{nl}{cx:02}{choice}7B1 Yarrow Village theme{nl}{cx:02}{choice}7C1 Birthday{nl}{cx:02}{choice}7C2 Ratings{nl}{cx:02}{choice}7C3 Decision{nl}{cx:02}{choice}7D Valentine's Day{nl}{cx:02}{choice}7F Christmas Eve",
   "status": "todo"
  },
  {
@@ -5449,7 +5449,7 @@
    }
   ],
   "jp": "{delay:00}○○女の子感情表現○○{nl}{cx:02}{choice}{half}8B{full}感傷{nl}{cx:02}{choice}{half}8C{full}欲情{nl}{cx:02}{choice}{half}8D{full}{kata}ユーモア{nl}{cx:02}{choice}{half}8E{full}緊張感{nl}{cx:02}{choice}{half}8F{full}恐怖感{nl}{cx:02}{choice}{half}8K{full}（？）",
-  "en": "",
+  "en": "{delay:00}-- Girls' emotions --{nl}{cx:02}{choice}8B Sentiment{nl}{cx:02}{choice}8C Desire{nl}{cx:02}{choice}8D Humor{nl}{cx:02}{choice}8E Tension{nl}{cx:02}{choice}8F Fear{nl}{cx:02}{choice}8K (?)",
   "status": "todo"
  },
  {
@@ -5468,7 +5468,7 @@
    }
   ],
   "jp": "{delay:00}○○投票○○{nl}{cx:02}{choice}{half}3L{full}投票途中",
-  "en": "",
+  "en": "{delay:00}-- Voting --{nl}{cx:02}{choice}3L Vote in progress",
   "status": "todo"
  },
  {
@@ -5487,7 +5487,7 @@
    }
   ],
   "jp": "{delay:00}○○結果発表○○{nl}{cx:02}{choice}{half}10C{full}[82][50]Ｐ結果発表　",
-  "en": "",
+  "en": "{delay:00}-- Results --{nl}{cx:02}{choice}10C 1P results ",
   "status": "todo"
  },
  {
@@ -5506,7 +5506,7 @@
    }
   ],
   "jp": "{delay:00}○○お妃選び○○{nl}{cx:02}{choice}{half}11A{full}相手を選ぶ{nl}{cx:02}{choice}{half}11B{full}{kata}プロポーズ{nl}{cx:02}{choice}{half}11G{full}{hira}お妃決定後日談",
-  "en": "",
+  "en": "{delay:00}-- Choosing a bride --{nl}{cx:02}{choice}11A Choose partner{nl}{cx:02}{choice}11B Proposal{nl}{cx:02}{choice}11G Bride epilogue",
   "status": "todo"
  },
  {
@@ -5525,7 +5525,7 @@
    }
   ],
   "jp": "{delay:00}○○{half}{kata}{full}エンディング{full}○○{nl}{cx:02}{choice}{half}12A{full}結婚式{nl}{cx:02}{choice}{half}06M{full}{hira}その他",
-  "en": "",
+  "en": "{delay:00}-- Ending --{nl}{cx:02}{choice}12A Wedding{nl}{cx:02}{choice}06M Other",
   "status": "todo"
  },
  {
@@ -5584,7 +5584,7 @@
    }
   ],
   "jp": "{delay:01}○○{kata}ジングル○○{nl}{choice}{half} M04E  {choice} M04F  {choice} M04G  {choice} M04H{nl}{choice} M04I1 {choice} M04I2 {choice} M04J  {choice} M05D{nl}{choice} M07A4 {choice} M08A  {choice} M09   {choice} M10A{nl}{choice} M11C  {choice} M11D  {choice} M11E  {choice} M11F{nl}{choice} M13A  {choice} M13B  {choice} M13C  {choice} M13D{nl}{choice} M13E  {choice} M13F  {choice} M14A  {choice} M14B{nl}{choice} M14C  {choice} M14D  {choice} M14E  {choice} M14F",
-  "en": "",
+  "en": "{delay:01}-- Jingles --{nl}{choice} M04E  {choice} M04F  {choice} M04G  {choice} M04H{nl}{choice} M04I1 {choice} M04I2 {choice} M04J  {choice} M05D{nl}{choice} M07A4 {choice} M08A  {choice} M09   {choice} M10A{nl}{choice} M11C  {choice} M11D  {choice} M11E  {choice} M11F{nl}{choice} M13A  {choice} M13B  {choice} M13C  {choice} M13D{nl}{choice} M13E  {choice} M13F  {choice} M14A  {choice} M14B{nl}{choice} M14C  {choice} M14D  {choice} M14E  {choice} M14F",
   "status": "todo"
  },
  {
@@ -5604,7 +5604,7 @@
    }
   ],
   "jp": "{delay:01}○○{kata}キー{half}SE○○{nl}{choice}K00 {choice}K01 {choice}K02 {choice}K03 {choice}K04{nl}{choice}K05 {choice}K06 {choice}K07 {choice}K08 {choice}K09{nl}{choice}K10 {choice}K11 {choice}K12 {choice}K13 {choice}K14{nl}{choice}K15 {choice}K16 {choice}K17 {choice}K18 {choice}K19{nl}{choice}K20 {choice}K21 {choice}K22 {choice}K23 {choice}K24{nl}{choice}K25 {choice}K26 {choice}K27 {choice}K28 {choice}K29{nl}{choice}K30 {choice}K31 {choice}K32 {choice}K33 {choice}K34{nl}{choice}K35 {choice}K35 {choice}K37",
-  "en": "",
+  "en": "{delay:01}-- Key SE --{nl}{choice}K00 {choice}K01 {choice}K02 {choice}K03 {choice}K04{nl}{choice}K05 {choice}K06 {choice}K07 {choice}K08 {choice}K09{nl}{choice}K10 {choice}K11 {choice}K12 {choice}K13 {choice}K14{nl}{choice}K15 {choice}K16 {choice}K17 {choice}K18 {choice}K19{nl}{choice}K20 {choice}K21 {choice}K22 {choice}K23 {choice}K24{nl}{choice}K25 {choice}K26 {choice}K27 {choice}K28 {choice}K29{nl}{choice}K30 {choice}K31 {choice}K32 {choice}K33 {choice}K34{nl}{choice}K35 {choice}K35 {choice}K37",
   "status": "todo"
  },
  {
@@ -5624,7 +5624,7 @@
    }
   ],
   "jp": "{delay:00}{half}#     {full}上右下左　△○×□　ＲＬ[82][51][82][51]　{kata}セス{full}{nl}",
-  "en": "",
+  "en": "{delay:00}#     URDL TOXS RL22 SeSt",
   "status": "todo"
  },
  {
@@ -5964,7 +5964,7 @@
    }
   ],
   "jp": "{delay:00}{choice}女の子{nl}{choice}修行場{nl}{choice}{kata}イベント",
-  "en": "",
+  "en": "{delay:00}{choice}Girls{nl}{choice}Training{nl}{choice}Events",
   "status": "todo"
  },
  {
@@ -5983,7 +5983,7 @@
    }
   ],
   "jp": "{delay:00}{choice}{kata}アルカネット　　{choice}ベトニー{nl}{choice}カモミール父　　{choice}チャービル{nl}{choice}チコリ{hira}の母　　　{choice}{kata}コリアンダー母{nl}{choice}マンダー　　　　{choice}ルダー{nl}{choice}ウォー　　　　　{choice}ヒソップ{nl}{choice}キングヘンリー　{choice}マジョラム{nl}{choice}マジョラム赤　　{choice}ニゲラ{nl}{choice}セルリアック　　{choice}ヤロー{hira}の村酋長{nl}{choice}{kata}タラゴン船長",
-  "en": "",
+  "en": "{delay:00}{choice}Alkanet  {choice}Betony{nl}{choice}Chamomile's Dad  {choice}Chervil{nl}{choice}Chicory's Mom  {choice}Coriander's Mom{nl}{choice}Mander  {choice}Ruddar{nl}{choice}Woad  {choice}Hyssop{nl}{choice}King Henry  {choice}Marjoram{nl}{choice}Marjoram (red)  {choice}Nigella{nl}{choice}Celeriac  {choice}Yarrow Village Chief{nl}{choice}Captain Tarragon",
   "status": "todo"
  },
  {
@@ -6002,7 +6002,7 @@
    }
   ],
   "jp": "{delay:00}{choice}{kata}カモミール{hira}の母　{choice}{kata}キャラウェイ{hira}の父{nl}{choice}{kata}コリアンダー{hira}の父{choice}{kata}アニス{hira}の父{nl}{choice}{kata}ディル{hira}の父　　　{choice}{kata}フェンネル{hira}の養父{nl}{choice}{kata}マレイン{hira}の父　　{choice}{kata}サフラン{hira}の養母{nl}{choice}{kata}クミン{hira}の養父　　{choice}{kata}ローズマリー{hira}の父{nl}{choice}{kata}ジンジャー{hira}の母　{choice}{kata}チコリ{hira}の祖母",
-  "en": "",
+  "en": "{delay:00}{choice}Chamomile's Mom  {choice}Caraway's Dad{nl}{choice}Coriander's Dad  {choice}Anise's Dad{nl}{choice}Dill's Dad  {choice}Fennel's Foster Dad{nl}{choice}Myeline's Dad  {choice}Saffron's Foster Mom{nl}{choice}Cumin's Foster Dad  {choice}Rosemary's Dad{nl}{choice}Ginger's Mom  {choice}Chicory's Grandma",
   "status": "todo"
  },
  {
@@ -6021,7 +6021,7 @@
    }
   ],
   "jp": "{delay:00}{choice}{kata}カモミール　　　{choice}キャラウェイ{nl}{choice}コリアンダー　　{choice}アニス{nl}{choice}ディル　　　　　{choice}フェンネル{nl}{choice}マレイン　　　　{choice}サフラン{nl}{choice}クミン　　　　　{choice}ローズマリー{nl}{choice}ジンジャー　　　{choice}チコリ{nl}{choice}アンゼリカ　　　{choice}コリアンダー声復帰{nl}{choice}アニスケロケロ　{choice}ローズマリーステビア化{nl}{choice}ミノネット",
-  "en": "",
+  "en": "{delay:00}{choice}Chamomile  {choice}Caraway{nl}{choice}Coriander  {choice}Anise{nl}{choice}Dill  {choice}Fennel{nl}{choice}Myeline  {choice}Saffron{nl}{choice}Cumin  {choice}Rosemary{nl}{choice}Ginger  {choice}Chicory{nl}{choice}Angelica  {choice}Coriander (voice back){nl}{choice}Anise (ribbit)  {choice}Rosemary (as Stevia){nl}{choice}Mignonette",
   "status": "todo"
  },
  {
@@ -6041,7 +6041,7 @@
    }
   ],
   "jp": "{cx:04}{choice}通常{nl}{cx:04}{choice}笑い{nl}{cx:04}{choice}泣き{nl}{cx:04}{choice}不愉快{nl}{cx:04}{choice}欲情{nl}{cx:04}{choice}真剣{nl}{cx:04}{choice}顔[82][4F]{nl}{cx:04}{choice}顔[82][50]",
-  "en": "",
+  "en": "{cx:04}{choice}OK{nl}{cx:04}{choice}Joy{nl}{cx:04}{choice}Sad{nl}{cx:04}{choice}Mad{nl}{cx:04}{choice}Lust{nl}{cx:04}{choice}Firm{nl}{cx:04}{choice}0{nl}{cx:04}{choice}1",
   "status": "todo"
  },
  {
@@ -6241,7 +6241,7 @@
    }
   ],
   "jp": "{page}{delay:00}{hsp}{kata}アンゼリカ",
-  "en": "",
+  "en": "{page}{delay:00}  Angelica",
   "status": "todo"
  },
  {
@@ -6260,7 +6260,7 @@
    }
   ],
   "jp": "{page}{delay:00}{hsp}{hsp}{kata}チコリ",
-  "en": "",
+  "en": "{page}{delay:00}   Chicory",
   "status": "todo"
  },
  {
@@ -6279,7 +6279,7 @@
    }
   ],
   "jp": "{page}{delay:00}{hsp}{kata}ジンジャー",
-  "en": "",
+  "en": "{page}{delay:00}    Ginger",
   "status": "todo"
  },
  {
@@ -6298,7 +6298,7 @@
    }
   ],
   "jp": "{page}{delay:00}{kata}ローズマリー",
-  "en": "",
+  "en": "{page}{delay:00} Rosemary",
   "status": "todo"
  },
  {
@@ -6317,7 +6317,7 @@
    }
   ],
   "jp": "{page}{delay:00}{hsp}{hsp}{kata}クミン",
-  "en": "",
+  "en": "{page}{delay:00}    Cumin",
   "status": "todo"
  },
  {
@@ -6336,7 +6336,7 @@
    }
   ],
   "jp": "{page}{delay:00}{hsp}{kata}サフラン",
-  "en": "",
+  "en": "{page}{delay:00}   Saffron",
   "status": "todo"
  },
  {
@@ -6355,7 +6355,7 @@
    }
   ],
   "jp": "{page}{delay:00}{hsp}{kata}マレイン",
-  "en": "",
+  "en": "{page}{delay:00}   Myeline",
   "status": "todo"
  },
  {
@@ -6374,7 +6374,7 @@
    }
   ],
   "jp": "{page}{delay:00}{hsp}{kata}フェンネル",
-  "en": "",
+  "en": "{page}{delay:00}    Fennel",
   "status": "todo"
  },
  {
@@ -6393,7 +6393,7 @@
    }
   ],
   "jp": "{page}{delay:00}{hsp}{hsp}{kata}ディル",
-  "en": "",
+  "en": "{page}{delay:00}      Dill",
   "status": "todo"
  },
  {
@@ -6412,7 +6412,7 @@
    }
   ],
   "jp": "{page}{delay:00}{hsp}{hsp}{kata}アニス",
-  "en": "",
+  "en": "{page}{delay:00}     Anise",
   "status": "todo"
  },
  {
@@ -6431,7 +6431,7 @@
    }
   ],
   "jp": "{page}{delay:00}{kata}コリアンダー",
-  "en": "",
+  "en": "{page}{delay:00} Coriander",
   "status": "todo"
  },
  {
@@ -6450,7 +6450,7 @@
    }
   ],
   "jp": "{page}{delay:00}{kata}キャラウェイ",
-  "en": "",
+  "en": "{page}{delay:00}  Caraway",
   "status": "todo"
  },
  {
@@ -6469,7 +6469,7 @@
    }
   ],
   "jp": "{page}{delay:00}{hsp}{kata}カモミール",
-  "en": "",
+  "en": "{page}{delay:00} Chamomile",
   "status": "todo"
  },
  {
@@ -6918,7 +6918,7 @@
    }
   ],
   "jp": "永遠[81][69][82][C6][82][ED][81][6A][82][CC]愛[82][F0]誓[82][A4][82][CC][82][CD]　[82][C7][82][C8][82][BD]？",
-  "en": "",
+  "en": "To whom will you vow your eternal love?",
   "status": "todo"
  },
  {
@@ -6944,7 +6944,7 @@
    }
   ],
   "jp": "戻[82][E9]",
-  "en": "",
+  "en": "Back",
   "status": "todo"
  },
  {
@@ -6964,7 +6964,7 @@
    }
   ],
   "jp": "{delay:00}{page}{choice}{kata}エンディングＡ{nl}{choice}エンディングＢ",
-  "en": "",
+  "en": "{delay:00}{page}{choice}Ending A{nl}{choice}Ending B",
   "status": "todo"
  },
  {
@@ -7017,7 +7017,7 @@
    }
   ],
   "jp": "[82][C7][82][CC]有権者[82][CC]　自己紹介[82][F0]見[82][DC][82][B7][82][A9]？",
-  "en": "",
+  "en": "See which voter's introduction?",
   "status": "todo"
  },
  {
@@ -7037,7 +7037,7 @@
    }
   ],
   "jp": "次[82][CD][82][C7][82][CC]有権者[82][CC]　自己紹介[82][F0]見[82][DC][82][B7][82][A9]？",
-  "en": "",
+  "en": "Which voter's introduction will you see next?",
   "status": "todo"
  },
  {
@@ -7078,7 +7078,7 @@
    }
   ],
   "jp": "{page}{kata}{delay:00}{half}[77]れいや-1 こんとろーら {nl}[77]れいや-2 こんとろーら {nl}[77]れいや-3 こんとろーら {nl}[77]れいや-4 こんとろーら ",
-  "en": "",
+  "en": "{page}{delay:00}Player 1 Controller Player 2 Controller Player 3 Controller Player 4 Controller ",
   "status": "todo"
  },
  {
@@ -7098,7 +7098,7 @@
    }
   ],
   "jp": "{page}{kata}コントローラ{hira}の割り当てを{hsp}決めまーす{half}!{nl}{full}この設定でいいときは{hsp}このまま{nl}{kata}スタートボタン{hira}を{hsp}押してください",
-  "en": "",
+  "en": "{page}Let's assign the controllers! If this setup is fine as it is, please press the Start button.",
   "status": "todo"
  },
  {
@@ -7118,7 +7118,7 @@
    }
   ],
   "jp": "{page}{kata}プレイヤー[82][50]{hira}の{macro:00}は{nl}お使いになる{hsp}{kata}コントローラ{hira}の{nl}□{kata}ボタン{hira}を{hsp}そっと押してくださいね{half}!",
-  "en": "",
+  "en": "{page}Prince of Player 1, please gently press the square button on the controller you'll be using!",
   "status": "todo"
  },
  {
@@ -7138,7 +7138,7 @@
    }
   ],
   "jp": "{page}はい{half}、{full}わかりました{half}!{nl}設定{full}を終えるときは{hsp}{kata}スタートボタン{half}、{nl}{hira}{full}ふたり目の設定を続けるなら{hsp}○{kata}ボタン",
-  "en": "",
+  "en": "{page}Okay, got it! Press the Start button to finish, or the circle button to set up a second player.",
   "status": "todo"
  },
  {
@@ -7158,7 +7158,7 @@
    }
   ],
   "jp": "{page}{kata}プレイヤー[82][51]{hira}の{macro:00}も{nl}□{kata}ボタン{hira}を押して{half}、{full}お使いになる{nl}{kata}コントローラ{hira}を{hsp}教えてくださいね{half}!",
-  "en": "",
+  "en": "{page}Prince of Player 2, press the square button to show me which controller you'll be using, too!",
   "status": "todo"
  },
  {
@@ -7178,7 +7178,7 @@
    }
   ],
   "jp": "{page}はーい{half}、{full}ＯＫです∥{nl}ふたりで遊ぶなら{hsp}{kata}スタートボタン{half}、{nl}三人目{hira}{full}の設定を続けるなら{hsp}○{kata}ボタン",
-  "en": "",
+  "en": "{page}Okaaay, all set!! For two players, press the Start button. To set up a third, the circle button.",
   "status": "todo"
  },
  {
@@ -7198,7 +7198,7 @@
    }
   ],
   "jp": "{page}じゃ{half}、次{full}は{hsp}{kata}プレイヤー[82][52]{hira}の{macro:00}の番です{nl}お使いになる{hsp}{kata}コントローラ{hira}の{nl}□{kata}ボタン{hira}ですよ{half}、間違{full}えないでくださいね",
-  "en": "",
+  "en": "{page}Next up is the prince of Player 3. The square button on the controller you'll use, and no mistakes!",
   "status": "todo"
  },
  {
@@ -7218,7 +7218,7 @@
    }
   ],
   "jp": "{page}はい{half}、確認{full}しました{half}!{nl}{macro:00}{full}が三人なら{hsp}{kata}スタートボタン{half}、{nl}四人{hira}{full}いらっしゃるなら{hsp}○{kata}ボタン{hira}です",
-  "en": "",
+  "en": "{page}Yes, confirmed! If you're three princes, the Start button. If there are four, the circle button.",
   "status": "todo"
  },
  {
@@ -7238,7 +7238,7 @@
    }
   ],
   "jp": "{page}お待たせしまして{hsp}ごめんなさいね{half}、{nl}{kata}{full}プレイヤー[82][53]{hira}の{macro:00}∥{hsp}お使いになる{nl}{kata}コントローラ{hira}の□{kata}ボタン{hira}を{hsp}やさしくね",
-  "en": "",
+  "en": "{page}So sorry to keep you waiting, prince of Player 4!! The square button on your controller, gently now.",
   "status": "todo"
  },
  {
@@ -7258,7 +7258,7 @@
    }
   ],
   "jp": "{page}{kata}コントローラ{hira}の{hsp}割り当ては{nl}これでいいですか{half}?{nl}{choice}{full}は　い／{choice}いいえ",
-  "en": "",
+  "en": "{page}Is this controller setup{nl}all right?{nl}{choice}Yes / {choice}No",
   "status": "todo"
  },
  {
@@ -7299,7 +7299,7 @@
    }
   ],
   "jp": "{page}{delay:00}{choice}はじめまして{half}、{macro:00}■{nl}{choice}{full}もう一度{half}、{kata}{full}ウェディングベル■{nl}{choice}コントローラ割{hira}り当て",
-  "en": "",
+  "en": "{page}{delay:00}{choice}Nice to meet you, Prince♥{nl}{choice}Wedding bells, once again♥{nl}{choice}Controller setup",
   "status": "todo"
  },
  {
@@ -7319,7 +7319,7 @@
    }
   ],
   "jp": "{page}{kata}コントローラ{hira}の割り当てを{nl}専用の{kata}ファイル{hira}に{hsp}記録しておけば{half}、{nl}対戦{full}の続きをやるとき{hsp}楽{kata}チン{hira}です∥{wait}",
-  "en": "",
+  "en": "{page}Record your controller setup in its own file, and picking up a versus game again is a breeze!!{wait}",
   "status": "todo"
  },
  {
@@ -7717,7 +7717,7 @@
    }
   ],
   "jp": "{delay:14}{page}{cx:02}{kata}コリアンダー{hira}は{half}、{kata}{full}メモ{hira}を渡した{nl}{cx:02}美しい字で{hsp}こう書かれていた{wait}",
-  "en": "",
+  "en": "{delay:14}{page}Coriander handed over a memo. In beautiful handwriting, it said:{wait}",
   "status": "todo"
  },
  {
@@ -7737,7 +7737,7 @@
    }
   ],
   "jp": "{delay:14}{page}{cx:02}おいでくださって{hsp}ありがとう{nl}{cx:02}私は{half}、{kata}{full}コリアンダー・{nl}{cx:02}ウォータークレス{hira}と{hsp}申します{wait}",
-  "en": "",
+  "en": "{delay:14}{page}Thank you so much for coming. My name is Coriander Watercress.{wait}",
   "status": "todo"
  },
  {
@@ -7757,7 +7757,7 @@
    }
   ],
   "jp": "{delay:14}{page}{cx:02}{kata}コリアンダー{hira}は{half}、{nl}{cx:02}２枚目{full}の{kata}メモ{hira}を{hsp}渡した{wait}",
-  "en": "",
+  "en": "{delay:14}{page}Coriander handed over a second memo.{wait}",
   "status": "todo"
  },
  {
@@ -7777,7 +7777,7 @@
    }
   ],
   "jp": "{delay:14}{page}{cx:02}口がきけないので{half}、{full}いろいろと{nl}{cx:02}ご面倒を{hsp}おかけします{wait}",
-  "en": "",
+  "en": "{delay:14}{page}I am unable to speak, so I fear I shall be a bother to you in many ways.{wait}",
   "status": "todo"
  },
  {
@@ -7797,7 +7797,7 @@
    }
   ],
   "jp": "{delay:14}{page}{cx:02}本当にごめんなさいね{wait}",
-  "en": "",
+  "en": "{delay:14}{page}I am truly sorry.{wait}",
   "status": "todo"
  },
  {
@@ -7817,7 +7817,7 @@
    }
   ],
   "jp": "{delay:14}{page}{cx:02}私は{kata}ハープ{hira}の音で{hsp}気持ちを表します{wait}",
-  "en": "",
+  "en": "{delay:14}{page}I express my feelings through the sound of my harp.{wait}",
   "status": "todo"
  },
  {
@@ -7837,7 +7837,7 @@
    }
   ],
   "jp": "{delay:14}{page}{cx:02}ＹＥＳの時は{half}、{full}こんな感じ{wait}",
-  "en": "",
+  "en": "{delay:14}{page}When I mean YES, it goes like this.{wait}",
   "status": "todo"
  },
  {
@@ -7857,7 +7857,7 @@
    }
   ],
   "jp": "{delay:14}{page}{cx:02}ＮＯの時は{half}、{full}こんな感じ{wait}",
-  "en": "",
+  "en": "{delay:14}{page}When I mean NO, it goes like this.{wait}",
   "status": "todo"
  },
  {
@@ -7877,7 +7877,7 @@
    }
   ],
   "jp": "{delay:14}{page}{cx:02}あとは{half}、{full}その時の気分で{nl}{cx:02}{kata}ハープ{hira}を{hsp}弾きますから{nl}{cx:02}お察しくださいね{wait}",
-  "en": "",
+  "en": "{delay:14}{page}Otherwise, I'll play the harp however the mood takes me, so please do try to guess.{wait}",
   "status": "todo"
  },
  {
@@ -7897,7 +7897,7 @@
    }
   ],
   "jp": "{delay:14}{page}{cx:02}{kata}コリアンダー{hira}は{half}、{nl}{cx:02}３枚目{full}の{kata}メモ{hira}を{hsp}渡した{wait}",
-  "en": "",
+  "en": "{delay:14}{page}Coriander handed over a third memo.{wait}",
   "status": "todo"
  },
  {
@@ -7917,7 +7917,7 @@
    }
   ],
   "jp": "{delay:14}{page}{cx:02}{macro:00}と{hsp}お話ができて{nl}{cx:02}今の気持ちは{half}、{full}こんな感じです{wait}",
-  "en": "",
+  "en": "{delay:14}{page}Now that I've been able to talk with you, Prince, this is how I feel.{wait}",
   "status": "todo"
  },
  {
@@ -7937,7 +7937,7 @@
    }
   ],
   "jp": "{delay:14}{page}{cx:02}いつでも{hsp}遊びに来てくださいね{wait}",
-  "en": "",
+  "en": "{delay:14}{page}Please come and visit me anytime.{wait}",
   "status": "todo"
  },
  {

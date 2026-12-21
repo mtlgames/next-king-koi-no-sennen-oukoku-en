@@ -15,7 +15,7 @@
    }
   ],
   "jp": "制作[81][45]アルファシステム",
-  "en": "",
+  "en": "Production: Alfa System",
   "status": "todo"
  },
  {
@@ -34,7 +34,7 @@
    }
   ],
   "jp": "コ[81][5B]ラス[81][46]吉岡[81][40]小鼓音",
-  "en": "",
+  "en": "Chorus: Kotone Yoshioka",
   "status": "todo"
  },
  {
@@ -53,7 +53,7 @@
    }
   ],
   "jp": "[81][40][81][40][81][40]歌[81][46]井上[81][40]喜久子",
-  "en": "",
+  "en": " Vocals: Kikuko Inoue",
   "status": "todo"
  },
  {
@@ -72,7 +72,7 @@
    }
   ],
   "jp": "[81][40][81][40]編曲[81][46]神尾[81][40]憲一[81][40]",
-  "en": "",
+  "en": " Arrangement: Kenichi Kamio ",
   "status": "todo"
  },
  {
@@ -91,7 +91,7 @@
    }
   ],
   "jp": "[81][40][81][40]作曲[81][46]神尾[81][40]憲一[81][40]",
-  "en": "",
+  "en": " Music: Kenichi Kamio ",
   "status": "todo"
  },
  {
@@ -110,7 +110,7 @@
    }
   ],
   "jp": "[81][40][81][40]作詞[81][46]浅井[81][40]雪[81][40][81][40]",
-  "en": "",
+  "en": " Lyrics: Yuki Asai ",
   "status": "todo"
  },
  {
@@ -129,7 +129,7 @@
    }
   ],
   "jp": "エンディングテ[81][5B]マ曲",
-  "en": "",
+  "en": "Ending Theme",
   "status": "todo"
  },
  {
@@ -148,7 +148,7 @@
    }
   ],
   "jp": "笠井英年{hsp}{hsp}{hsp}{half} (AVEX D.D.,INC.)  ",
-  "en": "",
+  "en": "Hidetoshi Kasai (AVEX D.D., INC.) ",
   "status": "todo"
  },
  {
@@ -167,7 +167,7 @@
    }
   ],
   "jp": "藤井貴礼{hsp}{hsp}{hsp}{half} (WHITE ATLAS,INC.)",
-  "en": "",
+  "en": "Takanori Fujii (WHITE ATLAS, INC.)",
   "status": "todo"
  },
  {
@@ -186,7 +186,7 @@
    }
   ],
   "jp": "久保田恭史{hsp}{half} (AVEX D.D.,INC.)  ",
-  "en": "",
+  "en": "Yasushi Kubota (AVEX D.D., INC.) ",
   "status": "todo"
  },
  {
@@ -205,7 +205,7 @@
    }
   ],
   "jp": "北島靖之{hsp}{hsp}{hsp}{half} (AVEX D.D.,INC.)  ",
-  "en": "",
+  "en": "Yasuyuki Kitajima (AVEX D.D., INC.) ",
   "status": "todo"
  },
  {
@@ -224,7 +224,7 @@
    }
   ],
   "jp": "[81][40]歌[81][46]翠玲[81][40][81][40][81][40][81][40][81][40][81][40][81][40][81][40][81][40][81][40]",
-  "en": "",
+  "en": " Vocals: Suirei ",
   "status": "todo"
  },
  {
@@ -243,7 +243,7 @@
    }
   ],
   "jp": "編曲[81][46]庄野[81][40]賢一[81][40][81][40][81][40][81][40][81][40][81][40][81][40]",
-  "en": "",
+  "en": "Arrangement: Kenichi Shono ",
   "status": "todo"
  },
  {
@@ -262,7 +262,7 @@
    }
   ],
   "jp": "作曲[81][46]庄野[81][40]賢一[81][40][81][40][81][40][81][40][81][40][81][40][81][40]",
-  "en": "",
+  "en": "Music: Kenichi Shono ",
   "status": "todo"
  },
  {
@@ -281,7 +281,7 @@
    }
   ],
   "jp": "作詞[81][46][82][A6][82][D1][82][CB][81][40]遊子[81][41]庄野[81][40]賢一",
-  "en": "",
+  "en": "Lyrics: Yuko Ebine, Kenichi Shono",
   "status": "todo"
  },
  {
@@ -300,7 +300,7 @@
    }
   ],
   "jp": "オ[81][5B]プニングテ[81][5B]マ曲",
-  "en": "",
+  "en": "Opening Theme",
   "status": "todo"
  },
  {
@@ -319,7 +319,7 @@
    }
   ],
   "jp": "西沢[81][40]冬樹",
-  "en": "",
+  "en": "Fuyuki Nishizawa",
   "status": "todo"
  },
  {
@@ -338,7 +338,7 @@
    }
   ],
   "jp": "江川[81][40]好一",
-  "en": "",
+  "en": "Koichi Egawa",
   "status": "todo"
  },
  {
@@ -357,7 +357,7 @@
    }
   ],
   "jp": "田中[81][40]庸介",
-  "en": "",
+  "en": "Yosuke Tanaka",
   "status": "todo"
  },
  {
@@ -376,7 +376,7 @@
    }
   ],
   "jp": "西沢[81][40]誠[81][40]",
-  "en": "",
+  "en": "Makoto Nishizawa ",
   "status": "todo"
  },
  {
@@ -395,7 +395,7 @@
    }
   ],
   "jp": "薮崎[81][40]久也",
-  "en": "",
+  "en": "Hisaya Yabusaki",
   "status": "todo"
  },
  {
@@ -414,7 +414,7 @@
    }
   ],
   "jp": "柳川[81][40]絵奈",
-  "en": "",
+  "en": "Ena Yanagawa",
   "status": "todo"
  },
  {
@@ -433,7 +433,7 @@
    }
   ],
   "jp": "鹿住[81][40]淳[81][40]",
-  "en": "",
+  "en": "Jun Kazumi ",
   "status": "todo"
  },
  {
@@ -452,7 +452,7 @@
    }
   ],
   "jp": "スペシャルサンクス",
-  "en": "",
+  "en": "Special Thanks",
   "status": "todo"
  },
  {
@@ -471,7 +471,7 @@
    }
   ],
   "jp": "大塚[81][40]賢一郎",
-  "en": "",
+  "en": "Kenichiro Otsuka",
   "status": "todo"
  },
  {
@@ -490,7 +490,7 @@
    }
   ],
   "jp": "渡辺[81][40]浩孝",
-  "en": "",
+  "en": "Hirotaka Watanabe",
   "status": "todo"
  },
  {
@@ -509,7 +509,7 @@
    }
   ],
   "jp": "宣伝",
-  "en": "",
+  "en": "Advertising",
   "status": "todo"
  },
  {
@@ -528,7 +528,7 @@
    }
   ],
   "jp": "笹野井[81][40]隆広",
-  "en": "",
+  "en": "Takahiro Sasanoi",
   "status": "todo"
  },
  {
@@ -547,7 +547,7 @@
    }
   ],
   "jp": "河阪[81][40]由美子",
-  "en": "",
+  "en": "Yumiko Kawasaka",
   "status": "todo"
  },
  {
@@ -566,7 +566,7 @@
    }
   ],
   "jp": "久保[81][40]勝範",
-  "en": "",
+  "en": "Katsunori Kubo",
   "status": "todo"
  },
  {
@@ -585,7 +585,7 @@
    }
   ],
   "jp": "広報",
-  "en": "",
+  "en": "Public Relations",
   "status": "todo"
  },
  {
@@ -604,7 +604,7 @@
    }
   ],
   "jp": "桑[81][40]良人",
-  "en": "",
+  "en": "Yoshito Kuwa",
   "status": "todo"
  },
  {
@@ -623,7 +623,7 @@
    }
   ],
   "jp": "[82][62][82][66]デ[81][5B]タ",
-  "en": "",
+  "en": "CG Data",
   "status": "todo"
  },
  {
@@ -642,7 +642,7 @@
    }
   ],
   "jp": "脇威[81][40]志",
-  "en": "",
+  "en": "Takeshi Waki",
   "status": "todo"
  },
  {
@@ -661,7 +661,7 @@
    }
   ],
   "jp": "背景美術監督",
-  "en": "",
+  "en": "Background Art Director",
   "status": "todo"
  },
  {
@@ -680,7 +680,7 @@
    }
   ],
   "jp": "中村[81][40]恵里",
-  "en": "",
+  "en": "Eri Nakamura",
   "status": "todo"
  },
  {
@@ -699,7 +699,7 @@
    }
   ],
   "jp": "本間[81][40]匠[81][40]",
-  "en": "",
+  "en": "Takumi Honma ",
   "status": "todo"
  },
  {
@@ -718,7 +718,7 @@
    }
   ],
   "jp": "安田[81][40][82][E4][82][A9][82][E8]",
-  "en": "",
+  "en": "Yukari Yasuda",
   "status": "todo"
  },
  {
@@ -737,7 +737,7 @@
    }
   ],
   "jp": "森川[81][40]裕美",
-  "en": "",
+  "en": "Hiromi Morikawa",
   "status": "todo"
  },
  {
@@ -756,7 +756,7 @@
    }
   ],
   "jp": "下村[81][40]省一",
-  "en": "",
+  "en": "Shoichi Shimomura",
   "status": "todo"
  },
  {
@@ -775,7 +775,7 @@
    }
   ],
   "jp": "小林[81][40]美代子",
-  "en": "",
+  "en": "Miyoko Kobayashi",
   "status": "todo"
  },
  {
@@ -794,7 +794,7 @@
    }
   ],
   "jp": "和気[81][40]礼里",
-  "en": "",
+  "en": "Reiri Wake",
   "status": "todo"
  },
  {
@@ -813,7 +813,7 @@
    }
   ],
   "jp": "菱沼[81][40]由典",
-  "en": "",
+  "en": "Yoshinori Hishinuma",
   "status": "todo"
  },
  {
@@ -832,7 +832,7 @@
    }
   ],
   "jp": "別宮[81][40]篤幾",
-  "en": "",
+  "en": "Atsuki Betsumiya",
   "status": "todo"
  },
  {
@@ -851,7 +851,7 @@
    }
   ],
   "jp": "阿野[81][40]聴[81][40]",
-  "en": "",
+  "en": "Akira Ano ",
   "status": "todo"
  },
  {
@@ -870,7 +870,7 @@
    }
   ],
   "jp": "黒田[81][40]淳一",
-  "en": "",
+  "en": "Junichi Kuroda",
   "status": "todo"
  },
  {
@@ -889,7 +889,7 @@
    }
   ],
   "jp": "背景",
-  "en": "",
+  "en": "Background Art",
   "status": "todo"
  },
  {
@@ -908,7 +908,7 @@
    }
   ],
   "jp": "斉藤[81][40]裕之",
-  "en": "",
+  "en": "Hiroyuki Saito",
   "status": "todo"
  },
  {
@@ -927,7 +927,7 @@
    }
   ],
   "jp": "動画チェック",
-  "en": "",
+  "en": "In-Between Animation Check",
   "status": "todo"
  },
  {
@@ -946,7 +946,7 @@
    }
   ],
   "jp": "玉[81][40][81][40]郁夫",
-  "en": "",
+  "en": "Ikuo Tama",
   "status": "todo"
  },
  {
@@ -965,7 +965,7 @@
    }
   ],
   "jp": "大田[81][40]拓見",
-  "en": "",
+  "en": "Takumi Ota",
   "status": "todo"
  },
  {
@@ -984,7 +984,7 @@
    }
   ],
   "jp": "松原[81][40]豊[81][40]",
-  "en": "",
+  "en": "Yutaka Matsubara ",
   "status": "todo"
  },
  {
@@ -1003,7 +1003,7 @@
    }
   ],
   "jp": "新井[81][40]達郎",
-  "en": "",
+  "en": "Tatsuro Arai",
   "status": "todo"
  },
  {
@@ -1022,7 +1022,7 @@
    }
   ],
   "jp": "川田[81][40]勇誠",
-  "en": "",
+  "en": "Yusei Kawada",
   "status": "todo"
  },
  {
@@ -1041,7 +1041,7 @@
    }
   ],
   "jp": "動画",
-  "en": "",
+  "en": "In-Between Animation",
   "status": "todo"
  },
  {
@@ -1060,7 +1060,7 @@
    }
   ],
   "jp": "岡村[81][40]玲子",
-  "en": "",
+  "en": "Reiko Okamura",
   "status": "todo"
  },
  {
@@ -1079,7 +1079,7 @@
    }
   ],
   "jp": "相沢[81][40]昌弘",
-  "en": "",
+  "en": "Masahiro Aizawa",
   "status": "todo"
  },
  {
@@ -1098,7 +1098,7 @@
    }
   ],
   "jp": "佐藤[81][40]昌文",
-  "en": "",
+  "en": "Masafumi Sato",
   "status": "todo"
  },
  {
@@ -1117,7 +1117,7 @@
    }
   ],
   "jp": "柴田[81][40]志朗",
-  "en": "",
+  "en": "Shiro Shibata",
   "status": "todo"
  },
  {
@@ -1136,7 +1136,7 @@
    }
   ],
   "jp": "二瓶[81][40]勇一",
-  "en": "",
+  "en": "Yuichi Nihei",
   "status": "todo"
  },
  {
@@ -1155,7 +1155,7 @@
    }
   ],
   "jp": "林[81][40][81][40]康弘",
-  "en": "",
+  "en": "Yasuhiro Hayashi",
   "status": "todo"
  },
  {
@@ -1174,7 +1174,7 @@
    }
   ],
   "jp": "村松[81][40]尚雄",
-  "en": "",
+  "en": "Hisao Muramatsu",
   "status": "todo"
  },
  {
@@ -1193,7 +1193,7 @@
    }
   ],
   "jp": "平山[81][40]智[81][40]",
-  "en": "",
+  "en": "Satoshi Hirayama ",
   "status": "todo"
  },
  {
@@ -1212,7 +1212,7 @@
    }
   ],
   "jp": "原画",
-  "en": "",
+  "en": "Key Animation",
   "status": "todo"
  },
  {
@@ -1231,7 +1231,7 @@
    }
   ],
   "jp": "内野[81][40]明雄",
-  "en": "",
+  "en": "Akio Uchino",
   "status": "todo"
  },
  {
@@ -1250,7 +1250,7 @@
    }
   ],
   "jp": "キャラクタ[81][5B]デザイン[81][45]作画監督",
-  "en": "",
+  "en": "Character Design / Animation Director",
   "status": "todo"
  },
  {
@@ -1269,7 +1269,7 @@
    }
   ],
   "jp": "五月女[81][40]有作",
-  "en": "",
+  "en": "Yusaku Saotome",
   "status": "todo"
  },
  {
@@ -1288,7 +1288,7 @@
    }
   ],
   "jp": "演出",
-  "en": "",
+  "en": "Animation Direction",
   "status": "todo"
  },
  {
@@ -1307,7 +1307,7 @@
    }
   ],
   "jp": "熊野[81][40]竜二",
-  "en": "",
+  "en": "Ryuji Kumano",
   "status": "todo"
  },
  {
@@ -1326,7 +1326,7 @@
    }
   ],
   "jp": "山田[81][40]哲久",
-  "en": "",
+  "en": "Tetsuhisa Yamada",
   "status": "todo"
  },
  {
@@ -1345,7 +1345,7 @@
    }
   ],
   "jp": "アニメ[81][5B]ション制作",
-  "en": "",
+  "en": "Animation Production",
   "status": "todo"
  },
  {
@@ -1364,7 +1364,7 @@
    }
   ],
   "jp": "柴田[81][40]一樹",
-  "en": "",
+  "en": "Kazuki Shibata",
   "status": "todo"
  },
  {
@@ -1383,7 +1383,7 @@
    }
   ],
   "jp": "コ[81][5B]ディネ[81][5B]ト",
-  "en": "",
+  "en": "Coordination",
   "status": "todo"
  },
  {
@@ -1402,7 +1402,7 @@
    }
   ],
   "jp": "杉野[81][40]正明",
-  "en": "",
+  "en": "Masaaki Sugino",
   "status": "todo"
  },
  {
@@ -1421,7 +1421,7 @@
    }
   ],
   "jp": "シナリオサポ[81][5B]ト",
-  "en": "",
+  "en": "Scenario Support",
   "status": "todo"
  },
  {
@@ -1440,7 +1440,7 @@
    }
   ],
   "jp": "芝村[81][40]裕吏",
-  "en": "",
+  "en": "Yuri Shibamura",
   "status": "todo"
  },
  {
@@ -1459,7 +1459,7 @@
    }
   ],
   "jp": "進行サポ[81][5B]ト",
-  "en": "",
+  "en": "Production Support",
   "status": "todo"
  },
  {
@@ -1478,7 +1478,7 @@
    }
   ],
   "jp": "長[81][40][81][40]亨[81][40]",
-  "en": "",
+  "en": "Toru Osa ",
   "status": "todo"
  },
  {
@@ -1497,7 +1497,7 @@
    }
   ],
   "jp": "吉良[81][40]勝弥",
-  "en": "",
+  "en": "Katsuya Kira",
   "status": "todo"
  },
  {
@@ -1516,7 +1516,7 @@
    }
   ],
   "jp": "ゲ[81][5B]ム仕様サポ[81][5B]ト",
-  "en": "",
+  "en": "Game Design Support",
   "status": "todo"
  },
  {
@@ -1535,7 +1535,7 @@
    }
   ],
   "jp": "岡田[81][40]一宏",
-  "en": "",
+  "en": "Kazuhiro Okada",
   "status": "todo"
  },
  {
@@ -1554,7 +1554,7 @@
    }
   ],
   "jp": "山本[81][40]耕司",
-  "en": "",
+  "en": "Koji Yamamoto",
   "status": "todo"
  },
  {
@@ -1573,7 +1573,7 @@
    }
   ],
   "jp": "戦闘プログラム",
-  "en": "",
+  "en": "Battle Programming",
   "status": "todo"
  },
  {
@@ -1592,7 +1592,7 @@
    }
   ],
   "jp": "岩田[81][40]裕司",
-  "en": "",
+  "en": "Yuji Iwata",
   "status": "todo"
  },
  {
@@ -1611,7 +1611,7 @@
    }
   ],
   "jp": "イベントプログラムサポ[81][5B]ト",
-  "en": "",
+  "en": "Event Programming Support",
   "status": "todo"
  },
  {
@@ -1630,7 +1630,7 @@
    }
   ],
   "jp": "長谷川[81][40]浩",
-  "en": "",
+  "en": "Hiroshi Hasegawa",
   "status": "todo"
  },
  {
@@ -1649,7 +1649,7 @@
    }
   ],
   "jp": "赤沢[81][40]正雪",
-  "en": "",
+  "en": "Masayuki Akazawa",
   "status": "todo"
  },
  {
@@ -1668,7 +1668,7 @@
    }
   ],
   "jp": "イベントプログラム",
-  "en": "",
+  "en": "Event Programming",
   "status": "todo"
  },
  {
@@ -1687,7 +1687,7 @@
    }
   ],
   "jp": "坂上[81][40]久尚",
-  "en": "",
+  "en": "Hisanao Sakagami",
   "status": "todo"
  },
  {
@@ -1706,7 +1706,7 @@
    }
   ],
   "jp": "高木[81][40]大輔",
-  "en": "",
+  "en": "Daisuke Takagi",
   "status": "todo"
  },
  {
@@ -1725,7 +1725,7 @@
    }
   ],
   "jp": "システムプログラム",
-  "en": "",
+  "en": "System Programming",
   "status": "todo"
  },
  {
@@ -1744,7 +1744,7 @@
    }
   ],
   "jp": "嶋[81][40][81][40]丈晴",
-  "en": "",
+  "en": "Takeharu Shima",
   "status": "todo"
  },
  {
@@ -1763,7 +1763,7 @@
    }
   ],
   "jp": "可徳[81][40]和隆",
-  "en": "",
+  "en": "Kazutaka Katoku",
   "status": "todo"
  },
  {
@@ -1782,7 +1782,7 @@
    }
   ],
   "jp": "国分[81][40]政昭",
-  "en": "",
+  "en": "Masaaki Kokubu",
   "status": "todo"
  },
  {
@@ -1801,7 +1801,7 @@
    }
   ],
   "jp": "グラフィックサポ[81][5B]ト",
-  "en": "",
+  "en": "Graphics Support",
   "status": "todo"
  },
  {
@@ -1820,7 +1820,7 @@
    }
   ],
   "jp": "大原[81][40]知也",
-  "en": "",
+  "en": "Tomoya Ohara",
   "status": "todo"
  },
  {
@@ -1839,7 +1839,7 @@
    }
   ],
   "jp": "アイテムグラフィック",
-  "en": "",
+  "en": "Item Graphics",
   "status": "todo"
  },
  {
@@ -1858,7 +1858,7 @@
    }
   ],
   "jp": "尾上[81][40]恭輔",
-  "en": "",
+  "en": "Kyosuke Onoue",
   "status": "todo"
  },
  {
@@ -1877,7 +1877,7 @@
    }
   ],
   "jp": "藤川[81][40]万美",
-  "en": "",
+  "en": "Mami Fujikawa",
   "status": "todo"
  },
  {
@@ -1896,7 +1896,7 @@
    }
   ],
   "jp": "古賀[81][40]健一",
-  "en": "",
+  "en": "Kenichi Koga",
   "status": "todo"
  },
  {
@@ -1915,7 +1915,7 @@
    }
   ],
   "jp": "園田[81][40]未来",
-  "en": "",
+  "en": "Miki Sonoda",
   "status": "todo"
  },
  {
@@ -1934,7 +1934,7 @@
    }
   ],
   "jp": "有吉[81][40]陽平",
-  "en": "",
+  "en": "Yohei Ariyoshi",
   "status": "todo"
  },
  {
@@ -1953,7 +1953,7 @@
    }
   ],
   "jp": "永田[81][40]竜也",
-  "en": "",
+  "en": "Tatsuya Nagata",
   "status": "todo"
  },
  {
@@ -1972,7 +1972,7 @@
    }
   ],
   "jp": "山田[81][40]直也",
-  "en": "",
+  "en": "Naoya Yamada",
   "status": "todo"
  },
  {
@@ -1991,7 +1991,7 @@
    }
   ],
   "jp": "月野[81][40]真琴",
-  "en": "",
+  "en": "Makoto Tsukino",
   "status": "todo"
  },
  {
@@ -2010,7 +2010,7 @@
    }
   ],
   "jp": "キャラクタ[81][5B]グラフィック",
-  "en": "",
+  "en": "Character Graphics",
   "status": "todo"
  },
  {
@@ -2029,7 +2029,7 @@
    }
   ],
   "jp": "川元[81][40]利華",
-  "en": "",
+  "en": "Rika Kawamoto",
   "status": "todo"
  },
  {
@@ -2048,7 +2048,7 @@
    }
   ],
   "jp": "宮内[81][40]敏成",
-  "en": "",
+  "en": "Toshinari Miyauchi",
   "status": "todo"
  },
  {
@@ -2067,7 +2067,7 @@
    }
   ],
   "jp": "前田[81][40]武士",
-  "en": "",
+  "en": "Takeshi Maeda",
   "status": "todo"
  },
  {
@@ -2086,7 +2086,7 @@
    }
   ],
   "jp": "マップグラフィック",
-  "en": "",
+  "en": "Map Graphics",
   "status": "todo"
  },
  {
@@ -2105,7 +2105,7 @@
    }
   ],
   "jp": "久富[81][40]公志",
-  "en": "",
+  "en": "Koji Hisatomi",
   "status": "todo"
  },
  {
@@ -2124,7 +2124,7 @@
    }
   ],
   "jp": "グラフィックチ[81][5B]フ",
-  "en": "",
+  "en": "Lead Graphic Artist",
   "status": "todo"
  },
  {
@@ -2143,7 +2143,7 @@
    }
   ],
   "jp": "安田[81][40]拓也",
-  "en": "",
+  "en": "Takuya Yasuda",
   "status": "todo"
  },
  {
@@ -2162,7 +2162,7 @@
    }
   ],
   "jp": "サウンドエンジニア",
-  "en": "",
+  "en": "Sound Engineer",
   "status": "todo"
  },
  {
@@ -2181,7 +2181,7 @@
    }
   ],
   "jp": "山根[81][40]朝朗",
-  "en": "",
+  "en": "Tomoro Yamane",
   "status": "todo"
  },
  {
@@ -2200,7 +2200,7 @@
    }
   ],
   "jp": "キャラクタ[81][5B]デザイン[81][45]美術原案",
-  "en": "",
+  "en": "Original Character Design / Art Concept",
   "status": "todo"
  },
  {
@@ -2219,7 +2219,7 @@
    }
   ],
   "jp": "神尾[81][40]憲一",
-  "en": "",
+  "en": "Kenichi Kamio",
   "status": "todo"
  },
  {
@@ -2238,7 +2238,7 @@
    }
   ],
   "jp": "音楽",
-  "en": "",
+  "en": "Music",
   "status": "todo"
  },
  {
@@ -2257,7 +2257,7 @@
    }
   ],
   "jp": "協力[81][40]青二プロ",
-  "en": "",
+  "en": "In Cooperation with Aoni Production",
   "status": "todo"
  },
  {
@@ -2276,7 +2276,7 @@
    }
   ],
   "jp": "ヘンリ[81][5B]王[81][40][81][46]内海[81][40]賢二[81][40]",
-  "en": "",
+  "en": "King Henry: Kenji Utsumi ",
   "status": "todo"
  },
  {
@@ -2295,7 +2295,7 @@
    }
   ],
   "jp": "ニゲラ[81][40][81][40][81][40][81][46]矢尾[81][40]一樹[81][40]",
-  "en": "",
+  "en": "Nigella: Kazuki Yao ",
   "status": "todo"
  },
  {
@@ -2314,7 +2314,7 @@
    }
   ],
   "jp": "タラゴン船長[81][46]掛川[81][40]裕彦[81][40]",
-  "en": "",
+  "en": "Captain Tarragon: Hirohiko Kakegawa ",
   "status": "todo"
  },
  {
@@ -2333,7 +2333,7 @@
    }
   ],
   "jp": "セルリアック[81][46]銀河[81][40]万丈[81][40]",
-  "en": "",
+  "en": "Celeriac: Banjo Ginga ",
   "status": "todo"
  },
  {
@@ -2352,7 +2352,7 @@
    }
   ],
   "jp": "ベトニ[81][5B][81][40][81][40][81][46]曽我部[81][40]和恭",
-  "en": "",
+  "en": "Betony: Kazuyuki Sogabe",
   "status": "todo"
  },
  {
@@ -2371,7 +2371,7 @@
    }
   ],
   "jp": "チャ[81][5B]ビル[81][40][81][46]龍田[81][40]直樹[81][40]",
-  "en": "",
+  "en": "Chervil: Naoki Tatsuta ",
   "status": "todo"
  },
  {
@@ -2390,7 +2390,7 @@
    }
   ],
   "jp": "ディル[81][40][81][40][81][40][81][46]篠原[81][40]恵美[81][40]",
-  "en": "",
+  "en": "Dill: Emi Shinohara ",
   "status": "todo"
  },
  {
@@ -2409,7 +2409,7 @@
    }
   ],
   "jp": "ジンジャ[81][5B][81][40][81][46]荒木[81][40]香恵[81][40]",
-  "en": "",
+  "en": "Ginger: Kae Araki ",
   "status": "todo"
  },
  {
@@ -2428,7 +2428,7 @@
    }
   ],
   "jp": "ロ[81][5B]ズマリ[81][5B][81][46]鶴[81][40][81][40][82][D0][82][EB][82][DD]",
-  "en": "",
+  "en": "Rosemary: Hiromi Tsuru",
   "status": "todo"
  },
  {
@@ -2447,7 +2447,7 @@
    }
   ],
   "jp": "チコリ[81][40][81][40][81][40][81][46]高山[81][40][82][DD][82][C8][82][DD]",
-  "en": "",
+  "en": "Chicory: Minami Takayama",
   "status": "todo"
  },
  {
@@ -2466,7 +2466,7 @@
    }
   ],
   "jp": "サフラン[81][40][81][40][81][46]丹下[81][40]桜[81][40][81][40]",
-  "en": "",
+  "en": "Saffron: Sakura Tange ",
   "status": "todo"
  },
  {
@@ -2485,7 +2485,7 @@
    }
   ],
   "jp": "マレイン[81][40][81][40][81][46]◆[81][40][81][40]恵子[81][40]",
-  "en": "",
+  "en": "Myeline: Keiko Han ",
   "status": "todo"
  },
  {
@@ -2504,7 +2504,7 @@
    }
   ],
   "jp": "フェンネル[81][40][81][46]笠原[81][40]弘子[81][40]",
-  "en": "",
+  "en": "Fennel: Hiroko Kasahara ",
   "status": "todo"
  },
  {
@@ -2523,7 +2523,7 @@
    }
   ],
   "jp": "アニス[81][40][81][40][81][40][81][46]天野[81][40]由梨[81][40]",
-  "en": "",
+  "en": "Anise: Yuri Amano ",
   "status": "todo"
  },
  {
@@ -2542,7 +2542,7 @@
    }
   ],
   "jp": "クミン[81][40][81][40][81][40][81][46]皆口[81][40]裕子[81][40]",
-  "en": "",
+  "en": "Cumin: Yuko Minaguchi ",
   "status": "todo"
  },
  {
@@ -2561,7 +2561,7 @@
    }
   ],
   "jp": "コリアンダ[81][5B][81][46]井上[81][40]喜久子",
-  "en": "",
+  "en": "Coriander: Kikuko Inoue",
   "status": "todo"
  },
  {
@@ -2580,7 +2580,7 @@
    }
   ],
   "jp": "キャラウェイ[81][46]勝生[81][40]真沙子",
-  "en": "",
+  "en": "Caraway: Masako Katsuki",
   "status": "todo"
  },
  {
@@ -2599,7 +2599,7 @@
    }
   ],
   "jp": "カモミ[81][5B]ル[81][40][81][46]冬馬[81][40]由美[81][40]",
-  "en": "",
+  "en": "Chamomile: Yumi Toma ",
   "status": "todo"
  },
  {
@@ -2618,7 +2618,7 @@
    }
   ],
   "jp": "キャスト",
-  "en": "",
+  "en": "Cast",
   "status": "todo"
  },
  {
@@ -2637,7 +2637,7 @@
    }
   ],
   "jp": "佐々木[81][40]哲哉",
-  "en": "",
+  "en": "Tetsuya Sasaki",
   "status": "todo"
  },
  {
@@ -2656,7 +2656,7 @@
    }
   ],
   "jp": "ス[81][5B]パ[81][5B]バイザ[81][5B]",
-  "en": "",
+  "en": "Supervisor",
   "status": "todo"
  },
  {
@@ -2675,7 +2675,7 @@
    }
   ],
   "jp": "桝田[81][40]省治",
-  "en": "",
+  "en": "Shoji Masuda",
   "status": "todo"
  },
  {
@@ -2694,7 +2694,7 @@
    }
   ],
   "jp": "総監督[81][5E]ゲ[81][5B]ムデザイン[81][5E]シナリオ",
-  "en": "",
+  "en": "General Director / Game Design / Scenario",
   "status": "todo"
  },
  {
@@ -2713,7 +2713,7 @@
    }
   ],
   "jp": "大久保[81][40]悌伸",
-  "en": "",
+  "en": "Yoshinobu Okubo",
   "status": "todo"
  },
  {
@@ -2732,7 +2732,7 @@
    }
   ],
   "jp": "プロデュ[81][5B]サ[81][5B]",
-  "en": "",
+  "en": "Producer",
   "status": "todo"
  },
  {
@@ -3139,7 +3139,7 @@
    }
   ],
   "jp": "{page}{delay:00}いついつまでも{hsp}このよき日が{nl}ふたりの心の{kata}ページ{hira}に{nl}残ると{hsp}いいですね？",
-  "en": "",
+  "en": "{page}{delay:00}Wouldn't it be lovely if this happy day stayed on the pages of your two hearts, for ever and ever?",
   "status": "todo"
  }
 ]

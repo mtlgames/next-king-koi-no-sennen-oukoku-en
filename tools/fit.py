@@ -26,7 +26,10 @@ INSERTS = {"prince": 60, "c14": 60, "str": 100}
 # {c16:NN} (0x800282c4) by what it inserts: these from a table, the others a prince (60 px) or a girl (62 px)
 C16_GROUPS = {"02": "name/place", "06": "game/stat name", "07": "status/rank", "0E": "name/item"}
 C16_PRINCE = {"00", "01", "04", "0A", "0D"}
-PRINTF_IDS = {"SLPS_001940", "SLPS_00200C", "SLPS_00201C", "SLPS_007584"}  # sprintf formats
+PRINTF_IDS = {"SLPS_001940", "SLPS_00200C", "SLPS_00201C", "SLPS_057584"}  # sprintf formats
+# What {str} holds where 100 px is too pessimistic: a colour code, a match number, a name, a training course
+STR_PX = {"GAME_000D78": 0, "YAROH_000D4C": 8, "YAROH_000DA8": 62, "YAROH_000DE4": 62, "GSUB_001EC0": 62,
+          "GSUB_00070C": 62, "GSUB_000A34": 62, "GMAIN_000378": 108}
 MACRO = {"00": "王子様", "01": "王子", "02": "冒険"}
 SPEECH = re.compile(r"dialogue|title/speech|battle/(shout|message)|yaroh/announcer|win\d+x\d+")
 
@@ -69,7 +72,7 @@ def manual(e):
 def token_px(m):
     name, arg = m[1], m[2] or ""
     if name == "macro":
-        return 12 * len(MACRO[arg])
+        return 56  # "adventure"; "Prince" is 37
     if name in ("int", "idxint"):
         return 8 * max(int(arg, 16) & 15, 1)
     if name == "c16":
@@ -90,7 +93,14 @@ def speech(found, text):
 
 
 def line_px(line):
-    return en.width(line) + sum(token_px(m) for m in TOKEN_RE.finditer(line))
+    """Where the row ends: {cx:NN} moves the pen to 8 * NN, the rest advances it."""
+    end = pen = at = 0
+    for m in TOKEN_RE.finditer(line):
+        pen += en.width(line[at:m.start()])
+        end = max(end, pen)
+        pen = 8 * int(m[2], 16) if m[1] == "cx" else pen + token_px(m)
+        at = m.end()
+    return max(end, pen + en.width(line[at:]))
 
 
 def jp_px(line):
@@ -104,7 +114,7 @@ def jp_px(line):
         pos = m.end()
         size = 8 if m[1] == "half" else 12 if m[1] == "full" else size
         px += 8 if m[1] == "hsp" else 12 if m[1] == "ellip" or m[3] is not None else \
-            62 if m[1] == "c16" else token_px(m)
+            62 if m[1] == "c16" else 12 * len(MACRO[m[2]]) if m[1] == "macro" else token_px(m)
 
 
 def split_lines(text):
@@ -121,6 +131,10 @@ def boxes():
         for sid, sizes in windows.drawn(stem).items():
             seen.setdefault(sid, set()).update(s for s in sizes if s)
     for sid, e in entries().items():
+        stem, off = sid.rsplit("_", 1)
+        ruled = any(r[:4] == (stem, "_", int(off, 16), int(off, 16)) for r in rules())  # a rule for this one string
+        if ruled:
+            seen.pop(sid, None)
         out[sid] = manual(e) if not seen.get(sid) or any(r["type"] == "word" for r in e["refs"]) else []
         for w, h in sorted(seen.get(sid, ())):
             out[sid].append(Box("dialogue" if (w, h) == (240, 48) else f"win{w}x{h}", w, max(h // 16, 1), 0, ""))
@@ -151,7 +165,9 @@ def layout(sid, text):
         return text
     px = min(b.px for b in found)
     if speech(found, text):
-        text = "{page}".join("{nl}".join("{nl}".join(wrap(x, px)) for x in p) for p in split_lines(text))
+        spare = INSERTS["str"] - STR_PX.get(sid, INSERTS["str"])
+        text = "{page}".join("{nl}".join("{nl}".join(wrap(x, px + spare * x.count("{str}"))) for x in p)
+                             for p in split_lines(text))
     if any(b.flags == "centre" for b in found):
         text = re.sub(r"\{cx:..\}", "", text)
         text = "{cx:%02X}" % max((px - line_px(text)) // 8, 0) + text
@@ -161,13 +177,15 @@ def layout(sid, text):
 def problems(sid, text):
     """Lint of one laid-out string."""
     out = []
+    spare = INSERTS["str"] - STR_PX.get(sid, INSERTS["str"])
     for b in boxes().get(sid, ()):
         for page in split_lines(text):
             if len(page) > b.rows:
                 out.append(f"{sid}: {len(page)} rows, {b.group} has {b.rows}")
             for x in page:
-                if line_px(x) > b.px and b.group not in ("debug", "title/menu"):
-                    out.append(f"{sid}: {line_px(x)} px, {b.group} has {b.px}: {TOKEN_RE.sub('', x)}")
+                px = line_px(x) - spare * x.count("{str}")
+                if px > b.px and b.group not in ("debug", "title/menu"):
+                    out.append(f"{sid}: {px} px, {b.group} has {b.px}: {TOKEN_RE.sub('', x)}")
         if b.bytes and len(en.encode(text)) > b.bytes:
             out.append(f"{sid}: {len(en.encode(text))} bytes, {b.group} holds {b.bytes}")
     return out

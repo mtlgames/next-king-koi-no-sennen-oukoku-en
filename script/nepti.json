@@ -139,7 +139,7 @@
    }
   ],
   "jp": "ようこそ！{nl}海賊船{kata}ネプチョン号{hira}へ！",
-  "en": "",
+  "en": "Welcome! Welcome aboard the pirate ship Neptoon!",
   "status": "todo"
  },
  {
@@ -159,7 +159,7 @@
    }
   ],
   "jp": "王様候補の{hsp}{macro:00}全員が{nl}お見えになると{hsp}聞きましてね{half}、{nl}失礼{full}のないように{ellip}",
-  "en": "",
+  "en": "We heard that every last prince in the running for king would be joining us, so to give you a proper reception…",
   "status": "todo"
  },
  {
@@ -179,7 +179,7 @@
    }
   ],
   "jp": "お世話係を{hsp}いつもの倍にして{nl}お待ちしておりましたよ{nl}さあ{hsp}存分に戦ってくださいまし",
-  "en": "",
+  "en": "…we've doubled the usual number of attendants to await you! Now, do fight to your hearts' content!",
   "status": "todo"
  },
  {
@@ -199,7 +199,7 @@
    }
   ],
   "jp": "群がる海賊を{hsp}次から次へと{nl}ちぎっては投げる{hsp}正義の{macro:00}！{nl}うーむ{half}、{kata}{full}シビレ{hira}ますなあ",
-  "en": "",
+  "en": "Pirates swarming in, and the princes of justice flinging them aside, one after another! Ooh, it gives me chills!",
   "status": "todo"
  },
  {
@@ -219,7 +219,7 @@
    }
   ],
   "jp": "あっ{hsp}そうそう『王家の紋章』は{nl}私{half}、{kata}{full}タラゴン{hira}が{hsp}大切に{nl}お預かりしています{half}、{full}ご安心を！",
-  "en": "",
+  "en": "Ah, yes! The \"Royal Crest\" is in the tender care of yours truly, Tarragon, so rest assured!",
   "status": "todo"
  },
  {
@@ -320,7 +320,7 @@
    }
   ],
   "jp": "親愛なる{macro:00}たちを{hsp}お迎えする{nl}今回の趣向は{ellip}{nl}題して{ellip}∥",
-  "en": "",
+  "en": "And now, the entertainment we've prepared to welcome our beloved princes… is entitled…!!",
   "status": "todo"
  },
  {
@@ -340,7 +340,7 @@
    }
   ],
   "jp": "「本物は{hsp}誰だ{half}!?{full}」",
-  "en": "",
+  "en": "\"Who's the Real One!?\"",
   "status": "todo"
  },
  {
@@ -360,7 +360,7 @@
    }
   ],
   "jp": "私{half}、{kata}{full}タラゴン{hsp}{hira}そっくりに変装させた{nl}部下を{hsp}あちこちに配置しました",
-  "en": "",
+  "en": "I've dressed my men up as the spitting image of me, Tarragon, and posted them all over the ship.",
   "status": "todo"
  },
  {
@@ -380,7 +380,7 @@
    }
   ],
   "jp": "もちろん『黄金の{kata}バラ』{hira}を{nl}持っているのは{hsp}本物の私だけ！",
-  "en": "",
+  "en": "And of course, the only one holding the \"Golden Rose\" is me, the genuine article!",
   "status": "todo"
  },
  {
@@ -400,7 +400,7 @@
    }
   ],
   "jp": "ではさっそく{nl}{kata}ゲーム{hira}を{hsp}始めましょう！",
-  "en": "",
+  "en": "So, without further ado, let the game begin!",
   "status": "todo"
  },
  {
@@ -420,7 +420,7 @@
    }
   ],
   "jp": "「本物は{hsp}誰だあああ{half}!?{full}」",
-  "en": "",
+  "en": "\"Who's the Real Oooooone!?\"",
   "status": "todo"
  },
  {
@@ -461,7 +461,7 @@
    }
   ],
   "jp": "たかがお宝ひとつ{hsp}取り戻すために{nl}毎度毎度{half}、{macro:01}{full}みずからのご出陣{nl}まことに{hsp}ご苦労様です！",
-  "en": "",
+  "en": "Time after time, the princes sally forth in person, all to win back one little treasure! My, how hard you work!",
   "status": "todo"
  },
  {
@@ -481,7 +481,7 @@
    }
   ],
   "jp": "さて今回は{hsp}秘密兵器の登場です！{nl}用心棒界の{hsp}{kata}リーサルウエポン！{nl}泣{hira}く子もだまる{hsp}人間凶器！",
-  "en": "",
+  "en": "And now, our secret weapon! The bodyguard world's lethal weapon! A living weapon who hushes crying babes!",
   "status": "todo"
  },
  {
@@ -501,7 +501,7 @@
    }
   ],
   "jp": "万雷の拍手で{hsp}お迎えください！",
-  "en": "",
+  "en": "Please welcome him with thunderous applause!",
   "status": "todo"
  },
  {
@@ -521,7 +521,7 @@
    }
   ],
   "jp": "{kata}アシタバ先生{half}、{hira}{full}はりきってどーぞ！",
-  "en": "",
+  "en": "Master Ashitaba, take it awaaay!",
   "status": "todo"
  },
  {
@@ -562,7 +562,7 @@
    }
   ],
   "jp": "過去三回の戦いで{hsp}{macro:00}たちの{nl}比類なきお力は{hsp}骨身に染みて{nl}思い知ってございます{ellip}",
-  "en": "",
+  "en": "Three battles now have taught me, right down to the bone, just how peerless you princes' might is…",
   "status": "todo"
  },
  {
@@ -582,7 +582,7 @@
    }
   ],
   "jp": "ですから{hsp}今回は{nl}{kata}ムダ{hira}な抵抗は{hsp}いたしません",
-  "en": "",
+  "en": "And so, this time, I shall offer no futile resistance.",
   "status": "todo"
  },
  {
@@ -602,7 +602,7 @@
    }
   ],
   "jp": "降参[82][CC]証[82][B5][82][C9]　[82][D9][82][EA]、[82][B1][82][CC]通[82][E8][81][49]",
-  "en": "",
+  "en": "As proof of my surrender… there, just like so!",
   "status": "todo"
  },
  {
@@ -622,7 +622,7 @@
    }
   ],
   "jp": "『竜のぬいぐるみ』は{nl}碓かに{hsp}お返ししましたぞ！",
-  "en": "",
+  "en": "The \"Dragon Plushie\" is hereby duly returned to you!",
   "status": "todo"
  },
  {
@@ -642,7 +642,7 @@
    }
   ],
   "jp": "さて日曜までは{hsp}四日もありますなあ{nl}最後の最後に「竜のぬいぐるみ」を{nl}持っているのは{hsp}どなたでしょう？",
-  "en": "",
+  "en": "Now, there are still four whole days until Sunday. Who will be holding the \"Dragon Plushie\" at the very, very end?",
   "status": "todo"
  },
  {
@@ -662,7 +662,7 @@
    }
   ],
   "jp": "血で血を洗う{hsp}骨肉の兄弟{kata}バトル！{nl}{hira}いやいや{half}、見世物{full}としては{hsp}これ以上{nl}楽しいものは{hsp}ございません！",
-  "en": "",
+  "en": "Blood washing blood, a battle of brother against brother! Oh my, as a spectacle, nothing could be more fun!",
   "status": "todo"
  },
  {
@@ -940,7 +940,7 @@
    }
   ],
   "jp": "{prince}{macro:01}{half}、{nl}来{full}てくれて{hsp}ありがとう！",
-  "en": "",
+  "en": "Prince {prince}, like, thanks for coming!",
   "status": "todo"
  },
  {
@@ -960,7 +960,7 @@
    }
   ],
   "jp": "でもまだ{kata}ロープ{hira}を{hsp}ほどいちゃ{kata}ダーメ{nl}{hira}だって{hsp}簡単に{kata}ヒロイン{hira}が{nl}助かっちゃ{hsp}つまんないじゃん！",
-  "en": "",
+  "en": "But don't untie me yet, 'kaaay? I mean, if the heroine gets saved that easily, it's, like, totally boring!",
   "status": "todo"
  },
  {
@@ -980,7 +980,7 @@
    }
   ],
   "jp": "{prince}{macro:01}は{nl}{kata}サフラン{hira}に{nl}何ごとか頼まれた{wait}",
-  "en": "",
+  "en": "Saffron asked Prince {prince} for some favor…{wait}",
   "status": "todo"
  },
  {
@@ -1000,7 +1000,7 @@
    }
   ],
   "jp": "これはこれは{half}、{macro:00}{full}たち{nl}わが{kata}ネプチョン号{hira}の{hsp}{kata}パーティ{hira}へ{nl}ようこそおいで{hsp}くださいました！",
-  "en": "",
+  "en": "Well, well, well, dear princes! How good of you to come to our party aboard the Neptoon!",
   "status": "todo"
  },
  {
@@ -1020,7 +1020,7 @@
    }
   ],
   "jp": "さっそくですが{half}、招待状{full}でお約束した{nl}皆さんおなじみの{hsp}あの方を{nl}ご紹介いたしましょう！",
-  "en": "",
+  "en": "Without delay, allow me to introduce that someone you all know so well, just as the invitation promised!",
   "status": "todo"
  },
  {
@@ -1040,7 +1040,7 @@
    }
   ],
   "jp": "盛大なる拍手で{hsp}お迎えください！{nl}超有名{kata}スーパー{half}・{full}スタア{hira}にして{half}、{nl}{full}この{kata}パーティ{hira}の{hsp}真の主催者！",
-  "en": "",
+  "en": "A grand round of applause, please! The ultra-famous Superstar, and the true host of this party!",
   "status": "todo"
  },
  {
@@ -1060,7 +1060,7 @@
    }
   ],
   "jp": "半魚人界の{hsp}若き{kata}プリンス！{nl}{hira}われらが{hsp}{kata}ニゲラ{macro:01}！",
-  "en": "",
+  "en": "The young prince of the fishman world! Our very own Prince Nigella!",
   "status": "todo"
  },
  {
@@ -1119,7 +1119,7 @@
    }
   ],
   "jp": "いやあ{half}、{full}どーも{hsp}ども{hsp}ども{hsp}ども{nl}みんなぁ{half}、元気{full}だったかな？{nl}私が{hsp}半魚人界の若き{kata}プリンス！",
-  "en": "",
+  "en": "Well, hello, hello, hello, hello! How have you all been, everybody? Behold, the young prince of the fishman world!",
   "status": "todo"
  },
  {
@@ -1139,7 +1139,7 @@
    }
   ],
   "jp": "{kata}ニゲラ{macro:01}{hira}であーる！{nl}{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
-  "en": "",
+  "en": "It is I, Prince Nigellaaa! Uhya, uhyahyahyahya…",
   "status": "todo"
  },
  {
@@ -1159,7 +1159,7 @@
    }
   ],
   "jp": "何を隠そう{half}、{kata}{full}タラゴン船長以下{half}、{nl}海賊全員{hira}{full}が{hsp}私の手下なのであーる！{nl}な{half}、{full}な{half}、{full}な{half}、{full}そうだろ{half}、{kata}{full}タラゴン？",
-  "en": "",
+  "en": "Why hide it? Captain Tarragon and all of his pirates are, in fact, my minions! R-r-right? Right, Tarragon?",
   "status": "todo"
  },
  {
@@ -1179,7 +1179,7 @@
    }
   ],
   "jp": "さよう{half}、頭{full}がよくて{hsp}お金持ちの{nl}{kata}ニゲラ{macro:00}{hira}に{hsp}お仕えできて{nl}これ以上の幸せは{hsp}ございません",
-  "en": "",
+  "en": "Quite so. There is no greater happiness than to serve Prince Nigella, a man of such brains and such wealth!",
   "status": "todo"
  },
  {
@@ -1199,7 +1199,7 @@
    }
   ],
   "jp": "長い前置きは{hsp}客が引いちゃうわよ！{nl}そんなこと{half}、{kata}{full}ゲーム{ellip}{hsp}{hira}じゃなくて{nl}{kata}パーティ{hira}の{hsp}常識でしょ？",
-  "en": "",
+  "en": "Long intros are, like, a total turnoff for the audience! That's just common sense for a gam… I mean, for a party!",
   "status": "todo"
  },
  {
@@ -1219,7 +1219,7 @@
    }
   ],
   "jp": "せっかく{hsp}捕らわれの{kata}ヒロイン{hira}を{nl}正義の味方が{hsp}救出に来たんだから！{nl}私が{hsp}{kata}フンイキ盛{hira}り上げてあげるわ",
-  "en": "",
+  "en": "The heroes of justice came all this way to save the captive heroine! So I'll, like, pump up the mood for you!",
   "status": "todo"
  },
  {
@@ -1239,7 +1239,7 @@
    }
   ],
   "jp": "「きゃああああああ！{hsp}あ[7E][7E][7E]れ！{nl}　助けてえええ{half}、{macro:00}∥∥!{full}」",
-  "en": "",
+  "en": "\"Kyaaaaaaah! Eeeeeek! Heeeelp me, Priiiince!!!!\"",
   "status": "todo"
  },
  {
@@ -1259,7 +1259,7 @@
    }
   ],
   "jp": "{ellip}てな感じかしらね",
-  "en": "",
+  "en": "…Or, like, something like that, I guess.",
   "status": "todo"
  },
  {
@@ -1324,7 +1324,7 @@
    }
   ],
   "jp": "{ellip}ところで{half}、{nl}例{full}の誘拐と{hsp}今回分の{nl}報酬の件ですが{ellip}",
-  "en": "",
+  "en": "…By the way, about our fee for that kidnapping, and for this present job…",
   "status": "todo"
  },
  {
@@ -1344,7 +1344,7 @@
    }
   ],
   "jp": "見積り見たよ{ellip}{nl}{kata}コミコミ{hira}で{hsp}三万{kata}ゴールド{nl}ポッキリ{hira}とは{hsp}破格の安さだな",
-  "en": "",
+  "en": "I saw your estimate… Thirty thousand gold flat, everything included. That's a steal!",
   "status": "todo"
  },
  {
@@ -1364,7 +1364,7 @@
    }
   ],
   "jp": "まいど{hsp}あり！{nl}さすがは{hsp}半魚人界の{kata}プリンス{nl}ニゲラ{macro:01}！",
-  "en": "",
+  "en": "Much obliged, sir! That's Prince Nigella for you, the prince of the fishman world!",
   "status": "todo"
  },
  {
@@ -1384,7 +1384,7 @@
    }
   ],
   "jp": "よっ！{hsp}太っ腹！",
-  "en": "",
+  "en": "Hey hey! Mr. Generous!",
   "status": "todo"
  },
  {
@@ -1404,7 +1404,7 @@
    }
   ],
   "jp": "人間{macro:01}の諸君！{nl}{kata}パーティ{hira}は{half}、{nl}楽{full}しんで{hsp}もらっているかな？",
-  "en": "",
+  "en": "Gentlemen, princes of the humans! I trust you are enjoying the party?",
   "status": "todo"
  },
  {
@@ -1424,7 +1424,7 @@
    }
   ],
   "jp": "海賊のおかわりは{hsp}いくらでもある{nl}遠慮なく{hsp}戦ってくれたまえ！{nl}{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
-  "en": "",
+  "en": "There are plenty more pirates for second helpings, so do fight without reserve! Uhya, uhyahyahyahya…",
   "status": "todo"
  },
  {
@@ -1444,7 +1444,7 @@
    }
   ],
   "jp": "{kata}ニゲラ{macro:00}{half}、{hira}{full}その件につきまして{nl}火急の{hsp}ご相談がありまして{ellip}",
-  "en": "",
+  "en": "Prince Nigella, on that very subject, there is an urgent matter I must discuss…",
   "status": "todo"
  },
  {
@@ -1464,7 +1464,7 @@
    }
   ],
   "jp": "予想より{hsp}{macro:01}たちの抵抗が大きく{half}、{nl}{full}こちらに{kata}ケガ人{hira}も{hsp}続出しています{nl}ここで{hsp}何とかしないと{ellip}",
-  "en": "",
+  "en": "The princes are resisting harder than expected, and we have wounded piling up. If we don't do something now…",
   "status": "todo"
  },
  {
@@ -1484,7 +1484,7 @@
    }
   ],
   "jp": "そこで{hsp}{kata}ニゲラ{macro:00}{hira}の偉大なお力を{nl}少々{hsp}お借りしたいのですが{ellip}",
-  "en": "",
+  "en": "And so I was hoping to borrow just a little of your great power, Prince Nigella…",
   "status": "todo"
  },
  {
@@ -1504,7 +1504,7 @@
    }
   ],
   "jp": "部下の士気を{hsp}向上するために{nl}追加料金で{hsp}あと十万{kata}ゴールド！",
-  "en": "",
+  "en": "To raise my men's morale, that'll be an additional fee of one hundred thousand gold!",
   "status": "todo"
  },
  {
@@ -1524,7 +1524,7 @@
    }
   ],
   "jp": "これ以上の追加料金は{nl}神明に誓って{hsp}一切いただきません！{nl}今回は{hsp}面倒みてやってくださいよ",
-  "en": "",
+  "en": "I swear to the gods, I won't take a single additional fee after this! Do take care of us, just this once!",
   "status": "todo"
  },
  {
@@ -1544,7 +1544,7 @@
    }
   ],
   "jp": "商売がうまいな{half}、船長{full}！{nl}いいだろう！{nl}でも{hsp}本当に今回だけだ{kata}ゾ",
-  "en": "",
+  "en": "You drive a clever bargain, Captain! Very well! But this really is the only time, you hear?",
   "status": "todo"
  },
  {
@@ -1564,7 +1564,7 @@
    }
   ],
   "jp": "「商売人は{half}、信用{full}が命！」{nl}この私を{hsp}信じてくださいよ！",
-  "en": "",
+  "en": "\"A merchant's life is his good name!\" Do have faith in me, sir!",
   "status": "todo"
  },
  {
@@ -1584,7 +1584,7 @@
    }
   ],
   "jp": "それにしても{hsp}さすがは{nl}半魚人界の{hsp}若き{kata}プリンス{nl}ニゲラ{macro:00}！",
-  "en": "",
+  "en": "But I must say, that's Prince Nigella for you! The young prince of the fishman world!",
   "status": "todo"
  },
  {
@@ -1604,7 +1604,7 @@
    }
   ],
   "jp": "よっ！{hsp}大統領！{nl}{kata}ニク{hira}い{half}、{kata}{full}ニク{hira}いね！{hsp}この色男！",
-  "en": "",
+  "en": "Hey hey, Mr. President! Oh, you devil, you! You lady-killer!",
   "status": "todo"
  },
  {
@@ -1624,7 +1624,7 @@
    }
   ],
   "jp": "まーた{half}、{kata}{full}ゴチャゴチャ{hira}やってる！{nl}むさ苦しい男ふたりの{hsp}漫才なんて{nl}今どき{hsp}笑いとれないんだってば！",
-  "en": "",
+  "en": "There you go, yakking agaaain! Two sweaty guys doing a comedy act? Like, nobody laughs at that anymore!",
   "status": "todo"
  },
  {
@@ -1644,7 +1644,7 @@
    }
   ],
   "jp": "正義の{macro:00}が{hsp}悪党の手から{nl}お姫様を{hsp}奪い返す{kata}シーン{hira}なんだから{nl}私の{kata}セリフ{hira}は{half}、{full}こうでなくちゃ！",
-  "en": "",
+  "en": "This is the scene where the princes of justice win the princess back from the bad guys! So my line's gotta be, like, this!",
   "status": "todo"
  },
  {
@@ -1664,7 +1664,7 @@
    }
   ],
   "jp": "「きゃああああああ！{hsp}だめよ！{nl}　来ないで！{hsp}{macro:00}あああ！{nl}　これは{hsp}{kata}ワナ{hira}よ∥」",
-  "en": "",
+  "en": "\"Kyaaaaaaah! No! Stay back! Oh, Priiiince! It's a trap!!\"",
   "status": "todo"
  },
  {
@@ -1684,7 +1684,7 @@
    }
   ],
   "jp": "なんちゃって",
-  "en": "",
+  "en": "Just kiddiiing.",
   "status": "todo"
  },
  {
@@ -1704,7 +1704,7 @@
    }
   ],
   "jp": "{kata}ニゲラ{macro:00}{half}、{nl}明日{hira}{full}は{hsp}日曜日でございますね",
-  "en": "",
+  "en": "Prince Nigella, tomorrow is Sunday, is it not?",
   "status": "todo"
  },
  {
@@ -1724,7 +1724,7 @@
    }
   ],
   "jp": "申し分けないのですが{half}、{nl}休日出勤{full}の{hsp}特別手当てを{nl}前金で{hsp}いただきたいのですが{ellip}",
-  "en": "",
+  "en": "I'm terribly sorry to ask, but we'd like our special holiday-work allowance, paid in advance…",
   "status": "todo"
  },
  {
@@ -1744,7 +1744,7 @@
    }
   ],
   "jp": "またか？{hsp}わかったよ！{nl}払やあいいんだろ？{hsp}払やあ！{nl}で{half}、{full}いくらだ？{hsp}二十万か？",
-  "en": "",
+  "en": "Again? All right, already! I just have to pay, don't I? Pay! So, how much? Two hundred thousand?",
   "status": "todo"
  },
  {
@@ -1764,7 +1764,7 @@
    }
   ],
   "jp": "さすがは{hsp}半魚人界の{kata}プリンス{nl}ニゲラ{macro:00}！{nl}{hira}ご冗談にも{hsp}気品がおありですな",
-  "en": "",
+  "en": "That's Prince Nigella for you, the prince of the fishman world! Even your jokes have such grace!",
   "status": "todo"
  },
  {
@@ -1784,7 +1784,7 @@
    }
   ],
   "jp": "{kata}ワハハハハハハ{ellip}{nl}ワハハハハハハ{ellip}",
-  "en": "",
+  "en": "Wahahahahahaha… Wahahahahahaha…",
   "status": "todo"
  },
  {
@@ -1804,7 +1804,7 @@
    }
   ],
   "jp": "{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}{nl}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
-  "en": "",
+  "en": "Uhya, uhyahyahyahya… Uhya, uhyahyahyahya…",
   "status": "todo"
  },
  {
@@ -1824,7 +1824,7 @@
    }
   ],
   "jp": "{kata}ワハハハハハハ{ellip}{nl}ワハハハハハハ{ellip}{nl}百万ゴールド{hsp}{hira}ちょうだい！",
-  "en": "",
+  "en": "Wahahahahahaha… Wahahahahahaha… One million gold, please!",
   "status": "todo"
  },
  {
@@ -1844,7 +1844,7 @@
    }
   ],
   "jp": "{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}{nl}ヒャヒャ{half}、{full}ヒャ{half}、{full}ヒャクマン{half}!?{nl}百万{full}ゴールド{hira}だあ！",
-  "en": "",
+  "en": "Uhya, uhyahyahyahya… Hyahya, hya, hya-million!? A million gold, you say!?",
   "status": "todo"
  },
  {
@@ -1891,7 +1891,7 @@
    }
   ],
   "jp": "そ{half}、{full}そんな金{hsp}払えるか！",
-  "en": "",
+  "en": "I-I can't pay that kind of money!",
   "status": "todo"
  },
  {
@@ -1911,7 +1911,7 @@
    }
   ],
   "jp": "それは{hsp}残念ですなあ{nl}じゃ{hsp}契約は終了ということで{ellip}",
-  "en": "",
+  "en": "Now that is a shame. Well then, we'll consider our contract concluded…",
   "status": "todo"
  },
  {
@@ -1931,7 +1931,7 @@
    }
   ],
   "jp": "明日から{hsp}俺たちゃいねぇがよ{nl}船のほうは{hsp}自由に使っていい{kata}ゼ！{nl}使用料{hira}は{hsp}{kata}サービス{hira}しといてやるよ",
-  "en": "",
+  "en": "Come tomorrow, me and the boys'll be gone, but feel free to use the ship! We'll throw in the rental fee for nothin'.",
   "status": "todo"
  },
  {
@@ -1951,7 +1951,7 @@
    }
   ],
   "jp": "これにこりずに{hsp}またいつでも{nl}お気軽に{hsp}ご利用ください",
-  "en": "",
+  "en": "We do hope this won't put you off. Please feel free to use our services again, any time.",
   "status": "todo"
  },
  {
@@ -1971,7 +1971,7 @@
    }
   ],
   "jp": "ただし{half}、{full}お金のある時にな！",
-  "en": "",
+  "en": "But only when ya got the money!",
   "status": "todo"
  },
  {
@@ -1991,7 +1991,7 @@
    }
   ],
   "jp": "ちょ{half}、{full}ちょ{half}、{full}ちょっと{hsp}待て！{hsp}こら！",
-  "en": "",
+  "en": "W-w-wait a minute! Hey!",
   "status": "todo"
  },
  {
@@ -2011,7 +2011,7 @@
    }
   ],
   "jp": "私は{half}、姫様{full}の危機を{hsp}知るやいなや{nl}単身で{hsp}この船に乗り込み{nl}千人の凶悪な海賊どもと{hsp}戦った",
-  "en": "",
+  "en": "The instant I learned of the princess's peril, I boarded this ship alone and battled a thousand vicious pirates!",
   "status": "todo"
  },
  {
@@ -2031,7 +2031,7 @@
    }
   ],
   "jp": "{kata}キサマ{hira}たちが来たのは{half}、私{full}が{nl}ちょうど{hsp}九百九十人目を倒して{nl}疲労が{hsp}{kata}ピーク{hira}に達した時だ",
-  "en": "",
+  "en": "And you lot turned up just when I had felled my nine hundred and ninetieth, and my exhaustion was at its peak!",
   "status": "todo"
  },
  {
@@ -2051,7 +2051,7 @@
    }
   ],
   "jp": "英雄の疲れに{hsp}つけこむとは{half}、{nl}人間{full}とは{hsp}なーんと卑劣で小ずるい{nl}生き物なのだろうか{half}!?",
-  "en": "",
+  "en": "To take advantage of a hero's fatigue! Oh, what base and sneaky creatures humans are!",
   "status": "todo"
  },
  {
@@ -2077,7 +2077,7 @@
    }
   ],
   "jp": "今回の一件で{hsp}いくら世間知らずの{nl}人魚の姫様も{hsp}人間の正体に{nl}お気づきに{hsp}なられたであろうよ",
-  "en": "",
+  "en": "After this affair, even the mermaid princess, innocent as she is, must have seen what humans truly are!",
   "status": "todo"
  },
  {
@@ -2103,7 +2103,7 @@
    }
   ],
   "jp": "絶望された姫様は{hsp}みずからの手で{nl}きっと人間の町を{hsp}海の底へ{nl}沈めてしまうに{hsp}ちがいないわ！",
-  "en": "",
+  "en": "In her despair, the princess will surely sink the human town to the bottom of the sea with her own two hands!",
   "status": "todo"
  },
  {
@@ -2123,7 +2123,7 @@
    }
   ],
   "jp": "男らしく正々堂々の{hsp}勝負で{nl}決着をつけようと{half}、{full}わざわざ{nl}手下の海賊を{hsp}引き上げたのに{ellip}",
-  "en": "",
+  "en": "And here I went and withdrew my pirate minions, just to settle this in a fair and manly fight…",
   "status": "todo"
  },
  {
@@ -2143,7 +2143,7 @@
    }
   ],
   "jp": "四人掛かりで{hsp}私に{nl}傷ひとつ{half}、{full}つけられぬとはねぇ{nl}{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
-  "en": "",
+  "en": "Yet four of you together couldn't put a single scratch on me! Uhya, uhyahyahyahya…",
   "status": "todo"
  },
  {
@@ -2163,7 +2163,7 @@
    }
   ],
   "jp": "人間とは{half}、{full}なーんと臆病で弱虫で{nl}{kata}ヘナチョコ{hira}な{hsp}生き物なのだろう{half}!?",
-  "en": "",
+  "en": "Oh, what cowardly, spineless, wimpy creatures humans are!",
   "status": "todo"
  },
  {
@@ -2204,7 +2204,7 @@
    }
   ],
   "jp": "いい加減な{kata}コト{half}、{hira}{full}ほざかないでよ！{nl}私{half}、{full}そんなことしないわよ！",
-  "en": "",
+  "en": "Don't talk such total garbage! I would never do that!",
   "status": "todo"
  },
  {
@@ -2245,7 +2245,7 @@
    }
   ],
   "jp": "あっちゃ{ellip}∥",
-  "en": "",
+  "en": "Oopsie…!!",
   "status": "todo"
  },
  {
@@ -2265,7 +2265,7 @@
    }
   ],
   "jp": "しないわよ{half}、{full}じゃなくて{kata}サ{nl}{hira}しないんじゃ{hsp}ないかなーって{nl}思ったりなんかして{ellip}",
-  "en": "",
+  "en": "Not \"I would never\", I mean, like… she probably wouldn't? Or that's what I was kinda thinking, or something…",
   "status": "todo"
  },
  {
@@ -2285,7 +2285,7 @@
    }
   ],
   "jp": "ほ{half}、{full}ほら{half}、人魚姫{full}って心が優しくって{nl}{kata}チョー無口{hira}な{hsp}女の子って感じ{kata}ィ{ellip}{nl}{hira}しない？",
-  "en": "",
+  "en": "L-look, the mermaid princess is, like, super sweet and a totally quiet kinda girl… right?",
   "status": "todo"
  },
  {
@@ -2305,7 +2305,7 @@
    }
   ],
   "jp": "今さら{ellip}{hsp}しませんか{nl}やっぱりね{ellip}",
-  "en": "",
+  "en": "It's, like, too late for that… isn't it? Figures…",
   "status": "todo"
  },
  {
@@ -2325,7 +2325,7 @@
    }
   ],
   "jp": "{ellip}てことで{half}、皆{full}さんごきげんよう！",
-  "en": "",
+  "en": "…So, like, bye-bye, everybody!",
   "status": "todo"
  },
  {
@@ -2345,7 +2345,7 @@
    }
   ],
   "jp": "お待ちください！{hsp}{kata}サフラン姫様{hira}あ！",
-  "en": "",
+  "en": "Please waaait! Princess Saffron!",
   "status": "todo"
  },
  {
@@ -2449,7 +2449,7 @@
    }
   ],
   "jp": "お父ちゃん！{nl}会いたかったよ！{nl}あたしのこと{half}、{full}わかる？",
-  "en": "",
+  "en": "Pa! I missed ya so much! D'ya know who I am?",
   "status": "todo"
  },
  {
@@ -2469,7 +2469,7 @@
    }
   ],
   "jp": "なにっ{half}!?{nl}{full}も{half}、{full}もしかして{hsp}{kata}ジンジャー{hira}なのか？{nl}大きくなったなあ{ellip}",
-  "en": "",
+  "en": "What!? C-could it be… Ginger? My, how you've grown…",
   "status": "todo"
  },
  {
@@ -2489,7 +2489,7 @@
    }
   ],
   "jp": "私が{kata}バクチ{hira}に{hsp}手を出したばかりに{nl}お母ちゃんと{hsp}おまえには{nl}本当に苦労をかけるな{half}、{full}すまん！",
-  "en": "",
+  "en": "All because I took up gambling, I've put you and your ma through such hardship. I'm so sorry!",
   "status": "todo"
  },
  {
@@ -2509,7 +2509,7 @@
    }
   ],
   "jp": "いつか大金を{hsp}つかんだら{ellip}",
-  "en": "",
+  "en": "Someday, when I strike it rich…",
   "status": "todo"
  },
  {
@@ -2529,7 +2529,7 @@
    }
   ],
   "jp": "もういいのよ！{hsp}お父ちゃん！{nl}そのことなら{hsp}もういいの！",
-  "en": "",
+  "en": "It's all right now, Pa! Ya needn't fret about that anymore!",
   "status": "todo"
  },
  {
@@ -2549,7 +2549,7 @@
    }
   ],
   "jp": "ここに{hsp}いらっしゃる{nl}{macro:00}たちの{hsp}おかげで{nl}借金返済の{kata}メド{hira}は{hsp}ついたのよ",
-  "en": "",
+  "en": "Thanks to these princes here, we can finally see our way to payin' off the debt.",
   "status": "todo"
  },
  {
@@ -2569,7 +2569,7 @@
    }
   ],
   "jp": "おおおおお！{hsp}神よ！{nl}優しい娘を{hsp}授けてくださったことを{nl}心から{hsp}感謝します！",
-  "en": "",
+  "en": "Ooooooh! Dear God! From the bottom of my heart, I thank you for blessing me with such a kind daughter!",
   "status": "todo"
  },
  {
@@ -2589,7 +2589,7 @@
    }
   ],
   "jp": "これで{hsp}しがない海賊稼業から{nl}やっと{hsp}足を洗える∥{nl}そうだな{half}、{kata}{full}ジンジャー{half}!?",
-  "en": "",
+  "en": "At last I can wash my hands of this wretched pirate trade!! Isn't that right, Ginger!?",
   "status": "todo"
  },
  {
@@ -2609,7 +2609,7 @@
    }
   ],
   "jp": "ちがうよ{half}、{full}お父ちゃん！",
-  "en": "",
+  "en": "Not quite, Pa!",
   "status": "todo"
  },
  {
@@ -2629,7 +2629,7 @@
    }
   ],
   "jp": "お父ちゃんの{hsp}借金は{nl}あたしに{hsp}移ったの{nl}今日は{hsp}それを伝えに来ただけ",
-  "en": "",
+  "en": "Your debt's been transferred to me, it has. I only came today to tell ya that.",
   "status": "todo"
  },
  {
@@ -2649,7 +2649,7 @@
    }
   ],
   "jp": "親子だから{hsp}利子は安くしとくよ{nl}そうね{half}、年利{idxint:00}{full}％でいいよ",
-  "en": "",
+  "en": "Seein' as we're family, I'll go easy on the interest. Let's see, {idxint:00}% a year'll do.",
   "status": "todo"
  },
  {
@@ -2690,7 +2690,7 @@
    }
   ],
   "jp": "おおおおお{ellip}{hsp}神よ{ellip}{nl}優しい娘を{hsp}授けてくださったことを{nl}心から感謝します{ellip}{hsp}{kata}トホホホ{ellip}",
-  "en": "",
+  "en": "Ooooooh… Dear God… From the bottom of my heart, I thank you for such a kind daughter… Boo hoo hoo…",
   "status": "todo"
  },
  {
@@ -2710,7 +2710,7 @@
    }
   ],
   "jp": "これからも{hsp}海賊でも何でもして{nl}一日でも早く{hsp}あたしに{nl}お金を{hsp}返してちょうだい！",
-  "en": "",
+  "en": "So keep on piratin', or whatever it takes, and pay me my money back, even one day sooner!",
   "status": "todo"
  },
  {
@@ -2730,7 +2730,7 @@
    }
   ],
   "jp": "がんばってね{half}、{full}お父ちゃん！",
-  "en": "",
+  "en": "Do your best, Pa!",
   "status": "todo"
  },
  {
@@ -2750,7 +2750,7 @@
    }
   ],
   "jp": "[82][CD][82][A2]…　[82][AA][82][F1][82][CE][82][E8][82][DC][82][B7]…",
-  "en": "",
+  "en": "Yes, ma'am… I'll do my best…",
   "status": "todo"
  },
  {
@@ -2812,7 +2812,7 @@
    }
   ],
   "jp": "{kata}コワッパ{hira}め、かかってこい！",
-  "en": "",
+  "en": "Come, thou whelp! Have at me!",
   "status": "todo"
  },
  {
@@ -2832,7 +2832,7 @@
    }
   ],
   "jp": "刀の{kata}サビ{hira}に{hsp}してくれよう！",
-  "en": "",
+  "en": "Thou shalt be naught but rust upon my blade!",
   "status": "todo"
  },
  {
@@ -2852,7 +2852,7 @@
    }
   ],
   "jp": "いざ{hsp}しょ[7E]ぶ！{hsp}しょ[7E]ぶ！",
-  "en": "",
+  "en": "Now, en gaaarde! En gaaarde!",
   "status": "todo"
  },
  {
@@ -2893,7 +2893,7 @@
    }
   ],
   "jp": "降参、降参！{hsp}命ばかりはお助けを！{nl}もちろん{hsp}これはお返しします",
-  "en": "",
+  "en": "I surrender, I surrender! Spare me my life, at least! I'll give this back, of course!",
   "status": "todo"
  }
 ]

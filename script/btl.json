@@ -1599,7 +1599,7 @@
    }
   ],
   "jp": "{c14}{delay:00}{cx:02}{choice}王子{nl}{cx:02}{choice}女[82][CC]子{nl}{cx:02}{choice}モンスタ[81][5B]",
-  "en": "",
+  "en": "{c14}{delay:00}{cx:02}{choice}Prince{nl}{cx:02}{choice}Girl{nl}{cx:02}{choice}Monster",
   "status": "todo"
  },
  {
@@ -1640,7 +1640,7 @@
    }
   ],
   "jp": "{c14}{delay:00}{cx:02}{choice}王子　　　　　　{nl}{cx:02}{choice}女[82][CC]子　　　　{nl}{cx:02}{choice}モンスタ[81][5B]",
-  "en": "",
+  "en": "{c14}{delay:00}{cx:02}{choice}Prince{nl}{cx:02}{choice}Girl{nl}{cx:02}{choice}Monster",
   "status": "todo"
  },
  {
@@ -1744,7 +1744,7 @@
    }
   ],
   "jp": "{c14}{delay:00}{cx:02}{choice}戦[82][A4]{nl}{cx:02}{choice}アイテム",
-  "en": "",
+  "en": "{c14}{delay:00}{cx:02}{choice}Fight{nl}{cx:02}{choice}Item",
   "status": "todo"
  },
  {
@@ -1806,7 +1806,7 @@
    }
   ],
   "jp": "{c14}モンスタ[81][5B][82][AA]現[82][EA][82][BD][81][49][81][49]／０１１",
-  "en": "",
+  "en": "{c14}A monster appeared!! 011",
   "status": "todo"
  },
  {
@@ -1826,7 +1826,7 @@
    }
   ],
   "jp": "{c14}／０１２[82][C7][82][A4][82][B7][82][E9][81][48]",
-  "en": "",
+  "en": "{c14}012 What will you do?",
   "status": "todo"
  },
  {
@@ -1846,7 +1846,7 @@
    }
   ],
   "jp": "{c14}{delay:00}{cx:02}{choice}戦闘{nl}{cx:02}{choice}アイテム",
-  "en": "",
+  "en": "{c14}{delay:00}{cx:02}{choice}Battle{nl}{cx:02}{choice}Item",
   "status": "todo"
  },
  {
@@ -1872,7 +1872,7 @@
    }
   ],
   "jp": "{c14}モンスタ[81][5B][82][C9][82][77][82][77][82][CC]ダメ[81][5B]ジ[81][49]／０１１",
-  "en": "",
+  "en": "{c14}XX damage to the monster!! 011",
   "status": "todo"
  },
  {
@@ -1892,7 +1892,7 @@
    }
   ],
   "jp": "{c14}王子[82][C9][82][77][82][77][82][CC]ダメ[81][5B]ジ[81][49]／０１１",
-  "en": "",
+  "en": "{c14}XX damage to the prince!! 011",
   "status": "todo"
  },
  {
@@ -2047,7 +2047,7 @@
    }
   ],
   "jp": "{c14}{delay:00}{cx:02}{choice}エフェクト同期ツ[81][5B]ル{nl}{cx:02}{choice}キャラ単品テスト{nl}{cx:02}{choice}エフェクト座標補正{nl}{cx:02}{choice}戦闘デモ{nl}{cx:02}{choice}エフェクトテスト{nl}{cx:02}{choice}アクションテスト{nl}{cx:02}{choice}王子[82][CC]変身テスト{nl}{cx:02}{choice}ステ[81][5B]ジ選択",
-  "en": "",
+  "en": "{c14}{delay:00}{cx:02}{choice}Effect sync tool{nl}{cx:02}{choice}Single character test{nl}{cx:02}{choice}Effect position fix{nl}{cx:02}{choice}Battle demo{nl}{cx:02}{choice}Effect test{nl}{cx:02}{choice}Action test{nl}{cx:02}{choice}Prince transform test{nl}{cx:02}{choice}Stage select",
   "status": "todo"
  },
  {
@@ -2704,7 +2704,7 @@
    }
   ],
   "jp": "{kata}{half}こっくる",
-  "en": "",
+  "en": "Cockle",
   "status": "todo"
  },
  {
@@ -2723,7 +2723,7 @@
    }
   ],
   "jp": "{kata}{half}ちこり",
-  "en": "",
+  "en": "Chicory",
   "status": "todo"
  },
  {
@@ -2742,7 +2742,7 @@
    }
   ],
   "jp": "{kata}{half}[67]ん[67]ゃー",
-  "en": "",
+  "en": "Ginger",
   "status": "todo"
  },
  {
@@ -2761,7 +2761,7 @@
    }
   ],
   "jp": "{kata}{half}ろー[68]まりー",
-  "en": "",
+  "en": "Rosemary",
   "status": "todo"
  },
  {
@@ -2780,7 +2780,7 @@
    }
   ],
   "jp": "{kata}{half}くみん",
-  "en": "",
+  "en": "Cumin",
   "status": "todo"
  },
  {
@@ -2799,7 +2799,7 @@
    }
   ],
   "jp": "{kata}{half}さふらん",
-  "en": "",
+  "en": "Saffron",
   "status": "todo"
  },
  {
@@ -2818,7 +2818,7 @@
    }
   ],
   "jp": "{kata}{half}まれいん",
-  "en": "",
+  "en": "Myeline",
   "status": "todo"
  },
  {
@@ -2837,7 +2837,7 @@
    }
   ],
   "jp": "{kata}{half}ふぇんねる",
-  "en": "",
+  "en": "Fennel",
   "status": "todo"
  },
  {
@@ -2876,7 +2876,7 @@
    }
   ],
   "jp": "{kata}{half}あにす",
-  "en": "",
+  "en": "Anise",
   "status": "todo"
  },
  {
@@ -2895,7 +2895,7 @@
    }
   ],
   "jp": "{kata}{half}こりあん[6B]ー",
-  "en": "",
+  "en": "Coriander",
   "status": "todo"
  },
  {
@@ -2914,7 +2914,7 @@
    }
   ],
   "jp": "{kata}{half}きゃらうぇい",
-  "en": "",
+  "en": "Caraway",
   "status": "todo"
  },
  {
@@ -2933,7 +2933,7 @@
    }
   ],
   "jp": "{kata}{half}かもみーる",
-  "en": "",
+  "en": "Chamomile",
   "status": "todo"
  },
  {
@@ -2952,7 +2952,7 @@
    }
   ],
   "jp": "コックル",
-  "en": "",
+  "en": "Cockle",
   "status": "todo"
  },
  {
@@ -2971,7 +2971,7 @@
    }
   ],
   "jp": "チコリ",
-  "en": "",
+  "en": "Chicory",
   "status": "todo"
  },
  {
@@ -2990,7 +2990,7 @@
    }
   ],
   "jp": "ジンジャ[81][5B]",
-  "en": "",
+  "en": "Ginger",
   "status": "todo"
  },
  {
@@ -3009,7 +3009,7 @@
    }
   ],
   "jp": "ロ[81][5B]ズマリ[81][5B]",
-  "en": "",
+  "en": "Rosemary",
   "status": "todo"
  },
  {
@@ -3028,7 +3028,7 @@
    }
   ],
   "jp": "クミン",
-  "en": "",
+  "en": "Cumin",
   "status": "todo"
  },
  {
@@ -3047,7 +3047,7 @@
    }
   ],
   "jp": "サフラン",
-  "en": "",
+  "en": "Saffron",
   "status": "todo"
  },
  {
@@ -3066,7 +3066,7 @@
    }
   ],
   "jp": "マレイン",
-  "en": "",
+  "en": "Myeline",
   "status": "todo"
  },
  {
@@ -3085,7 +3085,7 @@
    }
   ],
   "jp": "フェンネル",
-  "en": "",
+  "en": "Fennel",
   "status": "todo"
  },
  {
@@ -3104,7 +3104,7 @@
    }
   ],
   "jp": "ディル",
-  "en": "",
+  "en": "Dill",
   "status": "todo"
  },
  {
@@ -3123,7 +3123,7 @@
    }
   ],
   "jp": "アニス",
-  "en": "",
+  "en": "Anise",
   "status": "todo"
  },
  {
@@ -3142,7 +3142,7 @@
    }
   ],
   "jp": "コリアンダ[81][5B]",
-  "en": "",
+  "en": "Coriander",
   "status": "todo"
  },
  {
@@ -3161,7 +3161,7 @@
    }
   ],
   "jp": "キャラウェイ",
-  "en": "",
+  "en": "Caraway",
   "status": "todo"
  },
  {
@@ -3180,7 +3180,7 @@
    }
   ],
   "jp": "カモミ[81][5B]ル",
-  "en": "",
+  "en": "Chamomile",
   "status": "todo"
  },
  {
@@ -3200,7 +3200,7 @@
    }
   ],
   "jp": "{page}{delay:00}{choice}{hsp}戦{hsp}う{nl}{choice}{kata}アイテム",
-  "en": "",
+  "en": "{page}{delay:00}{choice}Fight{nl}{choice}Item",
   "status": "todo"
  },
  {
@@ -3220,7 +3220,7 @@
    }
   ],
   "jp": "{page}{delay:00}{choice}{hsp}戦{hsp}う{nl}{choice}{kata}アイテム{nl}{choice}{hira}ずる勝ち{nl}{choice}{kata}ズル負{hira}け{nl}{choice}引き分け",
-  "en": "",
+  "en": "{page}{delay:00}{choice}Fight{nl}{choice}Item{nl}{choice}Rig win{nl}{choice}Rig loss{nl}{choice}Draw",
   "status": "todo"
  },
  {
@@ -3303,7 +3303,7 @@
    }
   ],
   "jp": "{str}が現れた{wait}",
-  "en": "",
+  "en": "{str} appeared.{wait}",
   "status": "todo"
  },
  {
@@ -3323,7 +3323,7 @@
    }
   ],
   "jp": "{str}の攻撃∥{wait}",
-  "en": "",
+  "en": "{str} attacks!!{wait}",
   "status": "todo"
  },
  {
@@ -3343,7 +3343,7 @@
    }
   ],
   "jp": "{str}の追撃∥{wait}",
-  "en": "",
+  "en": "{str} strikes again!!{wait}",
   "status": "todo"
  },
  {
@@ -3363,7 +3363,7 @@
    }
   ],
   "jp": "{str}に{nl}{int:02}{kata}ポイント{hira}の{kata}ダメージ∥{wait}",
-  "en": "",
+  "en": "{str} took {int:02} HP of damage!!{wait}",
   "status": "todo"
  },
  {
@@ -3383,7 +3383,7 @@
    }
   ],
   "jp": "{str}{macro:01}は{nl}{int:00}{kata}ポイント{hira}の{kata}ダメージ{hira}を受けた∥{wait}",
-  "en": "",
+  "en": "Prince {str} took {int:00} HP of damage!!{wait}",
   "status": "todo"
  },
  {
@@ -3403,7 +3403,7 @@
    }
   ],
   "jp": "{str}{macro:01}の{nl}体力は{half} {int:00}{kata}{full}ポイント回復{hira}した！{wait}",
-  "en": "",
+  "en": "Prince {str} recovered {int:00} HP!{wait}",
   "status": "todo"
  },
  {
@@ -3423,7 +3423,7 @@
    }
   ],
   "jp": "{str}{macro:01}の{nl}体力は{hsp}全快した！{wait}",
-  "en": "",
+  "en": "Prince {str} is back to full health!{wait}",
   "status": "todo"
  },
  {
@@ -3443,7 +3443,7 @@
    }
   ],
   "jp": "{str}{macro:01}の{nl}闘争心に{hsp}火がついた∥{wait}",
-  "en": "",
+  "en": "Prince {str}'s fighting spirit has caught fire!!{wait}",
   "status": "todo"
  },
  {
@@ -3463,7 +3463,7 @@
    }
   ],
   "jp": "{str}の勝ち{wait}",
-  "en": "",
+  "en": "{str} wins.{wait}",
   "status": "todo"
  },
  {
@@ -3483,7 +3483,7 @@
    }
   ],
   "jp": "{str}は、逃げ出した{wait}",
-  "en": "",
+  "en": "{str} ran away.{wait}",
   "status": "todo"
  },
  {
@@ -3503,7 +3503,7 @@
    }
   ],
   "jp": "{str}のＨＰが回復した{wait}",
-  "en": "",
+  "en": "{str} recovered HP.{wait}",
   "status": "todo"
  },
  {
@@ -3523,7 +3523,7 @@
    }
   ],
   "jp": "引き分けです{wait}",
-  "en": "",
+  "en": "It's a draw.{wait}",
   "status": "todo"
  },
  {
@@ -3591,7 +3591,7 @@
    }
   ],
   "jp": "コ[81][5B]ン",
-  "en": "",
+  "en": "Corn",
   "status": "todo"
  },
  {
@@ -3611,7 +3611,7 @@
    }
   ],
   "jp": "コックル",
-  "en": "",
+  "en": "Cockle",
   "status": "todo"
  },
  {
@@ -3874,7 +3874,7 @@
    }
   ],
   "jp": "　　　　　　バトル呼[82][D1]出[82][B5]前警告！！{nl}　プレイヤ[81][5B][81][81]{str}　{nl}　{str}　値[81][81]{int:00}．{wait}",
-  "en": "",
+  "en": " Warning before battle call!! Player = {str} {str} value = {int:00}.{wait}",
   "status": "todo"
  },
  {
@@ -3894,7 +3894,7 @@
    }
   ],
   "jp": "右",
-  "en": "",
+  "en": "Right",
   "status": "todo"
  },
  {
@@ -3914,7 +3914,7 @@
    }
   ],
   "jp": "左",
-  "en": "",
+  "en": "Left",
   "status": "todo"
  },
  {
@@ -3934,7 +3934,7 @@
    }
   ],
   "jp": "モンスタ[81][5B][82][CC]ＩＤ[82][AA]異常",
-  "en": "",
+  "en": "Bad monster ID",
   "status": "todo"
  },
  {
@@ -3954,7 +3954,7 @@
    }
   ],
   "jp": "モンスタ[81][5B][82][CC]ＩＤ[82][AA]コックル[82][C8][82][F1][82][C5]暴走[82][B5][82][DC][82][B7]",
-  "en": "",
+  "en": "Monster ID is Cockle, so this will crash",
   "status": "todo"
  },
  {
@@ -3974,7 +3974,7 @@
    }
   ],
   "jp": "モンスタ[81][5B][82][CC]サイコロ数[82][AA]異常",
-  "en": "",
+  "en": "Bad monster dice count",
   "status": "todo"
  },
  {
@@ -3994,7 +3994,7 @@
    }
   ],
   "jp": "モンスタ[81][5B][82][CC]サイコロ期待値[82][AA]異常",
-  "en": "",
+  "en": "Bad monster dice average",
   "status": "todo"
  },
  {
@@ -4014,7 +4014,7 @@
    }
   ],
   "jp": "モンスタ[81][5B][82][CC]攻撃力[82][AA]異常",
-  "en": "",
+  "en": "Bad monster attack",
   "status": "todo"
  },
  {
@@ -4034,7 +4034,7 @@
    }
   ],
   "jp": "モンスタ[81][5B][82][CC]防御力[82][AA]異常",
-  "en": "",
+  "en": "Bad monster defense",
   "status": "todo"
  },
  {
@@ -4054,7 +4054,7 @@
    }
   ],
   "jp": "モンスタ[81][5B][82][CC]ＨＰ[82][AA]異常",
-  "en": "",
+  "en": "Bad monster HP",
   "status": "todo"
  },
  {
@@ -4074,7 +4074,7 @@
    }
   ],
   "jp": "モンスタ[81][5B][82][CC]ＭＡＸＨＰ[82][AA]異常",
-  "en": "",
+  "en": "Bad monster MAX HP",
   "status": "todo"
  },
  {
@@ -4094,7 +4094,7 @@
    }
   ],
   "jp": "王子[82][CC]ＩＤ[82][AA]異常",
-  "en": "",
+  "en": "Bad prince ID",
   "status": "todo"
  },
  {
@@ -4114,7 +4114,7 @@
    }
   ],
   "jp": "王子[82][CC]サイコロ数[82][AA]異常",
-  "en": "",
+  "en": "Bad prince dice count",
   "status": "todo"
  },
  {
@@ -4134,7 +4134,7 @@
    }
   ],
   "jp": "王子[82][CC]サイコロ期待値[82][AA]異常",
-  "en": "",
+  "en": "Bad prince dice average",
   "status": "todo"
  },
  {
@@ -4154,7 +4154,7 @@
    }
   ],
   "jp": "王子[82][CC]気合サイコロ数[82][AA]異常",
-  "en": "",
+  "en": "Bad prince spirit dice count",
   "status": "todo"
  },
  {
@@ -4174,7 +4174,7 @@
    }
   ],
   "jp": "女[82][CC]子[82][CC]ＩＤ[82][AA]異常",
-  "en": "",
+  "en": "Bad girl ID",
   "status": "todo"
  },
  {
@@ -4194,7 +4194,7 @@
    }
   ],
   "jp": "女[82][CC]子[82][CC]サイコロ数[82][AA]異常",
-  "en": "",
+  "en": "Bad girl dice count",
   "status": "todo"
  },
  {
@@ -4214,7 +4214,7 @@
    }
   ],
   "jp": "女[82][CC]子[82][CC]サイコロ期待値[82][AA]異常",
-  "en": "",
+  "en": "Bad girl dice average",
   "status": "todo"
  },
  {
@@ -4234,7 +4234,7 @@
    }
   ],
   "jp": "王子[82][CC]ＰＲＩＮＣＥ＿ＩＤ[82][AA]異常",
-  "en": "",
+  "en": "Bad prince PRINCE_ID",
   "status": "todo"
  },
  {
@@ -4254,7 +4254,7 @@
    }
   ],
   "jp": "王子[82][CC]攻撃力[82][AA]異常",
-  "en": "",
+  "en": "Bad prince attack",
   "status": "todo"
  },
  {
@@ -4274,7 +4274,7 @@
    }
   ],
   "jp": "王子[82][CC]防御力[82][AA]異常",
-  "en": "",
+  "en": "Bad prince defense",
   "status": "todo"
  },
  {
@@ -4294,7 +4294,7 @@
    }
   ],
   "jp": "王子[82][CC]ＨＰ[82][AA]異常",
-  "en": "",
+  "en": "Bad prince HP",
   "status": "todo"
  },
  {
@@ -4314,7 +4314,7 @@
    }
   ],
   "jp": "王子[82][CC]ＭＡＸＨＰ[82][AA]異常",
-  "en": "",
+  "en": "Bad prince MAX HP",
   "status": "todo"
  },
  {
@@ -4334,7 +4334,7 @@
    }
   ],
   "jp": "戻[82][E8]",
-  "en": "",
+  "en": "Return",
   "status": "todo"
  },
  {
@@ -4354,7 +4354,7 @@
    }
   ],
   "jp": "戻[82][E8]ＨＰ[82][AA]両方[82][4F]",
-  "en": "",
+  "en": "Return: both HP are 0",
   "status": "todo"
  },
  {
@@ -5175,7 +5175,7 @@
    }
   ],
   "jp": "見よ、化学の{kata}チカラ{half}!{wait}",
-  "en": "",
+  "en": "Behold the power of chemistry!{wait}",
   "status": "todo"
  },
  {
@@ -5204,7 +5204,7 @@
    }
   ],
   "jp": "それ{kata}ッ{half}!{wait}",
-  "en": "",
+  "en": "Take that!{wait}",
   "status": "todo"
  },
  {
@@ -5223,7 +5223,7 @@
    }
   ],
   "jp": "吠えよ、希硫酸{half}!{wait}",
-  "en": "",
+  "en": "Roar, dilute sulfuric acid!{wait}",
   "status": "todo"
  },
  {
@@ -5242,7 +5242,7 @@
    }
   ],
   "jp": "溶けちゃえ{half}!{wait}",
-  "en": "",
+  "en": "Dissolve!{wait}",
   "status": "todo"
  },
  {
@@ -5261,7 +5261,7 @@
    }
   ],
   "jp": "{kata}ゴー　トゥ　ヘル{half}!{wait}",
-  "en": "",
+  "en": "Go to hell!{wait}",
   "status": "todo"
  },
  {
@@ -5280,7 +5280,7 @@
    }
   ],
   "jp": "{kata}ナイト・スラッシュ{half}!{wait}",
-  "en": "",
+  "en": "Knight Slash!{wait}",
   "status": "todo"
  },
  {
@@ -5299,7 +5299,7 @@
    }
   ],
   "jp": "くらえ{half}!{wait}",
-  "en": "",
+  "en": "Have at thee!{wait}",
   "status": "todo"
  },
  {
@@ -5318,7 +5318,7 @@
    }
   ],
   "jp": "たあ{half}!{wait}",
-  "en": "",
+  "en": "Hah!{wait}",
   "status": "todo"
  },
  {
@@ -5337,7 +5337,7 @@
    }
   ],
   "jp": "やあ{half}!{wait}",
-  "en": "",
+  "en": "Yah!{wait}",
   "status": "todo"
  },
  {
@@ -5356,7 +5356,7 @@
    }
   ],
   "jp": "{kata}エンゼル・アロー{half}!{wait}",
-  "en": "",
+  "en": "Angel Arrow!{wait}",
   "status": "todo"
  },
  {
@@ -5380,7 +5380,7 @@
    }
   ],
   "jp": "いくわよ{half}!{wait}",
-  "en": "",
+  "en": "Here I come!{wait}",
   "status": "todo"
  },
  {
@@ -5449,7 +5449,7 @@
    }
   ],
   "jp": "許さないわよ{half}!{wait}",
-  "en": "",
+  "en": "I won't forgive you!{wait}",
   "status": "todo"
  },
  {
@@ -5488,7 +5488,7 @@
    }
   ],
   "jp": "{kata}バカバカバカ{half}!{wait}",
-  "en": "",
+  "en": "Stupid, stupid, stupid!{wait}",
   "status": "todo"
  },
  {
@@ -5507,7 +5507,7 @@
    }
   ],
   "jp": "{kata}エイエイエイ{half}!{wait}",
-  "en": "",
+  "en": "Take that, and that, and that!{wait}",
   "status": "todo"
  },
  {
@@ -5546,7 +5546,7 @@
    }
   ],
   "jp": "めざわりよ{half}!{wait}",
-  "en": "",
+  "en": "You're an eyesore!{wait}",
   "status": "todo"
  },
  {
@@ -5590,7 +5590,7 @@
    }
   ],
   "jp": "{kata}オーホホホホホ{half}・・・{wait}",
-  "en": "",
+  "en": "Ohohohohoho…{wait}",
   "status": "todo"
  },
  {
@@ -5649,7 +5649,7 @@
    }
   ],
   "jp": "{kata}ケロケーロ{half}!{wait}",
-  "en": "",
+  "en": "Ribbit, ribbiiit!{wait}",
   "status": "todo"
  },
  {
@@ -5668,7 +5668,7 @@
    }
   ],
   "jp": "{kata}アハハハハ・・・{half}!{wait}",
-  "en": "",
+  "en": "Ahahahaha…!{wait}",
   "status": "todo"
  },
  {
@@ -5687,7 +5687,7 @@
    }
   ],
   "jp": "おどき{half}!{wait}",
-  "en": "",
+  "en": "Out of my way!{wait}",
   "status": "todo"
  },
  {
@@ -5706,7 +5706,7 @@
    }
   ],
   "jp": "おさがり{half}!{wait}",
-  "en": "",
+  "en": "Stand back!{wait}",
   "status": "todo"
  },
  {
@@ -5725,7 +5725,7 @@
    }
   ],
   "jp": "女王様とお呼び{half}!{wait}",
-  "en": "",
+  "en": "Call me your queen!{wait}",
   "status": "todo"
  },
  {
@@ -5744,7 +5744,7 @@
    }
   ],
   "jp": "{kata}クツ{hira}をおなめ{half}!{wait}",
-  "en": "",
+  "en": "Lick my boots!{wait}",
   "status": "todo"
  },
  {
@@ -5798,7 +5798,7 @@
    }
   ],
   "jp": "天国へお行き{half}!{wait}",
-  "en": "",
+  "en": "Off to heaven with you!{wait}",
   "status": "todo"
  },
  {
@@ -5817,7 +5817,7 @@
    }
   ],
   "jp": "{kata}アーメン{half}!{wait}",
-  "en": "",
+  "en": "Amen!{wait}",
   "status": "todo"
  },
  {
@@ -5856,7 +5856,7 @@
    }
   ],
   "jp": "神様{half}!{wait}",
-  "en": "",
+  "en": "Dear God!{wait}",
   "status": "todo"
  },
  {
@@ -5905,7 +5905,7 @@
    }
   ],
   "jp": "{kata}ソウル・エイド{half}!{wait}",
-  "en": "",
+  "en": "Soul Aid!{wait}",
   "status": "todo"
  },
  {
@@ -5949,7 +5949,7 @@
    }
   ],
   "jp": "{kata}ハレルヤ・フラッシュ{half}!{wait}",
-  "en": "",
+  "en": "Hallelujah Flash!{wait}",
   "status": "todo"
  },
  {
@@ -5968,7 +5968,7 @@
    }
   ],
   "jp": "{kata}スーパー鉄腕パーンチ{half}!{wait}",
-  "en": "",
+  "en": "Super Iron Arm Puuunch!{wait}",
   "status": "todo"
  },
  {
@@ -5987,7 +5987,7 @@
    }
   ],
   "jp": "鉄腕{kata}パーンチ{half}!{wait}",
-  "en": "",
+  "en": "Iron Arm Puuunch!{wait}",
   "status": "todo"
  },
  {
@@ -6006,7 +6006,7 @@
    }
   ],
   "jp": "この野郎{half}!{wait}",
-  "en": "",
+  "en": "Why, you little punk!{wait}",
   "status": "todo"
  },
  {
@@ -6025,7 +6025,7 @@
    }
   ],
   "jp": "あ{kata}チョー{half}!{wait}",
-  "en": "",
+  "en": "Hwa-chaaa!{wait}",
   "status": "todo"
  },
  {
@@ -6044,7 +6044,7 @@
    }
   ],
   "jp": "{kata}チェスト{hira}お{half}!{wait}",
-  "en": "",
+  "en": "Chestooo!{wait}",
   "status": "todo"
  },
  {
@@ -6063,7 +6063,7 @@
    }
   ],
   "jp": "えーい{half}!{wait}",
-  "en": "",
+  "en": "Hi-yaaah!{wait}",
   "status": "todo"
  },
  {
@@ -6082,7 +6082,7 @@
    }
   ],
   "jp": "いやん{half}!{wait}",
-  "en": "",
+  "en": "Eek, no!{wait}",
   "status": "todo"
  },
  {
@@ -6101,7 +6101,7 @@
    }
   ],
   "jp": "{kata}マネ{hira}だけ鉄腕{kata}パーンチ{half}!{wait}",
-  "en": "",
+  "en": "Just-Pretend Iron Arm Puuunch!{wait}",
   "status": "todo"
  },
  {
@@ -6120,7 +6120,7 @@
    }
   ],
   "jp": "も{kata}ォ{hira}おこった{kata}ゾォ{half}!{wait}",
-  "en": "",
+  "en": "Now I'm, like, super mad!{wait}",
   "status": "todo"
  },
  {
@@ -6139,7 +6139,7 @@
    }
   ],
   "jp": "そーれ{half}! {kata}{full}レインボウ{hira}って感じ{kata}ィ{half}!{wait}",
-  "en": "",
+  "en": "Here goes! It's, like, totally a rainbow!{wait}",
   "status": "todo"
  },
  {
@@ -6158,7 +6158,7 @@
    }
   ],
   "jp": "{kata}ルンルンビーム{half}!{wait}",
-  "en": "",
+  "en": "La-Di-Da Beam!{wait}",
   "status": "todo"
  },
  {
@@ -6177,7 +6177,7 @@
    }
   ],
   "jp": "いきまーす{half}!{wait}",
-  "en": "",
+  "en": "Here I gooo!{wait}",
   "status": "todo"
  },
  {
@@ -6196,7 +6196,7 @@
    }
   ],
   "jp": "{kata}ニンポウ　{hira}かすみ斬り{half}!{wait}",
-  "en": "",
+  "en": "Ninja Art: Mist Slash!{wait}",
   "status": "todo"
  },
  {
@@ -6215,7 +6215,7 @@
    }
   ],
   "jp": "お覚悟{half}!{wait}",
-  "en": "",
+  "en": "Prepare yourself!{wait}",
   "status": "todo"
  },
  {
@@ -6234,7 +6234,7 @@
    }
   ],
   "jp": "いざ勝負{half}!{wait}",
-  "en": "",
+  "en": "Now, face me!{wait}",
   "status": "todo"
  },
  {
@@ -6258,7 +6258,7 @@
    }
   ],
   "jp": "御免{half}!{wait}",
-  "en": "",
+  "en": "Forgive me!{wait}",
   "status": "todo"
  },
  {
@@ -6297,7 +6297,7 @@
    }
   ],
   "jp": "{kata}キッス・ハリケーン{half}!{wait}",
-  "en": "",
+  "en": "Kiss Hurricane!{wait}",
   "status": "todo"
  },
  {
@@ -6316,7 +6316,7 @@
    }
   ],
   "jp": "こんばん、お暇{half}?{wait}",
-  "en": "",
+  "en": "Evening, honey. Got some time?{wait}",
   "status": "todo"
  },
  {
@@ -6335,7 +6335,7 @@
    }
   ],
   "jp": "{kata}アッハン{half}!{wait}",
-  "en": "",
+  "en": "Ah-haaan!{wait}",
   "status": "todo"
  },
  {
@@ -6354,7 +6354,7 @@
    }
   ],
   "jp": "{kata}ウッフン{half}!{wait}",
-  "en": "",
+  "en": "Mm-hmmm!{wait}",
   "status": "todo"
  },
  {
@@ -6373,7 +6373,7 @@
    }
   ],
   "jp": "いかさま・{kata}ダイス{half}!{wait}",
-  "en": "",
+  "en": "Loaded Dice!{wait}",
   "status": "todo"
  },
  {
@@ -6392,7 +6392,7 @@
    }
   ],
   "jp": "燃える商魂{half}!{wait}",
-  "en": "",
+  "en": "Burning Merchant Spirit!{wait}",
   "status": "todo"
  },
  {
@@ -6411,7 +6411,7 @@
    }
   ],
   "jp": "{kata}ハリセン・チョップ{half}!{wait}",
-  "en": "",
+  "en": "Paper Fan Chop!{wait}",
   "status": "todo"
  },
  {
@@ -6430,7 +6430,7 @@
    }
   ],
   "jp": "いいかげんにしなさい{kata}ッ{half}!{wait}",
-  "en": "",
+  "en": "That's quite enough outta you!{wait}",
   "status": "todo"
  },
  {
@@ -6449,7 +6449,7 @@
    }
   ],
   "jp": "{kata}ホイ{half}!{wait}",
-  "en": "",
+  "en": "Hup!{wait}",
   "status": "todo"
  },
  {
@@ -6468,7 +6468,7 @@
    }
   ],
   "jp": "よいしょ{kata}ッ{hira}と{half}!{wait}",
-  "en": "",
+  "en": "Heave-ho!{wait}",
   "status": "todo"
  },
  {
@@ -6507,7 +6507,7 @@
    }
   ],
   "jp": "{kata}ハート{hira}に{kata}ストライク{half}!{wait}",
-  "en": "",
+  "en": "Strike to the Heart!{wait}",
   "status": "todo"
  },
  {
@@ -6551,7 +6551,7 @@
    }
   ],
   "jp": "{kata}ダンシング・ナイフ{half}!{wait}",
-  "en": "",
+  "en": "Dancing Knife!{wait}",
   "status": "todo"
  },
  {
@@ -6617,7 +6617,7 @@
    }
   ],
   "jp": "右Ｐ",
-  "en": "",
+  "en": "Right P",
   "status": "todo"
  },
  {
@@ -6637,7 +6637,7 @@
    }
   ],
   "jp": "何[82][E0][82][B5][82][C8][82][A2]",
-  "en": "",
+  "en": "Do nothing",
   "status": "todo"
  },
  {
@@ -6657,7 +6657,7 @@
    }
   ],
   "jp": "左Ｐ",
-  "en": "",
+  "en": "Left P",
   "status": "todo"
  },
  {
@@ -6677,7 +6677,7 @@
    }
   ],
   "jp": "[82][A2][82][AB][82][C8][82][E8]逃[82][B0][82][E9]",
-  "en": "",
+  "en": "Run away at once",
   "status": "todo"
  },
  {
@@ -6697,7 +6697,7 @@
    }
   ],
   "jp": "通常攻撃[82][B7][82][E9]",
-  "en": "",
+  "en": "Normal attack",
   "status": "todo"
  },
  {
@@ -6717,7 +6717,7 @@
    }
   ],
   "jp": "敵[82][CC]ダイス[82][F0][82][50][82][C9][82][B7][82][E9]",
-  "en": "",
+  "en": "Set enemy dice to 1",
   "status": "todo"
  },
  {
@@ -6737,7 +6737,7 @@
    }
   ],
   "jp": "王子[82][CC][82][67][82][6F]回復[82][B7][82][E9]",
-  "en": "",
+  "en": "Restore prince's HP",
   "status": "todo"
  },
  {
@@ -6757,7 +6757,7 @@
    }
   ],
   "jp": "敵[82][CC]アイテム奪[82][A4]",
-  "en": "",
+  "en": "Steal enemy's item",
   "status": "todo"
  },
  {
@@ -6777,7 +6777,7 @@
    }
   ],
   "jp": "怯[82][A6][82][E9]",
-  "en": "",
+  "en": "Cower",
   "status": "todo"
  },
  {
@@ -6797,7 +6797,7 @@
    }
   ],
   "jp": "味方王子[82][CC]攻撃力[82][74][82][6F]",
-  "en": "",
+  "en": "Allied prince attack UP",
   "status": "todo"
  },
  {
@@ -6817,7 +6817,7 @@
    }
   ],
   "jp": "敵[82][CC]ダイス[82][F0]減[82][E7][82][B7]（－１）",
-  "en": "",
+  "en": "Reduce enemy dice (-1)",
   "status": "todo"
  },
  {
@@ -7130,7 +7130,7 @@
    }
   ],
   "jp": "{kata}タラゴソ船長{hira}の攻撃∥{nl}手斧を{hsp}投げつけた∥{wait}",
-  "en": "",
+  "en": "Captain Tarragom attacks!! He hurls a hatchet!!{wait}",
   "status": "todo"
  },
  {
@@ -7149,7 +7149,7 @@
    }
   ],
   "jp": "{kata}タラゴン船長{hira}の攻撃∥{nl}隠し持っていた{hsp}大砲を{nl}ぶっぱなした∥{wait}",
-  "en": "",
+  "en": "Captain Tarragon attacks!! He fires off the cannon he had hidden on him!!{wait}",
   "status": "todo"
  },
  {
@@ -7168,7 +7168,7 @@
    }
   ],
   "jp": "{kata}コクル{hira}の攻撃∥{nl}空気を引き裂く{hsp}{kata}トマホーク∥{wait}",
-  "en": "",
+  "en": "Cockle attacks!! A tomahawk rips through the air!!{wait}",
   "status": "todo"
  },
  {
@@ -7187,7 +7187,7 @@
    }
   ],
   "jp": "{kata}コクル{hira}の攻撃∥{nl}うなりをあげる{hsp}{kata}トマホーク∥{wait}",
-  "en": "",
+  "en": "Cockle attacks!! A tomahawk comes howling in!!{wait}",
   "status": "todo"
  },
  {
@@ -7206,7 +7206,7 @@
    }
   ],
   "jp": "{kata}コーン{hira}の攻撃∥{nl}電光石火で{hsp}突き刺さる{kata}ヤリ∥{wait}",
-  "en": "",
+  "en": "Corn attacks!! A spear strikes home, quick as lightning!!{wait}",
   "status": "todo"
  },
  {
@@ -7225,7 +7225,7 @@
    }
   ],
   "jp": "{kata}コーン{hira}の攻撃∥{nl}いけにえを求める{hsp}戦士の{kata}ヤリ∥{wait}",
-  "en": "",
+  "en": "Corn attacks!! A warrior's spear, thirsting for a sacrifice!!{wait}",
   "status": "todo"
  },
  {
@@ -7244,7 +7244,7 @@
    }
   ],
   "jp": "用心棒{kata}アシタバ{hira}の攻撃∥{nl}地をはう{hsp}必殺の衝撃波∥{wait}",
-  "en": "",
+  "en": "Bouncer Ashitaba attacks!! A deadly shock wave tears along the ground!!{wait}",
   "status": "todo"
  },
  {
@@ -7263,7 +7263,7 @@
    }
   ],
   "jp": "悪霊{kata}チャービル{hira}の攻撃∥{nl}臭い舌で{hsp}{kata}ペロ[7E]リ∥{wait}",
-  "en": "",
+  "en": "Evil Spirit Chervil attacks!! A stinking tongue goes sluuurp!!{wait}",
   "status": "todo"
  },
  {
@@ -7282,7 +7282,7 @@
    }
   ],
   "jp": "悪霊{kata}チャービル{hira}の攻撃∥{nl}のたくる舌が{hsp}{kata}ペロ[7E]リ∥{wait}",
-  "en": "",
+  "en": "Evil Spirit Chervil attacks!! A writhing tongue goes sluuurp!!{wait}",
   "status": "todo"
  },
  {
@@ -7301,7 +7301,7 @@
    }
   ],
   "jp": "「見よ{half}、{kata}{full}ファイナル{half}・{full}トライデント{half}!{full}」{wait}",
-  "en": "",
+  "en": "\"Behold, the Final Trident!\"{wait}",
   "status": "todo"
  },
  {
@@ -7320,7 +7320,7 @@
    }
   ],
   "jp": "「見よ{half}、{kata}{full}キング{half}・{full}トライデント{half}!{full}」{wait}",
-  "en": "",
+  "en": "\"Behold, the King Trident!\"{wait}",
   "status": "todo"
  },
  {
@@ -7339,7 +7339,7 @@
    }
   ],
   "jp": "「見よ{half}、{kata}{full}コスモ{half}・{full}トライデント{half}!{full}」{wait}",
-  "en": "",
+  "en": "\"Behold, the Cosmo Trident!\"{wait}",
   "status": "todo"
  },
  {
@@ -7358,7 +7358,7 @@
    }
   ],
   "jp": "「見よ{half}、{kata}{full}ゴッド{half}・{full}トライデント{half}!{full}」{wait}",
-  "en": "",
+  "en": "\"Behold, the God Trident!\"{wait}",
   "status": "todo"
  },
  {
@@ -7377,7 +7377,7 @@
    }
   ],
   "jp": "「見よ{half}、{kata}{full}ハイパー{half}・{full}トライデント{half}!{full}」{wait}",
-  "en": "",
+  "en": "\"Behold, the Hyper Trident!\"{wait}",
   "status": "todo"
  },
  {
@@ -7396,7 +7396,7 @@
    }
   ],
   "jp": "「見よ{half}、{kata}{full}ウルトラ{half}・{full}トライデント{half}!{full}」{wait}",
-  "en": "",
+  "en": "\"Behold, the Ultra Trident!\"{wait}",
   "status": "todo"
  },
  {
@@ -7415,7 +7415,7 @@
    }
   ],
   "jp": "「見よ{half}、{kata}{full}ミラクル{half}・{full}トライデント{half}!{full}」{wait}",
-  "en": "",
+  "en": "\"Behold, the Miracle Trident!\"{wait}",
   "status": "todo"
  },
  {
@@ -7434,7 +7434,7 @@
    }
   ],
   "jp": "「見よ{half}、{kata}{full}スーパー{half}・{full}トライデント{half}!{full}」{wait}",
-  "en": "",
+  "en": "\"Behold, the Super Trident!\"{wait}",
   "status": "todo"
  },
  {
@@ -7453,7 +7453,7 @@
    }
   ],
   "jp": "{kata}ベトニー男爵{hira}の攻撃∥{nl}吸血{kata}コウモリ{hira}を{hsp}呼び寄せた∥{wait}",
-  "en": "",
+  "en": "Baron Betony attacks!! He summons a swarm of vampire bats!!{wait}",
   "status": "todo"
  },
  {
@@ -7472,7 +7472,7 @@
    }
   ],
   "jp": "怪盗{kata}ヒソップ{hira}の攻撃∥{nl}旋風一閃∥{hsp}{kata}ナイフ{hira}が飛ぶ∥{wait}",
-  "en": "",
+  "en": "Phantom Thief Hyssop attacks!! A flash, a whirlwind!! Knives fly!!{wait}",
   "status": "todo"
  },
  {
@@ -7491,7 +7491,7 @@
    }
   ],
   "jp": "{kata}セルリアック{hira}の攻撃∥{nl}天をも焦がす{hsp}爆烈{kata}ファイアー∥{wait}",
-  "en": "",
+  "en": "Celeriac attacks!! An exploding fire that scorches the very heavens!!{wait}",
   "status": "todo"
  },
  {
@@ -7510,7 +7510,7 @@
    }
   ],
   "jp": "{kata}マジョラム{hira}は{nl}{kata}サンダー{hira}の魔法を{hsp}使った∥{wait}",
-  "en": "",
+  "en": "Marjoram cast a thunder spell!!{wait}",
   "status": "todo"
  },
  {
@@ -7529,7 +7529,7 @@
    }
   ],
   "jp": "黒竜{kata}マンダー{hira}の攻撃∥{nl}暗闇の{kata}ブレス{hira}を{hsp}吐いた∥{wait}",
-  "en": "",
+  "en": "Black Dragon Mander attacks!! He breathes out darkness!!{wait}",
   "status": "todo"
  },
  {
@@ -7548,7 +7548,7 @@
    }
   ],
   "jp": "青竜{kata}ウォー{hira}の攻撃∥{nl}青酸の{kata}ブレス{hira}を{hsp}吐いた∥{wait}",
-  "en": "",
+  "en": "Blue Dragon Woad attacks!! He breathes out cyanide!!{wait}",
   "status": "todo"
  },
  {
@@ -7567,7 +7567,7 @@
    }
   ],
   "jp": "赤竜{kata}ルダー{hira}の攻撃∥{nl}炎の{kata}ブレス{hira}を{hsp}吐いた∥{wait}",
-  "en": "",
+  "en": "Red Dragon Ruddar attacks!! He breathes out flames!!{wait}",
   "status": "todo"
  },
  {
@@ -7586,7 +7586,7 @@
    }
   ],
   "jp": "{kata}コブラ{hira}は{nl}鋭い牙で{hsp}かみついた∥{wait}",
-  "en": "",
+  "en": "Cobra sank its sharp fangs in!!{wait}",
   "status": "todo"
  },
  {
@@ -7605,7 +7605,7 @@
    }
   ],
   "jp": "{kata}サイコロ大魔王{hira}は{nl}四角い頭を{hsp}投げつけた∥{wait}",
-  "en": "",
+  "en": "Dice Overlord threw his square head!!{wait}",
   "status": "todo"
  },
  {
@@ -7624,7 +7624,7 @@
    }
   ],
   "jp": "{kata}ダイスゴーレム{hira}は{nl}四角い頭を{hsp}投げつけた∥{wait}",
-  "en": "",
+  "en": "Dice Golem threw its square head!!{wait}",
   "status": "todo"
  },
  {
@@ -7643,7 +7643,7 @@
    }
   ],
   "jp": "半魚人の攻撃∥{nl}巨大な水柱を{hsp}吹き上げた∥{wait}",
-  "en": "",
+  "en": "Fishman attacks!! He sends up a gigantic pillar of water!!{wait}",
   "status": "todo"
  },
  {
@@ -7662,7 +7662,7 @@
    }
   ],
   "jp": "{kata}バーサクナイト{hira}の攻撃∥{nl}大地を揺るがす{hsp}狂気のやいば∥{wait}",
-  "en": "",
+  "en": "Berserk Knight attacks!! A blade of madness that shakes the earth!!{wait}",
   "status": "todo"
  },
  {
@@ -7681,7 +7681,7 @@
    }
   ],
   "jp": "巨人{kata}パラクレス{hira}は{nl}力まかせに{hsp}{kata}パンチ{hira}をだした∥{wait}",
-  "en": "",
+  "en": "Giant Paracles threw a punch with all his might!!{wait}",
   "status": "todo"
  },
  {
@@ -7700,7 +7700,7 @@
    }
   ],
   "jp": "{kata}オーガ{hira}は{nl}力まかせに{hsp}{kata}パンチ{hira}をだした∥{wait}",
-  "en": "",
+  "en": "Ogre threw a punch with brute force!!{wait}",
   "status": "todo"
  },
  {
@@ -7719,7 +7719,7 @@
    }
   ],
   "jp": "{kata}ミイラ男{hira}の攻撃∥{nl}あの世へ伸びる{hsp}呪いの{kata}テープ∥{wait}",
-  "en": "",
+  "en": "Mummy attacks!! Cursed wrappings that stretch all the way to the next world!!{wait}",
   "status": "todo"
  },
  {
@@ -7738,7 +7738,7 @@
    }
   ],
   "jp": "がいこつ騎士は{nl}{kata}サーベル{hira}を{hsp}振りおろした∥{wait}",
-  "en": "",
+  "en": "Skeleton Knight brought his saber down!!{wait}",
   "status": "todo"
  },
  {
@@ -7757,7 +7757,7 @@
    }
   ],
   "jp": "{kata}スケルトン{hira}は{nl}{kata}サーベル{hira}を{hsp}振りおろした∥{wait}",
-  "en": "",
+  "en": "Skeleton brought its saber down!!{wait}",
   "status": "todo"
  },
  {
@@ -7776,7 +7776,7 @@
    }
   ],
   "jp": "魔法使いは{nl}{kata}サンダー{hira}の魔法を{hsp}使った∥{wait}",
-  "en": "",
+  "en": "Wizard cast a thunder spell!!{wait}",
   "status": "todo"
  },
  {
@@ -7795,7 +7795,7 @@
    }
   ],
   "jp": "{kata}シーフ{hira}は{nl}{kata}ナイフ{hira}で突いた∥{wait}",
-  "en": "",
+  "en": "Thief lunged with a knife!!{wait}",
   "status": "todo"
  },
  {
@@ -7814,7 +7814,7 @@
    }
   ],
   "jp": "{kata}パイレーツ{hira}は{nl}{kata}ナイフ{hira}で突いた∥{wait}",
-  "en": "",
+  "en": "Pirate stabbed with a knife!!{wait}",
   "status": "todo"
  },
  {
@@ -7833,7 +7833,7 @@
    }
   ],
   "jp": "いたずら妖精は{nl}光の{kata}ダンス{hira}を{hsp}おどった∥{wait}",
-  "en": "",
+  "en": "Impish Fairy danced a dance of light!!{wait}",
   "status": "todo"
  },
  {
@@ -7852,7 +7852,7 @@
    }
   ],
   "jp": "{kata}ゴブリンキング{hira}は{nl}{kata}メイス{hira}を{hsp}たたきつけた∥{wait}",
-  "en": "",
+  "en": "Goblin King slammed his mace down!!{wait}",
   "status": "todo"
  },
  {
@@ -7871,7 +7871,7 @@
    }
   ],
   "jp": "{kata}ゴブリン{hira}は{nl}{kata}メイス{hira}を{hsp}たたきつけた∥{wait}",
-  "en": "",
+  "en": "Goblin took a hard swing with a mace!!{wait}",
   "status": "todo"
  },
  {
@@ -7911,7 +7911,7 @@
    }
   ],
   "jp": "{str}は{nl}{str}{macro:01}の{nl}勇姿を{hsp}見つめている{wait}",
-  "en": "",
+  "en": "{str} is gazing at Prince {str}'s gallant figure.{wait}",
   "status": "todo"
  },
  {
@@ -7930,7 +7930,7 @@
    }
   ],
   "jp": "{str}は{hsp}身がまえている{wait}",
-  "en": "",
+  "en": "{str} is on guard.{wait}",
   "status": "todo"
  },
  {
@@ -7949,7 +7949,7 @@
    }
   ],
   "jp": "{str}は{nl}{kata}チャンス{hira}を{hsp}うかがっている{wait}",
-  "en": "",
+  "en": "{str} is watching for a chance.{wait}",
   "status": "todo"
  },
  {
@@ -7968,7 +7968,7 @@
    }
   ],
   "jp": "{str}は{nl}戦況を{hsp}見守っている{wait}",
-  "en": "",
+  "en": "{str} is watching how the battle goes.{wait}",
   "status": "todo"
  },
  {
@@ -7987,7 +7987,7 @@
    }
   ],
   "jp": "{str}は{nl}やる気が{hsp}なくなった∥{wait}",
-  "en": "",
+  "en": "{str} doesn't feel like fighting anymore!!{wait}",
   "status": "todo"
  },
  {
@@ -8011,7 +8011,7 @@
    }
   ],
   "jp": "{str}は{nl}{kata}フヌケ{hira}に{hsp}なった∥{wait}",
-  "en": "",
+  "en": "{str} turned into a spineless wimp!!{wait}",
   "status": "todo"
  },
  {
@@ -8035,7 +8035,7 @@
    }
   ],
   "jp": "{str}は{nl}骨ぬきに{hsp}された∥{wait}",
-  "en": "",
+  "en": "{str} went completely weak at the knees!!{wait}",
   "status": "todo"
  },
  {
@@ -8059,7 +8059,7 @@
    }
   ],
   "jp": "{str}の{nl}攻撃力が{hsp}弱まった∥{wait}",
-  "en": "",
+  "en": "{str}'s attack power dropped!!{wait}",
   "status": "todo"
  },
  {
@@ -8078,7 +8078,7 @@
    }
   ],
   "jp": "{str}は{nl}やる気を{hsp}失った∥{wait}",
-  "en": "",
+  "en": "{str} lost all motivation!!{wait}",
   "status": "todo"
  },
  {
@@ -8097,7 +8097,7 @@
    }
   ],
   "jp": "{str}は{hsp}気おされた∥{nl}攻撃の{kata}サイコロ{hira}が{hsp}[82][50]個減った{wait}",
-  "en": "",
+  "en": "{str} was overawed!! One less attack die.{wait}",
   "status": "todo"
  },
  {
@@ -8116,7 +8116,7 @@
    }
   ],
   "jp": "{kata}ジンジャー{hira}は{half} {str}{full}に{nl}説教を{hsp}たれた∥{wait}",
-  "en": "",
+  "en": "Ginger gave {str} a good talking-to!!{wait}",
   "status": "todo"
  },
  {
@@ -8135,7 +8135,7 @@
    }
   ],
   "jp": "{kata}ローズマリー{hira}の{nl}色じかけ■{hsp}さく裂∥{wait}",
-  "en": "",
+  "en": "Rosemary's feminine wiles♥ hit with full force!!{wait}",
   "status": "todo"
  },
  {
@@ -8154,7 +8154,7 @@
    }
   ],
   "jp": "{kata}サフラン{hira}の{hsp}水晶玉から{nl}あふれる{hsp}不思議な光∥{wait}",
-  "en": "",
+  "en": "A mysterious light pours from Saffron's crystal ball!!{wait}",
   "status": "todo"
  },
  {
@@ -8173,7 +8173,7 @@
    }
   ],
   "jp": "{kata}ディル{hira}は{hsp}激しく{nl}鞭を{hsp}鳴らした∥{wait}",
-  "en": "",
+  "en": "Dill cracked her whip ferociously!!{wait}",
   "status": "todo"
  },
  {
@@ -8192,7 +8192,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}の{hsp}奏でる{nl}優しき{hsp}{kata}リュート{hira}の調べ∥{wait}",
-  "en": "",
+  "en": "Coriander plays a gentle melody on the lute!!{wait}",
   "status": "todo"
  },
  {
@@ -8211,7 +8211,7 @@
    }
   ],
   "jp": "{kata}カモミール{hira}は{hsp}怪しい薬を{nl}辺りに{hsp}ふりまいた∥{wait}",
-  "en": "",
+  "en": "Chamomile sprinkled a dubious potion all around!!{wait}",
   "status": "todo"
  },
  {
@@ -8230,7 +8230,7 @@
    }
   ],
   "jp": "{kata}カモミール{hira}は{nl}{str}{macro:01}に{nl}薬を{hsp}浴びせた∥{wait}",
-  "en": "",
+  "en": "Chamomile doused Prince {str} with a potion!!{wait}",
   "status": "todo"
  },
  {
@@ -8249,7 +8249,7 @@
    }
   ],
   "jp": "{str}は{nl}{str}{macro:01}に{nl}治ゆの魔法を{hsp}かけた∥{wait}",
-  "en": "",
+  "en": "{str} cast a healing spell on Prince {str}!!{wait}",
   "status": "todo"
  },
  {
@@ -8268,7 +8268,7 @@
    }
   ],
   "jp": "{str}は{nl}いきなり{hsp}逃げ出した∥{wait}",
-  "en": "",
+  "en": "{str} suddenly ran away!!{wait}",
   "status": "todo"
  },
  {
@@ -8287,7 +8287,7 @@
    }
   ],
   "jp": "{str}は{hsp}立ちすくんでいる{wait}",
-  "en": "",
+  "en": "{str} is frozen to the spot.{wait}",
   "status": "todo"
  },
  {
@@ -8306,7 +8306,7 @@
    }
   ],
   "jp": "{str}は{hsp}おびえている{ellip}{wait}",
-  "en": "",
+  "en": "{str} is trembling with fear…{wait}",
   "status": "todo"
  },
  {
@@ -8325,7 +8325,7 @@
    }
   ],
   "jp": "{str}の応援∥{wait}",
-  "en": "",
+  "en": "{str} is cheering!!{wait}",
   "status": "todo"
  },
  {
@@ -8344,7 +8344,7 @@
    }
   ],
   "jp": "{str}{macro:01}は{hsp}興奮した∥{nl}攻撃の{kata}サイコロ{hira}が{hsp}[82][50]個増えた∥{wait}",
-  "en": "",
+  "en": "Prince {str} got all fired up!! One more attack die!!{wait}",
   "status": "todo"
  },
  {
@@ -8363,7 +8363,7 @@
    }
   ],
   "jp": "{str}{macro:01}{nl}{kata}クリティカル{half}・{full}ヒット∥{wait}",
-  "en": "",
+  "en": "Prince {str}: critical hit!!{wait}",
   "status": "todo"
  },
  {
@@ -8382,7 +8382,7 @@
    }
   ],
   "jp": "{str}は{nl}{str}を{nl}撃破した∥{wait}",
-  "en": "",
+  "en": "{str} crushed {str}!!{wait}",
   "status": "todo"
  },
  {
@@ -8401,7 +8401,7 @@
    }
   ],
   "jp": "{str}は{nl}{str}を{nl}打ち倒した∥{wait}",
-  "en": "",
+  "en": "{str} struck down {str}!!{wait}",
   "status": "todo"
  },
  {
@@ -8420,7 +8420,7 @@
    }
   ],
   "jp": "{str}は{nl}{str}を{nl}やっつけた∥{wait}",
-  "en": "",
+  "en": "{str} beat {str}!!{wait}",
   "status": "todo"
  },
  {
@@ -8439,7 +8439,7 @@
    }
   ],
   "jp": "{str}{macro:01}の{hsp}大勝利∥{wait}",
-  "en": "",
+  "en": "A great victory for Prince {str}!!{wait}",
   "status": "todo"
  },
  {
@@ -8458,7 +8458,7 @@
    }
   ],
   "jp": "{str}は{nl}{str}を{nl}鮮やかに{hsp}しりぞけた∥{wait}",
-  "en": "",
+  "en": "{str} drove off {str} in style!!{wait}",
   "status": "todo"
  },
  {
@@ -8477,7 +8477,7 @@
    }
   ],
   "jp": "{str}は{nl}{str}を{nl}小指の先で{hsp}やっつけた∥{wait}",
-  "en": "",
+  "en": "{str} beat {str} with the tip of a little finger!!{wait}",
   "status": "todo"
  },
  {
@@ -8496,7 +8496,7 @@
    }
   ],
   "jp": "{str}は{nl}{str}の{kata}コト{hira}を{nl}百万回{half}、笑{full}った∥",
-  "en": "",
+  "en": "{str} laughed at {str} a million times!!",
   "status": "todo"
  },
  {
@@ -8515,7 +8515,7 @@
    }
   ],
   "jp": "{str}は{nl}{str}を{nl}こらしめた∥{wait}",
-  "en": "",
+  "en": "{str} taught {str} a lesson!!{wait}",
   "status": "todo"
  },
  {
@@ -8534,7 +8534,7 @@
    }
   ],
   "jp": "{str}は{nl}{str}を{nl}軽ーく{hsp}いなした∥{wait}",
-  "en": "",
+  "en": "{str} brushed {str} aside without breaking a sweat!!{wait}",
   "status": "todo"
  },
  {
@@ -8553,7 +8553,7 @@
    }
   ],
   "jp": "{str}は{nl}{str}に{nl}格の違いを{hsp}見せつけた∥{wait}",
-  "en": "",
+  "en": "{str} showed {str} who's in a class above!!{wait}",
   "status": "todo"
  },
  {
@@ -8572,7 +8572,7 @@
    }
   ],
   "jp": "{str}たちは{nl}敗走した{ellip}{wait}",
-  "en": "",
+  "en": "{str} and company fled in defeat…{wait}",
   "status": "todo"
  },
  {
@@ -8591,7 +8591,7 @@
    }
   ],
   "jp": "{str}と{nl}{str}は{nl}引き分けた{ellip}{wait}",
-  "en": "",
+  "en": "{str} and {str} fought to a draw…{wait}",
   "status": "todo"
  },
  {
@@ -8610,7 +8610,7 @@
    }
   ],
   "jp": "{str}は{nl}『気合の{kata}サイコロ』{hira}を{nl}{int:00}個{half}、足{full}した{wait}",
-  "en": "",
+  "en": "{str} added \"Spirit Dice\": {int:00}.{wait}",
   "status": "todo"
  },
  {
@@ -8629,7 +8629,7 @@
    }
   ],
   "jp": "{str}の{nl}体力が回復した{wait}",
-  "en": "",
+  "en": "{str} recovered some health.{wait}",
   "status": "todo"
  },
  {
@@ -8648,7 +8648,7 @@
    }
   ],
   "jp": "{str}は{nl}『{str}』を使った∥{wait}",
-  "en": "",
+  "en": "{str} used \"{str}\"!!{wait}",
   "status": "todo"
  },
  {
@@ -8667,7 +8667,7 @@
    }
   ],
   "jp": "{str}は{nl}やる気を{hsp}なくした∥{wait}",
-  "en": "",
+  "en": "{str} just doesn't care anymore!!{wait}",
   "status": "todo"
  },
  {
@@ -8855,7 +8855,7 @@
    }
   ],
   "jp": "アアアアット",
-  "en": "",
+  "en": "Aaaaat",
   "status": "todo",
   "notes": "battle test fighter name"
  },
@@ -8876,7 +8876,7 @@
    }
   ],
   "jp": "イイイイット",
-  "en": "",
+  "en": "Iiiiit",
   "status": "todo",
   "notes": "battle test fighter name"
  },
@@ -8897,7 +8897,7 @@
    }
   ],
   "jp": "オレガノ",
-  "en": "",
+  "en": "Oregano",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -8918,7 +8918,7 @@
    }
   ],
   "jp": "リンデン",
-  "en": "",
+  "en": "Linden",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -8939,7 +8939,7 @@
    }
   ],
   "jp": "バジル",
-  "en": "",
+  "en": "Basil",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -8960,7 +8960,7 @@
    }
   ],
   "jp": "マグワ[81][5B]ト",
-  "en": "",
+  "en": "Mugwort",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -8981,7 +8981,7 @@
    }
   ],
   "jp": "青ドラゴン",
-  "en": "",
+  "en": "Blue Dragon",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9002,7 +9002,7 @@
    }
   ],
   "jp": "緑ドラゴン",
-  "en": "",
+  "en": "Green Dragon",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9023,7 +9023,7 @@
    }
   ],
   "jp": "赤ドラゴン",
-  "en": "",
+  "en": "Red Dragon",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9044,7 +9044,7 @@
    }
   ],
   "jp": "黄ドラゴン",
-  "en": "",
+  "en": "Yellow Dragon",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9065,7 +9065,7 @@
    }
   ],
   "jp": "青ブタ",
-  "en": "",
+  "en": "Blue Pig",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9086,7 +9086,7 @@
    }
   ],
   "jp": "緑ブタ",
-  "en": "",
+  "en": "Green Pig",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9107,7 +9107,7 @@
    }
   ],
   "jp": "赤ブタ",
-  "en": "",
+  "en": "Red Pig",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9128,7 +9128,7 @@
    }
   ],
   "jp": "黄ブタ",
-  "en": "",
+  "en": "Yellow Pig",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9149,7 +9149,7 @@
    }
   ],
   "jp": "カモミ[81][5B]ル",
-  "en": "",
+  "en": "Chamomile",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9170,7 +9170,7 @@
    }
   ],
   "jp": "キャラウェイ",
-  "en": "",
+  "en": "Caraway",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9191,7 +9191,7 @@
    }
   ],
   "jp": "コリアンダ[81][5B]",
-  "en": "",
+  "en": "Coriander",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9212,7 +9212,7 @@
    }
   ],
   "jp": "アニス",
-  "en": "",
+  "en": "Anise",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9233,7 +9233,7 @@
    }
   ],
   "jp": "ディル",
-  "en": "",
+  "en": "Dill",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9254,7 +9254,7 @@
    }
   ],
   "jp": "フェンネル",
-  "en": "",
+  "en": "Fennel",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9275,7 +9275,7 @@
    }
   ],
   "jp": "マレイン",
-  "en": "",
+  "en": "Myeline",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9296,7 +9296,7 @@
    }
   ],
   "jp": "サフラン",
-  "en": "",
+  "en": "Saffron",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9317,7 +9317,7 @@
    }
   ],
   "jp": "クミン",
-  "en": "",
+  "en": "Cumin",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9338,7 +9338,7 @@
    }
   ],
   "jp": "ロ[81][5B]ズマリ[81][5B]",
-  "en": "",
+  "en": "Rosemary",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9359,7 +9359,7 @@
    }
   ],
   "jp": "ジンジャ[81][5B]",
-  "en": "",
+  "en": "Ginger",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9380,7 +9380,7 @@
    }
   ],
   "jp": "チコリ",
-  "en": "",
+  "en": "Chicory",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9401,7 +9401,7 @@
    }
   ],
   "jp": "ゴブリン",
-  "en": "",
+  "en": "Goblin",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9422,7 +9422,7 @@
    }
   ],
   "jp": "[82][A2][82][BD][82][B8][82][E7]妖精",
-  "en": "",
+  "en": "Impish Fairy",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9443,7 +9443,7 @@
    }
   ],
   "jp": "パイレ[81][5B]ツ",
-  "en": "",
+  "en": "Pirate",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9464,7 +9464,7 @@
    }
   ],
   "jp": "ミイラ男",
-  "en": "",
+  "en": "Mummy",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9485,7 +9485,7 @@
    }
   ],
   "jp": "バ[81][5B]サクナイト",
-  "en": "",
+  "en": "Berserk Knight",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9506,7 +9506,7 @@
    }
   ],
   "jp": "半魚人",
-  "en": "",
+  "en": "Fishman",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9527,7 +9527,7 @@
    }
   ],
   "jp": "ダイスゴ[81][5B]レム",
-  "en": "",
+  "en": "Dice Golem",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9548,7 +9548,7 @@
    }
   ],
   "jp": "サイコロ大魔王",
-  "en": "",
+  "en": "Dice Overlord",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9569,7 +9569,7 @@
    }
   ],
   "jp": "コブラ",
-  "en": "",
+  "en": "Cobra",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9590,7 +9590,7 @@
    }
   ],
   "jp": "赤竜ルダ[81][5B]",
-  "en": "",
+  "en": "Red Dragon Ruddar",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9611,7 +9611,7 @@
    }
   ],
   "jp": "青竜ウォ[81][5B]",
-  "en": "",
+  "en": "Blue Dragon Woad",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9632,7 +9632,7 @@
    }
   ],
   "jp": "黒竜マンダ[81][5B]",
-  "en": "",
+  "en": "Black Dragon Mander",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9653,7 +9653,7 @@
    }
   ],
   "jp": "マジョラム",
-  "en": "",
+  "en": "Marjoram",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9674,7 +9674,7 @@
    }
   ],
   "jp": "セルリアック",
-  "en": "",
+  "en": "Celeriac",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9695,7 +9695,7 @@
    }
   ],
   "jp": "怪盗ヒソップ",
-  "en": "",
+  "en": "Phantom Thief Hyssop",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9716,7 +9716,7 @@
    }
   ],
   "jp": "ベトニ[81][5B]男爵",
-  "en": "",
+  "en": "Baron Betony",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9737,7 +9737,7 @@
    }
   ],
   "jp": "ニゲラ王子",
-  "en": "",
+  "en": "Prince Nigella",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9758,7 +9758,7 @@
    }
   ],
   "jp": "悪霊チャ[81][5B]ビル",
-  "en": "",
+  "en": "Evil Spirit Chervil",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9779,7 +9779,7 @@
    }
   ],
   "jp": "用心棒アシダバ",
-  "en": "",
+  "en": "Bouncer Ashitaba",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9800,7 +9800,7 @@
    }
   ],
   "jp": "コ[81][5B]ン",
-  "en": "",
+  "en": "Corn",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9821,7 +9821,7 @@
    }
   ],
   "jp": "コックル",
-  "en": "",
+  "en": "Cockle",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9842,7 +9842,7 @@
    }
   ],
   "jp": "ゴブリンキング",
-  "en": "",
+  "en": "Goblin King",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9863,7 +9863,7 @@
    }
   ],
   "jp": "シ[81][5B]フ",
-  "en": "",
+  "en": "Thief",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9884,7 +9884,7 @@
    }
   ],
   "jp": "魔法使[82][A2]",
-  "en": "",
+  "en": "Wizard",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9905,7 +9905,7 @@
    }
   ],
   "jp": "スケルトン",
-  "en": "",
+  "en": "Skeleton",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9926,7 +9926,7 @@
    }
   ],
   "jp": "[82][AA][82][A2][82][B1][82][C2]騎士",
-  "en": "",
+  "en": "Skeleton Knight",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9947,7 +9947,7 @@
    }
   ],
   "jp": "タラゴン船長",
-  "en": "",
+  "en": "Captain Tarragon",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9968,7 +9968,7 @@
    }
   ],
   "jp": "タラゴソ船長",
-  "en": "",
+  "en": "Captain Tarragom",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -9989,7 +9989,7 @@
    }
   ],
   "jp": "オ[81][5B]ガ",
-  "en": "",
+  "en": "Ogre",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -10010,7 +10010,7 @@
    }
   ],
   "jp": "巨人パラクレス",
-  "en": "",
+  "en": "Giant Paracles",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -10031,7 +10031,7 @@
    }
   ],
   "jp": "ドッペル[82][AD][82][F1][82][61][82][77]",
-  "en": "",
+  "en": "Doppel-kun BX",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -10052,7 +10052,7 @@
    }
   ],
   "jp": "ドッペル[82][AD][82][F1][82][66][82][77]",
-  "en": "",
+  "en": "Doppel-kun GX",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -10073,7 +10073,7 @@
    }
   ],
   "jp": "ドッペル[82][AD][82][F1][82][71][82][77]",
-  "en": "",
+  "en": "Doppel-kun RX",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  },
@@ -10094,7 +10094,7 @@
    }
   ],
   "jp": "ドッペル[82][AD][82][F1][82][78][82][77]",
-  "en": "",
+  "en": "Doppel-kun YX",
   "status": "todo",
   "notes": "battle character/monster name (followed by ASCII .BIN filename)"
  }

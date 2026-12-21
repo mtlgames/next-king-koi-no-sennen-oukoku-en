@@ -37,7 +37,7 @@
    }
   ],
   "jp": "俺の名は{half}、{kata}{full}ルダー",
-  "en": "",
+  "en": "The name's Ruddar.",
   "status": "todo"
  },
  {
@@ -57,7 +57,7 @@
    }
   ],
   "jp": "おせっかいな{hsp}あんたの先祖の{nl}おかげで　三百年も壷の中に{nl}閉じ込められていた{hsp}{kata}マヌケ{hira}な竜さ",
-  "en": "",
+  "en": "I'm the dumb dragon who got stuck in a jar for three hundred years, thanks to that meddlin' ancestor o' yours.",
   "status": "todo"
  },
  {
@@ -77,7 +77,7 @@
    }
   ],
   "jp": "俺は{hsp}人間を見ると{half}、{nl}急{full}に{hsp}腹{kata}ペコ{hira}になるんだよ！{nl}{kata}ケケケ{ellip}",
-  "en": "",
+  "en": "Every time I lay eyes on a human, I get hungry all of a sudden! Kekeke…",
   "status": "todo"
  },
  {
@@ -97,7 +97,7 @@
    }
   ],
   "jp": "人間の男よ{half}、{nl}同{full}じ女に{hsp}二度裏切られたことは{nl}あるかい？{hsp}{kata}ケケケ{ellip}",
-  "en": "",
+  "en": "Hey, human man. Ever been betrayed twice by the same woman? Kekeke…",
   "status": "todo"
  },
  {
@@ -117,7 +117,7 @@
    }
   ],
   "jp": "俺は今{half}、{full}ちょうどそんな気分だ{kata}ゼ{nl}{hira}だから{hsp}あんたを殺す！",
-  "en": "",
+  "en": "That's just about the mood I'm in right now. So I'm gonna kill ya!",
   "status": "todo"
  },
  {
@@ -137,7 +137,7 @@
    }
   ],
   "jp": "ちがうなあ{ellip}",
-  "en": "",
+  "en": "Nah, that ain't right…",
   "status": "todo"
  },
  {
@@ -157,7 +157,7 @@
    }
   ],
   "jp": "俺を{hsp}殺してもいいのは{ellip}{nl}その女じゃ{hsp}ねぇんだけどな{ellip}{nl}{kata}ケケケ{ellip}{hsp}{hira}まあ{half}、{full}いいや",
-  "en": "",
+  "en": "The one who gets to kill me… ain't that woman there… Kekeke… Ah well, who cares.",
   "status": "todo"
  },
  {
@@ -177,7 +177,7 @@
    }
   ],
   "jp": "人間の{ellip}{hsp}男よ{ellip}{nl}女にだけは{hsp}気をつけな{ellip}{nl}{kata}ケケケ{ellip}",
-  "en": "",
+  "en": "Human… man… Watch yourself around women, if nothin' else… Kekeke…",
   "status": "todo"
  },
  {
@@ -197,7 +197,7 @@
    }
   ],
   "jp": "魔物の俺の{hsp}言うことなど{ellip}{nl}信用できねぇ{hsp}かもしれないが{ellip}",
-  "en": "",
+  "en": "Maybe ya can't trust… the word of a demon like me…",
   "status": "todo"
  },
  {
@@ -217,7 +217,7 @@
    }
   ],
   "jp": "あんたの隣の女を{hsp}信じるよりは{ellip}{nl}よほどましな{hsp}死に方ができる{kata}ゼ{ellip}{nl}ケケケ{ellip}",
-  "en": "",
+  "en": "…but you'll die a whole lot prettier… than if ya trust that woman next to ya… Kekeke…",
   "status": "todo"
  },
  {
@@ -237,7 +237,7 @@
    }
   ],
   "jp": "えっ{half}!? 私{full}が{kata}ウソ{hira}つきですって！{nl}どさくさにまぎれて{nl}人聞きの悪い{kata}コト{half}、言{hira}{full}わないでよ！",
-  "en": "",
+  "en": "Whaaat!? Me, a liar!? Don't you go slipping in nasty things about people in all the confusion!",
   "status": "todo"
  },
  {
@@ -257,7 +257,7 @@
    }
   ],
   "jp": "田舎じゃ「正直{kata}クミン」{hira}って{nl}呼ばれてたん{hsp}ですからねーだ！",
-  "en": "",
+  "en": "I'll have you know that back in the country, they called me \"Honest Cumin\"! So there!",
   "status": "todo"
  },
  {
@@ -361,7 +361,7 @@
    }
   ],
   "jp": "お{half}、終{full}わったあああ{ellip}{nl}やった{half}、{full}やった{half}、{full}やったあ！",
-  "en": "",
+  "en": "I-it's overrr… We did it, we did it, we did it!",
   "status": "todo"
  },
  {
@@ -408,7 +408,7 @@
    }
   ],
   "jp": "私{half}、{full}ずっと待ってたのよ{nl}この忌まわしい{hsp}{kata}マスク{hira}を{nl}取ってくれる人が{hsp}現れる日を",
-  "en": "",
+  "en": "I've been waiting all this time for the day when someone would come and take this hateful mask off me!",
   "status": "todo"
  },
  {
@@ -428,7 +428,7 @@
    }
   ],
   "jp": "何度も何度も{hsp}夢に見たわ！{nl}ああ{half}、{prince}{macro:00}、{nl}{full}まさか{hsp}あなただったなんて！",
-  "en": "",
+  "en": "I dreamed of it, over and over again! Oh, Prince {prince}, to think that it was you!",
   "status": "todo"
  },
  {
@@ -448,7 +448,7 @@
    }
   ],
   "jp": "この気持ち{half}、声{full}にせずにいられない{nl}あなたが{hsp}私のこと嫌いでもいい！{nl}愛してるわ{half}、世界中{full}で一番好きよ！",
-  "en": "",
+  "en": "I can't keep these feelings inside! I don't care if you hate me! I love you, more than anyone in the world!",
   "status": "todo"
  },
  {
@@ -468,7 +468,7 @@
    }
   ],
   "jp": "ああ{half}、私{full}の{prince}{macro:00}{half}、{nl}{full}お願いを聞いて！{hsp}{kata}マスク{hira}がはずれた{nl}その瞬間に{hsp}{kata}キス{hira}してちょうだい！",
-  "en": "",
+  "en": "Oh, my Prince {prince}, grant me one wish! The very moment this mask comes off, kiss me!",
   "status": "todo"
  },
  {
@@ -488,7 +488,7 @@
    }
   ],
   "jp": "{kata}マスク{hira}をつけて{half}、生{full}まれてきたんだもの{nl}額も頬も鼻も{ellip}{hsp}{kata}ホント{hira}は唇も{nl}ぜーんぶ{half}、{kata}{full}ファーストキス{hira}よ！",
-  "en": "",
+  "en": "I was born wearing this mask, you know! Forehead, cheeks, nose… and yes, lips too! They'll all be first kisses!",
   "status": "todo"
  },
  {
@@ -508,7 +508,7 @@
    }
   ],
   "jp": "{page}{delay:1E}{kata}ヒューヒュー{half}、{hira}{full}お熱いねぇ{nl}おふたりさん{ellip}{nl}若いって{half}、{full}いいねぇ{ellip}{nl}{ellip}{ellip}{ellip}{ellip}{ellip}",
-  "en": "",
+  "en": "{page}{delay:1E}Whoo-whoo, hot stuff, you two… Ah, to be young… ……………",
   "status": "todo"
  },
  {
@@ -549,7 +549,7 @@
    }
   ],
   "jp": "{page}{delay:1E}聞こえなかった？{nl}もう一度{half}、言{full}おっか？{nl}{ellip}{ellip}{ellip}{ellip}{ellip}",
-  "en": "",
+  "en": "{page}{delay:1E}Didn't you hear me? Shall I say it again? ……………",
   "status": "todo"
  },
  {
@@ -596,7 +596,7 @@
    }
   ],
   "jp": "{kata}オレ{hira}を倒したくらいじゃ{nl}そいつは{hsp}はずれねぇって{half}、{nl}言{full}ったんだよお！{hsp}{kata}クククク{ellip}",
-  "en": "",
+  "en": "I said, just beating me isn't gonna make that thing come offff! Kukukuku…",
   "status": "todo"
  },
  {
@@ -616,7 +616,7 @@
    }
   ],
   "jp": "だけど{kata}オレ{half}、{full}キミ{hira}たちを見てて{nl}感動しちゃった！{hsp}だから{ellip}{nl}その{kata}マスク{hira}のはずし方{half}、教{full}えるよ",
-  "en": "",
+  "en": "But you know, watching you two got me all choked up! So… I'll tell you how to get that mask off.",
   "status": "todo"
  },
  {
@@ -636,7 +636,7 @@
    }
   ],
   "jp": "{kata}カンタン{half}、{full}カンタン{half}、{full}カンタンタン！",
-  "en": "",
+  "en": "It's easy, easy, easy-peasy-peasy!",
   "status": "todo"
  },
  {
@@ -656,7 +656,7 @@
    }
   ],
   "jp": "{kata}キャラウェイ！{hsp}{hira}おまえを心から{nl}愛してくれる男が{hsp}現れさえすれば{half}、{nl}{full}その{kata}マスク{hira}は{half}、自然{full}に消えるよ",
-  "en": "",
+  "en": "Caraway! The moment a man comes along who loves you from the heart, that mask'll vanish all on its own.",
   "status": "todo"
  },
  {
@@ -676,7 +676,7 @@
    }
   ],
   "jp": "そんな醜い{kata}マスク{hira}を{hsp}つけた女を{nl}愛してくれる{hsp}物好きな男が{nl}果してこの世に{hsp}いるや否や！",
-  "en": "",
+  "en": "Is there, or is there not, in all this world a man odd enough to love a woman in such an ugly mask?",
   "status": "todo"
  },
  {
@@ -696,7 +696,7 @@
    }
   ],
   "jp": "その答は{half}、{kata}{full}キャラウェイ！{nl}{hira}おまえが{hsp}誰より知ってるよなあ？{nl}{kata}ククク{ellip}{hsp}ククク{ellip}{hsp}ククク{ellip}",
-  "en": "",
+  "en": "And the answer, Caraway! You know it better than anybody, don'tcha? Kukuku… Kukuku… Kukuku…",
   "status": "todo"
  },
  {
@@ -716,7 +716,7 @@
    }
   ],
   "jp": "おまえなんか{ellip}",
-  "en": "",
+  "en": "You…",
   "status": "todo"
  },
  {
@@ -736,7 +736,7 @@
    }
   ],
   "jp": "おまえなんか！{hsp}おまえなんか！{nl}おまえなんか{ellip}{hsp}{kata}チクショー{ellip}",
-  "en": "",
+  "en": "Damn you! Damn you! Damn you… Damn it all…",
   "status": "todo"
  },
  {
@@ -756,7 +756,7 @@
    }
   ],
   "jp": "{kata}アハハハ{ellip}{hsp}何{hira}やってるんだろ{half}、私{full}？{nl}この{macro:02}に{half} {prince}{macro:00}{full}と{nl}来たこと{half}、少{full}しだけ後悔しています",
-  "en": "",
+  "en": "Ahahaha… What am I doing? I do regret, just a little, coming on this adventure with you, Prince {prince}.",
   "status": "todo"
  },
  {
@@ -776,7 +776,7 @@
    }
   ],
   "jp": "{prince}{macro:00}じゃなけりゃ{half}、{nl}{full}ここで{hsp}死ねたのに{ellip}",
-  "en": "",
+  "en": "Were it anyone but you, Prince {prince}, I could have died here…",
   "status": "todo"
  },
  {
@@ -817,7 +817,7 @@
    }
   ],
   "jp": "私{half}、投票{full}しなきゃ！{nl}王様になれると{hsp}いいですね",
-  "en": "",
+  "en": "But I have a vote to cast! I hope you will become king.",
   "status": "todo"
  },
  {
@@ -837,7 +837,7 @@
    }
   ],
   "jp": "ほ{kata}ォー{half}、{hira}{full}その{kata}マスク{ellip}{nl}クックックックック",
-  "en": "",
+  "en": "Ohhh, that mask… Kukkukkukkukku…",
   "status": "todo"
  },
  {
@@ -857,7 +857,7 @@
    }
   ],
   "jp": "{kata}ゴールデンロッド家{hira}のね{kata}ェー",
-  "en": "",
+  "en": "You're one of the Goldenrods, aren'tcha?",
   "status": "todo"
  },
  {
@@ -877,7 +877,7 @@
    }
   ],
   "jp": "あの時、お腹の中に居たのが{nl}お{kata}ネェ{hira}ちゃんかい？",
-  "en": "",
+  "en": "So the one in Mommy's tummy that day was you, missy?",
   "status": "todo"
  },
  {
@@ -897,7 +897,7 @@
    }
   ],
   "jp": "{kata}クックックック{ellip}{nl}{hira}いやま{kata}ァー{hsp}大{hira}きくなったね{kata}ェー",
-  "en": "",
+  "en": "Kukkukkukku… My, my, haven't you gotten biiig?",
   "status": "todo"
  },
  {
@@ -917,7 +917,7 @@
    }
   ],
   "jp": "お{kata}ネェ{hira}ちゃん{half}。 {full}その{kata}マスク{hira}お似合いだよ{half}。",
-  "en": "",
+  "en": "That mask looks good on you, missy.",
   "status": "todo"
  },
  {
@@ -937,7 +937,7 @@
    }
   ],
   "jp": "ありゃ！{hsp}こいつは驚いた！",
-  "en": "",
+  "en": "Whoa! Now this is a surprise!",
   "status": "todo"
  },
  {
@@ -957,7 +957,7 @@
    }
   ],
   "jp": "たかだが二十年{half}、壷{full}の中に{nl}いただけなのに{hsp}ずいぶんと{nl}発展家の{macro:01}が{hsp}現れたもんだ",
-  "en": "",
+  "en": "I'm stuck in a jar for a measly twenty years, and out pops a prince who really gets around!",
   "status": "todo"
  },
  {
@@ -977,7 +977,7 @@
    }
   ],
   "jp": "お{kata}ネエ{hira}ちゃん{half}、{kata}{full}シャレ{hira}になんないから{nl}おじちゃんには{nl}お手柔らかに{hsp}頼むよ",
-  "en": "",
+  "en": "Missy, this is no joke, so go easy on your old uncle, pretty please?",
   "status": "todo"
  },
  {
@@ -997,7 +997,7 @@
    }
   ],
   "jp": "最初に{hsp}言っとくけど{nl}一発で倒せなきゃ{nl}{kata}オレ{hira}は{hsp}{kata}トンズラ{hira}こくよ",
-  "en": "",
+  "en": "I'll tell you right up front. If you don't take me down in one hit, I'm gonna skedaddle.",
   "status": "todo"
  },
  {
@@ -1017,7 +1017,7 @@
    }
   ],
   "jp": "逃げるのは{hsp}{kata}ヒキョー{hira}だとは{nl}{kata}ゼンゼン{hsp}思{hira}わないよ",
-  "en": "",
+  "en": "And I don't think running away is cowardly, not one teensy bit.",
   "status": "todo"
  },
  {
@@ -1037,7 +1037,7 @@
    }
   ],
   "jp": "だって{kata}オレ{half}、{nl}騎士{hira}{full}でも{hsp}戦士でもない{kata}モン{hira}ね！",
-  "en": "",
+  "en": "'Cause I'm no knight, and I'm no warrior, so there!",
   "status": "todo"
  },
  {
@@ -1057,7 +1057,7 @@
    }
   ],
   "jp": "{kata}ケッ{ellip}{hsp}二十年待{hira}って{nl}やっと{kata}シャバ{hira}に{hsp}出られたのに{nl}{kata}オレ{hira}は{hsp}もう死ぬのか{ellip}",
-  "en": "",
+  "en": "Tch… I waited twenty years to finally get out of the slammer, and I'm dead already…?",
   "status": "todo"
  },
  {
@@ -1077,7 +1077,7 @@
    }
   ],
   "jp": "あぁ{ellip}{hsp}これじゃ{ellip}",
-  "en": "",
+  "en": "Aaah… At this rate…",
   "status": "todo"
  },
  {
@@ -1097,7 +1097,7 @@
    }
   ],
   "jp": "これじゃあああ{ellip}！",
-  "en": "",
+  "en": "At this raaaate…!",
   "status": "todo"
  },
  {
@@ -1117,7 +1117,7 @@
    }
   ],
   "jp": "{kata}ミーンミーン{nl}ミンミンゼミ{hira}のほうが{hsp}まだ{kata}マシ{hira}だ{ellip}",
-  "en": "",
+  "en": "Meeen-meeen… Even a cicada gets a better deal than this…",
   "status": "todo"
  },
  {
@@ -1137,7 +1137,7 @@
    }
   ],
   "jp": "じゃ{hsp}またね！{hsp}{kata}チャオ∥",
-  "en": "",
+  "en": "Well, see ya! Ciao!!",
   "status": "todo"
  }
 ]

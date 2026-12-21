@@ -16,7 +16,7 @@
    }
   ],
   "jp": "誰と戦いますか？{nl}{cy:06}",
-  "en": "",
+  "en": "Fight whom?{nl}{cy:06}",
   "status": "todo"
  },
  {
@@ -36,7 +36,7 @@
    }
   ],
   "jp": "{choice}戦わない",
-  "en": "",
+  "en": "{choice}Don't fight",
   "status": "todo"
  },
  {
@@ -119,7 +119,7 @@
    }
   ],
   "jp": "休養しますか？",
-  "en": "",
+  "en": "Take a rest?",
   "status": "todo"
  },
  {
@@ -139,7 +139,7 @@
    }
   ],
   "jp": "{choice}{cx:02}使　う{nl}{choice}{cx:02}捨てる",
-  "en": "",
+  "en": "{choice}{cx:02}Use{nl}{choice}{cx:02}Discard",
   "status": "todo"
  },
  {
@@ -159,7 +159,7 @@
    }
   ],
   "jp": "{prince}{macro:01}{half}、{nl}今日{full}はお休み{wait}",
-  "en": "",
+  "en": "Prince {prince} is resting today.{wait}",
   "status": "todo"
  },
  {
@@ -458,7 +458,7 @@
    }
   ],
   "jp": "木曜から日曜の四日間は{half}、{macro:02}{full}よ！",
-  "en": "",
+  "en": "The four days from Thursday to Sunday are for adventure!",
   "status": "todo"
  },
  {
@@ -478,7 +478,7 @@
    }
   ],
   "jp": "怪物を倒せば{half}、女{full}の子は「{kata}イヤ[7E]ン{half}、{nl}{macro:00}{hira}{full}ったら凄[7E]い！」状態に{nl}なっちゃうから{half}、{kata}{full}ポイント高{hira}いわよ！",
-  "en": "",
+  "en": "Beat a monster and the girls go all \"Eeek, Prince, you're amaaazing!\" So it's worth big points!",
   "status": "todo"
  },
  {
@@ -498,7 +498,7 @@
    }
   ],
   "jp": "女の子たちに{hsp}{kata}プレゼント{hira}したら{nl}喜びそうな{hsp}宝物も{nl}どんどん{hsp}集めなきゃね！",
-  "en": "",
+  "en": "And you've gotta collect lots and lots of treasures that the girls would love to get as presents!",
   "status": "todo"
  },
  {
@@ -518,7 +518,7 @@
    }
   ],
   "jp": "{kata}ライバル{hira}に{hsp}出し抜かれるとか{half}、{nl}弱{full}い怪物に負けるとか{half}、女{full}の子の前じゃ{nl}{kata}ダッサ{hira}いとこは{half}、見{full}せないように！",
-  "en": "",
+  "en": "Getting outfoxed by a rival, losing to some wimpy monster… Don't let the girls see you looking that lame!",
   "status": "todo"
  },
  {
@@ -538,7 +538,7 @@
    }
   ],
   "jp": "{kata}カッコ{hira}よく決めようね{half}、{nl}{full}お兄ちゃんたち！",
-  "en": "",
+  "en": "So look cool out there, big brothers!",
   "status": "todo"
  },
  {
@@ -690,7 +690,7 @@
    }
   ],
   "jp": "宝箱には{nl}『{str}』が{nl}入っていた{wait}",
-  "en": "",
+  "en": "Inside the chest was \"{str}\".{wait}",
   "status": "todo"
  },
  {
@@ -710,7 +710,7 @@
    }
   ],
   "jp": "宝箱は{nl}空っぽだった∥{wait}",
-  "en": "",
+  "en": "The chest was empty!!{wait}",
   "status": "todo"
  },
  {
@@ -793,7 +793,7 @@
    }
   ],
   "jp": "{prince}{macro:01}たちは{nl}思わぬ場所に{hsp}突然{half}、移動{full}した！{wait}",
-  "en": "",
+  "en": "Prince {prince}'s party was suddenly sent to a surprise spot!{wait}",
   "status": "todo"
  },
  {
@@ -813,7 +813,7 @@
    }
   ],
   "jp": "近くの魔物は{nl}{prince}{macro:01}に{nl}ねらいを変えた！{wait}",
-  "en": "",
+  "en": "Nearby monsters are now after Prince {prince}!{wait}",
   "status": "todo"
  },
  {
@@ -833,7 +833,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:01}に{nl}『{c16:0E}』を{nl}あげてしまった{ellip}{wait}",
-  "en": "",
+  "en": "{c16:0E} went to Prince {c16:0D}…{wait}",
   "status": "todo"
  },
  {
@@ -853,7 +853,7 @@
    }
   ],
   "jp": "宝箱には{half}、呪{full}いの{kata}ワナ{hira}が{nl}かかっていた∥",
-  "en": "",
+  "en": "The chest was rigged with a cursed trap!!",
   "status": "todo"
  },
  {
@@ -873,7 +873,7 @@
    }
   ],
   "jp": "{c16:05}は{half}、{kata}{full}サイコロ[82][50]個分{nl}{c16:0D}{macro:01}{hira}から{nl}{prince}{macro:01}に心変わりした{ellip}{wait}",
-  "en": "",
+  "en": "One die's worth of {c16:05}'s heart has strayed from Prince {c16:0D} to Prince {prince}…{wait}",
   "status": "todo"
  },
  {
@@ -893,7 +893,7 @@
    }
   ],
   "jp": "近くから{hsp}魔物の気配が{nl}消え去った{half}!{wait}",
-  "en": "",
+  "en": "All signs of monsters nearby have vanished!{wait}",
   "status": "todo"
  },
  {
@@ -913,7 +913,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:01}から{nl}『{c16:0E}』を{nl}もらってしまった∥{wait}",
-  "en": "",
+  "en": "Ended up with \"{c16:0E}\" from Prince {c16:0D}!!{wait}",
   "status": "todo"
  },
  {
@@ -933,7 +933,7 @@
    }
   ],
   "jp": "次の日{half}、{nl}魔物{full}をすり抜けて{nl}移動できる∥{wait}",
-  "en": "",
+  "en": "Tomorrow, you can slip right past monsters!!{wait}",
   "status": "todo"
  },
  {
@@ -953,7 +953,7 @@
    }
   ],
   "jp": "宝箱には{half}、祝福{full}の魔法が{nl}かかっていた∥",
-  "en": "",
+  "en": "The chest held a magic blessing!!",
   "status": "todo"
  },
  {
@@ -994,7 +994,7 @@
    }
   ],
   "jp": "{str}{macro:01}は{nl}『{str}』を{nl}{int:00}個{half}、足{full}した∥{wait}",
-  "en": "",
+  "en": "{str} added {str}: {int:00}!!{wait}",
   "status": "todo"
  },
  {
@@ -1014,7 +1014,7 @@
    }
   ],
   "jp": "{prince}{macro:01}たちは{nl}{c16:0D}{macro:01}たちの{nl}すぐそばに{hsp}移動した！{wait}",
-  "en": "",
+  "en": "Prince {prince}'s party moved right next to Prince {c16:0D}'s party!{wait}",
   "status": "todo"
  },
  {
@@ -1034,7 +1034,7 @@
    }
   ],
   "jp": "突然{half}、四人{full}の{macro:01}たちの場所が{nl}入れ替わった∥{wait}",
-  "en": "",
+  "en": "Suddenly, the four princes all switched places!!{wait}",
   "status": "todo"
  },
  {
@@ -1054,7 +1054,7 @@
    }
   ],
   "jp": "{prince}{macro:01}たちは{nl}{kata}スタート地点{hira}へ{hsp}急行した！{wait}",
-  "en": "",
+  "en": "Prince {prince}'s party rushed back to the start!{wait}",
   "status": "todo"
  },
  {
@@ -1074,7 +1074,7 @@
    }
   ],
   "jp": "{prince}{macro:01}は{nl}{c16:05}に{nl}『{c16:0E}』を奪われた！{wait}",
-  "en": "",
+  "en": "Prince {prince} had \"{c16:0E}\" snatched away by {c16:05}!{wait}",
   "status": "todo"
  },
  {
@@ -1094,7 +1094,7 @@
    }
   ],
   "jp": "近くにいた魔物は{nl}眠ってしまった{half}!{wait}",
-  "en": "",
+  "en": "Nearby monsters fell asleep!{wait}",
   "status": "todo"
  },
  {
@@ -1114,7 +1114,7 @@
    }
   ],
   "jp": "近くにいた魔物は{nl}動けなくなった{half}!{wait}",
-  "en": "",
+  "en": "Nearby monsters can't move a muscle!{wait}",
   "status": "todo"
  },
  {
@@ -1134,7 +1134,7 @@
    }
   ],
   "jp": "{prince}{macro:01}たちは{nl}気配を絶った{half}!{wait}",
-  "en": "",
+  "en": "Prince {prince}'s party went into hiding!{wait}",
   "status": "todo"
  },
  {
@@ -1154,7 +1154,7 @@
    }
   ],
   "jp": "{prince}{macro:01}の{nl}攻撃の{kata}サイコロ{hira}が{hsp}[82][50]個増えた{half}!{wait}",
-  "en": "",
+  "en": "Prince {prince} gained 1 attack die!{wait}",
   "status": "todo"
  },
  {
@@ -1174,7 +1174,7 @@
    }
   ],
   "jp": "{prince}{macro:01}の{nl}攻撃の{kata}サイコロ{hira}が{hsp}[82][50]個減った{half}!{wait}",
-  "en": "",
+  "en": "Prince {prince} lost 1 attack die!{wait}",
   "status": "todo"
  },
  {
@@ -1194,7 +1194,7 @@
    }
   ],
   "jp": "{prince}{macro:01}は{nl}{c16:0C}から{nl}『{c16:0E}』を受け取った！{wait}",
-  "en": "",
+  "en": "Prince {prince} received \"{c16:0E}\" from {c16:0C}!{wait}",
   "status": "todo"
  },
  {
@@ -1214,7 +1214,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:01}は{nl}『{c16:0E}』がないことに{nl}気がついた{ellip}{wait}",
-  "en": "",
+  "en": "Prince {c16:0D} noticed that \"{c16:0E}\" had gone missing…{wait}",
   "status": "todo"
  },
  {
@@ -1234,7 +1234,7 @@
    }
   ],
   "jp": "{prince}{macro:01}は{hsp}もう一度{half}、{nl}移動{full}できるようになった！{wait}",
-  "en": "",
+  "en": "Prince {prince} can now move one more time!{wait}",
   "status": "todo"
  },
  {
@@ -1254,7 +1254,7 @@
    }
   ],
   "jp": "{prince}{macro:01}たちは{nl}後戻りした{half}!{wait}",
-  "en": "",
+  "en": "Prince {prince}'s party turned back!{wait}",
   "status": "todo"
  },
  {
@@ -1274,7 +1274,7 @@
    }
   ],
   "jp": "近くの魔物は{nl}{prince}{macro:01}に{nl}ねらいを変えた！{wait}",
-  "en": "",
+  "en": "Nearby monsters are now after Prince {prince}!{wait}",
   "status": "todo"
  },
  {
@@ -1294,7 +1294,7 @@
    }
   ],
   "jp": "{c16:0C}は{hsp}逃げ出した！{wait}",
-  "en": "",
+  "en": "{c16:0C} ran away!{wait}",
   "status": "todo"
  },
  {
@@ -1592,7 +1592,7 @@
    }
   ],
   "jp": "{prince}{macro:01}は{half}、{nl}祝福{full}を受けた∥{wait}",
-  "en": "",
+  "en": "Prince {prince} was blessed!!{wait}",
   "status": "todo"
  },
  {
@@ -1612,7 +1612,7 @@
    }
   ],
   "jp": "{prince}{macro:01}は{half}、{nl}呪{full}いを受けた∥{wait}",
-  "en": "",
+  "en": "Prince {prince} was cursed!!{wait}",
   "status": "todo"
  },
  {
@@ -1632,7 +1632,7 @@
    }
   ],
   "jp": "{str}は{nl}{prince}{macro:01}の{hsp}{kata}アイテム{hira}を{nl}盗んで逃げた∥{wait}",
-  "en": "",
+  "en": "{str} stole an item from Prince {prince} and ran!!{wait}",
   "status": "todo"
  },
  {
@@ -1652,7 +1652,7 @@
    }
   ],
   "jp": "{str}は{nl}どこかへ{hsp}逃げ去った∥{wait}",
-  "en": "",
+  "en": "{str} fled to who knows where!!{wait}",
   "status": "todo"
  },
  {
@@ -1672,7 +1672,7 @@
    }
   ],
   "jp": "{str}{macro:01}は{nl}{kata}レベルアップ{hira}した∥",
-  "en": "",
+  "en": "Level up, Prince {str}!!",
   "status": "todo"
  },
  {
@@ -1692,7 +1692,7 @@
    }
   ],
   "jp": "{prince}{macro:01}は{nl}みんなの声援を{hsp}受けた∥{wait}",
-  "en": "",
+  "en": "Everyone cheered for Prince {prince}!!{wait}",
   "status": "todo"
  },
  {
@@ -1733,7 +1733,7 @@
    }
   ],
   "jp": "{prince}{macro:01}が{hsp}この{macro:02}中に{nl}開く宝箱からは{hsp}呪いも魔物も{nl}でなくなった∥{wait}",
-  "en": "",
+  "en": "Chests Prince {prince} opens on this adventure will hold no more curses or monsters!!{wait}",
   "status": "todo"
  },
  {
@@ -1753,7 +1753,7 @@
    }
   ],
   "jp": "なぜか{half}、{str}{macro:01}{full}への{nl}女の子たち全員の{nl}好感度が{hsp}ＤＯＷＮした{ellip}{wait}",
-  "en": "",
+  "en": "Oddly, all girls' affection for Prince {str} went DOWN…{wait}",
   "status": "todo"
  },
  {
@@ -1773,7 +1773,7 @@
    }
   ],
   "jp": "{prince}{macro:01}が{hsp}この{macro:02}中に{nl}開く宝箱は{half}、{full}すべて空っぽになった∥{half}{page}",
-  "en": "",
+  "en": "All chests Prince {prince} opens on this adventure will be empty!!{page}",
   "status": "todo"
  },
  {
@@ -1793,7 +1793,7 @@
    }
   ],
   "jp": "{prince}{macro:01}たちは{nl}毒を受けて{nl}{kata}マヒ{hira}してしまった∥{wait}",
-  "en": "",
+  "en": "Poison paralyzed Prince {prince}'s party!!{wait}",
   "status": "todo"
  },
  {
@@ -1813,7 +1813,7 @@
    }
   ],
   "jp": "{str}は{nl}分裂してしまった{ellip}{wait}",
-  "en": "",
+  "en": "{str} went and split in two…{wait}",
   "status": "todo"
  },
  {
@@ -1854,7 +1854,7 @@
    }
   ],
   "jp": "{str}{macro:01}は{half}、{nl}{str}{macro:01}{full}の{nl}『{str}』を奪った{wait}",
-  "en": "",
+  "en": "Prince {str} stole Prince {str}'s \"{str}\".{wait}",
   "status": "todo"
  },
  {
@@ -1874,7 +1874,7 @@
    }
   ],
   "jp": "{prince}{macro:01}の{nl}体力は{half} {int:00}{kata}{full}ポイント回復{hira}した！{wait}",
-  "en": "",
+  "en": "Prince {prince} recovered {int:00} HP!{wait}",
   "status": "todo"
  },
  {
@@ -1894,7 +1894,7 @@
    }
   ],
   "jp": "{prince}{macro:01}の{nl}体力は{hsp}全快した！{wait}",
-  "en": "",
+  "en": "Prince {prince} is back to full health!{wait}",
   "status": "todo"
  },
  {
@@ -1914,7 +1914,7 @@
    }
   ],
   "jp": "{prince}{macro:01}は{nl}{int:00}{kata}ポイント{hira}の{hsp}{kata}ダメージ{hira}を受けた∥{wait}",
-  "en": "",
+  "en": "Prince {prince} took damage!! (Points: {int:00}){wait}",
   "status": "todo"
  },
  {
@@ -1934,7 +1934,7 @@
    }
   ],
   "jp": "{prince}{macro:01}の{nl}移動の{kata}サイコロ{hira}が{half} {int:00}個増{full}えた！",
-  "en": "",
+  "en": "Prince {prince}'s movement dice went up by {int:00}!",
   "status": "todo"
  },
  {
@@ -1954,7 +1954,7 @@
    }
   ],
   "jp": "{prince}{macro:01}の{nl}移動の{kata}サイコロ{hira}が{half} {int:00}個減{full}った！",
-  "en": "",
+  "en": "Prince {prince}'s movement dice went down by {int:00}!",
   "status": "todo"
  },
  {
@@ -1974,7 +1974,7 @@
    }
   ],
   "jp": "{prince}{macro:01}の{nl}攻撃の{kata}サイコロ{hira}が{half} {int:00}個増{full}えた！",
-  "en": "",
+  "en": "Prince {prince}'s attack dice went up by {int:00}!",
   "status": "todo"
  },
  {
@@ -1994,7 +1994,7 @@
    }
   ],
   "jp": "{prince}{macro:01}の{nl}攻撃の{kata}サイコロ{hira}が{half} {int:00}個減{full}った！",
-  "en": "",
+  "en": "Prince {prince}'s attack dice went down by {int:00}!",
   "status": "todo"
  },
  {
@@ -2014,7 +2014,7 @@
    }
   ],
   "jp": "{prince}{macro:01}たちは{nl}[82][50]回休みになってしまった{ellip}{nl}{kata}トホホ{ellip}{wait}",
-  "en": "",
+  "en": "Prince {prince}'s party has to skip a turn… Boohoo…{wait}",
   "status": "todo"
  },
  {
@@ -2034,7 +2034,7 @@
    }
   ],
   "jp": "『{c16:0E}』が奪われた∥{wait}",
-  "en": "",
+  "en": "\"{c16:0E}\" stolen!!{wait}",
   "status": "todo"
  },
  {
@@ -2138,7 +2138,7 @@
    }
   ],
   "jp": "{kata}トロッコ{hira}に乗りますか？",
-  "en": "",
+  "en": "Ride the mine cart?",
   "status": "todo"
  },
  {
@@ -2191,7 +2191,7 @@
    }
   ],
   "jp": "降参、降参！{hsp}命ばかりはお助けを！{nl}もちろん{hsp}これはお返しします",
-  "en": "",
+  "en": "I surrender, I surrender! Spare me my life, at least! I'll give this back, of course!",
   "status": "todo"
  },
  {
@@ -2211,7 +2211,7 @@
    }
   ],
   "jp": "{kata}コワッパ{hira}め、かかってこい！",
-  "en": "",
+  "en": "Come, thou whelp! Have at me!",
   "status": "todo"
  },
  {
@@ -2231,7 +2231,7 @@
    }
   ],
   "jp": "刀の{kata}サビ{hira}に{hsp}してくれよう！",
-  "en": "",
+  "en": "Thou shalt be naught but rust upon my blade!",
   "status": "todo"
  },
  {
@@ -2251,7 +2251,7 @@
    }
   ],
   "jp": "いざ{hsp}しょ[7E]ぶ！{hsp}しょ[7E]ぶ！",
-  "en": "",
+  "en": "Now, en gaaarde! En gaaarde!",
   "status": "todo"
  },
  {
@@ -2271,7 +2271,7 @@
    }
   ],
   "jp": "{half}WARNINIG{nl}[67]ん[67]ゃー捜索い[73]んと{full}なのに{nl}{half}[67]ん[67]ゃー{full}がいます{wait}",
-  "en": "",
+  "en": "WARNING: Ginger is here during the Ginger search event{wait}",
   "status": "todo"
  },
  {
@@ -2312,7 +2312,7 @@
    }
   ],
   "jp": "{str}{macro:01}は{nl}『{str}』を{hsp}使った∥{wait}",
-  "en": "",
+  "en": "Prince {str} used \"{str}\"!!{wait}",
   "status": "todo"
  },
  {
@@ -2332,7 +2332,7 @@
    }
   ],
   "jp": "なんと木曜日に{nl}戻ってしまった{ellip}{wait}",
-  "en": "",
+  "en": "Yikes! Back to Thursday…{wait}",
   "status": "todo"
  },
  {
@@ -2352,7 +2352,7 @@
    }
   ],
   "jp": "{prince}{macro:01}は{nl}他の{macro:01}たちを{hsp}呼び集めた∥{wait}",
-  "en": "",
+  "en": "Prince {prince} called the other princes together!!{wait}",
   "status": "todo"
  },
  {
@@ -2372,7 +2372,7 @@
    }
   ],
   "jp": "女心を{hsp}くすぐる{nl}不思議な{hsp}香りに包まれた{ellip}{nl}好感度ＵＰの{hsp}大{kata}チャンス∥{wait}",
-  "en": "",
+  "en": "A mysterious scent tickles women's hearts… Big chance to raise affection!!{wait}",
   "status": "todo"
  },
  {
@@ -2770,7 +2770,7 @@
    }
   ],
   "jp": "{prince}{macro:01}{half}、{full}もしもの時には{nl}これを{hsp}お飲みになって{nl}効果てきめんのお薬よ{half}、{kata}{full}ムフフフ{ellip}{wait}",
-  "en": "",
+  "en": "Prince {prince}, should the worst happen, do drink this. It's a remarkably effective medicine, muhuhuhu…{wait}",
   "status": "todo"
  },
  {
@@ -2790,7 +2790,7 @@
    }
   ],
   "jp": "先週{half}、調合{full}したばかりの{nl}薬なんだけど{hsp}まだ試してないのよね{nl}{kata}ムフフフフ{ellip}{hsp}{hira}お願いね{wait}",
-  "en": "",
+  "en": "I mixed this medicine just last week, and I haven't tested it yet. Muhuhuhuhu… Be a dear, won't you?{wait}",
   "status": "todo"
  },
  {
@@ -2810,7 +2810,7 @@
    }
   ],
   "jp": "傷を見せて{hsp}ごらんなさいよ{nl}塗ってあげるから{nl}とびきりいい薬をね{half}、{kata}{full}ムフフフ{ellip}{wait}",
-  "en": "",
+  "en": "Do show me that wound. I'll rub something on it for you. An exceptionally good medicine, muhuhuhu…{wait}",
   "status": "todo"
  },
  {
@@ -2830,7 +2830,7 @@
    }
   ],
   "jp": "傷を見せて{hsp}ごらんなさいよ{nl}塗ってあげるから{nl}{kata}ムフフフフフフフ{ellip}{hira}の薬をね{half}、{wait}",
-  "en": "",
+  "en": "Do show me that wound. I'll rub something on it for you. A muhuhuhuhuhuhu… sort of medicine.{wait}",
   "status": "todo"
  },
  {
@@ -2850,7 +2850,7 @@
    }
   ],
   "jp": "先週{half}、調合{full}したばかりの{nl}薬なんだけど{hsp}まだ試してないのよね{nl}死なないわ{hsp}大丈夫よ{half}、{kata}{full}ムフフフ{ellip}{wait}",
-  "en": "",
+  "en": "I mixed this medicine just last week, and I haven't tested it yet. You won't die. You'll be fine, muhuhuhu…{wait}",
   "status": "todo"
  },
  {
@@ -2870,7 +2870,7 @@
    }
   ],
   "jp": "私には{hsp}時間がないし{nl}女の青春は{hsp}短いの{nl}だから{hsp}どんどん行きましょ{wait}",
-  "en": "",
+  "en": "I have no time to spare, and a woman's youth is short. So let's keep moving, shall we?{wait}",
   "status": "todo"
  },
  {
@@ -2890,7 +2890,7 @@
    }
   ],
   "jp": "先週{half}、調合{full}したばかりの{nl}薬なんだけど{hsp}まだ試してないのよね{nl}試していいわよね？{hsp}{kata}ムフフフ{ellip}{wait}",
-  "en": "",
+  "en": "I mixed this medicine just last week, and I haven't tested it yet. You don't mind if I try it, do you? Muhuhuhu…{wait}",
   "status": "todo"
  },
  {
@@ -2910,7 +2910,7 @@
    }
   ],
   "jp": "{prince}{macro:01}{half}、{nl}{full}あなたは{hsp}とても{kata}ラッキー{hira}よ{wait}",
-  "en": "",
+  "en": "Prince {prince}, you are a very lucky man.{wait}",
   "status": "todo"
  },
  {
@@ -2930,7 +2930,7 @@
    }
   ],
   "jp": "化学と魔法の発展に{hsp}寄与できて{nl}よかったですわねぇ∥{nl}幸せでしょ？{hsp}{kata}ムフフフ{ellip}{wait}",
-  "en": "",
+  "en": "How nice for you, contributing to the progress of chemistry and magic!! You must be so happy. Muhuhuhu…{wait}",
   "status": "todo"
  },
  {
@@ -2950,7 +2950,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:01}が{hsp}持っている{nl}『{c16:0E}』は{hsp}私の研究を{nl}飛躍的に{hsp}前進させるでしょうね{wait}{page}できれば{half} {c16:0D}{macro:01}{full}から{nl}私に{hsp}手渡していただくほうが{nl}嬉しいわね{half}、{kata}{full}ムフフフ{ellip}{wait}",
-  "en": "",
+  "en": "That \"{c16:0E}\" of Prince {c16:0D}'s would advance my research by leaps and bounds, I should think.{wait}{page}Ideally, I'd be happier if Prince {c16:0D} handed it to me personally, muhuhuhu…{wait}",
   "status": "todo"
  },
  {
@@ -2970,7 +2970,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:01}が{hsp}お持ちの{nl}『{c16:0E}』を{nl}ぜひ{hsp}手に入れたいわ{wait}{page}手段は{hsp}お任せするわ{nl}{prince}{macro:01}さま{half}、{nl}{kata}{full}ムフフフ{ellip}{wait}",
-  "en": "",
+  "en": "Prince {c16:0D} owns \"{c16:0E}\", and I simply must have what he's got.{wait}{page}I leave the means up to you, my dear Prince {prince}. Muhuhuhu…{wait}",
   "status": "todo"
  },
  {
@@ -2990,7 +2990,7 @@
    }
   ],
   "jp": "傷を見せて{hsp}ごらんなさいよ{nl}たっぷり{hsp}塗ってあげるから{nl}とびきりいい薬をね{half}、{kata}{full}ムフフフ{ellip}{wait}",
-  "en": "",
+  "en": "Do show me that wound. I'll slather it on nice and thick. An exceptionally good medicine, muhuhuhu…{wait}",
   "status": "todo"
  },
  {
@@ -3010,7 +3010,7 @@
    }
   ],
   "jp": "先週{half}、調合{full}したばかりの{hsp}薬なの{nl}まだ人間には{hsp}試してないのよね{nl}いいでしょ{half}、{full}？{hsp}{kata}ムフフフ{ellip}{wait}",
-  "en": "",
+  "en": "This medicine was mixed just last week. It hasn't been tried on humans yet. You don't object, do you? Muhuhuhu…{wait}",
   "status": "todo"
  },
  {
@@ -3030,7 +3030,7 @@
    }
   ],
   "jp": "傷を見せて{hsp}くださいません？{nl}塗ってあげますわ{nl}効果抜群の薬をね{half}、{kata}{full}ムフフフ{ellip}{wait}",
-  "en": "",
+  "en": "Would you kindly show me that wound? Allow me to apply a medicine of outstanding potency, muhuhuhu…{wait}",
   "status": "todo"
  },
  {
@@ -3050,7 +3050,7 @@
    }
   ],
   "jp": "こんな所で{hsp}立ち止まっている暇は{nl}少なくとも{hsp}私にはないんです{nl}行ける所まで{hsp}行きましょ{wait}",
-  "en": "",
+  "en": "I, at least, have no time to stand around in a place like this. Let's go as far as we can.{wait}",
   "status": "todo"
  },
  {
@@ -3070,7 +3070,7 @@
    }
   ],
   "jp": "この先には{hsp}きっとまだ{nl}人間の知らない{kata}モノ{hira}が{hsp}あると思うわ{nl}さあ{half}、行{full}きましょうかねぇ{wait}",
-  "en": "",
+  "en": "There must be things up ahead that are still unknown to humankind. Well then, shall we be off?{wait}",
   "status": "todo"
  },
  {
@@ -3090,7 +3090,7 @@
    }
   ],
   "jp": "私には{hsp}時間がないし{nl}私たちの青春は{hsp}短いの{nl}だから{hsp}どんどん行きましょ{wait}",
-  "en": "",
+  "en": "I have no time to spare, and our youth is short. So let's keep moving, shall we?{wait}",
   "status": "todo"
  },
  {
@@ -3110,7 +3110,7 @@
    }
   ],
   "jp": "{prince}{macro:01}{half}、{nl}{kata}{full}マジョラム{hira}おばあちゃんの{hsp}とこから{nl}くすねてきたの{half}、好{full}きに使って{wait}",
-  "en": "",
+  "en": "Prince {prince}, I pilfered this from Grandma Marjoram's place. Use it as you please.{wait}",
   "status": "todo"
  },
  {
@@ -3130,7 +3130,7 @@
    }
   ],
   "jp": "お持ちの『{c16:0E}』が{nl}いただけると{hsp}私の研究も{nl}大いに{hsp}前進するんですが{ellip}{wait}{page}『{c16:0E}』{nl}ちょうだいできます？",
-  "en": "",
+  "en": "If I could have that \"{c16:0E}\" of yours, my research would make great strides…{wait}{page}\"{c16:0E}\"… May I have that?",
   "status": "todo"
  },
  {
@@ -3150,7 +3150,7 @@
    }
   ],
   "jp": "私が{hsp}これから言うことに{nl}「は　い」と答えるだけで{hsp}王座に{nl}一歩近づけますわよ{half}、{kata}{full}ムフフフ{ellip}{wait}{page}{hira}お持ちの『{c16:0E}』を{nl}こちらに{hsp}渡してください{kata}ナ",
-  "en": "",
+  "en": "Simply answer \"Yes\" to what I'm about to say, and you'll be one step closer to the throne, muhuhuhu…{wait}{page}Kindly hand over that \"{c16:0E}\" of yours.",
   "status": "todo"
  },
  {
@@ -3170,7 +3170,7 @@
    }
   ],
   "jp": "先週{half}、調合{full}したばかりの{nl}できたての{kata}ホヤホヤ{hira}の{hsp}薬なんです{nl}けっこう{kata}イイ{hira}ですよ{half}、{kata}{full}ムフフフ{ellip}{wait}",
-  "en": "",
+  "en": "I mixed this medicine just last week, so it's fresh out of the flask. It's really rather good, muhuhuhu…{wait}",
   "status": "todo"
  },
  {
@@ -3190,7 +3190,7 @@
    }
   ],
   "jp": "{kata}バカ{hira}が直る薬の{nl}つもりだったんですけど{half}、{nl}少{full}しは{hsp}効きましたか？{hsp}{kata}ムフフフ■{wait}",
-  "en": "",
+  "en": "It was supposed to be a medicine that cures stupidity. Did it help at all? Muhuhuhu♥{wait}",
   "status": "todo"
  },
  {
@@ -3210,7 +3210,7 @@
    }
   ],
   "jp": "ほぉ{hsp}今日の{prince}{macro:00}の{nl}剣には{hsp}吉兆の光が宿っているように{nl}お見受けいたします{wait}",
-  "en": "",
+  "en": "Ah… It appears to me that a light of good omen dwells in your sword today, Prince {prince}.{wait}",
   "status": "todo"
  },
  {
@@ -3230,7 +3230,7 @@
    }
   ],
   "jp": "時は来たれり！{hsp}攻めるは今！{nl}絶好の機に{hsp}ございます{wait}",
-  "en": "",
+  "en": "The hour is come! Now is the time to strike! There shall be no finer chance.{wait}",
   "status": "todo"
  },
  {
@@ -3250,7 +3250,7 @@
    }
   ],
   "jp": "{prince}{macro:00}の{hsp}体の{kata}キレ{half}、{nl}本日{hira}{full}は格別のようで{hsp}ございます{nl}戦が{hsp}楽しみですね{wait}",
-  "en": "",
+  "en": "Prince {prince}, your movements seem exceptionally sharp today. I look forward to the battle.{wait}",
   "status": "todo"
  },
  {
@@ -3270,7 +3270,7 @@
    }
   ],
   "jp": "わざわざ{hsp}{macro:02}のお供に私などを{nl}お選びいただいたからには{ellip}{wait}{page}{macro:00}の{kata}レ{hira}べ{kata}ル{hira}の{hsp}ひとつくらい{nl}上げてさしあげねば{nl}申し訳が{hsp}立ちませんからね{kata}ェ{ellip}{wait}{page}{nl}「{hira}かかって来い{half}、魔物{full}ども{kata}ッ∥∥」{wait}",
-  "en": "",
+  "en": "Since you have gone to the trouble of choosing one such as I to accompany you on your adventure…{wait}{page}I could not face you, Prince, were I not to raise your level by at least one…{wait}{page}\"Have at me, monsters!!!!\"{wait}",
   "status": "todo"
  },
  {
@@ -3290,7 +3290,7 @@
    }
   ],
   "jp": "今日の{half} {prince}{macro:00}{full}の{nl}剣には{hsp}悪しき陰りがあるように{nl}お見受けいたします{wait}{page}十分に{hsp}ご注意なされますように{wait}",
-  "en": "",
+  "en": "It appears to me that an evil shadow lies upon your sword today, Prince {prince}.{wait}{page}I bid you take the utmost care.{wait}",
   "status": "todo"
  },
  {
@@ -3310,7 +3310,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}{full}つまらぬ邪魔が入らぬ{hsp}今のうちに{nl}なるべく先まで{hsp}進みましょう{wait}",
-  "en": "",
+  "en": "Prince {prince}, let us advance as far as we may now, while no tiresome hindrance bars our way.{wait}",
   "status": "todo"
  },
  {
@@ -3330,7 +3330,7 @@
    }
   ],
   "jp": "{prince}{macro:00}と{hsp}一緒なら{nl}この足が{hsp}折れるまで{nl}私は{hsp}歩き続けましょう{wait}",
-  "en": "",
+  "en": "If I am with you, Prince {prince}, I shall walk on until these legs of mine break.{wait}",
   "status": "todo"
  },
  {
@@ -3350,7 +3350,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}{full}これをお試しになって{hsp}みてください{nl}けっこう{hsp}使えますから{wait}",
-  "en": "",
+  "en": "Prince {prince}, I pray you, give this a try. It is rather useful.{wait}",
   "status": "todo"
  },
  {
@@ -3370,7 +3370,7 @@
    }
   ],
   "jp": "ある方から{hsp}いただいたのですが{nl}女の私には{hsp}少々重うございますので{nl}よろしければ{hsp}お使いください{wait}",
-  "en": "",
+  "en": "This was a gift from a certain person, but it is a trifle heavy for a woman such as I. Please use it, if you wish.{wait}",
   "status": "todo"
  },
  {
@@ -3390,7 +3390,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}私{full}でよろしければ{nl}傷の手当を{hsp}させてください{wait}",
-  "en": "",
+  "en": "Prince {prince}, if my hands will suffice, permit me to tend your wounds.{wait}",
   "status": "todo"
  },
  {
@@ -3410,7 +3410,7 @@
    }
   ],
   "jp": "{prince}{macro:00}の{hsp}お{kata}ケガ{hira}が{nl}これ以上ひどく{hsp}ならないように{nl}応急の手当は{hsp}しておきましょう{wait}",
-  "en": "",
+  "en": "Lest your injuries grow any worse, Prince {prince}, let us see to some first aid.{wait}",
   "status": "todo"
  },
  {
@@ -3430,7 +3430,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}{kata}ハープ{hira}を奏でた{wait}",
-  "en": "",
+  "en": "Coriander played her harp.{wait}",
   "status": "todo"
  },
  {
@@ -3450,7 +3450,7 @@
    }
   ],
   "jp": "この辺りの{hsp}魔物たちの声は{nl}私の耳には{hsp}騒がし過ぎます{nl}少し静かにして{hsp}もらいましょうね{wait}",
-  "en": "",
+  "en": "The voices of the monsters around here are much too noisy for my ears. Let us have them quiet down a little.{wait}",
   "status": "todo"
  },
  {
@@ -3482,7 +3482,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}美しい字で{hsp}こう書かれていた{wait}",
-  "en": "",
+  "en": "Coriander handed over a memo. In beautiful handwriting, it said:{wait}",
   "status": "todo"
  },
  {
@@ -3502,7 +3502,7 @@
    }
   ],
   "jp": "{macro:02}中は{hsp}危険も多く{nl}心のゆとりが{hsp}失われがちです{half}。{nl}私{full}が{hsp}お慰めいたします{half}。{wait}",
-  "en": "",
+  "en": "Adventures are full of danger, and it is easy to lose one's peace of mind. Allow me to comfort you.{wait}",
   "status": "todo"
  },
  {
@@ -3528,7 +3528,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}急いで{nl}{kata}メモ{hira}を書いて{hsp}渡した{wait}",
-  "en": "",
+  "en": "Coriander hurriedly wrote a memo and handed it over.{wait}",
   "status": "todo"
  },
  {
@@ -3548,7 +3548,7 @@
    }
   ],
   "jp": "先ほどの所に{hsp}忘れ物を{nl}してしまったようなんです{half}。{nl}本当{full}に{hsp}ごめんなさい{half}。{wait}",
-  "en": "",
+  "en": "I seem to have left something behind at the last place. I am truly sorry.{wait}",
   "status": "todo"
  },
  {
@@ -3568,7 +3568,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}細い字で{hsp}こう書かれていた{wait}",
-  "en": "",
+  "en": "Coriander handed over a memo. In thin handwriting, it said:{wait}",
   "status": "todo"
  },
  {
@@ -3588,7 +3588,7 @@
    }
   ],
   "jp": "死んだ母の夢を{hsp}見ました{half}。{nl}母{full}の魂を慰めるために{hsp}この{kata}ハープ{hira}を{nl}弾くことを{hsp}お許しください{half}。{wait}",
-  "en": "",
+  "en": "I dreamt of my late mother. Please permit me to play this harp to comfort her soul.{wait}",
   "status": "todo"
  },
  {
@@ -3608,7 +3608,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}走り書きで{hsp}こう書かれていた{wait}",
-  "en": "",
+  "en": "Coriander handed over a memo. In a hasty scrawl, it said:{wait}",
   "status": "todo"
  },
  {
@@ -3628,7 +3628,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}私{full}なら{hsp}大丈夫ですから{nl}先を{hsp}急ぎましょう{half}。{wait}",
-  "en": "",
+  "en": "Prince {prince}, I am quite all right, so please, let us hurry onward.{wait}",
   "status": "todo"
  },
  {
@@ -3648,7 +3648,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}大きめの字で{hsp}こう書かれていた{wait}",
-  "en": "",
+  "en": "Coriander handed over a memo. In rather large handwriting, it said:{wait}",
   "status": "todo"
  },
  {
@@ -3668,7 +3668,7 @@
    }
   ],
   "jp": "昨晩は{hsp}よく眠れましたから{nl}おかげさまで{hsp}元気いっぱいです{half}。{nl}少々{full}の強行軍は{hsp}平気ですよ{half}。{wait}",
-  "en": "",
+  "en": "I slept well last night, so I am full of energy, thank you. I can manage a bit of a forced march.{wait}",
   "status": "todo"
  },
  {
@@ -3688,7 +3688,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}しっかりとした字で{nl}こう書かれていた{wait}",
-  "en": "",
+  "en": "Coriander handed over a memo. In firm handwriting, it said:{wait}",
   "status": "todo"
  },
  {
@@ -3708,7 +3708,7 @@
    }
   ],
   "jp": "私のことなら{hsp}ご心配いりません{half}。{nl}{prince}{macro:00}{full}の{hsp}後ろを{nl}一所懸命{hsp}ついていきますから{half}。{wait}",
-  "en": "",
+  "en": "Please do not worry about me. I will do my very best to keep up behind you, Prince {prince}.{wait}",
   "status": "todo"
  },
  {
@@ -3728,7 +3728,7 @@
    }
   ],
   "jp": "{prince}{macro:00}と{nl}一緒なら{half}、{full}ずっとどこまででも{nl}歩いて行ける{hsp}気がいたします{half}。{wait}",
-  "en": "",
+  "en": "As long as I am with you, Prince {prince}, I feel as though I could walk on and on, to the ends of the earth.{wait}",
   "status": "todo"
  },
  {
@@ -3748,7 +3748,7 @@
    }
   ],
   "jp": "この辺りの{hsp}魔物たちの声は{nl}私の耳には{hsp}騒がし過ぎます{half}。{nl}少{full}し静かにして{hsp}もらいましょう{half}。{wait}",
-  "en": "",
+  "en": "The voices of the monsters around here are much too noisy for my ears. Shall we have them quiet down a little?{wait}",
   "status": "todo"
  },
  {
@@ -3768,7 +3768,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}ていねいな字で{hsp}こう書かれていた{wait}",
-  "en": "",
+  "en": "Coriander handed over a memo. In careful handwriting, it said:{wait}",
   "status": "todo"
  },
  {
@@ -3788,7 +3788,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}少{full}しお疲れの{hsp}ご様子ですが{nl}大丈夫ですか{half}。{wait}",
-  "en": "",
+  "en": "Prince {prince}, you seem a little tired. Are you all right?{wait}",
   "status": "todo"
  },
  {
@@ -3808,7 +3808,7 @@
    }
   ],
   "jp": "この辺りの空気は{hsp}魔物たちのせいで{nl}ずいぶん{hsp}よどんでいますね{half}。{nl}少{full}しお掃除を{hsp}いたします{half}。{wait}",
-  "en": "",
+  "en": "The air around here has grown quite stale, thanks to the monsters. I shall do a little cleaning.{wait}",
   "status": "todo"
  },
  {
@@ -3828,7 +3828,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}私{full}なら{hsp}大丈夫ですから{nl}先を{hsp}急ぎましょう{wait}",
-  "en": "",
+  "en": "Prince {prince}, I'm just fine, so come on, let's hurry ahead!{wait}",
   "status": "todo"
  },
  {
@@ -3848,7 +3848,7 @@
    }
   ],
   "jp": "昨晩は{hsp}よく眠れましたから{nl}おかげさまで{hsp}元気いっぱいです{nl}少々の強行軍は{hsp}平気ですよ{wait}",
-  "en": "",
+  "en": "I slept well last night, so I'm bursting with energy, thank you! A little forced march is nothing!{wait}",
   "status": "todo"
  },
  {
@@ -3874,7 +3874,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}{full}お顔の色が{hsp}すぐれないようですね{ellip}{nl}ちょっと{hsp}お待ちください{wait}",
-  "en": "",
+  "en": "Prince {prince}, you're looking a bit pale… Wait just a moment, please.{wait}",
   "status": "todo"
  },
  {
@@ -3900,7 +3900,7 @@
    }
   ],
   "jp": "{prince}{macro:00}の{nl}戦勝を祈念して{hsp}戦の神に{nl}一曲{half}、捧{full}げましょう{wait}",
-  "en": "",
+  "en": "Let me offer a song to the god of war, as a prayer for your victory, Prince {prince}!{wait}",
   "status": "todo"
  },
  {
@@ -3920,7 +3920,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}少{full}しお疲れの{hsp}ご様子ですが{nl}大丈夫ですか{wait}",
-  "en": "",
+  "en": "Prince {prince}, you look a little worn out. Are you holding up all right?{wait}",
   "status": "todo"
  },
  {
@@ -3940,7 +3940,7 @@
    }
   ],
   "jp": "この辺りの空気は{hsp}魔物たちのせいで{nl}ずいぶん{hsp}よどんでいますね{nl}ちょっと{hsp}お掃除しちゃいますね{wait}",
-  "en": "",
+  "en": "The air around here's gotten awfully stale, thanks to those monsters. I'll just do a quick bit of cleaning!{wait}",
   "status": "todo"
  },
  {
@@ -3960,7 +3960,7 @@
    }
   ],
   "jp": "あの{ellip}{half} {prince}{macro:00}、{nl}{full}すいません{nl}足を{hsp}くじいてしまいました{wait}{page}今日は{hsp}少しゆっくり{nl}歩いて{hsp}いただけますか{wait}",
-  "en": "",
+  "en": "Um… Prince {prince}? I'm sorry, but I've gone and twisted my ankle.{wait}{page}Could you please walk a little slower today?{wait}",
   "status": "todo"
  },
  {
@@ -3980,7 +3980,7 @@
    }
   ],
   "jp": "せっかく{half} {prince}{macro:00}{full}と{nl}ふたりで{hsp}{macro:02}に来られたのに{ellip}{wait}{page}この辺りは{hsp}無粋な者ばかり{ellip}{nl}少しの間{half}、目{full}をつむっていて{nl}もらったほうが{hsp}いいですよね{wait}",
-  "en": "",
+  "en": "And here I finally get to go on an adventure with you, Prince {prince}, just the two of us…{wait}{page}Nobody around here has any tact… It'd be best if they all closed their eyes for a little while, wouldn't it?{wait}",
   "status": "todo"
  },
  {
@@ -4000,7 +4000,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{ellip}{nl}お疲れでなければ{hsp}もう少しだけ{nl}お散歩に{hsp}付き合ってくださいませ{wait}",
-  "en": "",
+  "en": "Prince {prince}… If you're not too tired, won't you join me for just a little more of a stroll?{wait}",
   "status": "todo"
  },
  {
@@ -4020,7 +4020,7 @@
    }
   ],
   "jp": "{prince}{macro:00}と{nl}一緒なら{half}、{full}ずっとどこまででも{nl}歩いて行ける{hsp}気がいたします{wait}",
-  "en": "",
+  "en": "As long as I'm with you, Prince {prince}, I feel like I could keep walking forever, anywhere at all!{wait}",
   "status": "todo"
  },
  {
@@ -4040,7 +4040,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{ellip}{nl}あなたと一緒に{hsp}少しでも長く{nl}歩いていとうございます{ellip}{wait}",
-  "en": "",
+  "en": "Prince {prince}… I'd like to go on walking with you, for even a little while longer…{wait}",
   "status": "todo"
  },
  {
@@ -4060,7 +4060,7 @@
    }
   ],
   "jp": "あの{ellip}{half} {prince}{macro:00}、{nl}{full}この際ですから{hsp}思い切って{nl}お聞きいたします{wait}{page}あの{ellip}{hsp}私と{str}さんと{nl}どちらが{hsp}あの{ellip}{hsp}その{ellip}{hsp}好き？",
-  "en": "",
+  "en": "Um… Prince {prince}? While I have the chance, I'm going to be brave and ask you something.{wait}{page}Um… Between me and {str}-san, which one do you, um… you know… like better?",
   "status": "todo"
  },
  {
@@ -4080,7 +4080,7 @@
    }
   ],
   "jp": "{choice}{kata}コリアンダー{nl}{choice}{str}",
-  "en": "",
+  "en": "{choice}Coriander{nl}{choice}{str}",
   "status": "todo"
  },
  {
@@ -4100,7 +4100,7 @@
    }
   ],
   "jp": "信じていいのですね{ellip}{wait}",
-  "en": "",
+  "en": "I can believe you, can't I…?{wait}",
   "status": "todo"
  },
  {
@@ -4120,7 +4120,7 @@
    }
   ],
   "jp": "あ{kata}ッ{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{wait}",
-  "en": "",
+  "en": "Oh…………………………………{wait}",
   "status": "todo"
  },
  {
@@ -4140,7 +4140,7 @@
    }
   ],
   "jp": "これも{hsp}どうぞ{wait}",
-  "en": "",
+  "en": "Here, have this too.{wait}",
   "status": "todo"
  },
  {
@@ -4160,7 +4160,7 @@
    }
   ],
   "jp": "はい{half}、{full}これも{wait}",
-  "en": "",
+  "en": "Yes, and this one.{wait}",
   "status": "todo"
  },
  {
@@ -4180,7 +4180,7 @@
    }
   ],
   "jp": "まだ{hsp}お持ちになれますね？{wait}",
-  "en": "",
+  "en": "You can still carry more, can't you?{wait}",
   "status": "todo"
  },
  {
@@ -4200,7 +4200,7 @@
    }
   ],
   "jp": "ものは{hsp}ついでですから{nl}これも{hsp}どうぞ{wait}",
-  "en": "",
+  "en": "While we're at it, please take this as well.{wait}",
   "status": "todo"
  },
  {
@@ -4220,7 +4220,7 @@
    }
   ],
   "jp": "せっかくですから{hsp}これもどうぞ{wait}",
-  "en": "",
+  "en": "You've come all this way, so do have this too.{wait}",
   "status": "todo"
  },
  {
@@ -4240,7 +4240,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}私、疲{full}れましたわ！{wait}{page}馬車を{hsp}呼んでいただけません？{nl}馬車が無理ならせめて{hsp}もう少し{nl}ゆっくり{hsp}歩いてくださいまし{wait}",
-  "en": "",
+  "en": "Prince {prince}, I am exhausted!{wait}{page}Would you kindly summon a carriage? If a carriage is out of the question, then do at least walk a little more slowly.{wait}",
   "status": "todo"
  },
  {
@@ -4260,7 +4260,7 @@
    }
   ],
   "jp": "しもじもの方のように{nl}せかせかと{hsp}{kata}アリ{hira}のごとく歩くのは{nl}品が{hsp}ございませんことよ{wait}{page}{kata}ダンデライオン家{hira}と{hsp}王家の者は{nl}ゆっくりと{hsp}威厳をもって歩くもので{nl}ございますわ{half}、{kata}{full}オーホホホホ{wait}",
-  "en": "",
+  "en": "Scurrying about like an ant, as the lower orders do, is dreadfully lacking in refinement.{wait}{page}Those of the Dandelion family and the royal house walk slowly, and with dignity. Ohohohoho!{wait}",
   "status": "todo"
  },
  {
@@ -4280,7 +4280,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}{macro:02}{full}って{hsp}{kata}ワクワク{hira}いたしますね{nl}これは{hsp}誘っていただいたお礼です{wait}",
-  "en": "",
+  "en": "Prince {prince}, adventures are simply thrilling, aren't they? This is my thanks for inviting me.{wait}",
   "status": "todo"
  },
  {
@@ -4300,7 +4300,7 @@
    }
   ],
   "jp": "何かの役に立つかと{hsp}思い{nl}こんな物を{hsp}持参いたしましたのよ{nl}よろしかったら{hsp}お使いください{wait}",
-  "en": "",
+  "en": "I thought it might prove useful for something, so I brought this little thing along. Do use it, if you like.{wait}",
   "status": "todo"
  },
  {
@@ -4320,7 +4320,7 @@
    }
   ],
   "jp": "そうそう{half} {prince}{macro:00}、{nl}父{full}からこれを{hsp}預かって参りましたの{nl}ご笑納くださいまし{wait}",
-  "en": "",
+  "en": "Ah yes, Prince {prince}, my father entrusted me with this for you. Do be so good as to accept it.{wait}",
   "status": "todo"
  },
  {
@@ -4340,7 +4340,7 @@
    }
   ],
   "jp": "この機会に{hsp}他の{macro:00}方とも{nl}親交を{hsp}温めておきたいものですわ{wait}{page}ちょっと{hsp}お道具を拝借いたします{wait}",
-  "en": "",
+  "en": "I simply must take this opportunity to deepen my acquaintance with the other princes as well.{wait}{page}I shall just borrow a few of your things.{wait}",
   "status": "todo"
  },
  {
@@ -4360,7 +4360,7 @@
    }
   ],
   "jp": "皆さん{half}、{full}たいへん喜ばれたご様子{wait}{page}良いことを{hsp}した後は{nl}気持ちが{hsp}さわやかになりますね{nl}{kata}オーホホホホホホ{ellip}{wait}",
-  "en": "",
+  "en": "Everyone seemed absolutely delighted.{wait}{page}One does feel so refreshed after doing a good deed. Ohohohohoho…!{wait}",
   "status": "todo"
  },
  {
@@ -4380,7 +4380,7 @@
    }
   ],
   "jp": "「{c16:0D}{macro:00}！{nl}　{kata}アニス・ダンデライオン{hira}です！{nl}　どうか{hsp}よろしく！」",
-  "en": "",
+  "en": "\"Prince {c16:0D}! I am Anise Dandelion! So very pleased to make your acquaintance!\"",
   "status": "todo"
  },
  {
@@ -4400,7 +4400,7 @@
    }
   ],
   "jp": "「{c16:0D}{macro:00}！{nl}　お近づきの{hsp}{kata}シルシ{hira}です！」{nl}",
-  "en": "",
+  "en": "\"Prince {c16:0D}! A token of our new friendship!\"",
   "status": "todo"
  },
  {
@@ -4420,7 +4420,7 @@
    }
   ],
   "jp": "「{c16:0D}{macro:00}！{nl}　つまらない物ですが{hsp}どうぞ！」{wait}",
-  "en": "",
+  "en": "\"Prince {c16:0D}! It's a mere trifle, but do take it!\"{wait}",
   "status": "todo"
  },
  {
@@ -4440,7 +4440,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}私、疲{full}れましたわ！{wait}{page}今日は{hsp}ここでゆっくりと{nl}骨休めを{hsp}いたしましょう{nl}では{hsp}お先に休ませていただきます{wait}",
-  "en": "",
+  "en": "Prince {prince}, I am exhausted!{wait}{page}Let us stay right here today and have a nice, long rest. Now then, I shall retire ahead of you.{wait}",
   "status": "todo"
  },
  {
@@ -4460,7 +4460,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}私、疲{full}れましたわ！{wait}{page}{kata}ベッド{hira}の用意を{hsp}していただけます？{nl}もしも{hsp}{kata}ベッド{hira}が無理なら{nl}せめて子守歌を{hsp}お願いいたします{wait}",
-  "en": "",
+  "en": "Prince {prince}, I am exhausted!{wait}{page}Would you prepare my bed? If a bed is out of the question, then I simply must have a lullaby, at the very least.{wait}",
   "status": "todo"
  },
  {
@@ -4480,7 +4480,7 @@
    }
   ],
   "jp": "あら{half}!?{nl}{full}あれは{hsp}私の馬車の音{ellip}{nl}もう{hsp}迎えに来たのかしら？{wait}",
-  "en": "",
+  "en": "Oh!? That sounds like my carriage… Could they have come for me already?{wait}",
   "status": "todo"
  },
  {
@@ -4500,7 +4500,7 @@
    }
   ],
   "jp": "申し訳ありません{ellip}{nl}私の{kata}ソラ耳{hira}の{hsp}ようですわね{nl}{kata}オーホホホホ{ellip}{wait}{page}{hira}これ{half}、{full}お詫びの{kata}シルシ{hira}です{wait}",
-  "en": "",
+  "en": "I do apologize… It seems my ears were playing tricks on me. Ohohohoho…!{wait}{page}Here, a token of my regret.{wait}",
   "status": "todo"
  },
  {
@@ -4520,7 +4520,7 @@
    }
   ],
   "jp": "{prince}{kata}ゲロ{half}、{macro:01}{full}ザマ{nl}ゴ{hira}れを{hsp}{kata}ケロケロ{ellip}{hsp}{hira}じでぐだざい{wait}",
-  "en": "",
+  "en": "Prince {prince}, grrbt… Do ribbit ribbit… take thisss, croak.{wait}",
   "status": "todo"
  },
  {
@@ -4540,7 +4540,7 @@
    }
   ],
   "jp": "{kata}ゴ{hira}れも{hsp}{kata}ケロケロ{ellip}{wait}",
-  "en": "",
+  "en": "Thisss too, ribbit ribbit…{wait}",
   "status": "todo"
  },
  {
@@ -4560,7 +4560,7 @@
    }
   ],
   "jp": "どーぞ{hsp}{kata}ケロケロ{ellip}{wait}",
-  "en": "",
+  "en": "Do have it, ribbit ribbit…{wait}",
   "status": "todo"
  },
  {
@@ -4580,7 +4580,7 @@
    }
   ],
   "jp": "{prince}{kata}ゲロゲロ様{half}、{nl}{hira}{full}お{kata}ケガ{hira}に{hsp}わだぐしの{kata}ガマ{hira}の油を{nl}塗って{kata}ゲロ{half}、{hira}{full}ざじあ{kata}ゲゲゲ{hira}ます{wait}",
-  "en": "",
+  "en": "Prince {prince}, grrbt grrbt, allow me to rrrub my toad oil, croak, on your wounds, grrr-ibbit.{wait}",
   "status": "todo"
  },
  {
@@ -4600,7 +4600,7 @@
    }
   ],
   "jp": "{prince}{kata}ゲロ様{hira}の{hsp}後を{nl}私{half}、{full}どごまでも{hsp}{kata}ピョンピョン{hira}ついて{nl}行ぐ覚悟で{hsp}ご{kata}ゲロ{hira}ま{kata}ズ{hira}から∥{wait}",
-  "en": "",
+  "en": "Prince {prince}, ribbit, I am prepared to hop, hop, hop along behind you wherrrever you go, grrbt!!{wait}",
   "status": "todo"
  },
  {
@@ -4620,7 +4620,7 @@
    }
   ],
   "jp": "{kata}ヒソップ{hira}の所へ{hsp}だどりつくまでは{nl}弱音を{kata}ゲロ{hira}している{hsp}{kata}ヒマ{hira}は{nl}{kata}ゲロゲロ{half}、{hira}{full}ありまぜんごどよ∥{wait}",
-  "en": "",
+  "en": "Until we rrreach Hyssop, one does not have time to croak, grrbt, complain, ribbit ribbit!!{wait}",
   "status": "todo"
  },
  {
@@ -4640,7 +4640,7 @@
    }
   ],
   "jp": "{prince}{kata}ケッケ{half}、{macro:01}{full}ザマ{nl}ゴ{hira}れを{hsp}{kata}グワグワ{ellip}{hsp}{hira}じでぐだざい{wait}",
-  "en": "",
+  "en": "Prince {prince}, krr-krr… Do grrwah grrwah… take thisss, croak.{wait}",
   "status": "todo"
  },
  {
@@ -4660,7 +4660,7 @@
    }
   ],
   "jp": "ごんな所で{hsp}あぞんでいる{kata}ヒマ{hira}は{nl}わだぐしには{hsp}ご{kata}ゲロゲロゲロン！{nl}{hira}さあ{hsp}先を急{kata}ゲロゲロゲロロ{ellip}{wait}",
-  "en": "",
+  "en": "I simply haven't the time to play about in such a place, rrribbit-ibbit! Come, let us hurrr-ribbit-ribbit…{wait}",
   "status": "todo"
  },
  {
@@ -4680,7 +4680,7 @@
    }
   ],
   "jp": "{prince}{kata}ケロンピ様{half}、{nl}先{hira}{full}を{hsp}急{kata}ギ{half}、{full}ギ{half}、{full}ギ{half}、{full}ギ{hira}ましょう{wait}",
-  "en": "",
+  "en": "Prince {prince}, ribbity-hop, let us hurry on ah-ah-ah-ahead, croak.{wait}",
   "status": "todo"
  },
  {
@@ -4700,7 +4700,7 @@
    }
   ],
   "jp": "え{kata}ッ{half}、何{ellip} {full}ジョン君？{wait}",
-  "en": "",
+  "en": "Huh? What is it… John-kun?{wait}",
   "status": "todo"
  },
  {
@@ -4720,7 +4720,7 @@
    }
   ],
   "jp": "{kata}ディル{hira}は{hsp}鞭を振った！{wait}",
-  "en": "",
+  "en": "Dill cracked her whip!{wait}",
   "status": "todo"
  },
  {
@@ -4740,7 +4740,7 @@
    }
   ],
   "jp": "{prince}{macro:00}に{nl}魔物使いの腕を{hsp}ご披露しようって{ellip}{nl}そ{half}、{full}そうね{ellip}{hsp}やってみるわ{ellip}{wait}",
-  "en": "",
+  "en": "You say I should show Prince {prince} my skill as a monster tamer…? Y-you're right… I'll try…{wait}",
   "status": "todo"
  },
  {
@@ -4760,7 +4760,7 @@
    }
   ],
   "jp": "「誰が止まっていいと{hsp}言った{half}!?{nl}{full}　おまえが{hsp}休んでいいのは{nl}　死ぬときだけさ！{hsp}{kata}アハハハ{ellip}」{wait}",
-  "en": "",
+  "en": "\"Who said you could stop!? The only time you get to rest is when you're dead! Ahahaha…!\"{wait}",
   "status": "todo"
  },
  {
@@ -4780,7 +4780,7 @@
    }
   ],
   "jp": "「歩けない{kata}ドレイ{hira}は{hsp}魔物の{kata}エサ{hira}に{nl}　するだけさ！{hsp}それが{kata}イヤ{hira}なら{nl}　さっさと歩きな！{hsp}{kata}アハハハ{ellip}」{wait}",
-  "en": "",
+  "en": "\"A slave who can't walk is nothing but monster feed! If you don't like it, then get a move on! Ahahaha…!\"{wait}",
   "status": "todo"
  },
  {
@@ -4800,7 +4800,7 @@
    }
   ],
   "jp": "あの{kata}ォ{ellip}{hsp}{hira}お疲れですか{half}、{nl}{prince}{macro:00}{full}？{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}∥{wait}{page}「私が歩けるように{hsp}してやるよ！{nl}　{kata}ジョン君{hira}で{hsp}おまえの背中を{nl}　ひと撫でしてね！{hsp}{kata}アハハハ{ellip}」{wait}",
-  "en": "",
+  "en": "Um… Are you tired, Prince {prince}? …………………………………!!{wait}{page}\"I'll get you walking again! Just let John-kun give your back a little stroke! Ahahaha…!\"{wait}",
   "status": "todo"
  },
  {
@@ -4820,7 +4820,7 @@
    }
   ],
   "jp": "{macro:00}が{hsp}退屈されてるみたい{nl}{ellip}ですって？{hsp}ま{half}、{full}まずいわねぇ{ellip}{nl}じゃ{hsp}これでどうかしら{ellip}{wait}",
-  "en": "",
+  "en": "The Prince looks bored… you say? Oh… oh dear, that's not good… Um, then how about this…?{wait}",
   "status": "todo"
  },
  {
@@ -4840,7 +4840,7 @@
    }
   ],
   "jp": "せっかく{hsp}{macro:02}に来たんだから{nl}{kata}カッコ{hira}いいとこ{half}、見{full}せたいですって？{nl}もぉ{hsp}{kata}ワガママ{hira}なんだから■{wait}",
-  "en": "",
+  "en": "We came all this way on an adventure, so you want to show off how cool you are? Oh, you're so spoiled♥{wait}",
   "status": "todo"
  },
  {
@@ -4866,7 +4866,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}元気{full}がないみたい{half}、{full}ですって？{nl}じゃ{hsp}気合を入れてさしあげなきゃ{wait}",
-  "en": "",
+  "en": "Prince {prince} seems down, you say? Um, then I'd better put some fight into him…{wait}",
   "status": "todo"
  },
  {
@@ -4892,7 +4892,7 @@
    }
   ],
   "jp": "「弱虫{prince}{macro:01}{half}、{nl}{full}　もっと{hsp}必死で戦わないと{nl}　お仕置きだよ！{hsp}{kata}アハハハ{ellip}！」{wait}",
-  "en": "",
+  "en": "\"Prince {prince}, you weakling! Fight like your life depends on it, or you'll be punished! Ahahaha…!\"{wait}",
   "status": "todo"
  },
  {
@@ -4912,7 +4912,7 @@
    }
   ],
   "jp": "{prince}{macro:00}が{hsp}修行を{nl}さぼってて{half}、最近 父{full}さんに{nl}目をつけられてる{half}、{full}ですって{ellip}{wait}{page}それって{ellip}{hsp}まずいよねぇ？{wait}",
-  "en": "",
+  "en": "Prince {prince} has been slacking off on his training, and lately Father has his eye on him, you say…?{wait}{page}Um, that's… that's bad, isn't it?{wait}",
   "status": "todo"
  },
  {
@@ -4932,7 +4932,7 @@
    }
   ],
   "jp": "{prince}{macro:00}にだけ{nl}私が内緒で{hsp}「{c16:06}」の修行をして{nl}点数を稼げ{half}、{full}ですって{ellip}{half}!?{wait}{page}{full}いいわ{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}∥{wait}{page}「くらえ{kata}ッ！{nl}　{prince}{macro:01}！」{wait}",
-  "en": "",
+  "en": "I should secretly train only Prince {prince} in \"{c16:06}\" and score some points, you say…!?{wait}{page}All right…………………………!!{wait}{page}\"Take this, Prince {prince}!\"{wait}",
   "status": "todo"
  },
  {
@@ -4952,7 +4952,7 @@
    }
   ],
   "jp": "{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}？{wait}{page}「{kata}フン！{hsp}『{c16:0E}』{hira}か？{nl}　珍しくもない{hsp}貢ぎ物だが{nl}　受け取っておいて{hsp}やるよ{wait}{page}　ありがたく思うが{hsp}いいさ{nl}　{kata}アハハハハハハハ{ellip}∥」{wait}",
-  "en": "",
+  "en": "……………………………………?{wait}{page}\"Hmph! '{c16:0E}', is it? As tributes go, it's nothing rare, but I'll do you the favor of accepting.{wait}{page}You'd better be grateful! Ahahahahahaha…!!\"{wait}",
   "status": "todo"
  },
  {
@@ -4972,7 +4972,7 @@
    }
   ],
   "jp": "「狩りのできない{hsp}猟犬は{nl}　{kata}ナベ{hira}に入れて{hsp}食っちまうよ！{nl}　{kata}アハハハハハハ{ellip}！」{wait}",
-  "en": "",
+  "en": "\"A hound that can't hunt goes in the pot and gets eaten! Ahahahahaha…!\"{wait}",
   "status": "todo"
  },
  {
@@ -4992,7 +4992,7 @@
    }
   ],
   "jp": "「{prince}よ！{hsp}前に進んで{nl}　魔物と戦うか{half}、後{full}ろに下がって{nl}　私に{hsp}鞭打たれるか{ellip}{wait}{page}　好きなほうを{hsp}選んでいいんだよ{nl}　さあ{half}、{full}どっちだい{half}!?{nl}{full}　{kata}アハハハハハハハハ{ellip}」{wait}",
-  "en": "",
+  "en": "\"{prince}! Go forward and fight the monsters, or step back and be whipped by me…{wait}{page}Go on, you may pick whichever you like. Well, which is it!? Ahahahahahaha…!\"{wait}",
   "status": "todo"
  },
  {
@@ -5012,7 +5012,7 @@
    }
   ],
   "jp": "せっかく{half} {prince}{macro:00}{full}と{nl}ふたりっきりに{hsp}なれる{kata}チャンス{hira}に{nl}魔物たちが邪魔してる{half}、{full}ですって{ellip}{wait}",
-  "en": "",
+  "en": "This is our chance to be all alone with Prince {prince}, and the monsters are getting in the way, you say…{wait}",
   "status": "todo"
  },
  {
@@ -5032,7 +5032,7 @@
    }
   ],
   "jp": "「おまえたち∥{nl}　命が惜しければ{hsp}お黙り{kata}ィィ∥」{wait}",
-  "en": "",
+  "en": "\"You lot!! If you value your lives, SHUT UUUP!!\"{wait}",
   "status": "todo"
  },
  {
@@ -5052,7 +5052,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:00}の{hsp}体力が{int:00}{half}!?{nl}{full}すぐに{half} {prince}{macro:00}{full}に{nl}お伝えしろ{half}、{full}ですって{ellip}{wait}",
-  "en": "",
+  "en": "Prince {c16:0D} has {int:00} HP!? And I should tell Prince {prince} right away, you say…{wait}",
   "status": "todo"
  },
  {
@@ -5072,7 +5072,7 @@
    }
   ],
   "jp": "「ゆけい∥{half} {prince}∥{nl}{full}　{c16:0D}の首を{nl}　見事{half}、取{full}って来い！{hsp}{kata}アハハハ{ellip}」{wait}",
-  "en": "",
+  "en": "\"Go, {prince}!! Go and bring me {c16:0D}'s head! Ahahaha…!\"{wait}",
   "status": "todo"
  },
  {
@@ -5092,7 +5092,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}{full}お{kata}ケガ{hira}の具合は{hsp}どうですか？{nl}今{half}、治{full}ゆの魔法を{hsp}かけますからね{wait}",
-  "en": "",
+  "en": "Prince {prince}, how's that injury of yours? I'll cast a healing spell on it right now, okay?{wait}",
   "status": "todo"
  },
  {
@@ -5112,7 +5112,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}{full}お{kata}ケガ{hira}は{hsp}痛みますか？{nl}今{half}、治{full}ゆの魔法を{hsp}かけますからね{wait}",
-  "en": "",
+  "en": "Prince {prince}, does your injury hurt? Hold on, here comes a healing spell!{wait}",
   "status": "todo"
  },
  {
@@ -5132,7 +5132,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}傷{full}の具合を{hsp}お見せください{wait}",
-  "en": "",
+  "en": "Prince {prince}, please let me see that wound.{wait}",
   "status": "todo"
  },
  {
@@ -5152,7 +5152,7 @@
    }
   ],
   "jp": "大丈夫ですよ{half}、安心{full}してください{nl}今{half}、治{full}ゆの魔法を{hsp}かけますからね{wait}",
-  "en": "",
+  "en": "It's all right, don't you worry! I'm going to cast a healing spell on you now.{wait}",
   "status": "todo"
  },
  {
@@ -5172,7 +5172,7 @@
    }
   ],
   "jp": "わあああ！{hsp}こりゃ{kata}ダメ{hira}だあ！{wait}{page}{ellip}なんちゃって{half}、{kata}{full}ビックリ{hira}しました？{nl}今{half}、治{full}ゆの魔法を{hsp}かけますからね{wait}",
-  "en": "",
+  "en": "Waaah! Oh no, this one's a goner!{wait}{page}…Just kidding! Did I scare you? I'll cast a healing spell right now, okay?{wait}",
   "status": "todo"
  },
  {
@@ -5192,7 +5192,7 @@
    }
   ],
   "jp": "あ{kata}ッ{ellip}{ellip}{hsp}{hira}ごめんなさい{ellip}{nl}この傷は{hsp}私の魔法では治せません{nl}もう{ellip}{hsp}もう手遅れです{wait}{page}{ellip}なんちゃって{hsp}{kata}ウソ！{nl}今{half}、治{hira}{full}ゆの魔法を{hsp}かけますからね{wait}",
-  "en": "",
+  "en": "Oh…… I'm so sorry… My magic can't heal this wound. It's… it's already too late.{wait}{page}…Just kidding, I fibbed! I'll cast a healing spell right now, okay?{wait}",
   "status": "todo"
  },
  {
@@ -5212,7 +5212,7 @@
    }
   ],
   "jp": "神様{ellip}{ellip}{wait}{page}{prince}{macro:00}を{nl}魔物さんたちから{hsp}お護りください{nl}{kata}ムニャ{ellip}{hsp}ムニャ{ellip}{hsp}ムニャ{ellip}{wait}",
-  "en": "",
+  "en": "Dear Lord……{wait}{page}Please protect Prince {prince} from all the Mr. Monsters. Mumble… mumble… mumble…{wait}",
   "status": "todo"
  },
  {
@@ -5232,7 +5232,7 @@
    }
   ],
   "jp": "あ{kata}ッ{half}、{hira}{full}たいへん！{hsp}神様ゆるして！{nl}私ったら{hsp}さっきの場所に{nl}経典を{hsp}忘れてきちゃった！{wait}",
-  "en": "",
+  "en": "Oh no, this is terrible! Lord, forgive me! I went and left my scriptures back where we just were!{wait}",
   "status": "todo"
  },
  {
@@ -5252,7 +5252,7 @@
    }
   ],
   "jp": "あ{kata}ッ！{hsp}ポケット{hira}の中に{hsp}あった{ellip}{nl}{prince}{macro:00}{half}、{full}ゆるして！{wait}",
-  "en": "",
+  "en": "Oh! They were in my pocket… Prince {prince}, forgive me!{wait}",
   "status": "todo"
  },
  {
@@ -5272,7 +5272,7 @@
    }
   ],
   "jp": "あ{kata}ッ！{hsp}帽子{hira}の中に{hsp}あった{ellip}{nl}{prince}{macro:00}{half}、{nl}{full}ゆるしてちょ{ellip}{wait}{page}{kata}チョンマゲ∥{wait}",
-  "en": "",
+  "en": "Oh! They were in my hat… Prince {prince}, I beg your par…{wait}{page}Parsnip!!{wait}",
   "status": "todo"
  },
  {
@@ -5292,7 +5292,7 @@
    }
   ],
   "jp": "あの{kata}ォ{ellip}{half} {prince}{macro:00}、{nl}{hira}{full}こういうとこ{half}、{full}ふたりで歩くのって{nl}なんだか{hsp}照れちゃいますね{wait}{page}みんなで仲良く{hsp}歩いたほうが{nl}怖くないし{hsp}きっと楽しいですよ！{wait}",
-  "en": "",
+  "en": "Um… Prince {prince}? Walking in a place like this, just the two of us, is kind of embarrassing, isn't it?{wait}{page}If we all walked together like good friends, it wouldn't be scary, and I bet it'd be fun!{wait}",
   "status": "todo"
  },
  {
@@ -5312,7 +5312,7 @@
    }
   ],
   "jp": "あの{kata}ォ{ellip}{half} {prince}{macro:00}、{nl}{hira}{full}こういうとこ{half}、{full}ふたりで歩くのって{nl}なんだか{hsp}寂しくないですか？{wait}{page}皆さんのとこへ{hsp}行きましょ{wait}",
-  "en": "",
+  "en": "Um… Prince {prince}? Walking in a place like this, just the two of us, isn't it kind of lonely?{wait}{page}Let's go where everybody else is!{wait}",
   "status": "todo"
  },
  {
@@ -5332,7 +5332,7 @@
    }
   ],
   "jp": "持てる者は{hsp}持たざる者に{nl}ほどこさなければ{hsp}ならないと{nl}神様は{hsp}おっしゃっています{wait}{page}「貧しき{half} {c16:0D}{macro:00}、{nl}{full}　{prince}{macro:00}からの{nl}　善意の贈り物です{half}、{full}どうぞ」{wait}",
-  "en": "",
+  "en": "The Lord says that those who have must give to those who have not.{wait}{page}\"Poor, needy Prince {c16:0D}, here is a gift of goodwill from Prince {prince}. Please take it!\"{wait}",
   "status": "todo"
  },
  {
@@ -5352,7 +5352,7 @@
    }
   ],
   "jp": "時間がありません！{nl}私なら{hsp}大丈夫ですから{nl}先を{hsp}急ぎましょう{wait}",
-  "en": "",
+  "en": "There's no time! I'll be fine, honest, so let's hurry on ahead!{wait}",
   "status": "todo"
  },
  {
@@ -5372,7 +5372,7 @@
    }
   ],
   "jp": "私{half}、足{full}には{hsp}自信があります{nl}毎朝{hsp}お祈りに遅刻寸前だから{nl}教会の廊下を{hsp}{kata}ダダダダ{hira}っと{ellip}{wait}{page}と{half}、{full}と{half}、{full}とにかく{hsp}急ぎましょうね！{wait}",
-  "en": "",
+  "en": "I'm really confident in my legs! I'm nearly late for prayers every morning, so I go zooming down the church hall…{wait}{page}A-a-anyway, let's hurry, okay?{wait}",
   "status": "todo"
  },
  {
@@ -5392,7 +5392,7 @@
    }
   ],
   "jp": "私のことなら{hsp}お気遣いご無用です{nl}たとえ{hsp}この足が折れても{nl}塔の上まで上がる{hsp}覚悟ですから{wait}",
-  "en": "",
+  "en": "Please don't worry about me. Even if these legs of mine break, I'm determined to climb to the top of the tower!{wait}",
   "status": "todo"
  },
  {
@@ -5412,7 +5412,7 @@
    }
   ],
   "jp": "{prince}{macro:00}が{nl}お疲れでないなら{hsp}今日中に{nl}もっと先まで{hsp}進んでおきましょう{wait}",
-  "en": "",
+  "en": "If you're not tired, Prince {prince}, let's get a lot farther along before the day's over!{wait}",
   "status": "todo"
  },
  {
@@ -5432,7 +5432,7 @@
    }
   ],
   "jp": "私{half}、足{full}には{hsp}自信があります{nl}司祭様が{hsp}見てないときは{nl}教会の階段を{hsp}いつも三段飛ばし{ellip}{wait}{page}と{half}、{full}と{half}、{full}とにかく{nl}今日中に{hsp}もっと先まで{nl}行きましょうね！{wait}",
-  "en": "",
+  "en": "I'm really confident in my legs! When Father isn't looking, I always take the church stairs three at a time…{wait}{page}A-a-anyway, let's get a lot farther today, okay?{wait}",
   "status": "todo"
  },
  {
@@ -5452,7 +5452,7 @@
    }
   ],
   "jp": "自分で{hsp}選んだことですから{nl}弱音を吐いている暇は{hsp}ありません{nl}行けるところまで{hsp}行くだけです{wait}{page}天界めざして{half}、{kata}{full}レッツゴー！{wait}",
-  "en": "",
+  "en": "I chose this path myself, so there's no time for whining. I'll just go as far as I can go!{wait}{page}Heaven or bust! Let's go!{wait}",
   "status": "todo"
  },
  {
@@ -5472,7 +5472,7 @@
    }
   ],
   "jp": "面倒に付き合わせて{hsp}ごめんなさいね{nl}{prince}{macro:00}{ellip}{wait}{page}でもここまで{hsp}来ちゃったんだから{nl}最後まで{hsp}お付き合いくださいね{nl}さっ{hsp}もうひと踏ん張り行きましょ{wait}",
-  "en": "",
+  "en": "I'm sorry for dragging you into all this trouble, Prince {prince}…{wait}{page}But we've already come this far, so please stick with me to the very end! Come on, one more big push!{wait}",
   "status": "todo"
  },
  {
@@ -5492,7 +5492,7 @@
    }
   ],
   "jp": "神様{ellip}{ellip}{wait}{page}{prince}{macro:00}と{hsp}私に{nl}何物にも負けない{hsp}力と勇気を{nl}お授けください{ellip}{wait}{page}{kata}ムニャ{ellip}{hsp}ムニャ{ellip}{hsp}ムニャ{ellip}{wait}",
-  "en": "",
+  "en": "Dear Lord……{wait}{page}Please grant Prince {prince} and me strength and courage that nothing can defeat…{wait}{page}Mumble… mumble… mumble…{wait}",
   "status": "todo"
  },
  {
@@ -5512,7 +5512,7 @@
    }
   ],
   "jp": "俺と{macro:02}に{hsp}来たからには{nl}それなりの覚悟は{hsp}できてるよな？{nl}さあ{half}、{full}おっぱじめようか{wait}{page}「魔物ども！{hsp}一匹二匹は{hsp}面倒だ！{nl}　まとめて{hsp}かかってきやがれ！」{wait}",
-  "en": "",
+  "en": "If ya came adventurin' with me, you're ready for what comes with it, right? C'mon, let's get this started!{wait}{page}\"Hey, monsters! One or two at a time's a pain! Come at me all at once, damn ya!\"{wait}",
   "status": "todo"
  },
  {
@@ -5532,7 +5532,7 @@
    }
   ],
   "jp": "さてと{half}、{prince}{macro:01}{full}に{nl}俺の魅力を{hsp}死ぬほど{nl}見せつけてやっかなあ{wait}{page}「弱虫こむしの{hsp}魔物さん！{nl}　天下無敵の{hsp}{kata}マレイン{hira}さんが{nl}　お相手してやる{kata}ゼ∥」{wait}",
-  "en": "",
+  "en": "Well now, guess I'll show off my charms to Prince {prince} till it kills him.{wait}{page}\"Hey, all you puny little monsters! The unbeatable Myeline-san's gonna take ya on!!\"{wait}",
   "status": "todo"
  },
  {
@@ -5552,7 +5552,7 @@
    }
   ],
   "jp": "{prince}{macro:01}の{hsp}{kata}レベル上{hira}げに{nl}ちょっとばかし{hsp}協力してやるよ{nl}礼には{hsp}及ばねぇ{kata}ゼ{wait}{page}「魔物{hira}ども！{hsp}ここにいる{macro:00}が{nl}　てめえらは{hsp}能なしの{kata}クズ野郎{hira}だと{nl}　おっしゃってる{kata}ゼ∥」{wait}",
-  "en": "",
+  "en": "I'll pitch in a little to help ya level up, Prince {prince}. No need to thank me!{wait}{page}\"Hey, monsters! This prince here says you're a bunch of brainless, worthless scumbags!!\"{wait}",
   "status": "todo"
  },
  {
@@ -5572,7 +5572,7 @@
    }
   ],
   "jp": "最近{half}、少{full}し太っちまって{kata}サ{nl}{hira}ちょいと{hsp}ここらで{nl}俺流の{hsp}美容体操をさせてもらう{kata}ゼ{wait}{page}「魔物{hira}ども！{nl}　この{macro:01}を{hsp}食えば{nl}　寿命が{hsp}百年は延びる{kata}ゼ∥」{wait}",
-  "en": "",
+  "en": "I've put on a little weight lately. Gonna stop here a sec and do some beauty exercises, my style.{wait}{page}\"Hey, monsters! Eat this prince and you'll live a hundred years longer!!\"{wait}",
   "status": "todo"
  },
  {
@@ -5592,7 +5592,7 @@
    }
   ],
   "jp": "せっかく{hsp}{macro:02}に来たんだ{nl}奥の奥まで{hsp}行かなきゃ{nl}戻って{hsp}自慢できねえ{kata}ゼ{wait}",
-  "en": "",
+  "en": "We came all this way to adventure. If we don't go right to the very back, we ain't got nothin' to brag about!{wait}",
   "status": "todo"
  },
  {
@@ -5612,7 +5612,7 @@
    }
   ],
   "jp": "誰も行ってねぇから{hsp}行く！{nl}誰も勝ってねぇから{hsp}挑戦する！{nl}理由なんて{hsp}それだけさ{wait}{page}もっと先まで{hsp}一歩でも先まで{nl}俺と一緒に{hsp}行こう{kata}ゼ{half}、{nl}{prince}{macro:01}{full}！{wait}",
-  "en": "",
+  "en": "Nobody's been there, so I'm goin'! Nobody's beat it, so I'm takin' it on! That's all the reason I need.{wait}{page}Farther, even one step farther! C'mon with me, Prince {prince}!{wait}",
   "status": "todo"
  },
  {
@@ -5632,7 +5632,7 @@
    }
   ],
   "jp": "みんなと{hsp}同じようなとこ{nl}歩いてても{hsp}つまんねぇだろ？{nl}もっと先まで{hsp}行こう{kata}ゼ！{wait}",
-  "en": "",
+  "en": "Walkin' the same old places as everybody else ain't no fun, right? Let's go farther in!{wait}",
   "status": "todo"
  },
  {
@@ -5652,7 +5652,7 @@
    }
   ],
   "jp": "この先に{kata}メチャ強{hira}え魔物が{hsp}絶対いる{nl}『女』の勘って{kata}ヤツ{hira}よ{nl}楽しみだな{half}、{full}さあ行こう{kata}ゼ！{wait}",
-  "en": "",
+  "en": "There's gotta be some crazy strong monster up ahead. Call it \"woman's\" intuition. Can't wait! C'mon, let's go!{wait}",
   "status": "todo"
  },
  {
@@ -5672,7 +5672,7 @@
    }
   ],
   "jp": "くだらねぇ{kata}モン{half}、大事{hira}{full}そうに{nl}持ってんじゃねぇよ{nl}男も女も最後は{hsp}裸で勝負だ{kata}ゼ！{wait}",
-  "en": "",
+  "en": "Quit hangin' on to that junk like it's precious! Man or woman, in the end ya fight it out buck naked!{wait}",
   "status": "todo"
  },
  {
@@ -5692,7 +5692,7 @@
    }
   ],
   "jp": "つまらない{kata}アイテム{hira}に{hsp}いつまでも{nl}頼ってちゃ{half}、真{full}の男になれない{kata}ゼ{nl}俺{hira}が{hsp}少し捨ててやるよ！{wait}",
-  "en": "",
+  "en": "Keep leanin' on lousy items forever and you'll never be a real man. I'll chuck a few for ya!{wait}",
   "status": "todo"
  },
  {
@@ -5712,7 +5712,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:01}の{nl}今の体力は{hsp}たったの{int:00}！{wait}",
-  "en": "",
+  "en": "Right now, Prince {c16:0D}'s only got this much HP: {int:00}!{wait}",
   "status": "todo"
  },
  {
@@ -5732,7 +5732,7 @@
    }
   ],
   "jp": "やるなら{hsp}手伝ってもいい{kata}ゼ{wait}",
-  "en": "",
+  "en": "If you're gonna do it, I don't mind lendin' a hand.{wait}",
   "status": "todo"
  },
  {
@@ -5752,7 +5752,7 @@
    }
   ],
   "jp": "みすみす魔物に{hsp}やられるくらいなら{nl}先に{hsp}始末してやるのも{nl}『愛』って{kata}モン{hira}だよな{wait}",
-  "en": "",
+  "en": "Sooner than stand by and let the monsters get him, finishin' him off first is what ya call \"love\", ain't it?{wait}",
   "status": "todo"
  },
  {
@@ -5772,7 +5772,7 @@
    }
   ],
   "jp": "{prince}{macro:01}{half}、{nl}体{full}が{hsp}なまってんじゃねぇか{ellip}？{nl}俺が稽古を{hsp}つけてやるよ{wait}",
-  "en": "",
+  "en": "Prince {prince}, ain't ya gettin' kinda rusty…? I'll put ya through some trainin'.{wait}",
   "status": "todo"
  },
  {
@@ -5792,7 +5792,7 @@
    }
   ],
   "jp": "{prince}{macro:01}{half}、{nl}{full}ちょっと傷の具合を{hsp}見せてみな{wait}{page}{kata}ペッ！{hsp}ペッ！{hsp}ペッ！{wait}{page}{hira}こんな傷は{hsp}{kata}ツバ{hira}つけときゃ{nl}じきに{hsp}治る{kata}サ{wait}",
-  "en": "",
+  "en": "Prince {prince}, lemme have a look at that wound.{wait}{page}Ptoo! Ptoo! Ptoo!{wait}{page}Slap some spit on a scratch like this and it'll heal up in no time.{wait}",
   "status": "todo"
  },
  {
@@ -5812,7 +5812,7 @@
    }
   ],
   "jp": "{kata}キャ[7E]∥∥{wait}",
-  "en": "",
+  "en": "Eeeeek!!!!{wait}",
   "status": "todo"
  },
  {
@@ -5832,7 +5832,7 @@
    }
   ],
   "jp": "ああ{half}、{full}こわかった{kata}ネ{wait}",
-  "en": "",
+  "en": "Ooh, that was scary, wasn't it?{wait}",
   "status": "todo"
  },
  {
@@ -5852,7 +5852,7 @@
    }
   ],
   "jp": "だって{ellip}{nl}凄い顔の{hsp}{kata}ヤツ{hira}だったんだもの{ellip}{wait}",
-  "en": "",
+  "en": "But, but… he had such an awful face…{wait}",
   "status": "todo"
  },
  {
@@ -5872,7 +5872,7 @@
    }
   ],
   "jp": "ごめんね{half}、{prince}{macro:00}{nl}次{full}からは{hsp}絶対逃げないから{wait}",
-  "en": "",
+  "en": "I'm sorry, Prince {prince}! Next time I won't run away, I promise!{wait}",
   "status": "todo"
  },
  {
@@ -5892,7 +5892,7 @@
    }
   ],
   "jp": "今の{kata}ヤツ{half}、私{hira}{full}の唯一の{nl}苦手な{kata}タイプ{hira}なのよね{wait}",
-  "en": "",
+  "en": "That one just now is the only type I can't handle, you know.{wait}",
   "status": "todo"
  },
  {
@@ -5912,7 +5912,7 @@
    }
   ],
   "jp": "{prince}{macro:00}に{nl}食べてもらおうと思って{hsp}早起きして{nl}お弁当を{hsp}作ってみたの{ellip}{wait}{page}さっ{hsp}召しあがれ！{wait}",
-  "en": "",
+  "en": "I got up early and made a box lunch, 'cause I wanted you to eat it, Prince {prince}…{wait}{page}Here, dig in!{wait}",
   "status": "todo"
  },
  {
@@ -5932,7 +5932,7 @@
    }
   ],
   "jp": "ねぇ{ellip}{half} {prince}{macro:00}{ellip}{wait}{page}私{full}とお姉ちゃんの{hsp}どっちが好き？",
-  "en": "",
+  "en": "Hey… Prince {prince}…{wait}{page}Who do you like better, me or Sis?",
   "status": "todo"
  },
  {
@@ -5952,7 +5952,7 @@
    }
   ],
   "jp": "{choice}{kata}ミノネット{nl}{choice}マレイン{nl}{choice}マレネット{nl}{choice}{ellip}{ellip}{ellip}{ellip}{ellip}",
-  "en": "",
+  "en": "{choice}Mignonette{nl}{choice}Myeline{nl}{choice}Myelinette{nl}{choice}……………",
   "status": "todo"
  },
  {
@@ -5972,7 +5972,7 @@
    }
   ],
   "jp": "{kata}ウソ{hira}でも{hsp}とっても嬉しいよ{wait}",
-  "en": "",
+  "en": "Even if it's a fib, I'm super happy!{wait}",
   "status": "todo"
  },
  {
@@ -5992,7 +5992,7 @@
    }
   ],
   "jp": "{kata}ウフフ{ellip}{hsp}気{hira}を使わせちゃったね{wait}",
-  "en": "",
+  "en": "Teehee… I made you be nice to me, didn't I?{wait}",
   "status": "todo"
  },
  {
@@ -6012,7 +6012,7 @@
    }
   ],
   "jp": "{kata}アリガト■{wait}",
-  "en": "",
+  "en": "Thank you♥{wait}",
   "status": "todo"
  },
  {
@@ -6032,7 +6032,7 @@
    }
   ],
   "jp": "{kata}ヤ{hira}だなあ{ellip}{nl}そんな{kata}コト{half}、言{hira}{full}われると{nl}いつか{hsp}本気にしちゃうよ■{wait}",
-  "en": "",
+  "en": "Oh, you… Say things like that and one of these days I'll take you seriously♥{wait}",
   "status": "todo"
  },
  {
@@ -6052,7 +6052,7 @@
    }
   ],
   "jp": "やっぱね{ellip}{wait}",
-  "en": "",
+  "en": "I knew it…{wait}",
   "status": "todo"
  },
  {
@@ -6072,7 +6072,7 @@
    }
   ],
   "jp": "もしかして{half} {prince}{macro:00}{nl}殴{full}られるのが{hsp}好きなの？{wait}",
-  "en": "",
+  "en": "Prince {prince}, could it be that you like getting punched?{wait}",
   "status": "todo"
  },
  {
@@ -6092,7 +6092,7 @@
    }
   ],
   "jp": "{kata}ヤ{hira}だなあ{ellip}{nl}こういう{kata}コト{half}、真面目{hira}{full}に答えないでよ{nl}{kata}シャレ{hira}に{hsp}ならないじゃない{wait}",
-  "en": "",
+  "en": "Oh, come on… Don't give a serious answer to a thing like that! Now it's not funny anymore.{wait}",
   "status": "todo"
  },
  {
@@ -6112,7 +6112,7 @@
    }
   ],
   "jp": "{kata}アハハハハ{ellip}{nl}{hira}わかってたんだ{half}、{full}そう答える{kata}コト{wait}",
-  "en": "",
+  "en": "Ahahahaha… I just knew you'd say that.{wait}",
   "status": "todo"
  },
  {
@@ -6132,7 +6132,7 @@
    }
   ],
   "jp": "最高につまんない{hsp}答ね{ellip}{wait}",
-  "en": "",
+  "en": "That's the dullest answer ever…{wait}",
   "status": "todo"
  },
  {
@@ -6152,7 +6152,7 @@
    }
   ],
   "jp": "笑えないよねぇ{ellip}{wait}",
-  "en": "",
+  "en": "I can't even laugh at that…{wait}",
   "status": "todo"
  },
  {
@@ -6172,7 +6172,7 @@
    }
   ],
   "jp": "{prince}{macro:00}って{nl}{kata}ユーモア{hira}の{hsp}{kata}センス{hira}ないよね{wait}",
-  "en": "",
+  "en": "Prince {prince}, you've got no sense of humor, do you?{wait}",
   "status": "todo"
  },
  {
@@ -6192,7 +6192,7 @@
    }
   ],
   "jp": "じゃ{hsp}私{half}、{full}たった今から{nl}{kata}マレネット{hira}って名前に{hsp}変えるわね{wait}",
-  "en": "",
+  "en": "Okay, then as of this very moment, I'm changing my name to Myelinette!{wait}",
   "status": "todo"
  },
  {
@@ -6212,7 +6212,7 @@
    }
   ],
   "jp": "こんど{hsp}たずねたときには{nl}ちゃんと答えを{hsp}聞かせてね{wait}",
-  "en": "",
+  "en": "Next time I ask, let me hear a proper answer, okay?{wait}",
   "status": "todo"
  },
  {
@@ -6232,7 +6232,7 @@
    }
   ],
   "jp": "心配しなくても{nl}{kata}ヒキョウ者呼{hira}ばわりは{hsp}しないわよ{wait}",
-  "en": "",
+  "en": "Don't worry, I won't call you a coward or anything.{wait}",
   "status": "todo"
  },
  {
@@ -6252,7 +6252,7 @@
    }
   ],
   "jp": "優しいのね{half}、{prince}{macro:00}{wait}",
-  "en": "",
+  "en": "You're so kind, Prince {prince}.{wait}",
   "status": "todo"
  },
  {
@@ -6272,7 +6272,7 @@
    }
   ],
   "jp": "ずるいのね{half}、{prince}{macro:00}{wait}",
-  "en": "",
+  "en": "You're so sneaky, Prince {prince}.{wait}",
   "status": "todo"
  },
  {
@@ -6292,7 +6292,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}{full}お願いが{hsp}あるんですけど{ellip}{wait}{page}{macro:02}の記念に『{c16:0E}』を{nl}いただきたいんです？",
-  "en": "",
+  "en": "Prince {prince}, I have a favor to ask…{wait}{page}Could I have \"{c16:0E}\" as a souvenir of our adventure?",
   "status": "todo"
  },
  {
@@ -6312,7 +6312,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:00}の{hsp}持ってる{nl}『{c16:0E}』を{nl}{kata}ミノン{half}、欲{hira}{full}しい{kata}ナ{wait}{page}{hira}でも{kata}マレイン{hira}の姿で{hsp}おねだりしても{nl}似合わないかしら{ellip}{wait}",
-  "en": "",
+  "en": "You know that \"{c16:0E}\" Prince {c16:0D} has? Mignon wants one just like that!{wait}{page}But maybe begging doesn't suit me when I look like Myeline…{wait}",
   "status": "todo"
  },
  {
@@ -6332,7 +6332,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}{kata}{full}ミノン{hira}に{hsp}{kata}カッコイイ{hira}とこ{nl}いっぱい{hsp}見せてちょうだいね{wait}{page}舞台は今すぐ{half}、作{full}ってあげる{nl}期待してるからね{wait}{page}「魔物さんたち{kata}ィ！{nl}　{hira}この{macro:00}を{hsp}食べれば{nl}　寿命が{hsp}百年は延びるわよお∥」{wait}",
-  "en": "",
+  "en": "Prince {prince}, show Mignon lots and lots of your cool side, okay?{wait}{page}I'll set the stage for you right now. I'm expecting great things!{wait}{page}\"Oh, Mr. Monsterrrs! If you eat this prince, you'll live a hundred years longer!!\"{wait}",
   "status": "todo"
  },
  {
@@ -6352,7 +6352,7 @@
    }
   ],
   "jp": "{prince}{macro:01}{half}、見{full}て{half}、見{full}て！{nl}水晶玉が{hsp}ほら{kata}ッ！{wait}",
-  "en": "",
+  "en": "Prince {prince}, look, look! My crystal ball, see!?{wait}",
   "status": "todo"
  },
  {
@@ -6372,7 +6372,7 @@
    }
   ],
   "jp": "{prince}{macro:01}{half}、{nl}私、{full}ちょっとわけありで{nl}歩くの{hsp}{kata}チョー苦手{hira}なの{wait}",
-  "en": "",
+  "en": "Prince {prince}, there's, like, kind of a reason for it, but I'm totally bad at walking.{wait}",
   "status": "todo"
  },
  {
@@ -6392,7 +6392,7 @@
    }
   ],
   "jp": "なるべく{hsp}ゆっくり歩いてね{nl}なにしろ私{half}、初{full}めて歩いたのが{nl}去年なんだから{kata}サ{wait}",
-  "en": "",
+  "en": "Walk as slow as you can, 'kay? I mean, like, the first time I ever walked was just last year!{wait}",
   "status": "todo"
  },
  {
@@ -6412,7 +6412,7 @@
    }
   ],
   "jp": "私{half}、歩{full}くの{hsp}{kata}チョー苦手！{nl}理由{hira}は{hsp}わかるよね？{wait}",
-  "en": "",
+  "en": "I'm, like, totally bad at walking! You know why, right?{wait}",
   "status": "todo"
  },
  {
@@ -6432,7 +6432,7 @@
    }
   ],
   "jp": "今日は{hsp}戦の運が{nl}{kata}ベリベリグゥ{hira}って感じ{kata}ィ！{wait}",
-  "en": "",
+  "en": "Today your luck in battle is, like, very very goooood!{wait}",
   "status": "todo"
  },
  {
@@ -6452,7 +6452,7 @@
    }
   ],
   "jp": "けさの{hsp}占いで{kata}ネ{half}、{nl}水晶玉{hira}{full}の中に{hsp}{kata}ガッツポーズ{hira}してる{nl}{prince}{macro:01}が{hsp}見えたわ！{wait}",
-  "en": "",
+  "en": "So, in this morning's fortune, I saw you in my crystal ball, Prince {prince}, and you were totally pumping your fist!{wait}",
   "status": "todo"
  },
  {
@@ -6472,7 +6472,7 @@
    }
   ],
   "jp": "けさの占いの{hsp}最中に{kata}ネ{half}、{nl}水晶玉{hira}{full}から{half} {prince}{macro:01}{full}の{nl}勝ちどきを上げる声が{hsp}聞こえた{wait}{page}{ellip}気がするわ{wait}",
-  "en": "",
+  "en": "So, while I was doing this morning's fortune, I heard Prince {prince}'s victory cry from my crystal ball!{wait}{page}…Or, like, I think I did.{wait}",
   "status": "todo"
  },
  {
@@ -6492,7 +6492,7 @@
    }
   ],
   "jp": "ねぇねぇ{half} {prince}{macro:01}{kata}{full}ィ{wait}{page}私{half}、歩{hira}{full}くのは苦手だけど{nl}こんなことは{hsp}できるよ！{wait}",
-  "en": "",
+  "en": "Hey, hey, Prince {prince}!{wait}{page}I'm bad at walking, but, like, I can do this!{wait}",
   "status": "todo"
  },
  {
@@ -6512,7 +6512,7 @@
    }
   ],
   "jp": "一日の{hsp}{kata}スタート地点{hira}としては{nl}ここは{hsp}方角が{kata}メチャ悪{hira}いわねぇ{ellip}{nl}でもあっちに変えれば{hsp}大丈夫！{wait}",
-  "en": "",
+  "en": "As a place to start the day, this is, like, a super unlucky direction… But if we switch to over there, no problem!{wait}",
   "status": "todo"
  },
  {
@@ -6532,7 +6532,7 @@
    }
   ],
   "jp": "ここからじゃ{hsp}{kata}ダメ{hira}ね{ellip}{nl}あ{kata}ッ！{hsp}{hira}あっちから{kata}スタート{hira}すれば{nl}今日の運勢は{hsp}{kata}バッチリ{hira}よ！{wait}",
-  "en": "",
+  "en": "Here is, like, no good… Oh! If we start from over there, today's luck will be totally perfect!{wait}",
   "status": "todo"
  },
  {
@@ -6552,7 +6552,7 @@
    }
   ],
   "jp": "占いは{hsp}信じたほうがいいよ{nl}人生{half}、何{full}があるか{hsp}わかんないでしょ？{nl}たとえば{hsp}こんな{kata}コト{hira}とか{kata}サ！{wait}",
-  "en": "",
+  "en": "You should, like, believe in fortunes. You never know what life's gonna throw at you, right? Like this, for example!{wait}",
   "status": "todo"
  },
  {
@@ -6572,7 +6572,7 @@
    }
   ],
   "jp": "王様に{hsp}なるんだったら{nl}人の立場に立って{hsp}ものを考える{nl}練習も{hsp}しておかなくちゃね！{wait}",
-  "en": "",
+  "en": "If you're gonna be king, you've totally gotta practice putting yourself in other people's places, too!{wait}",
   "status": "todo"
  },
  {
@@ -6592,7 +6592,7 @@
    }
   ],
   "jp": "そーれ{kata}ッ！{wait}",
-  "en": "",
+  "en": "Heeere goes!{wait}",
   "status": "todo"
  },
  {
@@ -6612,7 +6612,7 @@
    }
   ],
   "jp": "ねぇねぇ{half} {prince}{macro:01}{kata}{full}ィ{wait}『{c16:0E}』{half}、私{hira}{full}に{hsp}ちょうだい！",
-  "en": "",
+  "en": "Hey, hey, Prince {prince}!{wait}{page}\"{c16:0E}\"! Gimme, gimme!",
   "status": "todo"
  },
  {
@@ -6632,7 +6632,7 @@
    }
   ],
   "jp": "私に『{c16:0E}』を{nl}{kata}プレゼント{hira}すると{half}、{kata}{full}イイ{hira}ことが{nl}起こるって{hsp}占いに出てるよ{wait}{page}『{c16:0E}』{half}、{nl}{full}もらってあげても{hsp}いいよ",
-  "en": "",
+  "en": "My fortune says, like, if you give me \"{c16:0E}\" as a present, something good will happen!{wait}{page}\"{c16:0E}\"… I could, like, take that off your hands.",
   "status": "todo"
  },
  {
@@ -6652,7 +6652,7 @@
    }
   ],
   "jp": "今日は{hsp}戦の運が{nl}{kata}ベリベリグチョグチョ{hira}って感じ{kata}ィ！{wait}",
-  "en": "",
+  "en": "Today your luck in battle is, like, very very icky-sticky!{wait}",
   "status": "todo"
  },
  {
@@ -6672,7 +6672,7 @@
    }
   ],
   "jp": "けさの{hsp}占いで{kata}ネ{half}、{nl}水晶玉{hira}{full}の中に{hsp}悔し涙{kata}ピロピロ{hira}の{nl}{prince}{macro:01}が{hsp}見えたわ{ellip}{wait}",
-  "en": "",
+  "en": "So, in this morning's fortune, I saw you in my crystal ball, Prince {prince}, all boo-hooing 'cause you lost…{wait}",
   "status": "todo"
  },
  {
@@ -6692,7 +6692,7 @@
    }
   ],
   "jp": "ねぇねぇ{half} {prince}{macro:01}{kata}{full}ィ{wait}{page}『{c16:0E}』{half}、{nl}{full}サフラン{half}、{hira}{full}とーっても欲しい{kata}ナ{wait}{page}{c16:0D}{macro:01}{hira}が{hsp}持ってるのと{nl}同じ『{c16:0E}』が{nl}とーっても欲しい{kata}ナ{wait}",
-  "en": "",
+  "en": "Hey, hey, Prince {prince}!{wait}{page}\"{c16:0E}\"! Saffron wants that sooo bad!{wait}{page}The same \"{c16:0E}\" that Prince {c16:0D} has… I want it sooo bad!{wait}",
   "status": "todo"
  },
  {
@@ -6712,7 +6712,7 @@
    }
   ],
   "jp": "来週{half}、{c16:0D}{macro:01}{full}が{nl}私に『{c16:0E}』を{nl}{kata}プレゼント{hira}してくれる{ellip}{hsp}みたいね{wait}{page}{prince}{macro:01}{half}、{nl}来週{full}の{half} {c16:0D}{macro:01}{full}と{nl}私の運命を{hsp}変えてみない？{wait}",
-  "en": "",
+  "en": "Next week, Prince {c16:0D} is gonna give me \"{c16:0E}\" as a present… it looks like.{wait}{page}Prince {prince}, wanna try and, like, change my destiny with Prince {c16:0D} next week?{wait}",
   "status": "todo"
  },
  {
@@ -6732,7 +6732,7 @@
    }
   ],
   "jp": "ねぇねぇ{half} {prince}{macro:01}{kata}{full}ィ{wait}{page}私{hira}の占いによると{hsp}{macro:01}は私に{nl}『{c16:0E}』を{nl}{kata}プレゼント{hira}する{hsp}運命にあるみたい{wait}{page}ちなみに今{half}、『{c16:0E}』{full}を{nl}持ってるのは{hsp}なぜか{nl}{c16:0D}{macro:01}なんだけどね{wait}",
-  "en": "",
+  "en": "Hey, hey, Prince {prince}!{wait}{page}My fortune says you're, like, destined to give me \"{c16:0E}\" as a present, Prince!{wait}{page}By the way, the one who has \"{c16:0E}\" right now is, like, Prince {c16:0D} for some reason.{wait}",
   "status": "todo"
  },
  {
@@ -6752,7 +6752,7 @@
    }
   ],
   "jp": "{c14}と{hsp}{kata}サフラン{hira}の{nl}どっちが{hsp}{kata}タイプ？",
-  "en": "",
+  "en": "Who's more your type, {c14} or Saffron?",
   "status": "todo"
  },
  {
@@ -6772,7 +6772,7 @@
    }
   ],
   "jp": "{c14}と{hsp}{kata}サフラン{half}、{nl}{hira}{full}どっちといるときが{hsp}{kata}ハッピー？",
-  "en": "",
+  "en": "Who are you, like, happier with, {c14} or Saffron?",
   "status": "todo"
  },
  {
@@ -6792,7 +6792,7 @@
    }
   ],
   "jp": "{c14}と{hsp}{kata}サフラン{hira}じゃ{nl}どっちが{hsp}{kata}ウヒウヒ{hira}って感じ{kata}ィ？",
-  "en": "",
+  "en": "{c14} or Saffron, who makes you go, like, \"Woo-hoo\"?",
   "status": "todo"
  },
  {
@@ -6812,7 +6812,7 @@
    }
   ],
   "jp": "{c14}と{kata}サフラン{hira}の{hsp}どっちが{nl}「お願いしまーす！」って感じ{kata}ィ？",
-  "en": "",
+  "en": "{c14} or Saffron, who makes you wanna go, like, \"Yes, pleeease!\"?",
   "status": "todo"
  },
  {
@@ -6832,7 +6832,7 @@
    }
   ],
   "jp": "{choice}{kata}サフラン{nl}{choice}{c14}",
-  "en": "",
+  "en": "{choice}Saffron{nl}{choice}{c14}",
   "status": "todo"
  },
  {
@@ -6852,7 +6852,7 @@
    }
   ],
   "jp": "でしょ！{hsp}でしょ！{hsp}でしょ{kata}オ！{wait}",
-  "en": "",
+  "en": "Right? Right? Riiight!?{wait}",
   "status": "todo"
  },
  {
@@ -6872,7 +6872,7 @@
    }
   ],
   "jp": "やったね∥{wait}",
-  "en": "",
+  "en": "All riiight!!{wait}",
   "status": "todo"
  },
  {
@@ -6892,7 +6892,7 @@
    }
   ],
   "jp": "ありがと！{nl}{kata}ホント{hira}だと{hsp}嬉しい{kata}ナ■{wait}",
-  "en": "",
+  "en": "Thanks! I'd be, like, so happy if you meant it♥{wait}",
   "status": "todo"
  },
  {
@@ -6912,7 +6912,7 @@
    }
   ],
   "jp": "もちろん{half} {c14}{full}には{nl}逆の{kata}コト{half}、言{hira}{full}っておくから{nl}心配しないで{hsp}いいわよ{wait}",
-  "en": "",
+  "en": "I'll, like, totally tell {c14} the opposite, of course, so don't worry about it!{wait}",
   "status": "todo"
  },
  {
@@ -6932,7 +6932,7 @@
    }
   ],
   "jp": "{kata}エヘヘヘ{ellip}{nl}{hira}わかってたんだけど{half}、{nl}確{full}かめてみたかっただーけ■{wait}",
-  "en": "",
+  "en": "Ehehehe… I, like, knew that already. I just wanted to make sure♥{wait}",
   "status": "todo"
  },
  {
@@ -6952,7 +6952,7 @@
    }
   ],
   "jp": "う{kata}ッ{ellip}{nl}占{hira}いが{hsp}{kata}ハズレ{hira}ちゃった{ellip}{wait}",
-  "en": "",
+  "en": "Urk… My fortune was, like, wrong…{wait}",
   "status": "todo"
  },
  {
@@ -6972,7 +6972,7 @@
    }
   ],
   "jp": "予想外の答に{nl}{kata}サフラン{half}、涙腺、{nl}{full}フルオープン{half}・{full}モード{ellip}{wait}",
-  "en": "",
+  "en": "With that totally unexpected answer, Saffron's tear ducts are, like, in full-open mode…{wait}",
   "status": "todo"
  },
  {
@@ -6992,7 +6992,7 @@
    }
   ],
   "jp": "来週には{hsp}変えてみせるから！{wait}",
-  "en": "",
+  "en": "By next week, I'm totally gonna change that!{wait}",
   "status": "todo"
  },
  {
@@ -7012,7 +7012,7 @@
    }
   ],
   "jp": "{kata}エヘヘヘ{ellip}{nl}{hira}わかってたんだけど{half}、{nl}確{full}かめてみたかっただーけ{ellip}{wait}",
-  "en": "",
+  "en": "Ehehehe… I, like, knew that already. I just wanted to make sure, that's all…{wait}",
   "status": "todo"
  },
  {
@@ -7032,7 +7032,7 @@
    }
   ],
   "jp": "青く光ってる{half}、{full}ってことは{ellip}{nl}「進め」だよね{half}!?{wait}",
-  "en": "",
+  "en": "It's glowing blue, so that means, like… \"Go\", right!?{wait}",
   "status": "todo"
  },
  {
@@ -7052,7 +7052,7 @@
    }
   ],
   "jp": "あ{kata}ッ{half}、{hira}{full}ここは{hsp}{kata}ダメ{ellip}{nl}デンジャラス{hira}な{hsp}感じ{kata}ィ！{nl}念{hira}のため{hsp}移動しておこうね{wait}",
-  "en": "",
+  "en": "Oh, this spot's no good… It feels, like, totally dangerous! Let's move, just in case.{wait}",
   "status": "todo"
  },
  {
@@ -7072,7 +7072,7 @@
    }
   ],
   "jp": "ねぇねぇ{half} {prince}{macro:01}{kata}{full}ィ{wait}{page}{hira}せっかくだから{kata}サ{nl}{hira}もう{kata}チョイ静{hira}かな所へ{hsp}行こうよ{nl}その気になるかも{hsp}しんないし{ellip}{wait}",
-  "en": "",
+  "en": "Hey, hey, Prince {prince}!{wait}{page}Since we're here and all, let's go someplace a teensy bit quieter! I might, like, get in the mood…{wait}",
   "status": "todo"
  },
  {
@@ -7092,7 +7092,7 @@
    }
   ],
   "jp": "{kata}ワォ∥{hsp}『{c16:0E}』{hira}ね{half}、{nl}{full}じゃ{hsp}{kata}ボク{hira}の分け前は{nl}それで{hsp}いいや！{wait}",
-  "en": "",
+  "en": "Wow!! \"{c16:0E}\", huh? Then that'll do fine for my share!{wait}",
   "status": "todo"
  },
  {
@@ -7112,7 +7112,7 @@
    }
   ],
   "jp": "やったね{half}、『{c16:0E}』{full}だ！{nl}今回の{macro:02}の{hsp}{kata}ボク{hira}の取り分は{nl}それで{hsp}おまけしてあげるよ！{wait}",
-  "en": "",
+  "en": "All right, \"{c16:0E}\"! I'll cut you a deal and take that as my cut of this adventure!{wait}",
   "status": "todo"
  },
  {
@@ -7132,7 +7132,7 @@
    }
   ],
   "jp": "『{c16:0E}』だ！{hsp}{kata}スゴ[7E]{hira}い！{nl}しょうがないから{half}、{kata}{full}ボク{hira}の分け前は{nl}それで{hsp}{kata}ガマン{hira}してあげるよ！{wait}",
-  "en": "",
+  "en": "\"{c16:0E}\"! Awesooome! Oh well, guess I'll just have to settle for that as my share!{wait}",
   "status": "todo"
  },
  {
@@ -7152,7 +7152,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:01}ったら{nl}{str}さんの{hsp}顔ばかり{nl}見てて{hsp}{kata}デヘヘ状態{hira}だよ{ellip}{wait}{page}この{kata}スキ{hira}に{half} {c16:0D}{macro:01}{full}の{nl}持ってる『{c16:0E}』を{nl}ちょうだいしちゃおうよ{wait}",
-  "en": "",
+  "en": "Look at Prince {c16:0D}, he can't stop staring at {str}-san's face. He's practically drooling…{wait}{page}Prince {c16:0D} has \"{c16:0E}\", so let's swipe it while he's not looking!{wait}",
   "status": "todo"
  },
  {
@@ -7172,7 +7172,7 @@
    }
   ],
   "jp": "{prince}{macro:01}{half}、{nl}今回{full}の{macro:02}の{nl}{kata}ボク{hira}の分け前なんだけど{kata}サ{ellip}{wait}{page}『{c16:0E}』{hira}が{hsp}いい{kata}ナ{nl}{c16:0D}{macro:01}{hira}が{nl}持ってる{kata}ヤツ{half}、何{hira}{full}とかなんない？{wait}",
-  "en": "",
+  "en": "Hey, Prince {prince}, about my share of this adventure…{wait}{page}I'd like \"{c16:0E}\"! You know, what Prince {c16:0D}'s got. Can't you do something about it?{wait}",
   "status": "todo"
  },
  {
@@ -7192,7 +7192,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:01}は{hsp}きっと来週{nl}{kata}ボク{hira}に{hsp}『{c16:0E}』を{nl}{kata}プレゼント{hira}するつもりだよ{wait}{page}困ったなあ{ellip}{wait}{page}『{c16:0E}』なんか{nl}もらっちゃったら{half}、{kata}{full}ボク{hira}の気持ち{nl}{int:00}％は{hsp}決まっちゃうよねぇ{wait}",
-  "en": "",
+  "en": "I bet Prince {c16:0D} is planning to give me \"{c16:0E}\" as a present next week.{wait}{page}Oh boy, what'll I do…?{wait}{page}If I get \"{c16:0E}\", my heart will be {int:00}% made up, you know?{wait}",
   "status": "todo"
  },
  {
@@ -7218,7 +7218,7 @@
    }
   ],
   "jp": "これをあげるね{half}、{prince}{macro:01}{nl}{full}でも{kata}ボク{hira}から{hsp}もらったって{kata}コト{hira}は{nl}{kata}ナイショ{hira}に{hsp}しておいてよ{wait}{page}とくに{half} {c16:0D}{macro:01}{full}には{kata}ネ{wait}",
-  "en": "",
+  "en": "Here, this is for you, Prince {prince}. But keep it a secret that you got it from me, okay?{wait}{page}Especially from Prince {c16:0D}!{wait}",
   "status": "todo"
  },
  {
@@ -7244,7 +7244,7 @@
    }
   ],
   "jp": "いつも{hsp}お世話になってる{nl}{prince}{macro:01}に{nl}これ{half}、{kata}{full}ボク{hira}からの{kata}プレゼント！{wait}{page}{hira}お礼は{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{wait}{page}{c16:0D}{macro:01}に{hsp}言ってね！{wait}",
-  "en": "",
+  "en": "To Prince {prince}, who's always so good to me, here's a present from yours truly!{wait}{page}As for the thanks……………………{wait}{page}Say it to Prince {c16:0D}!{wait}",
   "status": "todo"
  },
  {
@@ -7270,7 +7270,7 @@
    }
   ],
   "jp": "{kata}ボク{hira}の大事な{kata}パートナー{half}、{nl}{prince}{macro:01}{hira}{full}に{nl}ささやかな{hsp}{kata}プレゼント！{wait}{page}{hira}お礼は{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{wait}{page}{c16:0D}{macro:01}に{hsp}言ってね！{wait}",
-  "en": "",
+  "en": "A little present for my precious partner, Prince {prince}!{wait}{page}As for the thanks……………………{wait}{page}Say it to Prince {c16:0D}!{wait}",
   "status": "todo"
  },
  {
@@ -7290,7 +7290,7 @@
    }
   ],
   "jp": "あれれれ{ellip}？{hsp}なぜ{kata}ボク{hira}の手の中に{nl}こんな物が{hsp}あるのかなあ？{nl}ま{kata}ッ{hsp}{hira}いいか{half}、{full}こまかい{kata}コト{hira}はね{wait}",
-  "en": "",
+  "en": "Huh, that's funny…? How'd this get into my hand? Oh well, no sense sweating the details!{wait}",
   "status": "todo"
  },
  {
@@ -7310,7 +7310,7 @@
    }
   ],
   "jp": "{kata}ボク{hira}が{hsp}気づかない間に{nl}{kata}ボク{hira}の手の中に{hsp}{kata}プレゼント{hira}を{nl}握らせて{hsp}くれちゃうなんて{ellip}{wait}{page}{prince}{macro:01}って{nl}優しいんだね{ellip}■{wait}",
-  "en": "",
+  "en": "Slipping a present into my hand when I wasn't even looking…{wait}{page}Prince {prince}, you're so sweet…♥{wait}",
   "status": "todo"
  },
  {
@@ -7330,7 +7330,7 @@
    }
   ],
   "jp": "おっと！{hsp}そうは{kata}イカ{hira}の○ん玉！{wait}",
-  "en": "",
+  "en": "Whoa there! N*ts to that!{wait}",
   "status": "todo"
  },
  {
@@ -7350,7 +7350,7 @@
    }
   ],
   "jp": "ここは{hsp}逃げるが勝ちだよ！{wait}",
-  "en": "",
+  "en": "This is where running away wins!{wait}",
   "status": "todo"
  },
  {
@@ -7370,7 +7370,7 @@
    }
   ],
   "jp": "{ellip}だって{kata}ボク{hira}の目的は{hsp}宝探しだもん{nl}魔物退治じゃ{hsp}ないもーん！{wait}",
-  "en": "",
+  "en": "…'Cause hey, I'm here to hunt treasure, not monsters!{wait}",
   "status": "todo"
  },
  {
@@ -7390,7 +7390,7 @@
    }
   ],
   "jp": "{ellip}だって{kata}サ{half}、{nl}{hira}{full}あんな魔物と{hsp}戦うだけ{kata}ムダ{hira}だもん{wait}{page}いかにも{hsp}{kata}ビンボー{hira}って{nl}{kata}ツラガマエ{hira}だったじゃない？{wait}",
-  "en": "",
+  "en": "…'Cause hey, fighting a monster like that is just a waste of time.{wait}{page}Didn't it have \"flat broke\" written all over its mug?{wait}",
   "status": "todo"
  },
  {
@@ -7410,7 +7410,7 @@
    }
   ],
   "jp": "先んずれば{hsp}人を制す！{nl}これ{half}、{kata}{full}トレジャーハンター{hira}の{nl}基本中の基本だよ{wait}",
-  "en": "",
+  "en": "The early bird gets the worm! That's the most basic of basics for a treasure hunter.{wait}",
   "status": "todo"
  },
  {
@@ -7430,7 +7430,7 @@
    }
   ],
   "jp": "たまには{hsp}{kata}ボク{hira}から{nl}{prince}{macro:01}に{nl}{kata}プレゼント{hira}してあげるね！{wait}{page}お礼は{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{wait}{page}{c16:0D}{macro:01}に{hsp}言ってね！{wait}",
-  "en": "",
+  "en": "Once in a while, I oughta be the one giving you a present, Prince {prince}!{wait}{page}As for the thanks……………………{wait}{page}Say it to Prince {c16:0D}!{wait}",
   "status": "todo"
  },
  {
@@ -7450,7 +7450,7 @@
    }
   ],
   "jp": "ね[7E]ぇ{half}、{prince}{macro:00}{wait}",
-  "en": "",
+  "en": "Saaay, Prince {prince}…{wait}",
   "status": "todo"
  },
  {
@@ -7470,7 +7470,7 @@
    }
   ],
   "jp": "あらあら{half}、困{full}った{kata}ボーヤ{hira}ね{wait}",
-  "en": "",
+  "en": "My, my, what a naughty boy.{wait}",
   "status": "todo"
  },
  {
@@ -7490,7 +7490,7 @@
    }
   ],
   "jp": "誰が{hsp}そんなつまんない答{half}、{nl}信{full}じたがると{hsp}思う？{wait}",
-  "en": "",
+  "en": "Now who do you think would want to believe a boring answer like that, honey?{wait}",
   "status": "todo"
  },
  {
@@ -7510,7 +7510,7 @@
    }
   ],
   "jp": "こらこら{ellip}{nl}たとえ{hsp}本当にそうだとしても{nl}「いいえ」と応える{kata}モノ{hira}なのよ{wait}",
-  "en": "",
+  "en": "Now, now… Even if it's really true, darling, you're supposed to answer \"No\".{wait}",
   "status": "todo"
  },
  {
@@ -7530,7 +7530,7 @@
    }
   ],
   "jp": "こらこら{ellip}{nl}たとえ{hsp}本当にそうだとしても{nl}「は　い」と応える{kata}モノ{hira}なのよ{wait}",
-  "en": "",
+  "en": "Now, now… Even if it's really true, darling, you're supposed to answer \"Yes\".{wait}",
   "status": "todo"
  },
  {
@@ -7550,7 +7550,7 @@
    }
   ],
   "jp": "{c16:04}{macro:00}に{hsp}話したら{nl}どうなるか{half}、想像{full}しただけで{nl}震えが{hsp}きちゃうわね！{wait}",
-  "en": "",
+  "en": "If I told Prince {c16:04} about this… Ooh, just imagining what would happen gives me the shivers!{wait}",
   "status": "todo"
  },
  {
@@ -7570,7 +7570,7 @@
    }
   ],
   "jp": "え[7E]{kata}ッ{half}!? {hira}{full}そ{kata}ォ{hira}なの∥{wait}",
-  "en": "",
+  "en": "Whaaat!? Is that sooo!!{wait}",
   "status": "todo"
  },
  {
@@ -7590,7 +7590,7 @@
    }
   ],
   "jp": "{str}さっそく{half} {c16:08}{full}に{nl}教えてあげなきゃ！{wait}",
-  "en": "",
+  "en": "{str} I've just got to go and tell {c16:08} right away!{wait}",
   "status": "todo"
  },
  {
@@ -7610,7 +7610,7 @@
    }
   ],
   "jp": "まあ{half}、{full}お安くないわねぇ{nl}",
-  "en": "",
+  "en": "My, aren't you two cozy!",
   "status": "todo"
  },
  {
@@ -7630,7 +7630,7 @@
    }
   ],
   "jp": "やるじゃないのよ！{nl}",
-  "en": "",
+  "en": "Well, get you, honey!",
   "status": "todo"
  },
  {
@@ -7650,7 +7650,7 @@
    }
   ],
   "jp": "え[7E]{kata}ッ{half}!? {hira}{full}そ{kata}ォ{hira}なの∥{nl}口から出まかせ{half}、{nl}言{full}ってみただけなのに{ellip}{wait}",
-  "en": "",
+  "en": "Whaaat!? Is that sooo!! And here I was just saying the first thing that popped into my head…{wait}",
   "status": "todo"
  },
  {
@@ -7670,7 +7670,7 @@
    }
   ],
   "jp": "てことは{half} {str}{full}の{nl}勝手な{hsp}思い込みって{kata}ワケ？{nl}{hira}あらあら{half}、後{full}がたいへんねぇ{ellip}{wait}",
-  "en": "",
+  "en": "So {str} just got the wrong idea all on her own? My, my, there'll be trouble later, darling…{wait}",
   "status": "todo"
  },
  {
@@ -7690,7 +7690,7 @@
    }
   ],
   "jp": "{str}から{half} {str}{full}に{nl}近頃{half}、乗{full}り換えたって{hsp}{kata}ホント？",
-  "en": "",
+  "en": "Is it true you've dropped {str} for {str} lately?",
   "status": "todo"
  },
  {
@@ -7710,7 +7710,7 @@
    }
   ],
   "jp": "やっぱ{half}、{full}そ{kata}ォ{hira}なの{ellip}{nl}{str}って{hsp}勘のいい子ね{wait}",
-  "en": "",
+  "en": "So it is true… {str} has sharp instincts, that girl.{wait}",
   "status": "todo"
  },
  {
@@ -7730,7 +7730,7 @@
    }
   ],
   "jp": "ふーん{half}、王様{full}になるのも{kata}タイ{hira}へ{kata}ン{hira}ね{wait}",
-  "en": "",
+  "en": "Hmm, becoming king is hard work too, isn't it, honey?{wait}",
   "status": "todo"
  },
  {
@@ -7768,7 +7768,7 @@
    }
   ],
   "jp": "あら{half}、{full}そ{kata}ォ{hira}なの{ellip}{nl}{c16:08}に{hsp}聞いた話と{nl}ずいぶん{hsp}違うわね{wait}",
-  "en": "",
+  "en": "Oh, is that so…? That's quite different from what {c16:08} told me, darling.{wait}",
   "status": "todo"
  },
  {
@@ -7788,7 +7788,7 @@
    }
   ],
   "jp": "{str}と{half} {str}{full}じゃ{nl}{str}のほうが{hsp}{kata}タイプ{hira}よね？",
-  "en": "",
+  "en": "Between {str} and {str}, {str} is more your type, right?",
   "status": "todo"
  },
  {
@@ -7808,7 +7808,7 @@
    }
   ],
   "jp": "え{kata}ッ{half}!? {hira}{full}そ{kata}ォ{hira}なの{ellip}{nl}賭けは{half} {c16:08}{full}の勝ちだわ{wait}",
-  "en": "",
+  "en": "Oh!? Is that so…? Then {c16:08} wins our bet.{wait}",
   "status": "todo"
  },
  {
@@ -7828,7 +7828,7 @@
    }
   ],
   "jp": "いい趣味してるのね{wait}",
-  "en": "",
+  "en": "You've got good taste, honey.{wait}",
   "status": "todo"
  },
  {
@@ -7848,7 +7848,7 @@
    }
   ],
   "jp": "あらあら{ellip}{nl}男と女って{hsp}うまくいかないわねぇ{wait}",
-  "en": "",
+  "en": "My, my… Things never do go smoothly between men and women, do they?{wait}",
   "status": "todo"
  },
  {
@@ -7868,7 +7868,7 @@
    }
   ],
   "jp": "だよねえ∥{nl}{c16:08}との賭けは{nl}私の勝ちだわ{wait}",
-  "en": "",
+  "en": "I knew it!! Then I win my bet with {c16:08}.{wait}",
   "status": "todo"
  },
  {
@@ -7888,7 +7888,7 @@
    }
   ],
   "jp": "{str}と{half} {str}{full}の{nl}二股{half}、掛{full}けてるらしいじゃない？",
-  "en": "",
+  "en": "I hear you're two-timing {str} and {str}, hmm?",
   "status": "todo"
  },
  {
@@ -7908,7 +7908,7 @@
    }
   ],
   "jp": "かわいい顔して{nl}ずいぶん{hsp}いい根性してんじゃない{wait}",
-  "en": "",
+  "en": "Such a cute face, and yet you've got some nerve, honey.{wait}",
   "status": "todo"
  },
  {
@@ -7928,7 +7928,7 @@
    }
   ],
   "jp": "やるじゃないのよ！{nl}いっそ{hsp}私を混ぜて{nl}三つ巴って{hsp}趣向はいかが？{wait}",
-  "en": "",
+  "en": "Well, get you, honey! Why not add me to the mix and make it a three-way tussle?{wait}",
   "status": "todo"
  },
  {
@@ -7948,7 +7948,7 @@
    }
   ],
   "jp": "ふーん{half}、{full}ならいいんだけど{ellip}{nl}とりあえず{hsp}おふたりには{nl}私から{hsp}そう伝えとくね{wait}",
-  "en": "",
+  "en": "Hmm, well, if you say so… I'll just pass that along to both of the ladies, then.{wait}",
   "status": "todo"
  },
  {
@@ -7968,7 +7968,7 @@
    }
   ],
   "jp": "最近{half}、{str}{full}と{nl}何か気まずい{kata}コト{half}、{hira}{full}あったのか{kata}ナ？",
-  "en": "",
+  "en": "Did something awkward happen between you and {str} lately?",
   "status": "todo"
  },
  {
@@ -7988,7 +7988,7 @@
    }
   ],
   "jp": "やっぱりね{half}、{kata}{full}ヘン{hira}だと思った{ellip}{nl}{str}って{hsp}顔に出るから{wait}",
-  "en": "",
+  "en": "I knew it, I thought something was off… {str} wears it all on her face, you see.{wait}",
   "status": "todo"
  },
  {
@@ -8014,7 +8014,7 @@
    }
   ],
   "jp": "ふーん{half}、{full}ならいいんだけど{ellip}{nl}{str}に{hsp}聞いた話と{nl}ずいぶん{hsp}違うわね{wait}",
-  "en": "",
+  "en": "Hmm, well, if you say so… That's quite different from what {str} told me.{wait}",
   "status": "todo"
  },
  {
@@ -8052,7 +8052,7 @@
    }
   ],
   "jp": "だと{half}、{full}いいんだけど{nl}そう思ってるのは{nl}{macro:00}のほう{hsp}だけかもよ{ellip}{wait}",
-  "en": "",
+  "en": "I do hope so, but maybe you're the only one who thinks that way, Prince…{wait}",
   "status": "todo"
  },
  {
@@ -8072,7 +8072,7 @@
    }
   ],
   "jp": "今週{half}、{str}{full}に{hsp}お会いに{nl}なってないんじゃ{hsp}ありません？",
-  "en": "",
+  "en": "You haven't been to see {str} this week, have you?",
   "status": "todo"
  },
  {
@@ -8092,7 +8092,7 @@
    }
   ],
   "jp": "やっぱりね{half}、{full}だと思ったわ{ellip}{nl}けっこう{hsp}{kata}ヤバイ{hira}かも{wait}",
-  "en": "",
+  "en": "I knew it, I thought as much… That could be real trouble, darling.{wait}",
   "status": "todo"
  },
  {
@@ -8112,7 +8112,7 @@
    }
   ],
   "jp": "{ellip}女心と{hsp}秋の空とは{nl}よく{hsp}言った{kata}モノ{hira}よね{wait}",
-  "en": "",
+  "en": "…A woman's heart and the autumn sky. They do say both change in a blink, honey.{wait}",
   "status": "todo"
  },
  {
@@ -8132,7 +8132,7 @@
    }
   ],
   "jp": "{c16:04}{macro:00}の{hsp}動きには{nl}注意したほうが{hsp}いいかもよ{wait}",
-  "en": "",
+  "en": "You might want to keep an eye on what Prince {c16:04} is up to, darling.{wait}",
   "status": "todo"
  },
  {
@@ -8152,7 +8152,7 @@
    }
   ],
   "jp": "あら{half}、意外{full}と{kata}マメ{hira}なのね{nl}ごちそうさま{wait}",
-  "en": "",
+  "en": "My, you're more attentive than I thought. Thanks for the juicy details, honey.{wait}",
   "status": "todo"
  },
  {
@@ -8165,7 +8165,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "あれ{kata}ッ？{hsp}{hira}おかしいわね{ellip}{nl}じゃ{hsp}どうしてかしら？{nl}来週どうなるか{hsp}楽しみだわ！{wait}",
-  "en": "",
+  "en": "Huh? That's odd… Then I wonder why? I can't wait to see what happens next week!{wait}",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },
@@ -8186,7 +8186,7 @@
    }
   ],
   "jp": "近頃{half}、他{full}の{macro:00}が{half} {str}{full}を{nl}ねらってるみたいだけど{hsp}大丈夫？",
-  "en": "",
+  "en": "Looks like another prince has his eye on {str} lately. Are you all right with that?",
   "status": "todo"
  },
  {
@@ -8212,7 +8212,7 @@
    }
   ],
   "jp": "ふーん{half}、{full}ならいいんだけど{ellip}{nl}選挙の結果が{hsp}楽しみねぇ{wait}",
-  "en": "",
+  "en": "Hmmm. Well, if you say so, honey… I can't wait to see how the election turns out.{wait}",
   "status": "todo"
  },
  {
@@ -8238,7 +8238,7 @@
    }
   ],
   "jp": "やっぱりね{half}、{full}だと思った{ellip}{nl}王様になるのも{hsp}{kata}タイ{hira}へ{kata}ン{hira}ね{wait}",
-  "en": "",
+  "en": "I knew it. Just as I thought… Becoming king is hard work, isn't it, darling?{wait}",
   "status": "todo"
  },
  {
@@ -8258,7 +8258,7 @@
    }
   ],
   "jp": "近頃{half}、{str}{full}と{nl}急接近してるって噂{half}、{kata}{full}ホント{hira}かしら？",
-  "en": "",
+  "en": "A little bird told me you and {str} have been getting awfully close lately. Is it true, I wonder?",
   "status": "todo"
  },
  {
@@ -8278,7 +8278,7 @@
    }
   ],
   "jp": "{str}の気持ち{nl}お気づきに{hsp}なってますよね？",
-  "en": "",
+  "en": "You have noticed how {str} feels, haven't you, honey?",
   "status": "todo"
  },
  {
@@ -8298,7 +8298,7 @@
    }
   ],
   "jp": "なら{half}、話{full}は早いじゃない{wait}",
-  "en": "",
+  "en": "Well then, that makes things simple, doesn't it?{wait}",
   "status": "todo"
  },
  {
@@ -8318,7 +8318,7 @@
    }
   ],
   "jp": "気づいてるわりには{nl}{kata}アレ{hira}なんじゃない？{wait}",
-  "en": "",
+  "en": "For a man who's noticed, aren't you being a little… you know?{wait}",
   "status": "todo"
  },
  {
@@ -8338,7 +8338,7 @@
    }
   ],
   "jp": "やっぱりね{half}、{full}だと思った{ellip}{wait}",
-  "en": "",
+  "en": "Mm-hmm. I had a feeling you'd say that…{wait}",
   "status": "todo"
  },
  {
@@ -8358,7 +8358,7 @@
    }
   ],
   "jp": "{str}は{hsp}{macro:00}に{nl}一票入れてくれそう？{nl}",
-  "en": "",
+  "en": "Do you think {str} will be casting a vote for you, Prince?",
   "status": "todo"
  },
  {
@@ -8378,7 +8378,7 @@
    }
   ],
   "jp": "{ellip}女心と{hsp}秋の空とは{nl}よく{hsp}言った{kata}モノ{hira}よね{nl}選挙の結果が{hsp}楽しみねぇ{wait}",
-  "en": "",
+  "en": "…A woman's heart is like the autumn sky. How true that is, darling. I can't wait to see how the election turns out.{wait}",
   "status": "todo"
  },
  {
@@ -8398,7 +8398,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:00}の体力は{half} {int:00}{full}！{nl}たまには{hsp}決断と実行力のある{kata}トコ{half}、{nl}私{hira}{full}に{hsp}見せてくださらない？{wait}",
-  "en": "",
+  "en": "Prince {c16:0D}'s HP: {int:00}! Won't you show me your decisive, take-charge side once in a while, honey?{wait}",
   "status": "todo"
  },
  {
@@ -8418,7 +8418,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:00}の体力は{half} {int:00}{full}！{nl}{str}の気持ちを{hsp}動かすには{nl}絶好の{hsp}{kata}チャンス{hira}なんじゃない{half}!?{wait}",
-  "en": "",
+  "en": "Prince {c16:0D}'s HP: {int:00}! If you want to sway {str}'s heart, isn't this the perfect chance!?{wait}",
   "status": "todo"
  },
  {
@@ -8438,7 +8438,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:00}の体力は{half} {int:00}{full}！{nl}立場が逆なら{half}、{full}あちらさんは{nl}迷わないと{hsp}思うけど{ellip}{wait}",
-  "en": "",
+  "en": "Prince {c16:0D}'s HP: {int:00}! If the tables were turned, darling, I don't think he'd hesitate…{wait}",
   "status": "todo"
  },
  {
@@ -8458,7 +8458,7 @@
    }
   ],
   "jp": "ね{kata}ェ{half} {prince}{macro:00}■{wait}{page}経験値{hira}{full}を{hsp}たくさんくれて{nl}体力が{half} {int:00}{full}しかない{nl}おいしい魔物が{hsp}いるんだけど{ellip}{wait}{page}{c16:0D}{macro:01}{kata}ソックリ{hira}に{nl}化けてるみたいね{ellip}{wait}",
-  "en": "",
+  "en": "Say, Prince {prince}♥{wait}{page}There's a delicious monster around, with lots of experience to give and an HP of only {int:00}…{wait}{page}It seems to be disguised as the spitting image of Prince {c16:0D}…{wait}",
   "status": "todo"
  },
  {
@@ -8478,7 +8478,7 @@
    }
   ],
   "jp": "ねぇ{half}、{prince}{macro:00}{nl}他{full}の{macro:00}や{hsp}強い魔物に勝ったら{nl}ごほうびに{hsp}{kata}チュー{hira}したげようか■{wait}",
-  "en": "",
+  "en": "Say, Prince {prince}, if you beat another prince or a strong monster, shall I give you a little kiss as a reward♥{wait}",
   "status": "todo"
  },
  {
@@ -8498,7 +8498,7 @@
    }
   ],
   "jp": "けさは{hsp}早く目が覚めちゃったから{nl}ありあわせで{hsp}朝ごはんを{nl}こさえてみたの{half}、食{full}べるでしょ？{wait}{page}{prince}{macro:00}{ellip}{wait}{page}はい{half}、{kata}{full}アーーン■{wait}",
-  "en": "",
+  "en": "I woke up early this morning, so I whipped up some breakfast from what we had. You'll have some, won't you?{wait}{page}Prince {prince}…{wait}{page}Now, say \"aaah\"♥{wait}",
   "status": "todo"
  },
  {
@@ -8518,7 +8518,7 @@
    }
   ],
   "jp": "あら{ellip}？{hsp}『{c16:0E}』ね{half}!?{nl}{full}それ前から{hsp}捜してたのよ{wait}",
-  "en": "",
+  "en": "Oh my…? Is that \"{c16:0E}\"!? I've been looking for that for ages, honey.{wait}",
   "status": "todo"
  },
  {
@@ -8538,7 +8538,7 @@
    }
   ],
   "jp": "あら{ellip}？{hsp}『{c16:0E}』ね{half}!?{nl}{full}それを{kata}プレゼント{hira}されたら{half}、私{ellip}{nl}{macro:00}{full}の{kata}ドレイ{hira}に{hsp}なっちゃうかも{wait}",
-  "en": "",
+  "en": "Oh my…? Is that \"{c16:0E}\"!?{wait}{page}If a man gave me a present like that… I might just become your slave, Prince.{wait}",
   "status": "todo"
  },
  {
@@ -8558,7 +8558,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}一生{full}のお願い{ellip}{hsp}{kata}ウッフン■",
-  "en": "",
+  "en": "Prince {prince}, I'll never ask you for anything else as long as I live… Mmm-hmm♥",
   "status": "todo"
  },
  {
@@ -8578,7 +8578,7 @@
    }
   ],
   "jp": "私の経験から{hsp}言って{nl}ここは{hsp}「覗いてください」って{nl}言わんばかりの{hsp}場所よ{wait}{page}あっちへ{hsp}行きましょ？{wait}",
-  "en": "",
+  "en": "Take it from a woman of experience, honey. This spot is practically begging people to come and peek at us.{wait}{page}Shall we go over there?{wait}",
   "status": "todo"
  },
  {
@@ -8598,7 +8598,7 @@
    }
   ],
   "jp": "さあ{hsp}奥へ急ぎましょ{nl}あなたを{hsp}ずっと待っている{nl}人が{hsp}いるのよ{wait}",
-  "en": "",
+  "en": "Come, let's hurry on inside. There's someone who's been waiting for you all this time.{wait}",
   "status": "todo"
  },
  {
@@ -8618,7 +8618,7 @@
    }
   ],
   "jp": "さあ{hsp}奥へ{half}、{full}もっと奥へ{nl}会わせたい人が{hsp}いるわ{wait}",
-  "en": "",
+  "en": "Come, deeper in, darling, deeper still. There's someone I want you to meet.{wait}",
   "status": "todo"
  },
  {
@@ -8638,7 +8638,7 @@
    }
   ],
   "jp": "{prince}{macro:01}{half}、{nl}{full}あなたを{hsp}傷つけることは{nl}私が{hsp}許さないわ{wait}{page}さあ{half}、治{full}ゆの呪文を{nl}かけてあげる{wait}",
-  "en": "",
+  "en": "Prince {prince}, I won't allow anyone to hurt you.{wait}{page}Now, let me cast a healing spell on you, honey.{wait}",
   "status": "todo"
  },
  {
@@ -8658,7 +8658,7 @@
    }
   ],
   "jp": "{prince}{macro:01}{half}、{nl}{full}おまじないを{hsp}してあげる■{wait}{page}「わらわの{half} {prince}{full}に{nl}　刃向かうものに{hsp}死を！」{wait}",
-  "en": "",
+  "en": "Prince {prince}, I'll work a little charm for you♥{wait}{page}\"Death to all who raise a blade against Our {prince}!\"{wait}",
   "status": "todo"
  },
  {
@@ -8678,7 +8678,7 @@
    }
   ],
   "jp": "あああああああああ∥{wait}",
-  "en": "",
+  "en": "Aaaaaaaaaaaah!!{wait}",
   "status": "todo"
  },
  {
@@ -8698,7 +8698,7 @@
    }
   ],
   "jp": "「犬も歩けば{half}、棒{full}に当たる」ってね{nl}さっ{hsp}頑張って歩きますか{wait}",
-  "en": "",
+  "en": "\"The dog that trots about finds a bone,\" as they say! Right, let's put our backs into it and get walkin'!{wait}",
   "status": "todo"
  },
  {
@@ -8718,7 +8718,7 @@
    }
   ],
   "jp": "「先んずれば{half}、人{full}を制す」{nl}宝探しにも{hsp}恋愛にも{hsp}商売にも{nl}通じる{kata}モノ{hira}が{hsp}ありまさあねぇ{wait}",
-  "en": "",
+  "en": "\"The early bird gets the worm.\" Treasure huntin', romance, business… it holds true for the lot of 'em, dearie.{wait}",
   "status": "todo"
  },
  {
@@ -8738,7 +8738,7 @@
    }
   ],
   "jp": "「虎穴入らずんば{half}、虎児{full}を得ず」{nl}やっぱ{kata}ハイリターン{hira}を{hsp}ねらうなら{nl}危険承知で{hsp}{kata}ガンガン行{hira}けです{kata}ナ{wait}",
-  "en": "",
+  "en": "\"Nothing ventured, nothing gained.\" If it's high returns you're after, you've got to know the risks and charge right in!{wait}",
   "status": "todo"
  },
  {
@@ -8758,7 +8758,7 @@
    }
   ],
   "jp": "「千里の道も一歩から」ってね{nl}まっ{hsp}とにかく一歩でも{nl}先へ進みましょうや{wait}",
-  "en": "",
+  "en": "\"A journey of a thousand miles begins with a single step,\" eh? Well, one step'll do, so let's get movin'!{wait}",
   "status": "todo"
  },
  {
@@ -8778,7 +8778,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}{full}お腰につけた{hsp}『{c16:0E}』{nl}ひとつ{hsp}あたしにください{kata}ナ{wait}{page}ワン！{hsp}ワン！",
-  "en": "",
+  "en": "Prince {prince}, about that \"{c16:0E}\" hangin' at your hip… Spare me one, won't you, dearie?{wait}{page}Woof! Woof!",
   "status": "todo"
  },
  {
@@ -8798,7 +8798,7 @@
    }
   ],
   "jp": "『{c16:0E}』を{nl}{c16:04}{macro:00}が{nl}ねらってるって{hsp}噂ですよ{wait}{page}今のうちに{hsp}あたしに{nl}{kata}プレゼント{hira}するってのは{hsp}いかが？",
-  "en": "",
+  "en": "Rumor has it Prince {c16:04} has his eye on your \"{c16:0E}\".{wait}{page}How about makin' me a present of that now, while you've still got the chance?",
   "status": "todo"
  },
  {
@@ -8818,7 +8818,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}{full}ものは{hsp}相談ですけんどね{ellip}{wait}{page}『{c16:0E}』を{hsp}このあたしに{nl}恵んでやっちゃあ{hsp}くれませんか？",
-  "en": "",
+  "en": "Prince {prince}, I've a little proposition for you, I have…{wait}{page}Couldn't you find it in your heart to spare poor old me your \"{c16:0E}\"?",
   "status": "todo"
  },
  {
@@ -8838,7 +8838,7 @@
    }
   ],
   "jp": "「急がば{half}、回{full}れ」でしたっけね{nl}ま{kata}ッ{hsp}世{hira}の中{half}、{full}そういうことですよ{wait}",
-  "en": "",
+  "en": "\"More haste, less speed,\" was it? Well, that's the way of the world, dearie.{wait}",
   "status": "todo"
  },
  {
@@ -8858,7 +8858,7 @@
    }
   ],
   "jp": "「残り物には{hsp}福がある」ってね{nl}ま{kata}ッ{hsp}{hira}ゆるゆると行きますかね{wait}",
-  "en": "",
+  "en": "\"There's luck in the leftovers,\" they say! Well, let's just amble along, shall we?{wait}",
   "status": "todo"
  },
  {
@@ -8878,7 +8878,7 @@
    }
   ],
   "jp": "「果報は{hsp}寝て待て」でしたかね{nl}まさか{hsp}寝て待つわけにはいかないし{nl}せめて{hsp}ゆっくり行きますか{wait}",
-  "en": "",
+  "en": "\"Good fortune comes to those who sleep and wait,\" was it? Can't very well lie down here, so let's at least take it slow.{wait}",
   "status": "todo"
  },
  {
@@ -8898,7 +8898,7 @@
    }
   ],
   "jp": "「出る杭は{hsp}打たれる」と言いまして{nl}人様より出過ぎるのは{hsp}よくない{ellip}{nl}ま{kata}ッ{hsp}{hira}ゆるゆると行きますかね{wait}",
-  "en": "",
+  "en": "\"The nail that sticks up gets hammered down,\" they say. No good gettin' too far ahead of folks…{wait}{page}Well, let's just mosey along, shall we?{wait}",
   "status": "todo"
  },
  {
@@ -8924,7 +8924,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:00}ったら{nl}最近{hsp}珍しい{kata}アイテム{hira}を{nl}しこたま{hsp}手に入れたって噂よ！{wait}",
-  "en": "",
+  "en": "That Prince {c16:0D}! Rumor has it he's been rakin' in rare items by the cartload lately!{wait}",
   "status": "todo"
  },
  {
@@ -8950,7 +8950,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:00}が{hsp}お持ちの{nl}『{c16:0E}』って{nl}きっと{hsp}お高いよねぇ？{wait}",
-  "en": "",
+  "en": "That \"{c16:0E}\" Prince {c16:0D} has… I'll bet that'd fetch a pretty penny, eh?{wait}",
   "status": "todo"
  },
  {
@@ -8976,7 +8976,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:00}ったら{nl}よりによって{hsp}『{c16:0E}』を{nl}持ち歩いてるそうよ{wait}{page}一度{half}、世間{full}の厳しさって{kata}ヤツ{hira}を{nl}経験していただいたほうが{nl}ためになると{half}、{full}あたしゃ思うねぇ{wait}",
-  "en": "",
+  "en": "That Prince {c16:0D}! Of all things, they say he's walkin' around with \"{c16:0E}\" on him.{wait}{page}If you ask me, dearie, it'd do him good to learn just how harsh the world can be.{wait}",
   "status": "todo"
  },
  {
@@ -8996,7 +8996,7 @@
    }
   ],
   "jp": "お宝と経験値を{hsp}効率よく集める{nl}方法を{hsp}あたし思いついちゃった∥{nl}こうやるの！{wait}{page}「おーい∥{hsp}こっちへおいで∥{nl}　大{kata}バカ野郎{hira}の魔物ども∥」{wait}",
-  "en": "",
+  "en": "I've just thought up an efficient way to rake in treasure and experience!! It goes like this!{wait}{page}\"Heeey!! Over here!! You big stupid lunkheads of monsters!!\"{wait}",
   "status": "todo"
  },
  {
@@ -9016,7 +9016,7 @@
    }
   ],
   "jp": "はい{half}、{full}あとは頼んだからね{wait}",
-  "en": "",
+  "en": "Right, I'll leave the rest to you, dearie.{wait}",
   "status": "todo"
  },
  {
@@ -9036,7 +9036,7 @@
    }
   ],
   "jp": "この先からお宝の{nl}{kata}ニオイ{hira}が{hsp}{kata}プンプン{hira}してくるよ{nl}行こ{kata}ッ！{hsp}行{hira}こ{kata}ッ！{wait}",
-  "en": "",
+  "en": "I smell treasure up ahead, and it's a mighty strong whiff! Let's go! Let's go!{wait}",
   "status": "todo"
  },
  {
@@ -9056,7 +9056,7 @@
    }
   ],
   "jp": "あたしゃ{half}、{prince}{macro:00}{full}と{nl}一緒なら{hsp}どこまでだって{nl}{kata}ガシガシ進{hira}んじゃいますよ！{wait}",
-  "en": "",
+  "en": "With you along, Prince {prince}, I'll go stompin' on ahead to the ends of the earth, I will!{wait}",
   "status": "todo"
  },
  {
@@ -9076,7 +9076,7 @@
    }
   ],
   "jp": "あ{kata}ッ！{hsp}{hira}この先からお宝の{nl}{kata}ニオイ{hira}が{hsp}{kata}プンプン{hira}してくるよ{nl}行こ{kata}ッ！{hsp}行{hira}こ{kata}ッ！{wait}",
-  "en": "",
+  "en": "Ah! There's a powerful whiff of treasure comin' from up ahead! Let's go! Let's go!{wait}",
   "status": "todo"
  },
  {
@@ -9096,7 +9096,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}{full}これ{half}、{kata}{full}ウチ{hira}の店の特売用の景品の{nl}残り物で悪いけど{hsp}使って！{wait}",
-  "en": "",
+  "en": "Prince {prince}, sorry it's only a leftover giveaway from our shop's bargain sale, but here, use it!{wait}",
   "status": "todo"
  },
  {
@@ -9116,7 +9116,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}{full}これ{half}、{kata}{full}ウチ{hira}の店のお年賀用の粗品の{nl}残り物で悪いけど{hsp}使って！{wait}",
-  "en": "",
+  "en": "Prince {prince}, sorry it's only a leftover from the New Year's freebies at our shop, but here, use it!{wait}",
   "status": "todo"
  },
  {
@@ -9136,7 +9136,7 @@
    }
   ],
   "jp": "[82][50]{kata}ゴールド{half}、見{hira}{full}っけ∥{wait}",
-  "en": "",
+  "en": "One gold, finders keepers!!{wait}",
   "status": "todo"
  },
  {
@@ -9156,7 +9156,7 @@
    }
   ],
   "jp": "{kata}ニンジャ{hira}の基本は{hsp}足腰ですから{nl}走りにだけは{ellip}{hsp}あの{kata}ォ{ellip}{nl}自信{hira}が{hsp}少々ございます！{wait}",
-  "en": "",
+  "en": "The legs are the foundation of a ninja, so when it comes to running, at least… um… I do have some small confidence!{wait}",
   "status": "todo"
  },
  {
@@ -9176,7 +9176,7 @@
    }
   ],
   "jp": "こう見えても田舎では{hsp}駆けっこじゃ{nl}私{half}、負{full}け知らずだったんですよ{nl}ちょっと{hsp}お見せしましょうか！{wait}",
-  "en": "",
+  "en": "I may not look it, but back home in the country I never once lost a footrace! Um, shall I show you a little?{wait}",
   "status": "todo"
  },
  {
@@ -9196,7 +9196,7 @@
    }
   ],
   "jp": "{prince}{macro:00}が{hsp}お望みなら{nl}私{half}、千里{full}を一日で駆けてみせます！{nl}これでも一応{half}、{kata}{full}ニンジャ{hira}ですから{ellip}{wait}",
-  "en": "",
+  "en": "If it be your wish, Prince {prince}, I shall run a thousand leagues in a day! I am a ninja, after all, sort of…{wait}",
   "status": "todo"
  },
  {
@@ -9216,7 +9216,7 @@
    }
   ],
   "jp": "{kata}キャ{hira}あああ[7E]！{wait}",
-  "en": "",
+  "en": "Kyaaaaah!{wait}",
   "status": "todo"
  },
  {
@@ -9236,7 +9236,7 @@
    }
   ],
   "jp": "{kata}ヒエエエ[7E]！{wait}",
-  "en": "",
+  "en": "Eeeeeeek!{wait}",
   "status": "todo"
  },
  {
@@ -9256,7 +9256,7 @@
    }
   ],
   "jp": "こんな弱虫じゃ{nl}やっぱり{hsp}私{half}、{nl}{kata}{full}ニンジャ{hira}には{hsp}向いてないですね{ellip}{wait}",
-  "en": "",
+  "en": "Such a coward as I am… I suppose I'm really not cut out to be a ninja, am I…?{wait}",
   "status": "todo"
  },
  {
@@ -9276,7 +9276,7 @@
    }
   ],
   "jp": "あの{kata}ォ{ellip}{hsp}{hira}お恥ずかしいところを{nl}お見せして{hsp}申し訳ありません{nl}今後は{hsp}気ををつけますから{ellip}{wait}",
-  "en": "",
+  "en": "Um… I'm terribly sorry you had to witness something so embarrassing. I shall be more careful from now on…{wait}",
   "status": "todo"
  },
  {
@@ -9296,7 +9296,7 @@
    }
   ],
   "jp": "に{half}、{full}に{half}、逃{full}げ足の速いところを{nl}{prince}{macro:00}に{nl}お目にかけようと{hsp}思っただけです{wait}",
-  "en": "",
+  "en": "I-I-I merely thought I would show you how swiftly I can run away, Prince {prince}, that's all!{wait}",
   "status": "todo"
  },
  {
@@ -9316,7 +9316,7 @@
    }
   ],
   "jp": "あの{kata}ォ{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{nl}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{wait}{page}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{hira}ごめんなさい{wait}",
-  "en": "",
+  "en": "Um………………… …………………………{wait}{page}………………I'm sorry.{wait}",
   "status": "todo"
  },
  {
@@ -9336,7 +9336,7 @@
    }
   ],
   "jp": "つまらぬ魔物の相手を{hsp}いちいち{nl}していては{hsp}大事を行えませぬ{nl}ここは{kata}クミン{hira}に{hsp}お任せあれ！{wait}",
-  "en": "",
+  "en": "Great deeds are not done by dallying with every paltry monster! Leave this to Cumin!{wait}",
   "status": "todo"
  },
  {
@@ -9356,7 +9356,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}気配{full}を絶つ術を{hsp}覚えたんですよ{nl}{kata}ニンジャ{hira}みたいでしょ？{wait}",
-  "en": "",
+  "en": "Prince {prince}, I've learned the art of hiding my presence! Isn't that just like a ninja?{wait}",
   "status": "todo"
  },
  {
@@ -9376,7 +9376,7 @@
    }
   ],
   "jp": "皆さん{half}、私{full}が{kata}ニンジャ{hira}だってこと{nl}忘れちゃうみたい{hsp}なんですよね{ellip}{wait}{page}ですから{hsp}あの{kata}ォ{ellip}{hsp}{hira}たまには{nl}「らしい」{kata}トコ{half}、{nl}{hira}{full}お見せしておきますね！{wait}",
-  "en": "",
+  "en": "It seems everyone tends to forget that I'm a ninja, you see…{wait}{page}So, um… once in a while, I shall show you my \"ninja-like\" side!{wait}",
   "status": "todo"
  },
  {
@@ -9396,7 +9396,7 @@
    }
   ],
   "jp": "えーい{kata}ッ！{wait}",
-  "en": "",
+  "en": "Hi-yaaah!{wait}",
   "status": "todo"
  },
  {
@@ -9416,7 +9416,7 @@
    }
   ],
   "jp": "ここでは{hsp}敵におそわれたとき{nl}身を隠す物が{hsp}ありません{nl}あちらへ{hsp}移動いたしましょう{wait}",
-  "en": "",
+  "en": "Should foes assail us here, there is nothing to hide behind. Let us move over yonder, if you please.{wait}",
   "status": "todo"
  },
  {
@@ -9436,7 +9436,7 @@
    }
   ],
   "jp": "あの{kata}ォ{ellip}{half} {prince}{macro:00}、{nl}{hira}{full}ここより{hsp}あちらのほうが{nl}安全でございます{ellip}{wait}",
-  "en": "",
+  "en": "Um… Prince {prince}, if I may be so bold, it is safer over there than here…{wait}",
   "status": "todo"
  },
  {
@@ -9456,7 +9456,7 @@
    }
   ],
   "jp": "あの{kata}ォ{ellip}{half} {prince}{macro:00}、{nl}私{hira}{full}が煎じた{hsp}万金丹でございます{nl}あの{kata}ォ{ellip}{hsp}{hira}お味のほうはちょっと{ellip}{wait}",
-  "en": "",
+  "en": "Um… Prince {prince}, these are cure-all pills I brewed myself. Um… as for the taste, well…{wait}",
   "status": "todo"
  },
  {
@@ -9476,7 +9476,7 @@
    }
   ],
   "jp": "あの{kata}ォ{ellip}{half} {c16:0D}{macro:00}{hira}{full}の{nl}体力は{int:00}と{hsp}お見受けいたしました{nl}今ならこちらに{hsp}分がございます{wait}",
-  "en": "",
+  "en": "Um… By my humble reckoning, Prince {c16:0D}'s HP is {int:00}. At present, the advantage is ours.{wait}",
   "status": "todo"
  },
  {
@@ -9496,7 +9496,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:00}の{hsp}体力は{int:00}{nl}「機を見るに敏」これが{nl}優れた君主の{hsp}条件にございます{wait}",
-  "en": "",
+  "en": "Prince {c16:0D}'s HP is {int:00}. \"Be swift to seize the moment.\" Such is the mark of a great ruler.{wait}",
   "status": "todo"
  },
  {
@@ -9516,7 +9516,7 @@
    }
   ],
   "jp": "{prince}{macro:00}が{nl}お望みとあらば{half}、{kata}{full}クミン{hira}は{nl}地獄の底まで{hsp}お供つかまりまする{wait}",
-  "en": "",
+  "en": "If it be your wish, Prince {prince}, Cumin shall follow you to the very depths of hell!{wait}",
   "status": "todo"
  },
  {
@@ -9536,7 +9536,7 @@
    }
   ],
   "jp": "{kata}ウフフ{ellip}{nl}{hira}ちょっと{hsp}言い回しが{nl}古臭かったですね{wait}",
-  "en": "",
+  "en": "Heehee… I suppose that was a rather old-fashioned way to put it.{wait}",
   "status": "todo"
  },
  {
@@ -9556,7 +9556,7 @@
    }
   ],
   "jp": "{prince}{macro:00}が{hsp}お望みなら{nl}この足{hsp}ちぎれるまで{nl}歩いて{hsp}ご覧にいれましょう{wait}",
-  "en": "",
+  "en": "If it be your wish, Prince {prince}, I shall walk until these legs are torn from my body!{wait}",
   "status": "todo"
  },
  {
@@ -9576,7 +9576,7 @@
    }
   ],
   "jp": "{kata}ウフフ{ellip}{nl}{hira}ちょっと{hsp}大{kata}ゲサ{hira}でしたか？{wait}",
-  "en": "",
+  "en": "Heehee… Was that, um, a bit much?{wait}",
   "status": "todo"
  },
  {
@@ -9596,7 +9596,7 @@
    }
   ],
   "jp": "あの{kata}ォ{ellip}{half} {prince}{macro:00}{hira}{full}と{nl}ご一緒できるなら{nl}私{half}、{full}いくらでも歩けますよ■{wait}",
-  "en": "",
+  "en": "Um… As long as I'm with you, Prince {prince}, I can walk as far as you like♥{wait}",
   "status": "todo"
  },
  {
@@ -9616,7 +9616,7 @@
    }
   ],
   "jp": "あの{kata}ォ{ellip}{half} {prince}{macro:00}、{nl}私{hira}{full}なら{hsp}まだ歩けますよ{nl}なにしろ{hsp}{kata}ニンジャ{hira}ですから！{wait}",
-  "en": "",
+  "en": "Um… Prince {prince}, I can still walk, if you please. I am a ninja, after all!{wait}",
   "status": "todo"
  },
  {
@@ -9636,7 +9636,7 @@
    }
   ],
   "jp": "あの{kata}ォ{ellip}{hsp}{hira}これ{ellip}{nl}{kata}ニンジャ{hira}の{hsp}保存食なので{nl}味のほうは{hsp}{kata}ゼンゼン{hira}ですけど{ellip}{wait}",
-  "en": "",
+  "en": "Um… This is… It's ninja field rations, so I'm afraid the taste is absolutely hopeless…{wait}",
   "status": "todo"
  },
  {
@@ -9656,7 +9656,7 @@
    }
   ],
   "jp": "あの{kata}ォ{ellip}{half} {prince}{macro:00}、{nl}私{hira}{full}が煎じた{hsp}万金丹でございます{nl}あの{kata}ォ{ellip}{hsp}{hira}かなりまずいです{ellip}{wait}",
-  "en": "",
+  "en": "Um… Prince {prince}, these are cure-all pills I brewed myself. Um… They're really quite disgusting…{wait}",
   "status": "todo"
  },
  {
@@ -9676,7 +9676,7 @@
    }
   ],
   "jp": "あの{kata}ォ{ellip}{wait}{page}{hira}さしでがましいようですが{nl}これを{hsp}お受け取りください{wait}",
-  "en": "",
+  "en": "Um…{wait}{page}It may be presumptuous of me, but please accept this.{wait}",
   "status": "todo"
  },
  {
@@ -9696,7 +9696,7 @@
    }
   ],
   "jp": "もし私に{hsp}何かありましたときは{nl}これを見て{hsp}ときどき{ellip}{hsp}あの{kata}ォ{ellip}{nl}思{hira}い出していただければ{hsp}幸せです{wait}",
-  "en": "",
+  "en": "Should anything ever befall me, if you would look at this and sometimes… um… remember me, I would be happy.{wait}",
   "status": "todo"
  },
  {
@@ -9716,7 +9716,7 @@
    }
   ],
   "jp": "{kata}ヘン{hira}ねぇ{ellip}{half} {prince}{macro:01}{full}の{nl}戦いぶりを{hsp}見てたら{nl}急に心拍数が{hsp}上がったわ{wait}{page}いつの間に{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{wait}{page}私に惚れ薬を{hsp}使ったのよ{half}!?{nl}{full}や{half}、{full}や{half}、{full}やるわね！{nl}{prince}{macro:01}■{wait}",
-  "en": "",
+  "en": "How odd… Watching you fight, Prince {prince}, my heart rate suddenly went up.{wait}{page}When did you……………{wait}{page}When did you slip me a love potion!? W-w-well played! Prince {prince}♥{wait}",
   "status": "todo"
  },
  {
@@ -9736,7 +9736,7 @@
    }
   ],
   "jp": "{prince}{macro:01}の{nl}強さは{hsp}認めてあげるわ{nl}{kata}ムフフフフ{ellip}{wait}",
-  "en": "",
+  "en": "I shall grant that you are strong, Prince {prince}. Muhuhuhuhu…{wait}",
   "status": "todo"
  },
  {
@@ -9756,7 +9756,7 @@
    }
   ],
   "jp": "まあ{hsp}他の女の子なら{hsp}{kata}ポッ{hira}となって{nl}お釣りまで{hsp}きちゃうような{nl}勇姿だったわね{half}、{full}ごくろうさま{wait}",
-  "en": "",
+  "en": "Well, a valiant display like that would leave any other girl swooning, with change to spare. Good work.{wait}",
   "status": "todo"
  },
  {
@@ -9782,7 +9782,7 @@
    }
   ],
   "jp": "私の計算通りね{nl}{kata}ムフフフフ{ellip}{wait}",
-  "en": "",
+  "en": "Precisely as I calculated. Muhuhuhuhu…{wait}",
   "status": "todo"
  },
  {
@@ -9802,7 +9802,7 @@
    }
   ],
   "jp": "{prince}{macro:01}って{nl}他人の弱みに{hsp}つけこむ{nl}{kata}タイミング{hira}が{hsp}絶妙ね■{wait}{page}見習わさせて{hsp}いただきますわ{nl}{kata}ムフフフフ{ellip}{wait}",
-  "en": "",
+  "en": "Prince {prince}, your timing in exploiting other people's weaknesses is simply exquisite♥{wait}{page}Allow me to learn from your example. Muhuhuhuhu…{wait}",
   "status": "todo"
  },
  {
@@ -9822,7 +9822,7 @@
    }
   ],
   "jp": "今すぐやることを{hsp}教えてあげるわね{nl}{c16:0D}{macro:01}を{hsp}もう一度{nl}{kata}コテンパン{hira}に{hsp}たたきなさい{wait}{page}立ち上がる力を残すと{hsp}間違いなく{nl}次にやられるのは{hsp}私の大事な人{half}、{nl}{prince}{macro:01}、{full}あなたよ■{wait}",
-  "en": "",
+  "en": "Let me tell you what you should do right now. Beat Prince {c16:0D} to a pulp one more time.{wait}{page}Leave him the strength to stand, and the next to fall will surely be someone dear to me. You, Prince {prince}♥{wait}",
   "status": "todo"
  },
  {
@@ -9842,7 +9842,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:01}の{hsp}やり方を{nl}{kata}ウンヌン{hira}する前に{hsp}あなたの敗因を{nl}分析するほうが{hsp}先じゃなくって{wait}",
-  "en": "",
+  "en": "Before you quibble over Prince {c16:0D}'s methods, shouldn't you first analyze the causes of your own defeat?{wait}",
   "status": "todo"
  },
  {
@@ -9862,7 +9862,7 @@
    }
   ],
   "jp": "次に勝てば{hsp}いいのよ{nl}もちろんその次も{half}、{full}その次も{nl}その次も{half}、{full}その次もね{wait}",
-  "en": "",
+  "en": "You need only win next time. And the time after that, of course, and the next, and the next, and the next, and the next.{wait}",
   "status": "todo"
  },
  {
@@ -9882,7 +9882,7 @@
    }
   ],
   "jp": "お見事でした！{nl}{prince}{macro:00}{wait}",
-  "en": "",
+  "en": "Splendidly done, Prince {prince}!{wait}",
   "status": "todo"
  },
  {
@@ -9902,7 +9902,7 @@
    }
   ],
   "jp": "さすが{half} {prince}{macro:00}、{nl}剣{full}の腕前も{hsp}並々ならぬもの{half}、{nl}一度{full}お手合わせを{hsp}お願い致します{wait}",
-  "en": "",
+  "en": "I would expect no less of you, Prince {prince}. Your swordsmanship, too, is extraordinary.{wait}{page}I pray you, grant me a bout one day.{wait}",
   "status": "todo"
  },
  {
@@ -9922,7 +9922,7 @@
    }
   ],
   "jp": "見事な{hsp}お手並みですね{nl}{prince}{macro:00}{wait}",
-  "en": "",
+  "en": "A most masterful performance, Prince {prince}.{wait}",
   "status": "todo"
  },
  {
@@ -9942,7 +9942,7 @@
    }
   ],
   "jp": "勝負は{hsp}時の運{ellip}{nl}おごりは{hsp}禁物でございますよ{wait}",
-  "en": "",
+  "en": "Victory is but the fortune of the hour… Pride is not to be indulged.{wait}",
   "status": "todo"
  },
  {
@@ -9962,7 +9962,7 @@
    }
   ],
   "jp": "お見事と{half}、{full}とりあえずは{nl}お慶びを{hsp}申し上げておきましょう{wait}{page}しかし{ellip}{half} {c16:0D}{macro:00}{full}の{nl}お恨みを{hsp}買っていなければ{nl}よろしいのですが{wait}",
-  "en": "",
+  "en": "Splendid. For the present, permit me to offer you my congratulations.{wait}{page}However… I do hope that you have not earned Prince {c16:0D}'s undying grudge.{wait}",
   "status": "todo"
  },
  {
@@ -9982,7 +9982,7 @@
    }
   ],
   "jp": "{kata}ウフフフ{ellip}{hsp}確{hira}かにお強いですね{nl}{prince}{macro:00}{half}、{nl}{full}ただその勝ち方は{hsp}暗過ぎましょう{wait}{page}それでは{hsp}たとえ王様になられても{nl}民が{hsp}ついてきませんよ{nl}{kata}ウフフフ{ellip}{hsp}{hira}どうなさいます{half}?{wait}",
-  "en": "",
+  "en": "Ufufufu… You are strong indeed, Prince {prince}. Yet that manner of victory is far too dark.{wait}{page}Even should you become king, the people will not follow you. Ufufufu… What will you do?{wait}",
   "status": "todo"
  },
  {
@@ -10002,7 +10002,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:00}の{hsp}お力が{nl}{prince}{macro:00}より{nl}少し優っていた{hsp}だけのこと{ellip}{wait}{page}お恨みになるのは{nl}筋違いで{hsp}ございますよ{wait}",
-  "en": "",
+  "en": "Prince {c16:0D}'s strength merely surpassed yours by a little, Prince {prince}. That is all…{wait}{page}To bear him a grudge for it would be quite misplaced.{wait}",
   "status": "todo"
  },
  {
@@ -10022,7 +10022,7 @@
    }
   ],
   "jp": "残念でございました{nl}しかし{hsp}弱い者が強い者に敗れるのは{nl}勝負事の{hsp}必定でございます{wait}",
-  "en": "",
+  "en": "How unfortunate. Yet that the weak should fall to the strong is the immutable law of combat.{wait}",
   "status": "todo"
  },
  {
@@ -10042,7 +10042,7 @@
    }
   ],
   "jp": "{kata}フフフ{ellip}{nl}{hira}ああ見えて{half}、{c16:0D}{macro:00}{full}は{nl}なかなかの策士で{hsp}ございますね{wait}{page}一国を預かる{hsp}王様としては{nl}頼もしい限りです{wait}",
-  "en": "",
+  "en": "Hu hu hu… For all his appearance, Prince {c16:0D} is quite the schemer.{wait}{page}In a king entrusted with a nation, that is most reassuring.{wait}",
   "status": "todo"
  },
  {
@@ -10080,7 +10080,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}美しい字で{hsp}こう書かれていた{wait}",
-  "en": "",
+  "en": "Coriander handed over a memo. In beautiful handwriting, it said:{wait}",
   "status": "todo"
  },
  {
@@ -10112,7 +10112,7 @@
    }
   ],
   "jp": "お察しくださいませ{half}。{nl}今{full}の気持ちは{hsp}こんな感じです{half}。{wait}",
-  "en": "",
+  "en": "Please try to guess. This is how I feel at the moment.{wait}",
   "status": "todo"
  },
  {
@@ -10132,7 +10132,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}{full}おめでとうございます{half}。{wait}",
-  "en": "",
+  "en": "Congratulations, Prince {prince}.{wait}",
   "status": "todo"
  },
  {
@@ -10152,7 +10152,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}少し乱れた字で{hsp}こう書かれていた{wait}",
-  "en": "",
+  "en": "Coriander handed over a memo. In slightly untidy writing, it said:{wait}",
   "status": "todo"
  },
  {
@@ -10172,7 +10172,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}{full}とっても{hsp}{kata}カッコ{hira}よかったですよ{half}。{wait}",
-  "en": "",
+  "en": "You were ever so dashing, Prince {prince}.{wait}",
   "status": "todo"
  },
  {
@@ -10192,7 +10192,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{wait}",
-  "en": "",
+  "en": "Coriander handed over a memo.{wait}",
   "status": "todo"
  },
  {
@@ -10212,7 +10212,7 @@
    }
   ],
   "jp": "そばで拝見していて{hsp}ちょっと{nl}{kata}ハラハラ{hira}して{hsp}しまいました{half}。{nl}{full}ご無事で{hsp}何よりです{half}。{wait}",
-  "en": "",
+  "en": "Watching from beside you, my heart was in my mouth a little. I am so glad you are safe.{wait}",
   "status": "todo"
  },
  {
@@ -10238,7 +10238,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}ためらいがちに{nl}{kata}メモ{hira}を渡した{wait}",
-  "en": "",
+  "en": "Coriander hesitantly handed over a memo.{wait}",
   "status": "todo"
  },
  {
@@ -10258,7 +10258,7 @@
    }
   ],
   "jp": "{prince}{macro:00}って{nl}凄く強いんですね{half}。{nl}{kata}{full}ビックリ{hira}いたしました{half}。{wait}",
-  "en": "",
+  "en": "You are terribly strong, aren't you, Prince {prince}? I was quite surprised.{wait}",
   "status": "todo"
  },
  {
@@ -10284,7 +10284,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}ていねいに{hsp}こう書かれていた{wait}",
-  "en": "",
+  "en": "Coriander handed over a memo. In careful writing, it said:{wait}",
   "status": "todo"
  },
  {
@@ -10304,7 +10304,7 @@
    }
   ],
   "jp": "ご愁傷様でした{half}。{nl}{full}お役に立てなくて{hsp}残念です{half}。{wait}",
-  "en": "",
+  "en": "My condolences. I am sorry I could not be of any help.{wait}",
   "status": "todo"
  },
  {
@@ -10324,7 +10324,7 @@
    }
   ],
   "jp": "お{kata}ケガ{hira}は{hsp}ありませんか{half}。{nl}今回{full}は運が{hsp}ありませんでしたね{half}。{wait}",
-  "en": "",
+  "en": "You are not hurt, are you? Luck simply was not with us this time.{wait}",
   "status": "todo"
  },
  {
@@ -10344,7 +10344,7 @@
    }
   ],
   "jp": "男同士のご兄弟って{hsp}凄いんですね{half}。{nl}{c16:0D}{macro:00}{full}が{nl}四人の中で{hsp}一番お強いんですか{half}。{wait}",
-  "en": "",
+  "en": "Brothers are quite something, aren't they? Is Prince {c16:0D} the strongest of the four of you?{wait}",
   "status": "todo"
  },
  {
@@ -10364,7 +10364,7 @@
    }
   ],
   "jp": "噂通り{hsp}お強いですね！{nl}{prince}{macro:00}■{wait}",
-  "en": "",
+  "en": "You're every bit as strong as they say, Prince {prince}♥{wait}",
   "status": "todo"
  },
  {
@@ -10384,7 +10384,7 @@
    }
   ],
   "jp": "お人柄そのままの{hsp}豪快な{nl}勝ちっぷりですね！{nl}感激いたしました！{wait}",
-  "en": "",
+  "en": "What a bold, sweeping victory! It's just like you! I was so moved!{wait}",
   "status": "todo"
  },
  {
@@ -10404,7 +10404,7 @@
    }
   ],
   "jp": "今の私の気持ちは{hsp}こんな感じ■{wait}",
-  "en": "",
+  "en": "This is how I feel right now♥{wait}",
   "status": "todo"
  },
  {
@@ -10424,7 +10424,7 @@
    }
   ],
   "jp": "さすがに{hsp}隙がないですね{nl}ご立派です{wait}",
-  "en": "",
+  "en": "Not a single opening, as I'd expect of you. How splendid.{wait}",
   "status": "todo"
  },
  {
@@ -10444,7 +10444,7 @@
    }
   ],
   "jp": "{prince}{macro:00}の{hsp}お相手では{nl}{c16:0D}{macro:00}が{nl}ちょっと{hsp}おかわいそうでしたね{wait}",
-  "en": "",
+  "en": "With you for an opponent, Prince {prince}, I felt a little sorry for Prince {c16:0D}.{wait}",
   "status": "todo"
  },
  {
@@ -10464,7 +10464,7 @@
    }
   ],
   "jp": "{prince}{macro:00}の{hsp}剣さばき{half}、{nl}神々{full}しいばかりですね！{wait}",
-  "en": "",
+  "en": "Prince {prince}, the way you wield a sword is simply divine!{wait}",
   "status": "todo"
  },
  {
@@ -10484,7 +10484,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:00}も{nl}まだまだで{hsp}いらっしゃいますね{wait}",
-  "en": "",
+  "en": "Prince {c16:0D} still has a long way to go too, doesn't he?{wait}",
   "status": "todo"
  },
  {
@@ -10504,7 +10504,7 @@
    }
   ],
   "jp": "油断されましたね{nl}{prince}{macro:00}{ellip}{wait}",
-  "en": "",
+  "en": "You let your guard down, didn't you, Prince {prince}…?{wait}",
   "status": "todo"
  },
  {
@@ -10524,7 +10524,7 @@
    }
   ],
   "jp": "相手が{hsp}悪かっただけですよ{nl}{prince}{macro:00}{half}、{nl}元気{full}を{hsp}お出しください{wait}{page}それにしても{nl}{c16:0D}{macro:00}ったら{ellip}■{wait}",
-  "en": "",
+  "en": "You were just up against a bad opponent, that's all. Please cheer up, Prince {prince}.{wait}{page}But, oh my, that Prince {c16:0D}…♥{wait}",
   "status": "todo"
  },
  {
@@ -10544,7 +10544,7 @@
    }
   ],
   "jp": "{kata}ズンバ{hira}らしーわ■{nl}{kata}ガピー！{hsp}{hira}さ{kata}ズガ{hira}は{nl}{kata}ゲ{prince}ケケ{macro:01}ザマ！{wait}",
-  "en": "",
+  "en": "Marrrbelous♥ Grrrbt! One expects no less of Prince Geh-{prince}-kehkeh!{wait}",
   "status": "todo"
  },
  {
@@ -10564,7 +10564,7 @@
    }
   ],
   "jp": "素晴らしいわ■{nl}{prince}{macro:00}は{nl}いまや{hsp}無敵でございますね{wait}",
-  "en": "",
+  "en": "How marvelous♥ Prince {prince}, you are positively invincible now.{wait}",
   "status": "todo"
  },
  {
@@ -10584,7 +10584,7 @@
    }
   ],
   "jp": "さすがは{half} {prince}{macro:00}{full}！{nl}もしも{hsp}王様に落選されたときは{ellip}{wait}{page}{kata}ダンデライオン家{hira}の{hsp}番兵に{nl}いえ{half}、番兵長{full}として{half}、{full}ぜひ雇わせて{nl}くださいね■{hsp}{kata}オーホホホ{ellip}{wait}",
-  "en": "",
+  "en": "One expects no less of you, Prince {prince}! Should you happen to lose the election…{wait}{page}I simply must hire you as a guard for the House of Dandelion. No, as captain of the guard♥ Ohohoho…{wait}",
   "status": "todo"
  },
  {
@@ -10604,7 +10604,7 @@
    }
   ],
   "jp": "{kata}ゲロ{half}、{full}ゲロゲーロ■{wait}",
-  "en": "",
+  "en": "Croak, ribbity-croak♥{wait}",
   "status": "todo"
  },
  {
@@ -10624,7 +10624,7 @@
    }
   ],
   "jp": "“武“においても{hsp}“智“においても{nl}{prince}{macro:00}の{hsp}右に出る{nl}{macro:00}は{hsp}いらっしゃいませんね■{wait}",
-  "en": "",
+  "en": "Be it in \"arms\" or in \"wits\", there is no prince who surpasses you, Prince {prince}♥{wait}",
   "status": "todo"
  },
  {
@@ -10644,7 +10644,7 @@
    }
   ],
   "jp": "人間には{hsp}勝者と敗者の{nl}二種類しか{hsp}いないと{nl}教えられて{hsp}私{half}、育{full}ちましたのよ{wait}{page}{prince}{macro:00}と{hsp}私は{nl}勝者で{hsp}ございましたわね■{nl}{kata}オーホホホ{ellip}{wait}",
-  "en": "",
+  "en": "I was brought up to believe that there are only two kinds of people: winners and losers.{wait}{page}And you and I, Prince {prince}, are winners, are we not♥ Ohohoho…{wait}",
   "status": "todo"
  },
  {
@@ -10664,7 +10664,7 @@
    }
   ],
   "jp": "{kata}ケロ{ellip}{hsp}ケロ{ellip}{hsp}ケーロ{ellip}{wait}",
-  "en": "",
+  "en": "Ribbit… Ribbit… Riiibbit…{wait}",
   "status": "todo"
  },
  {
@@ -10684,7 +10684,7 @@
    }
   ],
   "jp": "{kata}ダンデライオン家{hira}の{hsp}人間は{nl}他人様に{hsp}負けることに{nl}慣れて{hsp}おりませんの{wait}{page}上品な{hsp}悔しがり方を{nl}私に{hsp}教えていただけますかしら？{nl}{kata}オーホホホホホホ{ellip}{wait}",
-  "en": "",
+  "en": "We of the House of Dandelion are not accustomed to losing to others.{wait}{page}Would you be so kind as to teach me a refined way to be a sore loser? Ohohohohoho…{wait}",
   "status": "todo"
  },
  {
@@ -10710,7 +10710,7 @@
    }
   ],
   "jp": "ねぇねぇ{hsp}{kata}ジョン君{ellip}{nl}{prince}{macro:00}{hira}って{nl}けっこう{hsp}{kata}カッコイイ{hira}よね{ellip}{wait}{page}もちろん{hsp}{kata}ジョン君{hira}ほどじゃないけど{nl}百分の一くらい{hsp}{kata}カッコイイ{hira}よね？{wait}",
-  "en": "",
+  "en": "Um, hey, John-kun… Prince {prince} is kind of handsome, isn't he…?{wait}{page}N-not as much as you, of course, John-kun, but… maybe about one percent as handsome?{wait}",
   "status": "todo"
  },
  {
@@ -10730,7 +10730,7 @@
    }
   ],
   "jp": "ねぇ{hsp}{kata}ジョン君{half}、{nl}{c16:0D}{macro:00}{hira}{full}の{hsp}負け方って{nl}かわいかったと{hsp}思わない？{wait}{page}もっとかわいい声が{hsp}出るように{nl}してあげたく{hsp}なっちゃうよね■{wait}",
-  "en": "",
+  "en": "Hey, John-kun, um… didn't you think the way Prince {c16:0D} lost was cute?{wait}{page}It kind of makes you want to… make him cry out even more cutely, doesn't it♥{wait}",
   "status": "todo"
  },
  {
@@ -10750,7 +10750,7 @@
    }
   ],
   "jp": "ねぇねぇ{hsp}{kata}ジョン君{ellip}{nl}{c16:0D}{macro:00}{hira}って{kata}サ{ellip}{wait}{page}負{hira}け犬だよね{wait}",
-  "en": "",
+  "en": "Um, hey, John-kun… You know Prince {c16:0D}…?{wait}{page}He's a loser, isn't he?{wait}",
   "status": "todo"
  },
  {
@@ -10770,7 +10770,7 @@
    }
   ],
   "jp": "ねぇねぇ{hsp}{kata}ジョン君{ellip}{nl}{prince}{macro:00}{hira}って{kata}サ{ellip}{wait}{page}負{hira}け犬だよね{wait}",
-  "en": "",
+  "en": "Um, hey, John-kun… About Prince {prince}…{wait}{page}He's such a loser, isn't he?{wait}",
   "status": "todo"
  },
  {
@@ -10790,7 +10790,7 @@
    }
   ],
   "jp": "{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{wait}{page}「{kata}ブザマ{hira}だねぇ{ellip}{half} {prince}、{nl}{full}　負け犬の臭いが{hsp}付くと{kata}イヤ{hira}だから{nl}　近づくんじゃないよ！」{wait}",
-  "en": "",
+  "en": "……………………{wait}{page}\"How pathetic, {prince}! Stay away from me, you beaten dog! I don't want your loser's stench rubbing off on me!\"{wait}",
   "status": "todo"
  },
  {
@@ -10810,7 +10810,7 @@
    }
   ],
   "jp": "{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{wait}{page}け{kata}ッ{ellip}{ellip}{ellip}{ellip}∥{wait}",
-  "en": "",
+  "en": "……………………{wait}{page}Tch…………!!{wait}",
   "status": "todo"
  },
  {
@@ -10830,7 +10830,7 @@
    }
   ],
   "jp": "それにしても{nl}{c16:0D}{macro:00}ったら{ellip}■{wait}",
-  "en": "",
+  "en": "But still, that Prince {c16:0D}… Oh my♥{wait}",
   "status": "todo"
  },
  {
@@ -10850,7 +10850,7 @@
    }
   ],
   "jp": "とっても{hsp}{kata}カッコ{hira}よかったですよ！{nl}{prince}{macro:00}■{wait}",
-  "en": "",
+  "en": "You were really, really cool! Prince {prince}♥{wait}",
   "status": "todo"
  },
  {
@@ -10870,7 +10870,7 @@
    }
   ],
   "jp": "{prince}{macro:00}に{nl}倒された{hsp}魔物が{nl}天国に{hsp}行けますように{ellip}{wait}",
-  "en": "",
+  "en": "May the monsters that Prince {prince} defeated find their way to heaven…{wait}",
   "status": "todo"
  },
  {
@@ -10890,7 +10890,7 @@
    }
   ],
   "jp": "神様{half}、{prince}{macro:00}{full}と{hsp}私を{nl}お守りくださったことを{nl}心より感謝します{wait}{page}これからも{hsp}よろしくお願いします{nl}{kata}ムニャ{hsp}ムニャ{ellip}{wait}",
-  "en": "",
+  "en": "Dear God, thank you from the bottom of my heart for watching over Prince {prince} and me.{wait}{page}Please keep up the good work! Mumble, mumble…{wait}",
   "status": "todo"
  },
  {
@@ -10910,7 +10910,7 @@
    }
   ],
   "jp": "神様{half}、一番立派{full}な{macro:00}を{nl}私に{hsp}選んでくださったことを{nl}感謝します{half}、{kata}{full}ムニャ{hsp}ムニャ{ellip}{wait}",
-  "en": "",
+  "en": "Dear God, thank you for picking out the very finest prince for me. Mumble, mumble…{wait}",
   "status": "todo"
  },
  {
@@ -10930,7 +10930,7 @@
    }
   ],
   "jp": "{prince}{macro:00}！{nl}兄弟{kata}ゲンカ{hira}は{hsp}よくないですよ{wait}{page}め{kata}ッ∥{wait}",
-  "en": "",
+  "en": "Prince {prince}! Brothers shouldn't fight!{wait}{page}Bad boy!!{wait}",
   "status": "todo"
  },
  {
@@ -10950,7 +10950,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:00}{ellip}{nl}お{kata}ケガ{half}、{hira}{full}なさってなければ{nl}いいのですけど{ellip}{hsp}大丈夫かしら？{wait}",
-  "en": "",
+  "en": "Prince {c16:0D}… I do hope he isn't hurt… Will he be all right?{wait}",
   "status": "todo"
  },
  {
@@ -10970,7 +10970,7 @@
    }
   ],
   "jp": "男として{hsp}避けられない戦いも{nl}あることは{hsp}わかっている{nl}つもりですが{ellip}{wait}{page}つまらない名誉や{hsp}{kata}アイテム{hira}のために{nl}ご兄弟で{hsp}傷つけあうのは{nl}できるだけ{hsp}やめてくださいね{wait}",
-  "en": "",
+  "en": "I do try to understand that there are some battles a man just can't avoid…{wait}{page}But please, as much as you can, don't hurt your own brothers over silly things like honor or items, okay?{wait}",
   "status": "todo"
  },
  {
@@ -10990,7 +10990,7 @@
    }
   ],
   "jp": "負けるが勝ちと{hsp}言いますから{half}、{nl}{full}あまり{hsp}悔やまれませんように{wait}",
-  "en": "",
+  "en": "They say you sometimes win by losing, so please don't feel too bad about it!{wait}",
   "status": "todo"
  },
  {
@@ -11010,7 +11010,7 @@
    }
   ],
   "jp": "さあ{half} {prince}{macro:00}、{nl}{full}もう一度{hsp}立ち上がってください{nl}私が{hsp}ついています！{wait}",
-  "en": "",
+  "en": "Come on, Prince {prince}, please get back on your feet! I'm right here with you!{wait}",
   "status": "todo"
  },
  {
@@ -11030,7 +11030,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:00}って{ellip}{wait}{page}お強いんですねぇ{ellip}■{wait}",
-  "en": "",
+  "en": "Prince {c16:0D} is…{wait}{page}He's really strong, isn't he…♥{wait}",
   "status": "todo"
  },
  {
@@ -11050,7 +11050,7 @@
    }
   ],
   "jp": "よっしゃあ！{wait}{page}ま{kata}ッ{half}、99{full}％{hira}は{hsp}俺の手柄だけど{nl}{prince}{macro:01}も{hsp}よくやったよ{nl}ちょっと{hsp}見直した{kata}ゼ！{wait}",
-  "en": "",
+  "en": "Hell yeah!{wait}{page}Well, 99% of that was my doin', but ya did good too, Prince {prince}. Gotta say, I think a bit more of ya now!{wait}",
   "status": "todo"
  },
  {
@@ -11070,7 +11070,7 @@
    }
   ],
   "jp": "よっしゃあ！{wait}{page}{prince}{macro:01}！{hsp}よく頑張った{nl}ごほうびに{hsp}{kata}チュー{hira}してやろうか{half}!?{nl}{kata}{full}ガハハハハ{ellip}{wait}",
-  "en": "",
+  "en": "All right!{wait}{page}Prince {prince}! Ya hung in there! Want me to give ya a smooch as a reward!? Gahahaha…{wait}",
   "status": "todo"
  },
  {
@@ -11090,7 +11090,7 @@
    }
   ],
   "jp": "{prince}{macro:01}って{nl}意外と{hsp}たくましいんだな■{wait}",
-  "en": "",
+  "en": "Prince {prince}, you're, uh… tougher than ya look, huh♥{wait}",
   "status": "todo"
  },
  {
@@ -11110,7 +11110,7 @@
    }
   ],
   "jp": "さすがだ{kata}ナ{half}、{prince}{macro:01}{full}！{nl}{hira}でも{hsp}兄弟で戦うのは{nl}俺{half}、{full}あまり好きじゃないんだ{ellip}{wait}",
-  "en": "",
+  "en": "Nice goin', Prince {prince}! But brothers fightin' each other… I ain't too fond of that…{wait}",
   "status": "todo"
  },
  {
@@ -11130,7 +11130,7 @@
    }
   ],
   "jp": "意外なほど{hsp}ちょろかったな{wait}",
-  "en": "",
+  "en": "Huh, that was way easier than I figured.{wait}",
   "status": "todo"
  },
  {
@@ -11150,7 +11150,7 @@
    }
   ],
   "jp": "俺たちって{hsp}世界最強の{nl}{kata}タッグコンビ{hira}だよな！{wait}",
-  "en": "",
+  "en": "You and me are the strongest damn tag team in the world, ain't we!{wait}",
   "status": "todo"
  },
  {
@@ -11170,7 +11170,7 @@
    }
   ],
   "jp": "「目には目を{half}、歯{full}には歯を！」だ{nl}さあ{half} {prince}{macro:01}、立{full}て！{nl}お礼参りに{hsp}今すぐ行く{kata}ゾ！{wait}",
-  "en": "",
+  "en": "\"An eye for an eye, a tooth for a tooth!\" C'mon, Prince {prince}, on your feet! We're gonna go pay 'em back right now!{wait}",
   "status": "todo"
  },
  {
@@ -11190,7 +11190,7 @@
    }
   ],
   "jp": "情けね{kata}ェ{hira}なあ{ellip}{wait}",
-  "en": "",
+  "en": "Man, that was just sad…{wait}",
   "status": "todo"
  },
  {
@@ -11210,7 +11210,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:01}の{kata}ヤツ{half}、{nl}{hira}{full}なかなか{hsp}やりやがるなあ{nl}こんどは{hsp}あいつと組もうかなあ{ellip}{wait}{page}冗談だよ{half}、{kata}{full}ガハハハ{ellip}{nl}{hira}だって{half} {c16:0D}{macro:01}{full}って{nl}{c16:08}と{hsp}{kata}アレ{hira}なんだろ？{wait}",
-  "en": "",
+  "en": "That damn Prince {c16:0D}, he's pretty good. Maybe I oughta team up with him next time…{wait}{page}Just kiddin'! Gahaha… 'Sides, ain't Prince {c16:0D} and {c16:08}, y'know, like that?{wait}",
   "status": "todo"
  },
  {
@@ -11230,7 +11230,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{full}すご[7E]い{kata}ィ！{nl}惚{hira}れ惚れしちゃうね！{wait}",
-  "en": "",
+  "en": "Prince {prince}, you're amaaazing! I could just fall for you!{wait}",
   "status": "todo"
  },
  {
@@ -11250,7 +11250,7 @@
    }
   ],
   "jp": "お姉ちゃんが{hsp}惚れるわけだね{nl}{kata}カッコ{hira}いいよ{half}、{nl}{prince}{macro:00}{full}って■{wait}",
-  "en": "",
+  "en": "No wonder Sis fell for you! You're so cool, Prince {prince}♥{wait}",
   "status": "todo"
  },
  {
@@ -11270,7 +11270,7 @@
    }
   ],
   "jp": "{prince}{macro:00}って{nl}もしかしたら{ellip}{wait}{page}お姉ちゃんより{hsp}強いかもね{wait}",
-  "en": "",
+  "en": "Prince {prince}, you know what? Maybe…{wait}{page}You might even be stronger than Sis!{wait}",
   "status": "todo"
  },
  {
@@ -11290,7 +11290,7 @@
    }
   ],
   "jp": "{page}お姉ちゃんより{hsp}強いかもね{wait}",
-  "en": "",
+  "en": "{page}You might even be stronger than Sis!{wait}",
   "status": "todo"
  },
  {
@@ -11310,7 +11310,7 @@
    }
   ],
   "jp": "お姉ちゃんより{hsp}強いかもね{wait}",
-  "en": "",
+  "en": "You might even be stronger than Sis!{wait}",
   "status": "todo"
  },
  {
@@ -11336,7 +11336,7 @@
    }
   ],
   "jp": "胸が{kata}スカッ{hira}と{hsp}しちゃった！{wait}{page}だって{half} {c16:0D}{macro:01}{full}って{kata}サ{nl}{hira}お姉ちゃんと{hsp}話しするときいつも{nl}胸の辺りを{hsp}{kata}ジロジロ見{hira}てんのよね{wait}",
-  "en": "",
+  "en": "Ahh, that felt soooo good!{wait}{page}'Cause you know, whenever Prince {c16:0D} talks to Sis, he's always staring right at her chest!{wait}",
   "status": "todo"
  },
  {
@@ -11356,7 +11356,7 @@
    }
   ],
   "jp": "強いのね{half}、{prince}{macro:00}■{nl}{full}でも{hsp}弱い者{kata}イジメ{hira}は{nl}やめて欲しいな{half}、{kata}{full}ゼッタイ{wait}",
-  "en": "",
+  "en": "You're so strong, Prince {prince}♥ But I don't want you picking on weaklings, okay? Not ever!{wait}",
   "status": "todo"
  },
  {
@@ -11376,7 +11376,7 @@
    }
   ],
   "jp": "お姉ちゃんが{hsp}惚れるわけだね{nl}ずいぶんと{hsp}{kata}カッコ{hira}いいよ{half}、{nl}{prince}{macro:00}{full}って■{wait}",
-  "en": "",
+  "en": "So that's why Sis is crazy about you! You're really, really cool, Prince {prince}♥{wait}",
   "status": "todo"
  },
  {
@@ -11396,7 +11396,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{ellip}{nl}ちょっと{hsp}{kata}カッコ悪{hira}かったね{wait}",
-  "en": "",
+  "en": "Prince {prince}… That was kinda uncool, you know?{wait}",
   "status": "todo"
  },
  {
@@ -11416,7 +11416,7 @@
    }
   ],
   "jp": "お姉ちゃんだったら{kata}サ{nl}負{hira}けてなかったよね{nl}ごめん{kata}ネ{ellip}{hsp}足{half}、引{hira}{full}っ張っちゃって{wait}",
-  "en": "",
+  "en": "If it'd been Sis, you wouldn't have lost, huh? I'm sorry… I just dragged you down.{wait}",
   "status": "todo"
  },
  {
@@ -11436,7 +11436,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:00}って{nl}{prince}{macro:00}より{nl}強いんだね{ellip}{hsp}知らなかった{ellip}{wait}",
-  "en": "",
+  "en": "So Prince {c16:0D} is stronger than you, Prince {prince}… I never knew…{wait}",
   "status": "todo"
  },
  {
@@ -11456,7 +11456,7 @@
    }
   ],
   "jp": "やった{kata}ネ！{nl}サフラン{half}、{full}チョー感激{hira}の{kata}ナミダ{hira}が{nl}{kata}ポロ{half}、{full}ポロ{half}、{full}ポロリンチョ{wait}",
-  "en": "",
+  "en": "Yaaay! Saffron's, like, so totally moved, the tears are going drip, drip, drippity-drop!{wait}",
   "status": "todo"
  },
  {
@@ -11482,7 +11482,7 @@
    }
   ],
   "jp": "{kata}サフラン{half}、強{hira}{full}い人{hsp}好き{kata}ィ！{wait}",
-  "en": "",
+  "en": "Saffron, like, looooves strong guys!{wait}",
   "status": "todo"
  },
  {
@@ -11508,7 +11508,7 @@
    }
   ],
   "jp": "{prince}{macro:01}って{nl}超{kata}カッチョ{hsp}{hira}いい{kata}コ{hira}ちゃんね■{wait}",
-  "en": "",
+  "en": "Prince {prince}, you're, like, such a super-cool cutie-pie♥{wait}",
   "status": "todo"
  },
  {
@@ -11528,7 +11528,7 @@
    }
   ],
   "jp": "{prince}{macro:01}って{nl}超{kata}カッチョ{hsp}{hira}いい{kata}コ{hira}ちゃんね{wait}{page}{kata}キス{hira}したく{hsp}なっちゃうくらい■{wait}",
-  "en": "",
+  "en": "Prince {prince}, you're, like, such a super-cool cutie-pie!{wait}{page}Saffron kinda wants to kiss you♥{wait}",
   "status": "todo"
  },
  {
@@ -11548,7 +11548,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:01}って{nl}だ{kata}ッ{hira}さ[7E]い！{wait}",
-  "en": "",
+  "en": "Prince {c16:0D} is, like, sooo lame!{wait}",
   "status": "todo"
  },
  {
@@ -11568,7 +11568,7 @@
    }
   ],
   "jp": "調子{half}、悪{full}かったんだよね{half}!?{nl}{prince}{macro:01}{wait}{page}{full}こんど調子が{hsp}よくなるまで{nl}誘いに{hsp}来ないでね{wait}",
-  "en": "",
+  "en": "You were just, like, having an off day, right!? Prince {prince}?{wait}{page}So, like, don't come asking me out again till you're feeling better, 'kay?{wait}",
   "status": "todo"
  },
  {
@@ -11588,7 +11588,7 @@
    }
   ],
   "jp": "{kata}ミジメ{hira}だねぇ{ellip}{nl}ねぇ{half}、{full}そう思わない？{wait}",
-  "en": "",
+  "en": "That's, like, totally pathetic… Hey, don't you think so?{wait}",
   "status": "todo"
  },
  {
@@ -11608,7 +11608,7 @@
    }
   ],
   "jp": "{prince}{macro:01}って{nl}だ{kata}ッ{hira}さ[7E]い∥{wait}",
-  "en": "",
+  "en": "Prince {prince}, you're, like, sooo lame!!{wait}",
   "status": "todo"
  },
  {
@@ -11628,7 +11628,7 @@
    }
   ],
   "jp": "{prince}{macro:01}って{nl}だだだだだだだ{half}、{full}だ{kata}ッ{hira}さ[7E]い∥{wait}",
-  "en": "",
+  "en": "Prince {prince}, you're, like, l-l-l-l-l-l-laaaame!!{wait}",
   "status": "todo"
  },
  {
@@ -11648,7 +11648,7 @@
    }
   ],
   "jp": "超{kata}カッコ{hira}よかったね{nl}{c16:0D}{macro:01}{ellip}■{wait}",
-  "en": "",
+  "en": "He was, like, super cool, wasn't he? Prince {c16:0D}…♥{wait}",
   "status": "todo"
  },
  {
@@ -11668,7 +11668,7 @@
    }
   ],
   "jp": "やった{kata}ネ∥{nl}ボク{hira}と{half} {prince}{macro:01}{full}って{nl}なかなかの{hsp}名{kata}コンビ{hira}かもね■{wait}",
-  "en": "",
+  "en": "We did it!! Hey, Prince {prince}, you and me might just make a pretty great team♥{wait}",
   "status": "todo"
  },
  {
@@ -11688,7 +11688,7 @@
    }
   ],
   "jp": "運も{hsp}そうとう強いみたいだね{half}、{nl}{prince}{macro:01}{full}！{wait}{page}いっそ{hsp}{kata}ボク{hira}と組んで{nl}{kata}トレジャーハンター{hira}に{nl}くら替えしたほうが{hsp}いいかもよ{wait}{page}{ellip}なーんてね{half}、{kata}{full}ウソ{hira}だよ[7E]ん{wait}",
-  "en": "",
+  "en": "Looks like you've got some serious luck too, Prince {prince}!{wait}{page}Hey, maybe you oughta team up with me and switch jobs to treasure hunter!{wait}{page}…Just kidding! I'm only fooling!{wait}",
   "status": "todo"
  },
  {
@@ -11708,7 +11708,7 @@
    }
   ],
   "jp": "{kata}カッコ{hira}いいじゃん！{nl}{prince}{macro:01}と{hsp}一緒にいると{nl}いろいろあって{hsp}退屈しないよ{wait}",
-  "en": "",
+  "en": "Hey, pretty cool! When I'm with you, Prince {prince}, stuff's always happening. I never get bored!{wait}",
   "status": "todo"
  },
  {
@@ -11728,7 +11728,7 @@
    }
   ],
   "jp": "{prince}{macro:01}って{nl}抜け目ないよねぇ{wait}{page}いっそ{hsp}{kata}ボク{hira}と組んで{nl}{kata}トレジャーハンター{hira}に{nl}くら替えしたほうが{hsp}いいかもよ{wait}{page}{ellip}なーんてね{half}、{kata}{full}ウソ{hira}だよ[7E]ん{wait}",
-  "en": "",
+  "en": "Boy, you never miss a trick, do you, Prince {prince}?{wait}{page}Hey, maybe you oughta team up with me and switch jobs to treasure hunter!{wait}{page}…Just kidding! I'm only fooling!{wait}",
   "status": "todo"
  },
  {
@@ -11748,7 +11748,7 @@
    }
   ],
   "jp": "{kata}チャンス{hira}を{hsp}見逃さないね！{nl}決めてから{hsp}動くのも早い！{nl}腹のくくりかたも{hsp}よし！{wait}{page}ほめてあげる∥{wait}",
-  "en": "",
+  "en": "You don't let a chance slip by! Once you decide, you move fast! And you've got the guts for it, too!{wait}{page}I'm impressed!!{wait}",
   "status": "todo"
  },
  {
@@ -11768,7 +11768,7 @@
    }
   ],
   "jp": "{kata}アハハハ{ellip}{hsp}卑怯ギリギリ{hira}だね！{nl}{prince}{macro:01}って{nl}なかなか{hsp}いいよ！{wait}",
-  "en": "",
+  "en": "Ahahaha… That was this close to playing dirty! You're all right, Prince {prince}!{wait}",
   "status": "todo"
  },
  {
@@ -11788,7 +11788,7 @@
    }
   ],
   "jp": "今日{half}、汚{full}い勝ち方をしても{nl}明日には{hsp}その勝ち方を{nl}覚えている人は{hsp}いなくなるわ{wait}{page}世間って{hsp}そういう{kata}モン{hira}だよ{wait}",
-  "en": "",
+  "en": "Even if you win dirty today, by tomorrow there won't be anybody left who remembers how you did it.{wait}{page}That's just how the world is, y'know?{wait}",
   "status": "todo"
  },
  {
@@ -11808,7 +11808,7 @@
    }
   ],
   "jp": "泣き言なんて{hsp}聞かせないでね{nl}そんなことしたら{hsp}みっともなさに{nl}磨きが{hsp}かかっちゃうから{wait}",
-  "en": "",
+  "en": "Hey, don't let me hear any whining, okay? That'd just put the finishing polish on how bad you look.{wait}",
   "status": "todo"
  },
  {
@@ -11828,7 +11828,7 @@
    }
   ],
   "jp": "{kata}エヘヘヘ{ellip}{nl}油断{hira}しちゃったね{wait}",
-  "en": "",
+  "en": "Ehehehe… Guess you got careless, huh?{wait}",
   "status": "todo"
  },
  {
@@ -11848,7 +11848,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:01}{hsp}攻め方は{nl}これで{hsp}わかったし{half}、{nl}{full}もう次は{hsp}負けっこないね{wait}",
-  "en": "",
+  "en": "Now we know how Prince {c16:0D} attacks, so no sweat! There's no way we'll lose next time!{wait}",
   "status": "todo"
  },
  {
@@ -11868,7 +11868,7 @@
    }
   ],
   "jp": "{kata}モンスター{hira}も{hsp}あっちのほうも{nl}百戦錬磨の{hsp}ご活躍ね{nl}{prince}{macro:00}■{wait}",
-  "en": "",
+  "en": "With monsters, and in that other department too, you're quite the seasoned veteran, Prince {prince}♥{wait}",
   "status": "todo"
  },
  {
@@ -11888,7 +11888,7 @@
    }
   ],
   "jp": "ふぅ[7E]{hsp}強いのね{ellip}{wait}{page}私にため息を{hsp}漏らさせる男なんて{nl}そう{kata}ザラ{hira}には{hsp}いないわよ{nl}{prince}{macro:00}■{wait}",
-  "en": "",
+  "en": "Whew… You're so strong…{wait}{page}Men who can make me sigh don't come along every day, honey. Prince {prince}♥{wait}",
   "status": "todo"
  },
  {
@@ -11908,7 +11908,7 @@
    }
   ],
   "jp": "ＡＨａａａａｎ■{nl}強いのね{ellip}{nl}{prince}{macro:00}{ellip}{wait}{page}こんな切ない{hsp}ため息を{nl}漏らさせるなんて{hsp}罪作りな人ね{ellip}{nl}自慢しても{hsp}いいわよ{wait}",
-  "en": "",
+  "en": "Aaaahn♥ You're so strong… Prince {prince}…{wait}{page}Drawing such an aching sigh out of me… You wicked man… Go ahead and brag about it, darling.{wait}",
   "status": "todo"
  },
  {
@@ -11928,7 +11928,7 @@
    }
   ],
   "jp": "やるわねぇ{half}、{prince}{macro:00}{full}！{nl}惚れ直しちゃったわよ■{wait}",
-  "en": "",
+  "en": "Well, well, Prince {prince}! You've made me fall for you all over again, honey♥{wait}",
   "status": "todo"
  },
  {
@@ -11948,7 +11948,7 @@
    }
   ],
   "jp": "{prince}{macro:00}って{nl}みじんの容赦も{hsp}ないのね{nl}こわい人{ellip}{wait}{page}とっても{hsp}頼もしいわ■{wait}",
-  "en": "",
+  "en": "You don't show a shred of mercy, do you, Prince {prince}? What a scary man…{wait}{page}I feel so very safe with you, darling♥{wait}",
   "status": "todo"
  },
  {
@@ -11968,7 +11968,7 @@
    }
   ],
   "jp": "{prince}{macro:00}は{hsp}欲望のまま{nl}全力で突っ走る{hsp}お年頃{ellip}{nl}退屈しないわね{wait}",
-  "en": "",
+  "en": "Prince {prince}, you're at that age when a man follows his desires at full speed… A girl never gets bored.{wait}",
   "status": "todo"
  },
  {
@@ -11988,7 +11988,7 @@
    }
   ],
   "jp": "{prince}{macro:00}に{hsp}かかれば{nl}お人よしの{half} {c16:0D}{macro:00}{full}は{nl}赤子みたいなものね{wait}{page}かわいそ{ellip}{wait}",
-  "en": "",
+  "en": "In your hands, Prince {prince}, a softhearted soul like Prince {c16:0D} is no more than a baby.{wait}{page}Poor thing…{wait}",
   "status": "todo"
  },
  {
@@ -12008,7 +12008,7 @@
    }
   ],
   "jp": "{prince}{macro:00}でも{nl}{c16:0D}{macro:00}に{nl}負けることが{hsp}あるんですね{wait}{page}隙がある男って{hsp}かわいいわよ{nl}それに{hsp}悔しがってるお顔も{nl}{kata}キュート{hira}で{hsp}堪んないわ■{wait}",
-  "en": "",
+  "en": "So even you lose to Prince {c16:0D} sometimes, Prince {prince}.{wait}{page}A man who lets his guard down is adorable, honey.{wait}{page}And that cute, frustrated face of yours… I can't resist it♥{wait}",
   "status": "todo"
  },
  {
@@ -12028,7 +12028,7 @@
    }
   ],
   "jp": "ご覧になった？{nl}{c16:0D}{macro:00}の{nl}剣を振るときの{hsp}腰の動き{ellip}{wait}{page}じゅ[7E]{kata}ン{hira}と{hsp}きちゃうわ■{wait}",
-  "en": "",
+  "en": "Did you see, darling? The way Prince {c16:0D}'s hips move when he swings his sword…{wait}{page}It makes me tiiingle all over♥{wait}",
   "status": "todo"
  },
  {
@@ -12048,7 +12048,7 @@
    }
   ],
   "jp": "{prince}{macro:00}は{nl}男っぷりが{hsp}いいね{kata}ェ{nl}{hira}あたしゃ{hsp}惚れ直しましたよ{wait}",
-  "en": "",
+  "en": "What a fine figure of a man you are, Prince {prince}! I've gone and fallen for you all over again, I have.{wait}",
   "status": "todo"
  },
  {
@@ -12068,7 +12068,7 @@
    }
   ],
   "jp": "手ごわい{hsp}{kata}モンスター{hira}ってのは{nl}それなりの{hsp}{kata}アイテム{hira}を{nl}落っことしてくれるから{hsp}好きだよ{wait}",
-  "en": "",
+  "en": "I'm fond of the tough monsters, I am. They drop items worth the trouble, dearie.{wait}",
   "status": "todo"
  },
  {
@@ -12088,7 +12088,7 @@
    }
   ],
   "jp": "うん∥{hsp}あんた{half}、{full}そんだけ強けりゃ{nl}たとえ{hsp}王様になれなくとも{nl}山賊でも{hsp}食っていけるよ！{wait}",
-  "en": "",
+  "en": "Yep!! Strong as you are, dearie, even if you never make king, you could earn your keep as a bandit!{wait}",
   "status": "todo"
  },
  {
@@ -12108,7 +12108,7 @@
    }
   ],
   "jp": "目に見えない{hsp}名誉のためじゃなく{nl}相手の持っている{hsp}お宝しか{nl}目に入ってない戦い{ellip}{wait}{page}{prince}{macro:00}の{hsp}戦いって{nl}とっても{hsp}わかりやすくて{nl}あたしゃ{hsp}好きだね{kata}ェ{wait}",
-  "en": "",
+  "en": "Not fightin' for some honor nobody can see, but with eyes for nothin' but the other fella's treasure…{wait}{page}Your fights are so easy to understand, Prince {prince}. I like that, I do!{wait}",
   "status": "todo"
  },
  {
@@ -12128,7 +12128,7 @@
    }
   ],
   "jp": "弱い{kata}モン{hira}いじめを{hsp}させたら{nl}{prince}{macro:00}に{nl}かなう者は{hsp}いないだろうね{kata}ェ{wait}",
-  "en": "",
+  "en": "When it comes to pickin' on the weak, Prince {prince}, I don't suppose there's a soul alive who can match you.{wait}",
   "status": "todo"
  },
  {
@@ -12148,7 +12148,7 @@
    }
   ],
   "jp": "中途半端は{hsp}恨みを残すだけだよ{nl}次で{half} {c16:0D}{macro:00}{full}に{nl}完全に{hsp}とどめを差しておこうよ{wait}",
-  "en": "",
+  "en": "Half measures only leave a grudge behind, dearie. Next time, let's finish Prince {c16:0D} off for good.{wait}",
   "status": "todo"
  },
  {
@@ -12168,7 +12168,7 @@
    }
   ],
   "jp": "よーし！{hsp}次の{kata}ターゲット{hira}は{nl}{str}{macro:00}だ！{nl}行ってみよー∥{wait}",
-  "en": "",
+  "en": "Righto! Our next target is Prince {str}! Off we go!!{wait}",
   "status": "todo"
  },
  {
@@ -12188,7 +12188,7 @@
    }
   ],
   "jp": "受けたご恩は{hsp}倍にしてお返しする{half}、{nl}{full}この誠実さが{hsp}商売でも勝負でも{nl}明日につなげるために{hsp}大切なの{kata}サ{wait}",
-  "en": "",
+  "en": "Repay every favor twice over!{wait}{page}In business or in battle, it's that kind of honesty that keeps you goin' tomorrow, dearie.{wait}",
   "status": "todo"
  },
  {
@@ -12208,7 +12208,7 @@
    }
   ],
   "jp": "やるね{kata}ェ{half}、{c16:0D}{macro:00}{hira}{full}は■{nl}どっかの{hsp}甘ちゃんとは{nl}{kata}エライ差{hira}だよ{half}、{full}まったく{wait}",
-  "en": "",
+  "en": "Not bad at all, that Prince {c16:0D}♥ A far cry from a certain softy I could name, I tell you.{wait}",
   "status": "todo"
  },
  {
@@ -12228,7 +12228,7 @@
    }
   ],
   "jp": "これからは{hsp}相手の持ち物や{nl}自分の体力に{hsp}常に気を配ること{nl}それと{ellip}{wait}{page}{prince}{macro:00}に{hsp}辛酸を{nl}なめさせた{half} {c16:0D}{macro:00}{full}の{nl}名前を{hsp}忘れないこと！{wait}{page}屈辱感を{hsp}忘れないこと{nl}",
-  "en": "",
+  "en": "From now on, always keep an eye on what the other fella's carryin' and on your own HP. And one more thing…{wait}{page}Never forget the name of the one who gave you this bitter pill to swallow, Prince {prince}: Prince {c16:0D}!{wait}{page}And never forget the humiliation!",
   "status": "todo"
  },
  {
@@ -12248,7 +12248,7 @@
    }
   ],
   "jp": "お見事です{half}、{prince}{macro:00}!{nl}今{full}の{macro:00}なら{hsp}たとえ神{ellip}{nl}いえ{half}、魔王{full}でも{hsp}倒せましょう{wait}",
-  "en": "",
+  "en": "Magnificent, Prince {prince}! As you are now, you could fell even a god… I-I mean, even a demon king!{wait}",
   "status": "todo"
  },
  {
@@ -12268,7 +12268,7 @@
    }
   ],
   "jp": "ああ{kata}ン{ellip}{wait}{page}{hira}す{half}、{full}すいません{nl}お行儀の{hsp}悪い声を{nl}上げてしまって{ellip}{wait}{page}私{half}、{full}きゃつらの血を見ると{nl}胸の高鳴りを{hsp}禁じえません{ellip}{nl}お恥ずかしい限りに{hsp}ございます{wait}",
-  "en": "",
+  "en": "Ahhn…{wait}{page}I-I'm so sorry! Such an unseemly sound to let slip…{wait}{page}When I behold the blood of those knaves, I cannot still the pounding in my breast… Um, I am deeply ashamed.{wait}",
   "status": "todo"
  },
  {
@@ -12288,7 +12288,7 @@
    }
   ],
   "jp": "{prince}{macro:00}■{nl}獅子奮迅の{hsp}戦いっぷり{nl}{kata}クミン{half}、感激{hira}{full}の極みにございます{wait}",
-  "en": "",
+  "en": "Prince {prince}♥ You fought with the fury of a raging lion! Cumin is moved beyond all measure!{wait}",
   "status": "todo"
  },
  {
@@ -12308,7 +12308,7 @@
    }
   ],
   "jp": "{prince}{macro:00}の{nl}冷静沈着{half}、臨機応変{full}の{hsp}いくさ運び{half}、{nl}私、感服{full}たてまつっちゃいました{half}!{wait}",
-  "en": "",
+  "en": "Prince {prince}, so cool of head, so quick to adapt in battle! I am most humbly, um, totally blown away!{wait}",
   "status": "todo"
  },
  {
@@ -12328,7 +12328,7 @@
    }
   ],
   "jp": "{prince}{macro:00}の{nl}雄々しきお姿を{hsp}間近で拝見すると{nl}胸が{hsp}{kata}ドキドキ{hira}いたします{ellip}■{wait}",
-  "en": "",
+  "en": "Prince {prince}, when I behold your gallant figure from so close by, um, my heart starts to pound…♥{wait}",
   "status": "todo"
  },
  {
@@ -12348,7 +12348,7 @@
    }
   ],
   "jp": "ご心中{half}、{full}お察し申し上げます{wait}",
-  "en": "",
+  "en": "Um… You have my deepest, humblest sympathies.{wait}",
   "status": "todo"
  },
  {
@@ -12368,7 +12368,7 @@
    }
   ],
   "jp": "{c16:0D}{macro:00}の{nl}縦横無尽の{hsp}いくさ運び{half}、{nl}敵{full}ながら{hsp}{kata}アッパレ{hira}でございます{kata}ネ{wait}",
-  "en": "",
+  "en": "Prince {c16:0D} commands the field from every side at once! Foe though he be, um, I must say bravo!{wait}",
   "status": "todo"
  },
  {
@@ -12388,7 +12388,7 @@
    }
   ],
   "jp": "はい{half}、{full}ごくろうさん{half}!{wait}",
-  "en": "",
+  "en": "There we are. Good work!{wait}",
   "status": "todo"
  },
  {
@@ -12408,7 +12408,7 @@
    }
   ],
   "jp": "じゃ{half}、{prince}{macro:01}{full}は{nl}この魔物を{hsp}倒した名誉を{wait}",
-  "en": "",
+  "en": "Now then, Prince {prince}, you may have the honor of having defeated this monster.{wait}",
   "status": "todo"
  },
  {
@@ -12428,7 +12428,7 @@
    }
   ],
   "jp": "私のほうは{hsp}約束通り{half}、{nl}『純潔{full}の翼』を{hsp}いただくわね{wait}",
-  "en": "",
+  "en": "As for me, I shall be taking the \"Wings of Purity\", as promised.{wait}",
   "status": "todo"
  },
  {
@@ -12448,7 +12448,7 @@
    }
   ],
   "jp": "{kata}ニゲラ{macro:01}{hira}は{nl}{prince}{macro:01}を{nl}小馬鹿にした∥{wait}",
-  "en": "",
+  "en": "Prince Nigella sneered at Prince {prince}!!{wait}",
   "status": "todo"
  },
  {
@@ -12468,7 +12468,7 @@
    }
   ],
   "jp": "{kata}ニゲラ{macro:01}{hira}は{nl}{prince}{macro:01}に{nl}{kata}アカンベェ{hira}をした∥{wait}",
-  "en": "",
+  "en": "Prince Nigella stuck his tongue out at Prince {prince}!!{wait}",
   "status": "todo"
  },
  {
@@ -12488,7 +12488,7 @@
    }
   ],
   "jp": "{kata}ニゲラ{macro:01}{hira}は{nl}{prince}{macro:01}を{nl}挑発した∥{wait}",
-  "en": "",
+  "en": "Prince Nigella taunted Prince {prince}!!{wait}",
   "status": "todo"
  },
  {
@@ -12508,7 +12508,7 @@
    }
   ],
   "jp": "{kata}ニゲラ{macro:01}{hira}は{nl}{prince}{macro:01}を{nl}笑い{kata}モノ{hira}にした∥{wait}",
-  "en": "",
+  "en": "Prince Nigella made a laughingstock of Prince {prince}!!{wait}",
   "status": "todo"
  },
  {
@@ -12528,7 +12528,7 @@
    }
   ],
   "jp": "さっ{hsp}どこからでも{nl}かかって{hsp}きたまえ！{nl}{kata}ウヒャヒャヒャ{ellip}",
-  "en": "",
+  "en": "Now, come at me from any side you please! Uhyahyahya…",
   "status": "todo"
  },
  {
@@ -12548,7 +12548,7 @@
    }
   ],
   "jp": "どーれ{hsp}軽くもんでやろう！{nl}{kata}ウヒャヒャヒャ{ellip}",
-  "en": "",
+  "en": "Well now, allow me to toy with you a little! Uhyahyahya…",
   "status": "todo"
  },
  {
@@ -12568,7 +12568,7 @@
    }
   ],
   "jp": "面倒だから{hsp}全員いっぺんに{nl}かかってきて{hsp}ほしいね！{nl}{kata}ウヒャヒャヒャ{ellip}",
-  "en": "",
+  "en": "This is such a bother, I'd rather you all came at me at once! Uhyahyahya…",
   "status": "todo"
  },
  {
@@ -12588,7 +12588,7 @@
    }
   ],
   "jp": "{kata}ニゲラ{macro:01}{hira}は{nl}負け惜しみを{hsp}残して{nl}逃げていった{wait}",
-  "en": "",
+  "en": "Prince Nigella made sore-loser excuses and fled.{wait}",
   "status": "todo"
  },
  {
@@ -12608,7 +12608,7 @@
    }
   ],
   "jp": "{kata}ニゲラ{macro:01}{hira}は{nl}捨て{kata}ゼリフ{hira}を{hsp}吐いて{nl}逃げていった{wait}",
-  "en": "",
+  "en": "Prince Nigella spat out a parting shot and fled.{wait}",
   "status": "todo"
  },
  {
@@ -12628,7 +12628,7 @@
    }
   ],
   "jp": "{kata}ニゲラ{macro:01}{hira}は{nl}尾{kata}ビレ{hira}を{hsp}丸めて{nl}逃げていった{wait}",
-  "en": "",
+  "en": "Prince Nigella fled with his tail fin between his legs.{wait}",
   "status": "todo"
  },
  {
@@ -12648,7 +12648,7 @@
    }
   ],
   "jp": "{kata}ニゲラ{macro:01}{hira}は{nl}涙をふきながら{nl}逃げていった{wait}",
-  "en": "",
+  "en": "Prince Nigella fled, wiping away his tears.{wait}",
   "status": "todo"
  },
  {
@@ -12668,7 +12668,7 @@
    }
   ],
   "jp": "きょうのところは{nl}これで{hsp}勘弁してやろう{nl}{kata}ウヒャヒャヒャ{ellip}",
-  "en": "",
+  "en": "I shall let you off with this much for today! Uhyahyahya…",
   "status": "todo"
  },
  {
@@ -12688,7 +12688,7 @@
    }
   ],
   "jp": "なかなか{hsp}{kata}スジ{hira}がいいな！{nl}次は本気で{hsp}お相手しよう！{nl}{kata}ウヒャヒャヒャ{ellip}",
-  "en": "",
+  "en": "You show real promise! Next time, I shall face you in earnest! Uhyahyahya…",
   "status": "todo"
  },
  {
@@ -12708,7 +12708,7 @@
    }
   ],
   "jp": "生まれて初めて{hsp}負けてしまったぞ{nl}油断は{hsp}禁物だな{nl}{kata}ウヒャヒャヒャ{ellip}",
-  "en": "",
+  "en": "I have lost for the first time in my life! One must never be careless! Uhyahyahya…",
   "status": "todo"
  }
 ]

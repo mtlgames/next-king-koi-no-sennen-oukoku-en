@@ -54,7 +54,7 @@
    }
   ],
   "jp": "{page}{delay:1E}誇り高き{hsp}戦士諸君∥{nl}悔いの残らぬよう{hsp}持てる力の{nl}すべてを{hsp}出し尽くしてくれい∥{wait}",
-  "en": "",
+  "en": "{page}{delay:1E}Proud warriors, one and all!! Give it every last ounce of your strength, and leave no regrets!!{wait}",
   "status": "todo"
  },
  {
@@ -73,7 +73,7 @@
    }
   ],
   "jp": "{page}{delay:1E}誇り高き{hsp}戦士諸君∥{nl}正々堂々の勇姿を{hsp}見せてくれい∥{nl}健闘を{hsp}祈る∥{wait}",
-  "en": "",
+  "en": "{page}{delay:1E}Proud warriors, one and all!! Show us a fair and gallant fight!! May fortune be with ye!!{wait}",
   "status": "todo"
  },
  {
@@ -92,7 +92,7 @@
    }
   ],
   "jp": "{page}{delay:1E}誇り高き{hsp}戦士諸君∥{nl}日ごろ{half}、鍛{full}えし腕前を{nl}思う存分に{hsp}競うがいい∥{wait}",
-  "en": "",
+  "en": "{page}{delay:1E}Proud warriors, one and all!! Pit your hard-won skills to your hearts' content!!{wait}",
   "status": "todo"
  },
  {
@@ -111,7 +111,7 @@
    }
   ],
   "jp": "{page}{delay:1E}誇り高き{hsp}戦士諸君∥{nl}一度しかない{hsp}青春に{nl}恥ない{hsp}戦いをしてくれい∥{wait}",
-  "en": "",
+  "en": "{page}{delay:1E}Proud warriors, one and all!! Ye're only young once! Fight a fight worthy of your youth!!{wait}",
   "status": "todo"
  },
  {
@@ -131,7 +131,7 @@
    }
   ],
   "jp": "{page}{delay:1E}では{hsp}これより{nl}{kata}ヤロー族{half}、{str}{hira}{full}の格闘大会{nl}{int:00}月決戦の{hsp}開催じゃ∥{wait}",
-  "en": "",
+  "en": "{page}{delay:1E}And now, I declare the Yarrow {str} Tournament, the Month {int:00} Showdown, open!!{wait}",
   "status": "todo"
  },
  {
@@ -150,7 +150,7 @@
    }
   ],
   "jp": "{page}{delay:1E}一本{half}、{full}それまで{kata}ェ∥{wait}{nl}{str}{macro:01}＆{str}{nl}チーム{hira}の{hsp}勝ちじゃ∥{wait}",
-  "en": "",
+  "en": "{page}{delay:1E}Ippon! That's the match!!{wait}{page}Victory goes to the team of Prince {str} & {str}!!{wait}",
   "status": "todo"
  },
  {
@@ -169,7 +169,7 @@
    }
   ],
   "jp": "{page}{delay:1E}技あり{kata}ィ∥{nl}{str}{macro:01}＆{str}{nl}チーム{hira}の{hsp}勝ちじゃ∥{wait}",
-  "en": "",
+  "en": "{page}{delay:1E}Waza-ari!! Victory goes to the team of Prince {str} & {str}!!{wait}",
   "status": "todo"
  },
  {
@@ -188,7 +188,7 @@
    }
   ],
   "jp": "{page}{delay:1E}効果{kata}ァ∥{nl}{str}{macro:01}＆{str}{nl}チーム{hira}の{hsp}勝ちじゃ∥{wait}",
-  "en": "",
+  "en": "{page}{delay:1E}Koka!! Victory goes to the team of Prince {str} & {str}!!{wait}",
   "status": "todo"
  },
  {
@@ -207,7 +207,7 @@
    }
   ],
   "jp": "{page}{delay:1E}一本{half}、{full}それまで{kata}ェ∥{wait}{nl}コーン＆コックルチーム{hira}の{nl}圧倒的{hsp}大勝利じゃ∥{wait}",
-  "en": "",
+  "en": "{page}{delay:1E}Ippon! That's the match!!{wait}{page}A crushing triumph for Team Corn & Cockle!!{wait}",
   "status": "todo"
  },
  {
@@ -226,7 +226,7 @@
    }
   ],
   "jp": "{page}{delay:1E}技あり{kata}ィ∥{hsp}技{hira}あり{kata}ィ∥{hsp}技{hira}あり{kata}ィ∥{nl}コーン＆コックルチーム{half}、{nl}余裕{hira}{full}の{hsp}楽勝じゃ∥{wait}",
-  "en": "",
+  "en": "{page}{delay:1E}Waza-ari!! Waza-ari!! Waza-ari!! Team Corn & Cockle wins without breaking a sweat!!{wait}",
   "status": "todo"
  },
  {
@@ -245,7 +245,7 @@
    }
   ],
   "jp": "{page}{delay:1E}効果{kata}ァ∥{hsp}効果ァ∥{hsp}効果ァ∥{nl}コーン＆コックルチーム{half}、{nl}見事{hira}{full}に{hsp}快勝じゃ∥{wait}",
-  "en": "",
+  "en": "{page}{delay:1E}Koka!! Koka!! Koka!! A splendid win for Team Corn & Cockle!!{wait}",
   "status": "todo"
  },
  {
@@ -264,7 +264,7 @@
    }
   ],
   "jp": "{page}{delay:1E}では{hsp}総合優勝{kata}チーム{hira}を発表する∥{nl}この世で{hsp}最強の{kata}チーム{hira}の登場じゃ∥{nl}盛大な拍手で{hsp}迎えてくれい∥{wait}",
-  "en": "",
+  "en": "{page}{delay:1E}And now, the overall champions!! Here comes the strongest team in the world!!{wait}{page}Give 'em a thunderous round of applause!!{wait}",
   "status": "todo"
  },
  {
@@ -283,7 +283,7 @@
    }
   ],
   "jp": "{page}{delay:1E}続いて{half}、総合２位{full}は{nl}もちろん{hsp}あの{kata}チーム{hira}じゃ∥{wait}",
-  "en": "",
+  "en": "{page}{delay:1E}Next, second place overall goes to… that team, of course!!{wait}",
   "status": "todo"
  },
  {
@@ -302,7 +302,7 @@
    }
   ],
   "jp": "{page}{delay:1E}最後に{hsp}総合[82][52]位の発表じゃ∥{nl}第[82][52]位は{half}、{full}この{kata}チーム∥{wait}",
-  "en": "",
+  "en": "{page}{delay:1E}And last, third place overall!! Third place goes to this team!!{wait}",
   "status": "todo"
  },
  {
@@ -321,7 +321,7 @@
    }
   ],
   "jp": "{page}{delay:1E}勝者は{hsp}おごらず{half}、敗者{full}は{hsp}いじけず{half}、{nl}{full}これからも{hsp}互いに切差琢磨し{nl}がんばるように∥{wait}",
-  "en": "",
+  "en": "{page}{delay:1E}Winners, don't gloat! Losers, don't sulk! Keep spurring each other on, and keep at it!!{wait}",
   "status": "todo"
  },
  {
@@ -340,7 +340,7 @@
    }
   ],
   "jp": "冬",
-  "en": "",
+  "en": "Winter",
   "status": "todo"
  },
  {
@@ -359,7 +359,7 @@
    }
   ],
   "jp": "秋",
-  "en": "",
+  "en": "Autumn",
   "status": "todo"
  },
  {
@@ -378,7 +378,7 @@
    }
   ],
   "jp": "夏",
-  "en": "",
+  "en": "Summer",
   "status": "todo"
  },
  {
@@ -397,7 +397,7 @@
    }
   ],
   "jp": "春",
-  "en": "",
+  "en": "Spring",
   "status": "todo"
  },
  {
@@ -416,7 +416,7 @@
    }
   ],
   "jp": "チコリ",
-  "en": "",
+  "en": "Chicory",
   "status": "todo"
  },
  {
@@ -435,7 +435,7 @@
    }
   ],
   "jp": "ジンジャ[81][5B]",
-  "en": "",
+  "en": "Ginger",
   "status": "todo"
  },
  {
@@ -454,7 +454,7 @@
    }
   ],
   "jp": "ロ[81][5B]ズマリ[81][5B]",
-  "en": "",
+  "en": "Rosemary",
   "status": "todo"
  },
  {
@@ -473,7 +473,7 @@
    }
   ],
   "jp": "クミン",
-  "en": "",
+  "en": "Cumin",
   "status": "todo"
  },
  {
@@ -492,7 +492,7 @@
    }
   ],
   "jp": "サフラン",
-  "en": "",
+  "en": "Saffron",
   "status": "todo"
  },
  {
@@ -511,7 +511,7 @@
    }
   ],
   "jp": "マレイン",
-  "en": "",
+  "en": "Myeline",
   "status": "todo"
  },
  {
@@ -530,7 +530,7 @@
    }
   ],
   "jp": "フェンネル",
-  "en": "",
+  "en": "Fennel",
   "status": "todo"
  },
  {
@@ -549,7 +549,7 @@
    }
   ],
   "jp": "ディル",
-  "en": "",
+  "en": "Dill",
   "status": "todo"
  },
  {
@@ -568,7 +568,7 @@
    }
   ],
   "jp": "アニス",
-  "en": "",
+  "en": "Anise",
   "status": "todo"
  },
  {
@@ -587,7 +587,7 @@
    }
   ],
   "jp": "コリアンダ[81][5B]",
-  "en": "",
+  "en": "Coriander",
   "status": "todo"
  },
  {
@@ -606,7 +606,7 @@
    }
   ],
   "jp": "キャラウェイ",
-  "en": "",
+  "en": "Caraway",
   "status": "todo"
  },
  {
@@ -625,7 +625,7 @@
    }
   ],
   "jp": "カモミ[81][5B]ル",
-  "en": "",
+  "en": "Chamomile",
   "status": "todo"
  },
  {
@@ -2819,7 +2819,7 @@
    }
   ],
   "jp": "{page}{delay:00}第{str}試合",
-  "en": "",
+  "en": "{page}{delay:00}Match {str}",
   "status": "todo"
  },
  {
@@ -2839,7 +2839,7 @@
    }
   ],
   "jp": "{page}{delay:1E}第{str}試合は{half}、{full}この組み合わせじゃ∥{wait}",
-  "en": "",
+  "en": "{page}{delay:1E}Match {str} will be between these two teams!!{wait}",
   "status": "todo"
  },
  {
@@ -2859,7 +2859,7 @@
    }
   ],
   "jp": "{page}{delay:00}先攻　{kata}ヤロー族代表{half}、{full}コーン＆コックル{nl}　　　　　　　ＶＳ{nl}",
-  "en": "",
+  "en": "{page}{delay:00}First: Corn & Cockle of the Yarrow{nl}                                    VS{nl}",
   "status": "todo"
  },
  {
@@ -2879,7 +2879,7 @@
    }
   ],
   "jp": "{page}{delay:00}先攻　{str}{macro:01}＆{str}{nl}　　　　　　　ＶＳ{nl}",
-  "en": "",
+  "en": "{page}{delay:00}First: Prince {str} & {str}{nl}                                    VS{nl}",
   "status": "todo"
  },
  {
@@ -2899,7 +2899,7 @@
    }
   ],
   "jp": "{delay:00}後攻　{kata}ヤロー族代表{half}、{full}コーン＆コックル",
-  "en": "",
+  "en": "{delay:00}Second: Corn & Cockle of the Yarrow",
   "status": "todo"
  },
  {
@@ -2919,7 +2919,7 @@
    }
   ],
   "jp": "{delay:00}後攻　{str}{macro:01}＆{str}",
-  "en": "",
+  "en": "{delay:00}Second: Prince {str} & {str}",
   "status": "todo"
  },
  {
@@ -2993,7 +2993,7 @@
    }
   ],
   "jp": "{page}{delay:00}　勝利　　完勝　　完敗　　得点　　失点",
-  "en": "",
+  "en": "{page}{delay:00}  Wins      Sweeps  Swept     Scored    Allowed",
   "status": "todo"
  },
  {
@@ -3033,7 +3033,7 @@
    }
   ],
   "jp": "{page}{delay:1E}以上の試合を{hsp}もって{nl}{kata}ヤロー族{half}、{str}{hira}{full}の格闘大会{nl}{int:00}月決戦を{hsp}終了する∥{wait}{page}最終成績の発表に{hsp}続き{nl}表彰式を{hsp}執り行う{kata}ゾ∥{wait}",
-  "en": "",
+  "en": "{page}{delay:1E}With that match, the Yarrow {str} Tournament, the Month {int:00} Showdown, is at an end!!{wait}{page}We'll announce the final standings, and then hold the award ceremony!!{wait}",
   "status": "todo"
  },
  {
@@ -3053,7 +3053,7 @@
    }
   ],
   "jp": "{page}{delay:1E}{str}{macro:01}＆{str}{half}、{nl}{full}おめでとう∥{wait}",
-  "en": "",
+  "en": "{page}{delay:1E}Prince {str} & {str}, congratulations!!{wait}",
   "status": "todo"
  },
  {
@@ -3073,7 +3073,7 @@
    }
   ],
   "jp": "{page}{delay:1E}{kata}コーン＆コックルチーム{half}、{nl}{hira}{full}おめでとう∥{wait}",
-  "en": "",
+  "en": "{page}{delay:1E}Team Corn & Cockle, congratulations!!{wait}",
   "status": "todo"
  },
  {
@@ -3275,7 +3275,7 @@
    }
   ],
   "jp": "やはり{hsp}人の上に立つのが{nl}似つかわしい{hsp}器というものが{nl}人にはありますわね{half}、{kata}{full}オーホホホ{ellip}{wait}",
-  "en": "",
+  "en": "Some people are simply born with the caliber to stand above others, are they not? Ohohoho…{wait}",
   "status": "todo"
  },
  {
@@ -3295,7 +3295,7 @@
    }
   ],
   "jp": "{kata}ダンデライオン家{hira}では{hsp}一番以外は{nl}何の意味も{hsp}ありませんわ{ellip}{wait}",
-  "en": "",
+  "en": "In the Dandelion family, anything but first place is utterly meaningless…{wait}",
   "status": "todo"
  },
  {
@@ -3315,7 +3315,7 @@
    }
   ],
   "jp": "{kata}ダンデライオン家{hira}では{hsp}一番以外は{nl}何の意味も{hsp}ありません{ellip}{wait}{page}私は{hsp}[82][51]位でも{nl}本当は{hsp}嬉しいのですけどね{wait}",
-  "en": "",
+  "en": "In the Dandelion family, anything but first place is utterly meaningless…{wait}{page}Although, to tell the truth, I am rather pleased with second.{wait}",
   "status": "todo"
  },
  {
@@ -3335,7 +3335,7 @@
    }
   ],
   "jp": "私という{hsp}決定的な{nl}{kata}ハンデ{hira}があっての{hsp}[82][51]位ですから{nl}誇りに{hsp}思ってくださいまし■{wait}{page}でも次は{hsp}王家と{kata}ダンデライオン家{hira}の{nl}名に懸けて{hsp}優勝をねらいましょう{wait}",
-  "en": "",
+  "en": "You took second place even with me as a crushing handicap, so do be proud of yourself♥{wait}{page}Next time, however, we simply must win, for the honor of the royal house and the House of Dandelion.{wait}",
   "status": "todo"
  },
  {
@@ -3355,7 +3355,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{ellip}{nl}今は{hsp}何も申し上げることは{nl}ございませんわ{wait}",
-  "en": "",
+  "en": "Prince {prince}… I have nothing whatsoever to say to you at present.{wait}",
   "status": "todo"
  },
  {
@@ -3375,7 +3375,7 @@
    }
   ],
   "jp": "敗者の{hsp}心のありようとは{nl}こんなものでしたのね{nl}外の世界は{hsp}知らないことばかり{ellip}{wait}{page}{prince}{macro:00}{half}、{nl}本日{full}は貴重な経験を{hsp}させていただき{nl}誠に{hsp}ありがとうございました{wait}",
-  "en": "",
+  "en": "So this is how it feels to be a loser. The outside world is full of things I never knew…{wait}{page}Prince {prince}, I thank you most sincerely for today's valuable experience.{wait}",
   "status": "todo"
  },
  {
@@ -3395,7 +3395,7 @@
    }
   ],
   "jp": "私のために{hsp}{kata}ビリ{hira}になってしまって{nl}申し訳ありませんわ{nl}{kata}オーホホホホホホホ{ellip}{wait}",
-  "en": "",
+  "en": "How dreadful of me, making you come in dead last on my account! Ohohohohohoho…{wait}",
   "status": "todo"
  },
  {
@@ -3436,7 +3436,7 @@
    }
   ],
   "jp": "優勝ですよ{half}、{prince}{macro:00}!{nl}優勝{full}って{hsp}凄いことなんですよ{half}!{wait}",
-  "en": "",
+  "en": "We won, Prince {prince}! Winning a whole tournament is a really big deal, you know!{wait}",
   "status": "todo"
  },
  {
@@ -3456,7 +3456,7 @@
    }
   ],
   "jp": "私{half}、一生{full}の思い出ができました{wait}",
-  "en": "",
+  "en": "I'll treasure this memory my whole life long!{wait}",
   "status": "todo"
  },
  {
@@ -3476,7 +3476,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}毎日 {full}いっぱい努力すれば{nl}いつか{hsp}優勝できますから{half}!{wait}",
-  "en": "",
+  "en": "Prince {prince}, if you try your very best every day, you're sure to win someday!{wait}",
   "status": "todo"
  },
  {
@@ -3496,7 +3496,7 @@
    }
   ],
   "jp": "三等賞なんですから{nl}もっと胸を{hsp}張ってください{nl}ほら{half}、{full}みんなに手を振って{half}!{wait}",
-  "en": "",
+  "en": "It's third prize, so hold your head up high! Come on, wave to everybody!{wait}",
   "status": "todo"
  },
  {
@@ -3516,7 +3516,7 @@
    }
   ],
   "jp": "私のために{hsp}こんな成績に{nl}なってしまって{nl}申し訳ありませんでした{wait}",
-  "en": "",
+  "en": "I'm so sorry! It's my fault we ended up with a result like this…{wait}",
   "status": "todo"
  },
  {
@@ -3557,7 +3557,7 @@
    }
   ],
   "jp": "素晴らしいわ{half}、{prince}{macro:01}■{nl}私{full}が{hsp}捜し求めていたのは{nl}あなたのような{ellip}{wait}{page}健康な実験体よ∥{wait}",
-  "en": "",
+  "en": "Magnificent, Prince {prince}♥ What I have been searching for all this time is someone like you…{wait}{page}A healthy test subject!!{wait}",
   "status": "todo"
  },
  {
@@ -3577,7 +3577,7 @@
    }
   ],
   "jp": "この競技会には{hsp}薬物検査がなくて{nl}{kata}ホント{hsp}良{hira}かったわね{half}、{nl}{prince}{macro:01}、{kata}{full}ムフフフ{ellip}{wait}",
-  "en": "",
+  "en": "How very fortunate that this competition has no drug testing. Wouldn't you agree, Prince {prince}? Muhuhuhu…{wait}",
   "status": "todo"
  },
  {
@@ -3597,7 +3597,7 @@
    }
   ],
   "jp": "私の{kata}ミス{hira}ね{ellip}{wait}{page}この結果が{hsp}わかっていたら{nl}優勝{kata}チーム{hira}に{nl}一服{hsp}盛っておいたのに{wait}",
-  "en": "",
+  "en": "The error was mine…{wait}{page}Had I foreseen this result, I would have slipped a little something into the winning team's drinks.{wait}",
   "status": "todo"
  },
  {
@@ -3617,7 +3617,7 @@
    }
   ],
   "jp": "{prince}{macro:01}{half}、{nl}次{full}の大会までに{hsp}{kata}イイ{hira}お薬を{nl}用意しておきますわ{half}、{kata}{full}ムフフフ{ellip}{wait}",
-  "en": "",
+  "en": "Prince {prince}, I shall have a nice little drug ready for you by the next tournament. Muhuhuhu…{wait}",
   "status": "todo"
  },
  {
@@ -3637,7 +3637,7 @@
    }
   ],
   "jp": "名誉挽回のために{nl}私の実験台に{hsp}なるのは{nl}いかがかしら{half}?{wait}",
-  "en": "",
+  "en": "To restore your good name, might I suggest becoming my test subject?{wait}",
   "status": "todo"
  },
  {
@@ -3678,7 +3678,7 @@
    }
   ],
   "jp": "{kata}パンパカパ[7E][7E]ン{half}!{nl}{prince}{macro:01}、{full}サフランペア{nl}優勝{hira}おめでとう∥{wait}",
-  "en": "",
+  "en": "Ta-da-da-daaaah! Congrats to the champions, Prince {prince} and Saffron!!{wait}",
   "status": "todo"
  },
  {
@@ -3698,7 +3698,7 @@
    }
   ],
   "jp": "も{kata}ッ{hsp}サイコォ[7E]∥{nl}{prince}{macro:01}{half}、{full}エラ[7E]イ■{wait}",
-  "en": "",
+  "en": "This is, like, totally the BEST!! Prince {prince}, you're sooo awesome♥{wait}",
   "status": "todo"
  },
  {
@@ -3718,7 +3718,7 @@
    }
   ],
   "jp": "{kata}エイ{half}! {full}エイ{half}! {full}オウ{half}!{nl}{prince}{macro:01}、{nl}次{hira}{full}は{kata}ドーン{hira}と優勝を{hsp}ねらお{kata}ッ{hira}ね{half}!{wait}",
-  "en": "",
+  "en": "Hip, hip, hooray! Prince {prince}, next time let's, like, go all out and win the whole thing!{wait}",
   "status": "todo"
  },
  {
@@ -3738,7 +3738,7 @@
    }
   ],
   "jp": "{prince}{macro:01}{half}、{nl}{full}お願いが{hsp}あるんだけど{nl}もしも王様に{hsp}なったら{kata}サ{ellip}{wait}",
-  "en": "",
+  "en": "Prince {prince}, I've got, like, a favor to ask. If you get to be king…{wait}",
   "status": "todo"
  },
  {
@@ -3758,7 +3758,7 @@
    }
   ],
   "jp": "二等賞の人が{hsp}表彰台の{nl}一番上に{hsp}立つように{nl}{kata}ルール{hsp}変更{hira}しようよね{half}!{wait}",
-  "en": "",
+  "en": "Let's totally change the rules, so the second-prize people get to stand on the very top of the podium!{wait}",
   "status": "todo"
  },
  {
@@ -3778,7 +3778,7 @@
    }
   ],
   "jp": "三等賞か{ellip}{hsp}なんだかなあ{ellip}{nl}{kata}イマイチ{hira}ぃみたいな{ellip}{nl}私の錯覚だったら{hsp}いいんだけどね{wait}",
-  "en": "",
+  "en": "Third prize, huh… I dunno… It's, like, kinda blah… I mean, I hope it's just my imagination.{wait}",
   "status": "todo"
  },
  {
@@ -3798,7 +3798,7 @@
    }
   ],
   "jp": "私たちってば{hsp}超{kata}ダサダサ{hira}だよね{nl}穴を掘ってでも{hsp}入りたい{nl}{ellip}って感じ{kata}ィ{wait}",
-  "en": "",
+  "en": "We are, like, super-duper lame! I feel like diggin' a hole just so I can crawl into it, y'know?{wait}",
   "status": "todo"
  },
  {
@@ -3818,7 +3818,7 @@
    }
   ],
   "jp": "{prince}{macro:01}{half}、折{full}り入って{nl}お願いが{hsp}あるのですが{ellip}{wait}",
-  "en": "",
+  "en": "Prince {prince}, there is something I would like to ask of you, in all seriousness…{wait}",
   "status": "todo"
  },
  {
@@ -3838,7 +3838,7 @@
    }
   ],
   "jp": "この大会のほとぼりが{hsp}さめるまでは{nl}私を誘いに{hsp}来ないでくださいね{nl}関係あると思われるの{hsp}{kata}イヤ{hira}だから{wait}",
-  "en": "",
+  "en": "Until everybody forgets about this tournament, please don't come and ask me out, 'kay?{wait}{page}I'd, like, hate for people to think we're connected.{wait}",
   "status": "todo"
  },
  {
@@ -3879,7 +3879,7 @@
    }
   ],
   "jp": "おめでとうございます{half}!{wait}{page}{prince}{macro:00}{full}の優勝を{nl}微力ながら{hsp}お手伝いできて{nl}光栄でございます{wait}",
-  "en": "",
+  "en": "My congratulations!{wait}{page}It is an honor to have aided in your victory, Prince {prince}, however meager my strength.{wait}",
   "status": "todo"
  },
  {
@@ -3899,7 +3899,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}私{full}の力が{hsp}足りないばかりに{nl}優勝を逃し{half}、{full}お恥ずかしい限りです{wait}{page}もう一度{hsp}機会が与えられましたら{nl}この命{half}、打{full}ち捨てて{nl}お役に立ってみせます{wait}",
-  "en": "",
+  "en": "Prince {prince}, victory escaped us because my strength was wanting. I am deeply ashamed.{wait}{page}Should I be granted one more chance, I shall cast away this life of mine to be of use to you.{wait}",
   "status": "todo"
  },
  {
@@ -3919,7 +3919,7 @@
    }
   ],
   "jp": "[82][52]位くらいが{hsp}ちょうどいいのです{wait}{page}ここなら人様に{hsp}さげすまれることも{nl}うらやましがられることも{nl}恨まれることも{hsp}ありませんから{ellip}{wait}",
-  "en": "",
+  "en": "Third place or thereabouts suits me perfectly.{wait}{page}Here, no one will despise me, no one will envy me, and no one will bear me a grudge…{wait}",
   "status": "todo"
  },
  {
@@ -3939,7 +3939,7 @@
    }
   ],
   "jp": "私がついていながら{hsp}最下位とは{nl}騎士{kata}ゴールデンロッド家{hira}の名折れ{ellip}{nl}死んでしまいとう{hsp}ございます{wait}",
-  "en": "",
+  "en": "To finish last with me at your side… The knightly House of Goldenrod is disgraced… I wish only to die.{wait}",
   "status": "todo"
  },
  {
@@ -3980,7 +3980,7 @@
    }
   ],
   "jp": "ねぇねぇ{hsp}{kata}ジョン君{half}、{nl}私{hira}{full}たちの{kata}チーム{hira}が{hsp}優勝したのよ{half}!{nl}{prince}{macro:00}{full}も{hsp}やるわね{wait}{page}でも{hsp}何と言っても{nl}{kata}ジョン君{hira}の{hsp}活躍のおかげよ{half}!{nl}{full}ありがとう{half}、{kata}{full}ジョン君{half}!{wait}",
-  "en": "",
+  "en": "Hey, hey, John-kun, our team won the whole thing! Prince {prince} is pretty good, isn't he?{wait}{page}But really, it's all because you did so well, John-kun! Thank you, John-kun!{wait}",
   "status": "todo"
  },
  {
@@ -4000,7 +4000,7 @@
    }
   ],
   "jp": "あの{kata}ォ{ellip}{hsp}準優勝{nl}{hira}おめ{half}、{full}おめでとう{hsp}ございます{half}、{nl}{prince}{macro:00}{wait}{nl}{page}{full}ねぇねぇ{hsp}{kata}ジョン君{ellip}{wait}{nl}{page}{prince}{macro:00}{hira}が{nl}私たちの足を{hsp}引っ張らなきゃ{nl}{kata}ゼッタイ優勝{hira}できてたのに{hsp}残念ね{wait}",
-  "en": "",
+  "en": "Um… c-con… congratulations on second place, Prince {prince}.{wait}{page}Hey, hey, John-kun…{wait}{page}If Prince {prince} hadn't dragged us down, we'd have won for sure. What a shame…{wait}",
   "status": "todo"
  },
  {
@@ -4020,7 +4020,7 @@
    }
   ],
   "jp": "{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}∥{wait}{page}「うすのろの{hsp}{kata}フタケ野郎{half}!{wait}{page}{full}　後{hira}で{hsp}たっぷりお仕置きを{nl}　してあげるから{nl}　楽しみに{hsp}しておきな∥」{wait}",
-  "en": "",
+  "en": "………………………………!!{wait}{page}\"You slow-witted, spineless worm!{wait}{page}I'll be giving you plenty of punishment later, so you just look forward to it!!\"{wait}",
   "status": "todo"
  },
  {
@@ -4061,7 +4061,7 @@
    }
   ],
   "jp": "まさか{hsp}優勝しちゃうなんて∥{wait}{page}{prince}{macro:00}{half}、{nl}私{full}を{kata}パートナー{hira}に{hsp}選んでくださって{nl}本当に{hsp}ありがとうございます■{wait}",
-  "en": "",
+  "en": "I can't believe we actually won!!{wait}{page}Prince {prince}, thank you so very much for choosing me as your partner♥{wait}",
   "status": "todo"
  },
  {
@@ -4107,7 +4107,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}美しい字で{hsp}こう書かれていた{wait}{page}お察しくださいませ{half}。{nl}今{full}の気持ちは{hsp}こんな感じです{half}。{wait}",
-  "en": "",
+  "en": "Coriander handed over a memo. In beautiful handwriting, it said:{wait}{page}Please try to guess. This is how I feel at the moment.{wait}",
   "status": "todo"
  },
  {
@@ -4127,7 +4127,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}美しい字で{hsp}こう書かれていた{wait}{page}{prince}{macro:00}{half}、{nl}{full}おめでとうございます{half}。{wait}",
-  "en": "",
+  "en": "Coriander handed over a memo. In beautiful handwriting, it said:{wait}{page}Prince {prince}, congratulations.{wait}",
   "status": "todo"
  },
  {
@@ -4147,7 +4147,7 @@
    }
   ],
   "jp": "惜しかったですね{nl}でも{half} {prince}{macro:00}{full}なら{nl}次はきっと{hsp}優勝できると思います{wait}",
-  "en": "",
+  "en": "That was so close! But I'm sure you'll win it next time, Prince {prince}.{wait}",
   "status": "todo"
  },
  {
@@ -4167,7 +4167,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}美しい字で{hsp}こう書かれていた{wait}{page}{prince}{macro:00}{half}、{nl}準優勝 {full}おめでとうございます{half}。{wait}",
-  "en": "",
+  "en": "Coriander handed over a memo. In beautiful handwriting, it said:{wait}{page}Prince {prince}, congratulations on second place.{wait}",
   "status": "todo"
  },
  {
@@ -4187,7 +4187,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}美しい字で{hsp}こう書かれていた{wait}{page}{prince}{macro:00}{half}、{nl}次{full}は優勝を{hsp}ねらいましょうね{half}。{wait}",
-  "en": "",
+  "en": "Coriander handed over a memo. In beautiful handwriting, it said:{wait}{page}Prince {prince}, let us aim for first place next time.{wait}",
   "status": "todo"
  },
  {
@@ -4207,7 +4207,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}{full}とりあえず{hsp}入賞できたのですから{nl}よし{half}! {full}としときましょうね{wait}",
-  "en": "",
+  "en": "Prince {prince}, we did manage to win a prize, so let's just call it good, shall we?{wait}",
   "status": "todo"
  },
  {
@@ -4227,7 +4227,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}美しい字で{hsp}こう書かれていた{wait}{page}{prince}{macro:00}{half}、{nl}３位入賞 {full}おめでとうございます{half}。{nl}次{full}は{hsp}もっと頑張りましょう{half}。{wait}",
-  "en": "",
+  "en": "Coriander handed over a memo. In beautiful handwriting, it said:{wait}{page}Prince {prince}, congratulations on taking third place. Let us try harder next time.{wait}",
   "status": "todo"
  },
  {
@@ -4247,7 +4247,7 @@
    }
   ],
   "jp": "今の{hsp}この気持ち{half}、{nl}{full}とても言葉で{hsp}表せませんから{ellip}{wait}",
-  "en": "",
+  "en": "I couldn't possibly put the way I feel right now into words…{wait}",
   "status": "todo"
  },
  {
@@ -4267,7 +4267,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}美しい字で{hsp}こう書かれていた{wait}{page}お察しくださいませ{half}。今{full}の気持ちは{hsp}こんな感じです{half}。{wait}",
-  "en": "",
+  "en": "Coriander handed over a memo. In beautiful handwriting, it said:{wait}{page}Please try to guess. This is how I feel at the moment.{wait}",
   "status": "todo"
  },
  {
@@ -4287,7 +4287,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}ていねいに{hsp}こう書かれていた{wait}{page}お役に{hsp}立てなくて{nl}申し訳ありませんでした{half}。{wait}",
-  "en": "",
+  "en": "Coriander handed over a memo. In careful handwriting, it said:{wait}{page}I am so very sorry that I was of no help to you.{wait}",
   "status": "todo"
  },
  {
@@ -4328,7 +4328,7 @@
    }
   ],
   "jp": "一部の隙もない{hsp}たたずまい{ellip}{nl}さすが{half} {prince}{macro:00}■{wait}",
-  "en": "",
+  "en": "Such bearing, without a single opening… I would expect no less of you, Prince {prince}♥{wait}",
   "status": "todo"
  },
  {
@@ -4348,7 +4348,7 @@
    }
   ],
   "jp": "生まれて初めて{nl}自分を{hsp}ほめてあげたい{half}、{nl}{full}そんな気分です{half}!{wait}",
-  "en": "",
+  "en": "For the first time since I was born, I feel, um, as if I should like to praise myself!{wait}",
   "status": "todo"
  },
  {
@@ -4368,7 +4368,7 @@
    }
   ],
   "jp": "私が{hsp}ついていながら{nl}最後の詰めを{hsp}見誤るとは{nl}一生の不覚に{hsp}ございます{wait}",
-  "en": "",
+  "en": "That I, at your very side, should misjudge the final blow… It is the blunder of a lifetime!{wait}",
   "status": "todo"
  },
  {
@@ -4388,7 +4388,7 @@
    }
   ],
   "jp": "無念で{hsp}ございます{ellip}{wait}{page}次回は必ず{half} {prince}{macro:00}{full}を{nl}この{kata}クミン{half}、表彰台{hira}{full}のてっぺんまで{nl}昇らせて{hsp}ご覧にいれます{wait}",
-  "en": "",
+  "en": "Oh, the bitter regret…{wait}{page}Next time, Prince {prince}, I, Cumin, swear to see you raised to the very top of the podium!{wait}",
   "status": "todo"
  },
  {
@@ -4408,7 +4408,7 @@
    }
   ],
   "jp": "私がついていながらの{hsp}ていたらく{nl}無念に{hsp}ございます{ellip}{wait}{page}このうえは{hsp}腹{half}、{full}かっさばいて{nl}お詫びいたします{kata}ッ∥{wait}",
-  "en": "",
+  "en": "Such a disgraceful showing, with me at your side… Oh, the bitter regret…{wait}{page}There is nothing left but to slit open my belly in apology!!{wait}",
   "status": "todo"
  },
  {
@@ -4428,7 +4428,7 @@
    }
   ],
   "jp": "{ellip}なんちゃって{half}、{kata}{full}ウソ∥{nl}{hira}で{hsp}ございます{wait}",
-  "en": "",
+  "en": "…Just kidding, that was a lie!! If you will, um, pardon me.{wait}",
   "status": "todo"
  },
  {
@@ -4469,7 +4469,7 @@
    }
   ],
   "jp": "優勝って{hsp}いいわね{wait}{page}人の上になるのも{hsp}気持ちいいし{nl}後ろから{hsp}{kata}プレッシャー{hira}をかけられる格好になるのも{hsp}興奮するわ■{wait}",
-  "en": "",
+  "en": "Winning feels good, doesn't it, honey?{wait}{page}Being on top of people is such a pleasure, and having them press up on me from behind gets me all excited, too♥{wait}",
   "status": "todo"
  },
  {
@@ -4489,7 +4489,7 @@
    }
   ],
   "jp": "もうちょっとで{nl}絶頂まで{hsp}{kata}イケ{hira}たのに{ellip}{wait}",
-  "en": "",
+  "en": "Just a little more, and we could've made it all the way to the climax…{wait}",
   "status": "todo"
  },
  {
@@ -4509,7 +4509,7 @@
    }
   ],
   "jp": "こんどは最後まで{hsp}連れてってね{nl}{prince}{macro:00}■{wait}",
-  "en": "",
+  "en": "Next time, take me all the way to the end, won't you, Prince {prince}♥{wait}",
   "status": "todo"
  },
  {
@@ -4529,7 +4529,7 @@
    }
   ],
   "jp": "もう少しだけ{hsp}頑張れば{nl}素敵な男の子に{hsp}なれるわよ{nl}{prince}{macro:00}■{wait}",
-  "en": "",
+  "en": "Try just a little bit harder, and you'll turn into a lovely boy, Prince {prince}♥{wait}",
   "status": "todo"
  },
  {
@@ -4549,7 +4549,7 @@
    }
   ],
   "jp": "ま{kata}ッ{hsp}三位{hira}あたりが{nl}奥ゆかしくて{hsp}美しい{kata}ポジション{hira}ね{wait}",
-  "en": "",
+  "en": "Well, darling, third or so is a nice, modest, beautiful position.{wait}",
   "status": "todo"
  },
  {
@@ -4569,7 +4569,7 @@
    }
   ],
   "jp": "汗をかいて{hsp}歯を食いしばって{nl}大きな声を上げて{ellip}{wait}",
-  "en": "",
+  "en": "Working up a sweat, gritting your teeth, crying out at the top of your voice…{wait}",
   "status": "todo"
  },
  {
@@ -4589,7 +4589,7 @@
    }
   ],
   "jp": "みっともない{kata}コト{hira}を{nl}いっぱいした{hsp}ふたりだけが{nl}上まで{hsp}昇っていけるのよ{wait}",
-  "en": "",
+  "en": "Only two people who've done plenty of shameful things together can make it all the way up, honey.{wait}",
   "status": "todo"
  },
  {
@@ -4630,7 +4630,7 @@
    }
   ],
   "jp": "ありがとう{half}、{prince}{macro:00}∥{nl}{full}これで明日から{hsp}優勝記念{kata}セール∥{nl}店{hira}の売上{kata}アップ{hira}は{hsp}間違いなし∥{wait}",
-  "en": "",
+  "en": "Thank ye, Prince {prince}!! Startin' tomorrow, it's a Grand Victory Sale!!{wait}{page}Profits are goin' up, no two ways about it!!{wait}",
   "status": "todo"
  },
  {
@@ -4650,7 +4650,7 @@
    }
   ],
   "jp": "でも苦労して{hsp}優勝したわりには{nl}賞品は{hsp}意外と{kata}ショボイ{hira}よね{half}?{wait}",
-  "en": "",
+  "en": "But for all the trouble we went to winnin', the prize is a mite stingy, ain't it?{wait}",
   "status": "todo"
  },
  {
@@ -4670,7 +4670,7 @@
    }
   ],
   "jp": "優勝できなくて{hsp}よかったよ{half}!{nl}{full}この年で{hsp}目標を失っちゃ{nl}ろくな大人に{hsp}なれやしないもん{half}!{wait}",
-  "en": "",
+  "en": "Good thing we didn't win! Run out of goals at my age, and a body'll never grow up to be a decent adult!{wait}",
   "status": "todo"
  },
  {
@@ -4690,7 +4690,7 @@
    }
   ],
   "jp": "人間{half}、欲{full}をかいたら{hsp}おしまいだ{nl}上を向いたら{hsp}{kata}キリ{hira}がない{wait}",
-  "en": "",
+  "en": "Get greedy and you're done for, dearie. Keep lookin' up and there's no end to it.{wait}",
   "status": "todo"
  },
  {
@@ -4710,7 +4710,7 @@
    }
   ],
   "jp": "お天道様の{hsp}当たるところで{nl}平々凡々に{hsp}生きてくだけなら{nl}三番くらいが{hsp}ちょうどいいんだよ{wait}",
-  "en": "",
+  "en": "If all you want is a plain, ordinary life out in the sunshine, then third place is just about right.{wait}",
   "status": "todo"
  },
  {
@@ -4730,7 +4730,7 @@
    }
   ],
   "jp": "{kata}ビリ{hira}ね{half}! {full}けっこうじゃない{half}!{nl}後{full}がないってのが{hsp}いいね{kata}ェ{wait}",
-  "en": "",
+  "en": "Dead last, eh? Well, that's just dandy! Nowhere left to fall, that's what I like about it!{wait}",
   "status": "todo"
  },
  {
@@ -4750,7 +4750,7 @@
    }
   ],
   "jp": "這い上がった分{hsp}全部が{nl}自分の力だって{hsp}自慢できるよ{nl}あたしゃ{hsp}{kata}ファイト{hira}がわくね{kata}ェ{wait}",
-  "en": "",
+  "en": "Every inch we climb from here, we can brag it was all our own doin'. Gets my fightin' spirit up, it does!{wait}",
   "status": "todo"
  },
  {
@@ -4791,7 +4791,7 @@
    }
   ],
   "jp": "さすがだね{half}、{prince}{macro:01}■{wait}",
-  "en": "",
+  "en": "Way to go, Prince {prince}♥{wait}",
   "status": "todo"
  },
  {
@@ -4811,7 +4811,7 @@
    }
   ],
   "jp": "表彰台の{hsp}一番上って{nl}なんか{hsp}照れくさいね{ellip}{wait}",
-  "en": "",
+  "en": "Hey, it's kinda embarrassing, standing on the very top of the podium…{wait}",
   "status": "todo"
  },
  {
@@ -4831,7 +4831,7 @@
    }
   ],
   "jp": "{prince}{macro:01}{half}、{nl}次{full}は{hsp}優勝だね{half}!{nl}{kata}{full}ボク{hira}たちなら{hsp}できるよね{half}!?{wait}",
-  "en": "",
+  "en": "Prince {prince}, next time we're taking first! You and me can do it, right!?{wait}",
   "status": "todo"
  },
  {
@@ -4851,7 +4851,7 @@
    }
   ],
   "jp": "{prince}{macro:01}{half}、{nl}三等賞{full}じゃ{nl}大きな顔{hsp}できないよねぇ{wait}",
-  "en": "",
+  "en": "Prince {prince}, we can't exactly strut around over third prize, can we?{wait}",
   "status": "todo"
  },
  {
@@ -4871,7 +4871,7 @@
    }
   ],
   "jp": "{kata}ビリ{hira}かあ{ellip}{nl}{kata}ミジメ{hira}だよね{half}、{full}ちょっと{half}?{wait}{page}{ellip}{ellip}{ellip}{full}かなり{half}?{wait}",
-  "en": "",
+  "en": "Dead last, huh… Kinda pathetic, isn't it? A little?{wait}{page}………A lot?{wait}",
   "status": "todo"
  },
  {
@@ -4912,7 +4912,7 @@
    }
   ],
   "jp": "ま{kata}ッ{hsp}最強タッグコンビ{hira}の{nl}俺たちが{hsp}優勝するのは{nl}当然なんだけどよ{ellip}{wait}{page}やっぱ嬉しい{kata}ゼ{half}、{hira}{full}この野郎∥{nl}{kata}ガハハハハ{ellip}{wait}",
-  "en": "",
+  "en": "Well, we're the strongest tag team there is, so 'course we were gonna win…{wait}{page}But damn, it still feels good, ya big lug!! Gahahaha…{wait}",
   "status": "todo"
  },
  {
@@ -4932,7 +4932,7 @@
    }
   ],
   "jp": "ま{kata}ッ{hsp}最強タッグコンビ{hira}が{nl}優勝するのは{hsp}当たり前だもんなあ{nl}嬉しくも{hsp}何ともねぇや{wait}",
-  "en": "",
+  "en": "Well, the strongest tag team winnin' is just how it's s'posed to be. Ain't like I'm happy about it or nothin'.{wait}",
   "status": "todo"
  },
  {
@@ -4952,7 +4952,7 @@
    }
   ],
   "jp": "{kata}チェッ{ellip}{hsp}最強タッグコンビ{hira}の{nl}俺たちが{hsp}[82][51]番かよ{ellip}{wait}{page}ま{kata}ッ{hsp}終{hira}わっちまった{kata}コト{hira}を{nl}{kata}クヨクヨ{hira}しても{hsp}仕方ねぇや{nl}次だ{half}、次! 次{full}こそ優勝をねらう{kata}ゾ{half}!{wait}",
-  "en": "",
+  "en": "Tch… We're the strongest tag team there is, and we only get second…?{wait}{page}Well, ain't no use mopin' over what's done. Next time! Next time we're gonna win it for sure!{wait}",
   "status": "todo"
  },
  {
@@ -4972,7 +4972,7 @@
    }
   ],
   "jp": "お姉ちゃんとなら{nl}余裕で{hsp}優勝できてたね{ellip}{nl}ごめんね{wait}",
-  "en": "",
+  "en": "If you'd been with Sis, you would've won it easy… I'm sorry.{wait}",
   "status": "todo"
  },
  {
@@ -4992,7 +4992,7 @@
    }
   ],
   "jp": "実力ＮＯ{half}.１{full}の俺を{nl}{kata}パートナー{hira}にしながら{hsp}[82][52]着じゃ{nl}{kata}シャレ{hira}に{hsp}なんねぇぞ{wait}",
-  "en": "",
+  "en": "Ya had me, the No. 1 fighter around, for a partner, and we come in third? That ain't even funny.{wait}",
   "status": "todo"
  },
  {
@@ -5012,7 +5012,7 @@
    }
   ],
   "jp": "運動音痴の{hsp}私と{kata}ペア{hira}を組んで{nl}[82][52]位なんだから{hsp}上出来ですよね{half}、{nl}{full}でも{ellip}{wait}{page}ま{kata}ッ{hsp}{hira}いいか{ellip}{nl}いいや{half}!{wait}",
-  "en": "",
+  "en": "You teamed up with a total klutz like me and still took third, so that's pretty good, right? But…{wait}{page}Oh well… It's fine… No, it's not!{wait}",
   "status": "todo"
  },
  {
@@ -5032,7 +5032,7 @@
    }
   ],
   "jp": "{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{wait}{page}{prince}{macro:01}{half}、悪{full}いけどよ{ellip}{nl}次は{hsp}組む相手を{nl}変えさせてもらうわ{wait}",
-  "en": "",
+  "en": "…………………………………{wait}{page}Prince {prince}, no offense, but… next time, I'm gonna find me a different partner.{wait}",
   "status": "todo"
  },
  {
@@ -5052,7 +5052,7 @@
    }
   ],
   "jp": "私{half}、自分{full}の気持ちに{nl}自信が{hsp}持てなくなりそう{wait}",
-  "en": "",
+  "en": "I think I'm starting to lose faith in my own feelings…{wait}",
   "status": "todo"
  },
  {
@@ -5135,7 +5135,7 @@
    }
   ],
   "jp": "やったあ{half}!{nl}{full}やっぱり{hsp}私と{macro:00}の{nl}{kata}タッグコンビ{hira}って{hsp}最強でしたね{half}!",
-  "en": "",
+  "en": "Yaaay! I knew it! You and me really are the strongest tag team, Prince!",
   "status": "todo"
  },
  {
@@ -5155,7 +5155,7 @@
    }
   ],
   "jp": "ふぅ{ellip}{nl}本当に{hsp}優勝しちゃった{ellip}{nl}優勝{ellip}{hsp}しちゃったね{ellip}",
-  "en": "",
+  "en": "Whew… We really won… We went and won, didn't we…",
   "status": "todo"
  },
  {
@@ -5175,7 +5175,7 @@
    }
   ],
   "jp": "さよならだね{ellip}{ellip}{ellip}",
-  "en": "",
+  "en": "So, this is goodbye………",
   "status": "todo"
  },
  {
@@ -5216,7 +5216,7 @@
    }
   ],
   "jp": "ねぇ{half}、{prince}{macro:00}{nl}{full}お別れの前に{hsp}聞いておきたいことが{nl}あるんですけど{ellip}{hsp}いいかしら{half}?",
-  "en": "",
+  "en": "Say, Prince {prince}? Before we part, there's something I'd like to ask you… Would that be okay?",
   "status": "todo"
  },
  {
@@ -5236,7 +5236,7 @@
    }
   ],
   "jp": "お姉ちゃんと{hsp}私と{nl}{kata}ホント{hira}は{hsp}どっちが好きですか{half}?{nl}",
-  "en": "",
+  "en": "Between Sis and me, which one do you really like?",
   "status": "todo"
  },
  {
@@ -5256,7 +5256,7 @@
    }
   ],
   "jp": "{page}{delay:00}{choice}{kata}マレイン{nl}{choice}ミノネット{nl}{choice}二人{hira}とも■",
-  "en": "",
+  "en": "{page}{delay:00}{choice}Myeline{nl}{choice}Mignonette{nl}{choice}Both♥",
   "status": "todo"
  },
  {
@@ -5276,7 +5276,7 @@
    }
   ],
   "jp": "ありがと{ellip}{nl}{prince}{macro:00}{half}、{nl}{full}もう何も思い残すことは{hsp}ないわ",
-  "en": "",
+  "en": "Thank you… Prince {prince}, I don't have a single regret left now.",
   "status": "todo"
  },
  {
@@ -5296,7 +5296,7 @@
    }
   ],
   "jp": "どうか{hsp}私の分まで{nl}お姉ちゃんの{kata}コト{half}、大切{hira}{full}にしてね",
-  "en": "",
+  "en": "Please take good care of Sis, for my share too, okay?",
   "status": "todo"
  },
  {
@@ -5316,7 +5316,7 @@
    }
   ],
   "jp": "さっ{half}!{nl}私{full}の気が{hsp}変わらないうちに{nl}{kata}マレイン{hira}を{hsp}目覚めさせてあげて",
-  "en": "",
+  "en": "Now, go on! Before I change my mind, wake Myeline up for me.",
   "status": "todo"
  },
  {
@@ -5357,7 +5357,7 @@
    }
   ],
   "jp": "うおおおおお{half}!",
-  "en": "",
+  "en": "Uwaaaaaah!",
   "status": "todo"
  },
  {
@@ -5377,7 +5377,7 @@
    }
   ],
   "jp": "な{half}、何{full}すんだよ{half}、{full}この{kata}ヘンタイ{macro:01}{half}!",
-  "en": "",
+  "en": "Wh-what d'ya think you're doin', ya pervert prince!?",
   "status": "todo"
  },
  {
@@ -5397,7 +5397,7 @@
    }
   ],
   "jp": "やめろおお{half}! {kata}{full}スケベ{half}!",
-  "en": "",
+  "en": "Cut it ooout! Ya lech!",
   "status": "todo"
  },
  {
@@ -5417,7 +5417,7 @@
    }
   ],
   "jp": "やめろって{hsp}言ってんのに{half}!",
-  "en": "",
+  "en": "I said cut it out, damn it!",
   "status": "todo"
  },
  {
@@ -5437,7 +5437,7 @@
    }
   ],
   "jp": "やめて{half}! {full}やめてよ{ellip}",
-  "en": "",
+  "en": "Stop it! Please, stop…",
   "status": "todo"
  },
  {
@@ -5457,7 +5457,7 @@
    }
   ],
   "jp": "ここじゃ{hsp}{kata}イヤ{ellip}{nl}人{hira}が{hsp}見てる{ellip}",
-  "en": "",
+  "en": "Not here… People are watchin'…",
   "status": "todo"
  }
 ]

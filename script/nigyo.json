@@ -16,7 +16,7 @@
    }
   ],
   "jp": "まあ、{kata}ステキ{hira}な『{str}』を{nl}どうもありがとう！{wait}",
-  "en": "",
+  "en": "My, what a lovely \"{str}\"! Thank you so very much!{wait}",
   "status": "todo"
  },
  {
@@ -36,7 +36,7 @@
    }
   ],
   "jp": "{kata}ヘンリー王{hira}に{hsp}よろしく{nl}お伝えくださいね■{wait}",
-  "en": "",
+  "en": "Do give King Henry my best regards, won't you♥{wait}",
   "status": "todo"
  },
  {
@@ -56,7 +56,7 @@
    }
   ],
   "jp": "となりの{hsp}うるさい人は{nl}お気になさらないで{hsp}くださいね{wait}",
-  "en": "",
+  "en": "Please, pay no mind to the noisy one beside me.{wait}",
   "status": "todo"
  },
  {
@@ -76,7 +76,7 @@
    }
   ],
   "jp": "あらっうれしいわ∥{nl}どうも{hsp}ありがとう∥{wait}",
-  "en": "",
+  "en": "Oh, how delightful!! Thank you kindly!!{wait}",
   "status": "todo"
  },
  {
@@ -96,7 +96,7 @@
    }
   ],
   "jp": "{prince}{macro:00}の{hsp}お国に{nl}幸あらんことを{hsp}お祈りしますわ{wait}",
-  "en": "",
+  "en": "I shall pray that fortune smiles upon your country, Prince {prince}.{wait}",
   "status": "todo"
  },
  {
@@ -116,7 +116,7 @@
    }
   ],
   "jp": "『{str}』ね∥{nl}{prince}{macro:00}は、女心を{nl}よーく{hsp}ご存じのようですね{wait}",
-  "en": "",
+  "en": "Ah, \"{str}\"!! You seem to understand a woman's heart veeery well, Prince {prince}.{wait}",
   "status": "todo"
  },
  {
@@ -136,7 +136,7 @@
    }
   ],
   "jp": "なあ[7E]{half}、{full}ななななななななんとお！{nl}そんな安物が{hsp}友好の印ですかあ？",
-  "en": "",
+  "en": "Wha-wha-wha-wha-whaaat!? You call that cheap trinket a token of friendship?",
   "status": "todo"
  },
  {
@@ -156,7 +156,7 @@
    }
   ],
   "jp": "人間界は{half}、聞{full}きしに勝る{nl}{kata}ベリー・プア・ワールド！{nl}想像{hira}するだに{hsp}恐ろしい所ですな{half}!",
-  "en": "",
+  "en": "The human realm is even more of a Very Poor World than the rumors say! I shudder merely to imagine it!",
   "status": "todo"
  },
  {
@@ -176,7 +176,7 @@
    }
   ],
   "jp": "うわあ！{hsp}うわ！{hsp}うわ！{hsp}うわあああ{half}!{nl}女王様、{full}ご注意を！",
-  "en": "",
+  "en": "Waah! Wah! Wah! Waaaaah! Your Majesty, beware!",
   "status": "todo"
  },
  {
@@ -196,7 +196,7 @@
    }
   ],
   "jp": "そのような不潔な物に{nl}触っては{hsp}なりません！{nl}お手が{hsp}臭くなりますですよ",
-  "en": "",
+  "en": "You must not touch such a filthy thing! Your royal hands shall become stinky, indeed they shall!",
   "status": "todo"
  },
  {
@@ -216,7 +216,7 @@
    }
   ],
   "jp": "あ[7E]りゃ{half}、{full}りゃりゃりゃ[7E]！{nl}これは{half}、{full}ひどい！",
-  "en": "",
+  "en": "Oh, dear, dear, dearie meee! This is simply atrocious!",
   "status": "todo"
  },
  {
@@ -236,7 +236,7 @@
    }
   ],
   "jp": "そんなまがい物を{hsp}知らぬ顔で{nl}献上してくるとは{half}、人間{full}は{nl}信用が{hsp}おけませんですねえ？",
-  "en": "",
+  "en": "To present such a sham with a straight face! Humans are not to be trusted, are they now, hmm?",
   "status": "todo"
  },
  {
@@ -256,7 +256,7 @@
    }
   ],
   "jp": "ま{half}、{full}ま{half}、{full}ま{half}、{full}ま{half}、{full}まさか！{nl}それが{hsp}女王様への貢ぎ物？{nl}{kata}バカ{hira}にするにも{hsp}ほどがある！",
-  "en": "",
+  "en": "C-c-c-c-can it be!? That is your tribute to Her Majesty? There are limits to mockery!",
   "status": "todo"
  },
  {
@@ -276,7 +276,7 @@
    }
   ],
   "jp": "こやつら{half}、生{full}きて帰しては{nl}{kata}アルカネット様{hira}の{hsp}忠実なる僕{half}、{nl}{full}この{kata}ニゲラ{hira}の{hsp}恥でございますです",
-  "en": "",
+  "en": "Should these knaves leave here alive, it would shame me, Nigella, Lady Alkanet's most faithful servant, so it would!",
   "status": "todo"
  },
  {
@@ -296,7 +296,7 @@
    }
   ],
   "jp": "{kata}ギャ[7E]！{hsp}ギュウ[7E]！{hsp}ギョオオオ[7E]！{nl}{hira}ここは{half}、{kata}{full}キサマ{hira}たちの{kata}ゴミ捨{hira}て場か！{nl}許さん！{hsp}許さん！{hsp}許さーん！",
-  "en": "",
+  "en": "Gyaaah! Gyuuuh! Gyooooh! Is this place your garbage dump!? Unforgivable! Unforgivable! Unforgivaaable!",
   "status": "todo"
  },
  {
@@ -316,7 +316,7 @@
    }
   ],
   "jp": "これ以上の屈辱{half}、堪{full}えられませんです{nl}{kata}アルカネット様{half}、{nl}今{hira}{full}すぐ{hsp}戦のご準備を！",
-  "en": "",
+  "en": "I can bear no further humiliation, that I cannot! Lady Alkanet, prepare for war this very instant!",
   "status": "todo"
  },
  {
@@ -336,7 +336,7 @@
    }
   ],
   "jp": "{prince}{macro:01}は{nl}{kata}アルカネット女王{hira}に{nl}『{str}』を贈った∥{wait}",
-  "en": "",
+  "en": "Prince {prince} gave Queen Alkanet \"{str}\"!!{wait}",
   "status": "todo"
  },
  {
@@ -377,7 +377,7 @@
    }
   ],
   "jp": "ご覧になりましたね{half}、女王様!{nl}{full}あの四人の{hsp}人間の{macro:01}たちを",
-  "en": "",
+  "en": "You saw them, did you not, Your Majesty! Those four human princes!",
   "status": "todo"
  },
  {
@@ -397,7 +397,7 @@
    }
   ],
   "jp": "どれをとっても{hsp}この{kata}ニゲラ{macro:01}{hira}に{nl}比べれば{half}、{kata}{full}クズ同然{hira}の{kata}カス{macro:01}{half}!{nl}気高{hira}{full}さの{kata}カケラ{hira}も{hsp}なーい{half}!",
-  "en": "",
+  "en": "Next to me, Prince Nigella, every one of them is a rubbish prince, no better than trash! Not a speck of nobility!",
   "status": "todo"
  },
  {
@@ -417,7 +417,7 @@
    }
   ],
   "jp": "半魚人が人間に{hsp}あらゆる点で{nl}優っているのは{half}、一目瞭然!{nl}火{full}を見るより{hsp}明らかな事実{half}!",
-  "en": "",
+  "en": "That Fishman surpasses human in every respect is obvious at a glance! A fact plainer than fire!",
   "status": "todo"
  },
  {
@@ -437,7 +437,7 @@
    }
   ],
   "jp": "この上は{half}、世間知{full}らずの姫様の{nl}{kata}ワガママ{hira}など無視し{half}、一刻{full}も早く{nl}婚礼を進めるのが{hsp}両国のため{half}!",
-  "en": "",
+  "en": "Ignore the whims of that naive princess and hasten the wedding with all speed! It is for the good of both our realms!",
   "status": "todo"
  },
  {
@@ -457,7 +457,7 @@
    }
   ],
   "jp": "{kata}ニゲラ{macro:01}{half}、{nl}私{hira}{full}は姫と約束を{hsp}交わしたと{nl}申し上げたはずですよ{ellip}",
-  "en": "",
+  "en": "Prince Nigella, I do believe I told you that I have made a promise to the princess…",
   "status": "todo"
  },
  {
@@ -477,7 +477,7 @@
    }
   ],
   "jp": "しかし{ellip}{hsp}しかしですなぁ{ellip}",
-  "en": "",
+  "en": "But… But, you see…",
   "status": "todo"
  },
  {
@@ -497,7 +497,7 @@
    }
   ],
   "jp": "わっかりました{half}!",
-  "en": "",
+  "en": "Very weeell!",
   "status": "todo"
  },
  {
@@ -517,7 +517,7 @@
    }
   ],
   "jp": "女王様と姫様の{hsp}お約束が{nl}どれほど{hsp}{kata}ムダ{hira}なことかを{nl}証明してみせましょう{half}!",
-  "en": "",
+  "en": "Then I shall prove to you just how futile this promise between Your Majesty and the princess is!",
   "status": "todo"
  },
  {
@@ -537,7 +537,7 @@
    }
   ],
   "jp": "半魚人と人間{half}、私{full}とあの{macro:01}たち{half}、{nl}両者{full}の力の差が{hsp}どれほどの残酷劇を{nl}描き出すか{hsp}お目にかけますです",
-  "en": "",
+  "en": "Fishman and human! Myself and those princes! What cruel drama shall the gulf between our powers paint?{wait}{page}I shall show you, indeed I shall!",
   "status": "todo"
  },
  {
@@ -557,7 +557,7 @@
    }
   ],
   "jp": "お楽しみに{half}!{nl}{kata}{full}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
-  "en": "",
+  "en": "Look forward to it! Uhya, uhyahyahyahya…",
   "status": "todo"
  },
  {
@@ -625,7 +625,7 @@
    }
   ],
   "jp": "私が{hsp}半魚人界の若き{kata}プリンス{half}、{nl}{full}ニゲラ{macro:01}{hira}であーる！",
-  "en": "",
+  "en": "Behold, it is I! The young prince of the fishmen's world, Prince Nigellaaa!",
   "status": "todo"
  },
  {
@@ -645,7 +645,7 @@
    }
   ],
   "jp": "私の聡明な頭脳の{hsp}計算通り{half}、{nl}『太陽{full}のたまご』に{hsp}目がくらんで{half}、{nl}{full}まんまと{hsp}おびき出されたな",
-  "en": "",
+  "en": "Just as my brilliant brain calculated, the \"Egg of the Sun\" dazzled you, and out you came, right into my trap!",
   "status": "todo"
  },
  {
@@ -665,7 +665,7 @@
    }
   ],
   "jp": "なゎあんと{hsp}人間は意地汚い{ellip}{nl}{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
-  "en": "",
+  "en": "My, how verrry greedy you humans are… Uhya, uhyahyahyahya…",
   "status": "todo"
  },
  {
@@ -685,7 +685,7 @@
    }
   ],
   "jp": "一人二人は{half}、面倒{full}だ！{nl}四人まとめて{half}、{full}かかってきなさい！",
-  "en": "",
+  "en": "One or two at a time is a bother! Come at me, all four of you at once!",
   "status": "todo"
  },
  {
@@ -705,7 +705,7 @@
    }
   ],
   "jp": "女王{kata}アルカネット様{half}、{hira}{full}ご照覧あれ{half}!{nl}私{full}が命がけで{hsp}あばき出した{nl}人間の{hsp}醜い本性を{half}!",
-  "en": "",
+  "en": "Queen Alkanet, bear witness! At the risk of my life, I have laid bare the ugly true nature of humans!",
   "status": "todo"
  },
  {
@@ -725,7 +725,7 @@
    }
   ],
   "jp": "四人がかりで{hsp}私一人をおそうとは{half}、{nl}{full}かくも人間は{hsp}{kata}ヒキョーセンバン{hira}な{nl}生き物で{hsp}ございますですよ",
-  "en": "",
+  "en": "To set upon me four against one! Humans are such supremely cowardly creatures, that they most certainly are!",
   "status": "todo"
  },
  {
@@ -745,7 +745,7 @@
    }
   ],
   "jp": "女王{kata}アルカネット様{half}、{hira}{full}ご照覧あれ{half}!{nl}半魚人{macro:01}{full}と{hsp}人間{macro:01}の力には{nl}天と地のごとき{hsp}差があることを{half}!",
-  "en": "",
+  "en": "Queen Alkanet, bear witness! The power of a Fishman prince and a human prince are as far apart as heaven and earth!",
   "status": "todo"
  },
  {
@@ -765,7 +765,7 @@
    }
   ],
   "jp": "四人がかりでも{hsp}私一人負かせない{half}、{nl}{full}かくも人間は{half}、{kata}{full}ハナハダ腰{hira}ぬけな{nl}生き物で{hsp}ございますですよ",
-  "en": "",
+  "en": "Even four against one, they cannot defeat me! Humans are such utterly spineless creatures, that they are!",
   "status": "todo"
  },
  {
@@ -785,7 +785,7 @@
    }
   ],
   "jp": "{kata}ヤツ{hira}らをこれ以上{hsp}われらの世界に{nl}寄生させておいても{half}、{nl}百害{full}あって{hsp}一利なあーし{half}!",
-  "en": "",
+  "en": "Letting them leech off our world any longer will do a hundred harms and not one bit of gooood!",
   "status": "todo"
  },
  {
@@ -805,7 +805,7 @@
    }
   ],
   "jp": "私の偉大な力を{hsp}もってすれば{half}、{nl}今{full}すぐ{hsp}人間の町を海の{kata}モクズ{hira}に{nl}変えるのは{half}、{full}いとたやすきこと{ellip}",
-  "en": "",
+  "en": "With my mighty power, turning the human town into flotsam this very instant would be the simplest of matters…",
   "status": "todo"
  },
  {
@@ -825,7 +825,7 @@
    }
   ],
   "jp": "{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}{nl}{hira}が{half}、{full}しかし{ellip}{hsp}今日のところは{half}、{nl}姫様{full}に免じて{hsp}許してつかわす{half}!",
-  "en": "",
+  "en": "Uhya, uhyahyahyahya… However… for the princess's sake, I shall forgive you today!",
   "status": "todo"
  },
  {
@@ -845,7 +845,7 @@
    }
   ],
   "jp": "そこにいる{hsp}私のいとしい{nl}{kata}フィアンセ{hira}に{hsp}よく礼を言うんだな{half}!{nl}{kata}{full}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
-  "en": "",
+  "en": "Be sure to thank my beloved fiancee over there! Uhya, uhyahyahyahya…",
   "status": "todo"
  },
  {
@@ -865,7 +865,7 @@
    }
   ],
   "jp": "貴様たちの町にいる{hsp}私のいとしい{nl}{kata}フィアンセ{hira}に{hsp}よく礼を言うんだな{half}!{nl}{kata}{full}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
-  "en": "",
+  "en": "Be sure to thank my beloved fiancee, who lives in that town of yours! Uhya, uhyahyahyahya…",
   "status": "todo"
  },
  {
@@ -1041,7 +1041,7 @@
    }
   ],
   "jp": "もう知ってるとは{hsp}思うけど{ellip}",
-  "en": "",
+  "en": "I imagine you know this by now, but…",
   "status": "todo"
  },
  {
@@ -1061,7 +1061,7 @@
    }
   ],
   "jp": "私が{hsp}半魚人界の若き{kata}プリンス{half}、{nl}{full}ニゲラ{macro:01}{hira}であーる！",
-  "en": "",
+  "en": "Behold, it is I! The young prince of the fishmen's world, Prince Nigellaaa!",
   "status": "todo"
  },
  {
@@ -1081,7 +1081,7 @@
    }
   ],
   "jp": "今回は{hsp}私の軽やかな身のこなしと{nl}貴様たち人間の{hsp}愚鈍な動きの違いを{nl}思い知らせて{hsp}やるのであーる！",
-  "en": "",
+  "en": "This time I shall teach you the difference between my nimble grace and the plodding of you humans, that I shall!",
   "status": "todo"
  },
  {
@@ -1101,7 +1101,7 @@
    }
   ],
   "jp": "私に{hsp}追いつけた時にだけ{nl}記念に{hsp}戦ってやるのであーる！{nl}断っておくが{hsp}どう見えようと{ellip}",
-  "en": "",
+  "en": "Only if you catch me shall I fight you, as a keepsake! And let me warn you, no matter how it may look…",
   "status": "todo"
  },
  {
@@ -1121,7 +1121,7 @@
    }
   ],
   "jp": "私は{hsp}逃げてるのではない{kata}ゾ{hira}お{nl}それに{hsp}今日の私は{half}、昨日{full}までの{nl}私では{hsp}ないないなーい！",
-  "en": "",
+  "en": "I am not running awaaay! And today's me is not the me of yesterday! No, no, nooo!",
   "status": "todo"
  },
  {
@@ -1141,7 +1141,7 @@
    }
   ],
   "jp": "今回は{hsp}{kata}メチャンコ本気{hira}なので{nl}あーる！",
-  "en": "",
+  "en": "For this time I am super-duper serious, that I am!",
   "status": "todo"
  },
  {
@@ -1161,7 +1161,7 @@
    }
   ],
   "jp": "{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
-  "en": "",
+  "en": "Uhya, uhyahyahyahya…",
   "status": "todo"
  },
  {
@@ -1181,7 +1181,7 @@
    }
   ],
   "jp": "私たち半魚人は{hsp}水に棲む者の中では{nl}一番速く{hsp}歩けるのだよ！{nl}{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
-  "en": "",
+  "en": "Of all who dwell in the water, none walks faster than a Fishman! Uhya, uhyahyahyahya…",
   "status": "todo"
  },
  {
@@ -1201,7 +1201,7 @@
    }
   ],
   "jp": "私の{kata}スピード{hira}はね{half}、{full}こう見えても{nl}世界最速と称えられる{hsp}{kata}マグロ{hira}の{nl}次の次の半分くらい{hsp}速いんだぞ！",
-  "en": "",
+  "en": "I may not look it, but I am a good half as fast as the one after the one after the tuna, hailed as the world's fastest!",
   "status": "todo"
  },
  {
@@ -1221,7 +1221,7 @@
    }
   ],
   "jp": "どうだ{half}、恐{full}れ入っただろ？{nl}{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
-  "en": "",
+  "en": "Well? Awestruck, are you? Uhya, uhyahyahyahya…",
   "status": "todo"
  },
  {
@@ -1241,7 +1241,7 @@
    }
   ],
   "jp": "海の{kata}オリンピック{hira}の{hsp}陸上競技では{nl}私は{half}、{full}つねに英雄でねぇ",
-  "en": "",
+  "en": "In the track and field events of the Sea Olympics, I am ever the hero, you know.",
   "status": "todo"
  },
  {
@@ -1261,7 +1261,7 @@
    }
   ],
   "jp": "私の目の黒いうちは{hsp}{kata}カニ{hira}や{kata}カメ{hira}には{nl}金{kata}メダル{hira}は{hsp}渡さないよ！{nl}{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
-  "en": "",
+  "en": "As long as I live and breathe, no crab or turtle shall have the Gold Medal! Uhya, uhyahyahyahya…",
   "status": "todo"
  },
  {
@@ -1281,7 +1281,7 @@
    }
   ],
   "jp": "今日のところは{nl}これくらいで{hsp}勘弁してやる！",
-  "en": "",
+  "en": "For today, I shall let you off with this much!",
   "status": "todo"
  },
  {
@@ -1307,7 +1307,7 @@
    }
   ],
   "jp": "では{hsp}さらば！{nl}{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
-  "en": "",
+  "en": "And so, farewell! Uhya, uhyahyahyahya…",
   "status": "todo"
  },
  {
@@ -1327,7 +1327,7 @@
    }
   ],
   "jp": "次こそは{hsp}本当の本当に{nl}本気なのであーる！",
-  "en": "",
+  "en": "Next time I shall be truly, truly, truly serious, that I shall!",
   "status": "todo"
  },
  {
@@ -1347,7 +1347,7 @@
    }
   ],
   "jp": "私の華麗な{kata}ステップ{hira}に{hsp}人間の鈍足で{nl}追いつくことなど{hsp}無理{kata}ムリ{hira}むり！",
-  "en": "",
+  "en": "Catch up to my magnificent footwork on slow human feet? Impossible, impossible, impossibllle!",
   "status": "todo"
  },
  {
@@ -1367,7 +1367,7 @@
    }
   ],
   "jp": "{kata}ニゲラ{macro:01}{half}、{nl}{hira}{full}お父君と{hsp}お母君が{nl}ご心配なさると{hsp}いけないわ",
-  "en": "",
+  "en": "Prince Nigella, it wouldn't do to worry your dear father and mother.",
   "status": "todo"
  },
  {
@@ -1387,7 +1387,7 @@
    }
   ],
   "jp": "申しわけないんだけど{half}、{nl}{full}そろそろ{hsp}お帰りになって{nl}いただけない{hsp}かしら？",
-  "en": "",
+  "en": "I'm terribly sorry, but might I ask you to be getting home soon?",
   "status": "todo"
  },
  {
@@ -1407,7 +1407,7 @@
    }
   ],
   "jp": "征服された者が{hsp}なにを{kata}ザレゴト{hira}を！{nl}おまえは{hsp}私の人質なんだ{kata}ゾ{hira}お！{nl}{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
-  "en": "",
+  "en": "What drivel from one who has been conquered! You are my hostage, you aaare! Uhya, uhyahyahyahya…",
   "status": "todo"
  },
  {
@@ -1427,7 +1427,7 @@
    }
   ],
   "jp": "{kata}ニゲラ{macro:01}{half}、{hira}{full}そろそろ{nl}帰っていただけない{hsp}かしら？{nl}おねがいだから",
-  "en": "",
+  "en": "Prince Nigella, won't you please go home soon? I beg of you.",
   "status": "todo"
  },
  {
@@ -1447,7 +1447,7 @@
    }
   ],
   "jp": "わ{half}、私{full}は{half}、半魚人{macro:01}{full}の名誉にかけて{nl}このような暴力には{hsp}決して屈しない{nl}命尽きるまで{hsp}戦う{kata}ゾ{hira}お！",
-  "en": "",
+  "en": "O-on my honor as a Fishman prince, I shall never yield to such violence! I shall fight until my life is spent!",
   "status": "todo"
  },
  {
@@ -1467,7 +1467,7 @@
    }
   ],
   "jp": "{kata}ニゲラ{macro:01}{half}、今{hira}{full}すぐに{nl}帰っていただけない{hsp}かしらね？",
-  "en": "",
+  "en": "Prince Nigella, you will be going home right this minute, won't you?",
   "status": "todo"
  },
  {
@@ -1508,7 +1508,7 @@
    }
   ],
   "jp": "{ellip}お{half}、仰{full}せの通りに",
-  "en": "",
+  "en": "…A-as you command.",
   "status": "todo"
  },
  {
@@ -1528,7 +1528,7 @@
    }
   ],
   "jp": "それと{hsp}もうひとつ{ellip}",
-  "en": "",
+  "en": "Oh, and one more thing…",
   "status": "todo"
  },
  {
@@ -1548,7 +1548,7 @@
    }
   ],
   "jp": "{kata}スーパー{half}・{full}スタア{hira}の{hsp}{kata}ニゲラ{macro:01}{hira}に{nl}ぜひ{hsp}お願いしたいことが{nl}あるのですが{half}、{full}よろしいかしら？",
-  "en": "",
+  "en": "There is something I'd so love to ask of a Superstar like you, Prince Nigella. Would that be all right?",
   "status": "todo"
  },
  {
@@ -1568,7 +1568,7 @@
    }
   ],
   "jp": "{kata}サフラン{hira}の{hsp}結婚式には{nl}友人代表として{hsp}手品か歌でも{nl}ご披露して{hsp}いただきたいですわ",
-  "en": "",
+  "en": "At Saffron's wedding, I should like you to perform a magic trick or a song as the representative of her friends.",
   "status": "todo"
  },
  {
@@ -1588,7 +1588,7 @@
    }
   ],
   "jp": "{ellip}はい{hsp}喜んで{half}、{nl}{kata}{full}コガネムシ{hira}の{kata}サンバ{hira}を{hsp}歌いながら{nl}{kata}ウサギ{hira}を口から{hsp}出しますです",
-  "en": "",
+  "en": "…Yes, gladly. I shall pull a rabbit out of my mouth while singing the Gold Beetle Samba, that I shall.",
   "status": "todo"
  },
  {
@@ -1608,7 +1608,7 @@
    }
   ],
   "jp": "あの{ellip}{nl}失礼して{hsp}よろしいでしょうか？",
-  "en": "",
+  "en": "Um… May I please be excused now?",
   "status": "todo"
  },
  {
@@ -1628,7 +1628,7 @@
    }
   ],
   "jp": "道中{half}、{full}お気をつけて{nl}お父君とお母君に{hsp}くれぐれも{nl}よろしく{hsp}お伝えくださいね",
-  "en": "",
+  "en": "Take care on your way home, and do be sure to give my very best to your father and mother.",
   "status": "todo"
  },
  {
@@ -1669,7 +1669,7 @@
    }
   ],
   "jp": "{ellip}ってことは{hsp}私ってば{half}、{nl}自由{full}の身{ellip}{hsp}ですか{ellip}{hsp}女王様？",
-  "en": "",
+  "en": "…So, like, does that mean I'm… free… Your Majesty?",
   "status": "todo"
  },
  {
@@ -1689,7 +1689,7 @@
    }
   ],
   "jp": "やっぱり{hsp}顔の悪い男は{kata}ダメ{hira}ね",
-  "en": "",
+  "en": "An ugly man simply won't do, will he?",
   "status": "todo"
  },
  {
@@ -1709,7 +1709,7 @@
    }
   ],
   "jp": "やった！{hsp}{kata}サフラン{half}、{full}チョー感激！{nl}涙腺{half}、{full}ゼンカイ{hira}で{nl}うれしなみだ{half}、{kata}{full}ブンブン{hira}よ！",
-  "en": "",
+  "en": "Yay! Saffron is, like, totally moved! My tear ducts are wide open, and the happy tears are going vroom-vroom!",
   "status": "todo"
  },
  {
@@ -1756,7 +1756,7 @@
    }
   ],
   "jp": "{kata}ヒソップ{hira}は{nl}『{str}』を{nl}落としていった{wait}",
-  "en": "",
+  "en": "Hyssop dropped \"{str}\" as he left.{wait}",
   "status": "todo"
  },
  {
@@ -1878,7 +1878,7 @@
    }
   ],
   "jp": "{prince}{macro:01}は{nl}{kata}アルカネット女王{hira}から{nl}優しい言葉を{hsp}たまわった{wait}",
-  "en": "",
+  "en": "Prince {prince} received kind words from Queen Alkanet.{wait}",
   "status": "todo"
  },
  {
@@ -1898,7 +1898,7 @@
    }
   ],
   "jp": "あら{half}、{prince}{macro:01}{nl}{full}いらっしゃい！{nl}{kata}ヘンリー王{hira}は{half}、{full}お元気かしら？",
-  "en": "",
+  "en": "Oh, Prince {prince}, welcome! Is King Henry keeping well?",
   "status": "todo"
  },
  {
@@ -1918,7 +1918,7 @@
    }
   ],
   "jp": "お元気そうね？{half} {prince}{macro:01}{nl}{full}あなたの武勇伝は{half}、人魚{full}の国まで{nl}届いておりましてよ",
-  "en": "",
+  "en": "You're looking well, Prince {prince}. Tales of your valor have reached even the land of the mermaids.",
   "status": "todo"
  },
  {
@@ -1938,7 +1938,7 @@
    }
   ],
   "jp": "こんにちわ{half}、{prince}{macro:01}{nl}{full}あなたの{hsp}{kata}リリ{hira}しい横顔は{half}、{nl}五代前{full}の{kata}セージ王{hira}に{hsp}そっくりね",
-  "en": "",
+  "en": "Good day, Prince {prince}. That gallant profile of yours is the very image of King Sage, five generations back.",
   "status": "todo"
  },
  {
@@ -1958,7 +1958,7 @@
    }
   ],
   "jp": "ごきげんよう{half}、{prince}{macro:01}{nl}{full}たくさんの恋をして{hsp}{kata}ステキ{hira}な{nl}王様に{hsp}なれるといいですね",
-  "en": "",
+  "en": "Greetings, Prince {prince}. I do hope you find many loves and become a wonderful king.",
   "status": "todo"
  },
  {
@@ -1999,7 +1999,7 @@
    }
   ],
   "jp": "折り返し地点を{hsp}過ぎたところで{nl}開発{kata}スタッフ一同{hira}から{nl}ささやかな{hsp}{kata}サービス{hira}じゃ∥{wait}",
-  "en": "",
+  "en": "Now that ye have passed the halfway point, here is a humble little treat from all of us on the development staff!!{wait}",
   "status": "todo"
  },
  {
@@ -2019,7 +2019,7 @@
    }
   ],
   "jp": "○{kata}ボタン{hira}を{hsp}そっと押して{nl}憩いのひと時を{nl}心ゆくまで{hsp}楽しむがよい∥{wait}",
-  "en": "",
+  "en": "Gently press the circle button, and savor this moment of repose to thy heart's content!!{wait}",
   "status": "todo"
  },
  {
@@ -2039,7 +2039,7 @@
    }
   ],
   "jp": "その後は、嵐の後半戦に{nl}突入するぞよ∥{wait}",
-  "en": "",
+  "en": "After that, we plunge into the stormy second half, we do!!{wait}",
   "status": "todo"
  },
  {
@@ -2300,7 +2300,7 @@
    }
   ],
   "jp": "ごきげんよう{half}、{kata}{full}アニス{hira}さん{nl}そして{half} {prince}{macro:00}",
-  "en": "",
+  "en": "Good day to you, Anise-san. And to you, Prince {prince}.",
   "status": "todo"
  },
  {
@@ -2320,7 +2320,7 @@
    }
   ],
   "jp": "さっそくですが『楽園の小枝』を{nl}お渡し願えますかな？",
-  "en": "",
+  "en": "To come straight to the point, would you kindly hand over the \"Twig of Paradise\"?",
   "status": "todo"
  },
  {
@@ -2340,7 +2340,7 @@
    }
   ],
   "jp": "物わかりが{hsp}よくて{nl}たいへんけっこう！",
-  "en": "",
+  "en": "How very sensible of you. Splendid!",
   "status": "todo"
  },
  {
@@ -2360,7 +2360,7 @@
    }
   ],
   "jp": "{kata}アニス{hira}は『楽園の小枝』を{nl}{kata}ヒソップ{hira}に{hsp}手渡した{wait}",
-  "en": "",
+  "en": "Anise handed Hyssop the \"Twig of Paradise\".{wait}",
   "status": "todo"
  },
  {
@@ -2380,7 +2380,7 @@
    }
   ],
   "jp": "たしかに",
-  "en": "",
+  "en": "Just so.",
   "status": "todo"
  },
  {
@@ -2406,7 +2406,7 @@
    }
   ],
   "jp": "ではこちらも{hsp}約束どおり{nl}{kata}カエル{hira}さんを{hsp}解放しましょう",
-  "en": "",
+  "en": "Then I, too, shall keep my promise and set Mr. Frog free.",
   "status": "todo"
  },
  {
@@ -2438,7 +2438,7 @@
    }
   ],
   "jp": "では{hsp}さらば！",
-  "en": "",
+  "en": "And now, farewell!",
   "status": "todo"
  },
  {
@@ -2458,7 +2458,7 @@
    }
   ],
   "jp": "おやおや{ellip}{hsp}いたしかたない{nl}腕ずくで{hsp}ちょうだい{nl}いたさねば{hsp}なりませんかな",
-  "en": "",
+  "en": "Dear, dear… Then it can't be helped. It seems I'll have to take it by force.",
   "status": "todo"
  },
  {
@@ -2478,7 +2478,7 @@
    }
   ],
   "jp": "{kata}ヒソップ{hira}は{nl}『楽園の小枝』を{nl}{kata}アニス{hira}から{hsp}奪った∥{wait}",
-  "en": "",
+  "en": "Hyssop stole the \"Twig of Paradise\" from Anise!!{wait}",
   "status": "todo"
  },
  {
@@ -2498,7 +2498,7 @@
    }
   ],
   "jp": "やりますな{half}、{prince}{macro:00}{nl}{full}この借りは{hsp}いずれ{nl}お返し致しますよ",
-  "en": "",
+  "en": "Well played, Prince {prince}. I shall repay you for this one of these days.",
   "status": "todo"
  },
  {
@@ -2518,7 +2518,7 @@
    }
   ],
   "jp": "確かに「楽園の小枝」は{nl}いただきましたよ",
-  "en": "",
+  "en": "The \"Twig of Paradise\" is now safely in my hands.",
   "status": "todo"
  },
  {
@@ -2538,7 +2538,7 @@
    }
   ],
   "jp": "やりますな{half}、{prince}{macro:00}、{nl}{full}この決着は{hsp}次の機会に{nl}つけましょう",
-  "en": "",
+  "en": "Well played, Prince {prince}. Let us settle this at the next opportunity.",
   "status": "todo"
  },
  {
@@ -2558,7 +2558,7 @@
    }
   ],
   "jp": "今は{hsp}あなたがたに{nl}とくに用事は{hsp}ございませんが{ellip}",
-  "en": "",
+  "en": "I have no particular business with you two at the moment…",
   "status": "todo"
  },
  {
@@ -2578,7 +2578,7 @@
    }
   ],
   "jp": "もしも腕比べがお望みなら{hsp}男として{nl}受けて立たねば{hsp}なりませんな",
-  "en": "",
+  "en": "But if you'd care for a contest of skill, then as a man I can hardly refuse the challenge.",
   "status": "todo"
  },
  {
@@ -2598,7 +2598,7 @@
    }
   ],
   "jp": "いざ！{nl}",
-  "en": "",
+  "en": "En garde!",
   "status": "todo"
  },
  {
@@ -2618,7 +2618,7 @@
    }
   ],
   "jp": "では{hsp}あちらで{nl}楽しい{kata}デート{hira}の続きを{hsp}どうぞ",
-  "en": "",
+  "en": "Then do carry on with your pleasant date over there.",
   "status": "todo"
  },
  {
@@ -2638,7 +2638,7 @@
    }
   ],
   "jp": "結局{hsp}取引には失敗したが{half}、{full}これ以上{nl}関係のない娘さんを{hsp}苦しめるのは{nl}私の{kata}モットー{hira}に{hsp}反する{ellip}",
-  "en": "",
+  "en": "The deal fell through in the end, but to torment an uninvolved young lady any further would go against my principles…",
   "status": "todo"
  },
  {
@@ -2658,7 +2658,7 @@
    }
   ],
   "jp": "そうそう{ellip}{nl}{kata}キミ{hira}にもお詫びを{hsp}しておこう",
-  "en": "",
+  "en": "Ah, yes… I should apologize to you as well.",
   "status": "todo"
  },
  {
@@ -2678,7 +2678,7 @@
    }
   ],
   "jp": "長い間{hsp}狭いところへ{nl}閉じ込めて{hsp}悪かったね{ellip}{nl}許せよ",
-  "en": "",
+  "en": "I'm sorry to have kept you shut up in such a cramped place for so long… Do pardon me.",
   "status": "todo"
  },
  {
@@ -2698,7 +2698,7 @@
    }
   ],
   "jp": "さあ{hsp}どこへでも行きたまえ！",
-  "en": "",
+  "en": "Now go, wherever you please!",
   "status": "todo"
  },
  {
@@ -2718,7 +2718,7 @@
    }
   ],
   "jp": "おや？{hsp}やっと薬の効果が切れたかな？{nl}まったく{half}、{kata}{full}カモミール{hira}の{kata}ヤツ{hira}には{nl}いつも驚かされますよ{half}、{kata}{full}アハハハ",
-  "en": "",
+  "en": "Oh? Has the drug finally worn off? Honestly, that Chamomile never fails to surprise me, ahahaha!",
   "status": "todo"
  },
  {
@@ -2738,7 +2738,7 @@
    }
   ],
   "jp": "いくら{hsp}人体実験がしたいからって{nl}実の父親の食事に{hsp}薬を混ぜますかね{nl}いい根性してますよ{half}、{kata}{full}アハハハ",
-  "en": "",
+  "en": "She may love her human experiments, but who slips drugs into her own father's dinner? That girl's got guts, ahahaha!",
   "status": "todo"
  },
  {
@@ -2758,7 +2758,7 @@
    }
   ],
   "jp": "ところで{hsp}私がお返しにかけた呪いは{nl}ちゃんと{hsp}{kata}カモミール{hira}の{kata}ヤツ{hira}に{nl}当りましたか？",
-  "en": "",
+  "en": "By the way, that curse I cast to pay her back, did it hit that Chamomile like it should?",
   "status": "todo"
  },
  {
@@ -2778,7 +2778,7 @@
    }
   ],
   "jp": "えっ？{hsp}はずれたの？{hsp}{kata}アニス{hira}って誰？{nl}こりゃ当分{half}、町{full}へは帰れませんな{nl}うーん{half}、困{full}った{half}、困{full}った{half}、{kata}{full}アハハハ",
-  "en": "",
+  "en": "Huh? It missed? Who's Anise? Guess I can't go back to town for a while. Hmm, what a pickle, what a pickle, ahahaha!",
   "status": "todo"
  },
  {
@@ -2798,7 +2798,7 @@
    }
   ],
   "jp": "おや？{hsp}やっと薬の効果が切れたかな？{nl}おっ！{hsp}{kata}カモミール{half}、元気{hira}{full}そうだな？{nl}今回はまいったぞ{half}、{kata}{full}アハハハ",
-  "en": "",
+  "en": "Oh? Has the drug finally worn off? Hey! Chamomile, you're looking well! You really got me this time, ahahaha!",
   "status": "todo"
  },
  {
@@ -2818,7 +2818,7 @@
    }
   ],
   "jp": "いくら{hsp}人体実験がしたいからって{nl}父親の食事に{hsp}薬を混ぜるか{half}、普通{full}？{nl}いい根性しやがって{half}、{kata}{full}アハハハ",
-  "en": "",
+  "en": "You may love human experiments, but who slips drugs into her father's dinner? You've got some nerve, ahahaha!",
   "status": "todo"
  },
  {
@@ -2838,7 +2838,7 @@
    }
   ],
   "jp": "ところで{hsp}私がお返しにかけた呪いは{nl}ちゃんと{hsp}おまえに当たったか？{nl}{kata}ケロケロ{hira}ってきただろ？{hsp}{kata}アハハハ",
-  "en": "",
+  "en": "By the way, did that curse I cast to pay you back hit you like it should? Had you going ribbit-ribbit, right? Ahahaha!",
   "status": "todo"
  },
  {
@@ -2858,7 +2858,7 @@
    }
   ],
   "jp": "えっ？{hsp}はずれたの？{hsp}{kata}アニス{hira}って誰？{nl}こりゃ当分{half}、町{full}へは帰れないなあ{nl}うーん{half}、困{full}った{half}、困{full}った{half}、{kata}{full}アハハハ",
-  "en": "",
+  "en": "Huh? It missed? Who's Anise? Guess I can't go back to town for a while. Hmm, what a pickle, what a pickle, ahahaha!",
   "status": "todo"
  },
  {
@@ -2878,7 +2878,7 @@
    }
   ],
   "jp": "じゃ{hsp}私は少しの間{half}、旅{full}に出るから{half}、{nl}{kata}{full}ママ{hira}に「愛してるよ」って{nl}言っといて{half}、{kata}{full}アハハハハハハ",
-  "en": "",
+  "en": "Well, I'm off on a little journey, so tell your mama \"I love you\" for me, ahahahahaha!",
   "status": "todo"
  },
  {
@@ -2898,7 +2898,7 @@
    }
   ],
   "jp": "{kata}チコリ{ellip}{hsp}{hira}また{hsp}おまえか{half}!?{nl}理由{full}は知らんが{half}、秘宝集{full}めに傾ける{nl}情熱だけは{hsp}認めてやろう",
-  "en": "",
+  "en": "Chicory… You again!? I don't know your reasons, but I'll grant you this: you do have a passion for collecting treasures.",
   "status": "todo"
  },
  {
@@ -2918,7 +2918,7 @@
    }
   ],
   "jp": "だが{hsp}いい加減{hsp}私の邪魔をするのを{nl}やめてくれないと{hsp}{kata}ケガ{hira}をするよ",
-  "en": "",
+  "en": "Even so, unless you kindly stop getting in my way, you're going to get hurt.",
   "status": "todo"
  },
  {
@@ -2938,7 +2938,7 @@
    }
   ],
   "jp": "罪のない女の子を{hsp}脅してまで{nl}お宝を集める{hsp}{kata}クソ野郎{hira}が{nl}聞いたふうな{kata}クチ{half}、{hira}{full}たたかないでよ！",
-  "en": "",
+  "en": "A bastard who threatens innocent girls just to collect treasures has no business lecturing me!",
   "status": "todo"
  },
  {
@@ -2958,7 +2958,7 @@
    }
   ],
   "jp": "確かに{kata}ナ{ellip}",
-  "en": "",
+  "en": "True enough…",
   "status": "todo"
  },
  {
@@ -2978,7 +2978,7 @@
    }
   ],
   "jp": "しかし{hsp}こっちも今さら{nl}引き下がるわけには{hsp}いかないのだよ",
-  "en": "",
+  "en": "But at this point, I can't very well back down either, my dear.",
   "status": "todo"
  },
  {
@@ -3019,7 +3019,7 @@
    }
   ],
   "jp": "ありがとうございました{nl}{prince}{macro:00}！",
-  "en": "",
+  "en": "Thank you ever so much, Prince {prince}!",
   "status": "todo"
  },
  {
@@ -3039,7 +3039,7 @@
    }
   ],
   "jp": "つまらないものですが{nl}せめてもの{hsp}お礼の気持ちです{nl}これを{hsp}お受け取りください",
-  "en": "",
+  "en": "It is but a trifle, yet it is the least I can do to show my gratitude. Please, you simply must accept it.",
   "status": "todo"
  },
  {
@@ -3059,7 +3059,7 @@
    }
   ],
   "jp": "{kata}アニス{hira}は「楽園の小枝」を{nl}{prince}{macro:01}に{hsp}手渡した{wait}",
-  "en": "",
+  "en": "Anise gave Prince {prince} the \"Twig of Paradise\".{wait}",
   "status": "todo"
  }
 ]

@@ -18,14 +18,14 @@ GAME@800c6058-800c63cb%68+32	profile/likes	120	1	28	-
 GAME@800c6058-800c63cb%68+36	profile/likes	120	1	28	-
 GAME@800c6058-800c63cb%68+40	profile/likes	120	1	28	-
 GAME@800c6058-800c63cb%68+64	game/stat name	66	1	0	-
-GAME@800c63cc-800c67ac	name/monster	0	1	0	-
+GAME@800c63cc-800c67ac	name/monster	132	1	0	-
 GAME@800c694c-800c7daf%36+0	name/item	124	1	0	-
 GAME@800c694c-800c7daf%36+28	item/description	240	1	0	-
 GAME@800c7db0-800c7dd4	item/kind	0	1	0	-
-GAME@800c7dd8-800c7e48	item/trait	0	1	0	-
+GAME@800c7dd8-800c7e48	item/trait	106	1	0	-
 GAME@800c843c-800c84b0	status/rank	144	1	26	-
 GAME@800c84b4-800c84e0	dialogue	240	3	0	-
-GAME_001BDC-001BDC	status/prince	60	1	4	-
+GAME_001BDC-001BDC	status/prince	110	1	0	-
 GAME_001BE4-001BFC	status/levels	144	1	20	-
 GAME_000E94-000E94	item/list row	128	1	0	-
 GAME_000E9C-000F60	dialogue	240	3	0	-
@@ -35,10 +35,10 @@ GAME_004194-0041A0	dialogue	240	3	0	-
 GAME_000DCC-000DCC	game/menu 96x64	96	4	0	-
 GAME_000E08-000E08	game/menu 96x48	96	3	0	-
 GAME_0007B0-000C6C	debug	0	0	0	-
-GMAIN@800ff558-800ff568	name/training	0	1	0	-
+GMAIN@800ff558-800ff568	name/training	108	1	0	-
 GMAIN@800d34c4-800d34cc	game/weekday	26	1	0	-
 GMAIN@800ffb44-800ffb9c	dialogue	240	3	0	-
-GMAIN_00032C-000340	gmain/town menu	0	1	0	-
+GMAIN_00032C-000340	gmain/town menu	160	2	0	-
 GMAIN_00AE90-00AE90	dialogue	240	3	0	-
 GMAIN_0173D8-0173D8	name/girl	72	1	0	-
 GMAIN_0094B8-0094C0	game/weekday	26	1	0	-
@@ -46,6 +46,11 @@ GSUB_000000-00001C	gsub/rival list	0	0	0	-
 GSUB_000000-006FFF	dialogue	240	3	0	-
 YAROH@800d5114-800d5148	yaroh/announcer	204	3	0	-
 YAROH_000E40-000E40	yaroh/score	288	1	0	-
+YAROH_000D58-000D58	yaroh/announcer	204	3	0	-
+YAROH_000D78-000D78	dialogue	240	3	0	-
+YAROH_000DA8-000DA8	dialogue	240	3	0	-
+YAROH_000DC4-000DC4	dialogue	240	3	0	-
+YAROH_000DE4-000DE4	dialogue	240	3	0	-
 YAROH_000020-000E40	name/girl	72	1	0	-
 YOSEI_000000-00FFFF	dialogue	240	3	0	-
 NIGYO_000000-00FFFF	dialogue	240	3	0	-
@@ -59,7 +64,7 @@ HOKORA_000000-00FFFF	dialogue	240	3	0	-
 KOZAN_000000-00FFFF	dialogue	240	3	0	-
 NEPTI_000000-00FFFF	dialogue	240	3	0	-
 TENKU_000000-00FFFF	dialogue	240	3	0	-
-WORLD@800cc1a0-800cc30c	name/place on map	108	1	0	centre
+WORLD@800cc1a0-800cc30c	name/place on map	128	1	0	centre
 WORLD_000000-00FFFF	dialogue	240	3	0	-
 WEDD_000000-000A40	credits	320	1	0	-
 TEST2_000000-00FFFF	debug	0	0	0	-
@@ -69,15 +74,17 @@ SLPS_00174C-0017F0	dialogue	240	3	0	-
 SLPS_001FAC-001FBC	save/file line	0	1	0	-
 SLPS_001FE4-00201C	save/file line	0	1	0	-
 SLPS_002034-002214	dialogue	240	3	0	-
-SLPS_057584-057584	status/prince	60	1	0	-
-SLPS_002258-002450	name tag	132	1	0	centre
-SLPS_057598-0575D0	name tag	132	1	0	centre
+SLPS_057584-057584	status/prince	110	1	0	-
+SLPS_002258-002450	name tag	148	1	0	centre
+SLPS_057598-0575D0	name tag	148	1	0	centre
 SLPS_006F14-007064	name/place	108	1	0	-
 SLPS_0575D4-0575DC	name/place	108	1	0	-
-SLPS_057338-057348	name/macro	0	1	0	-
+SLPS_057338-057348	name/macro	60	1	0	-
 TITLE@800b6a44-800b6a8c	debug	0	0	0	-
 TITLE@800b6d44-800b6d7c	title/voice menu	0	0	0	-
 TITLE@800b6d80-800b6dac	title/girl heading	0	1	0	-
+TITLE_000710-000710	win148x64	148	4	0	-
+GAME_0009C4-0009C4	win72x48	72	3	0	-
 TITLE_000158-000710	title/speech	148	2	0	-
 TITLE_000784-0007C0	title/speech	148	2	0	-
 TITLE_001018-001030	NAME ENTRY	0	0	0	-
@@ -86,10 +93,10 @@ TITLE_001650-001650	title/player prompt	180	2	0	-
 TITLE_002660-002660	title/line	0	1	0	-
 TITLE_0026C8-002920	dialogue	240	3	0	-
 TITLE_000000-00FFFF	title/menu	0	0	0	-
-BTL_01585E-01FFFF	battle/fighter name	120	1	18	-
+BTL_01585E-01FFFF	battle/fighter name	132	1	18	-
 BTL@800e97fc-800ea384	battle/message	240	3	0	-
 BTL@800e8fe8-800e9490%28+0	battle/shout	240	3	0	-
-BTL@800fc790-800fc7f8	battle/fighter name	120	1	18	-
-BTL_001884-001BFF	battle/fighter name	120	1	18	-
+BTL@800fc790-800fc7f8	battle/fighter name	132	1	18	-
+BTL_001884-001BFF	battle/fighter name	132	1	18	-
 BTL_001C00-0024FF	battle/shout	240	3	0	-
 BTL_002500-0035FF	battle/message	240	3	0	-

@@ -21,8 +21,10 @@ DICT = ROOT / "script/dict.txt"
 
 # must match asm/vwf.asm
 F_WIDTH, F_GLYPH, F_DICT = 0xC00, 0xC64, 0x157C
-FIRST, GLYPHS, DICT_FIRST, DICT_MAX = 0x20, 97, 0x84, 124
+FIRST, GLYPHS, DICT_FIRST, DICT_SHORT, DICT_MAX, DICT_SLOTS = 0x20, 97, 0x84, 124, 124 + 3 * 63, 124 + 3 * 64
+DICT_WORDS = 200  # the other slots take whole strings (spill)
 VWF = 0x17
+TIGHT = {"SLPS": 30, "GAME": 15, "TITLE": 5}  # weights for the dictionary: these files can't grow, the others can
 JP_ONLY = {"half", "full", "hira", "kata", "suppress", *SPECIAL_ENC}
 
 # codes after ASCII; drawn here, not in the BDF
@@ -103,7 +105,15 @@ def plain(ch):
 def _dict_re():
     words = load_dict()
     assert len(words) <= DICT_MAX
-    return {w: DICT_FIRST + i for i, w in enumerate(words)}, max(map(len, words), default=0)
+    return {w: dict_code(i) for i, w in enumerate(words)}, max(map(len, words), default=0)
+
+
+def dict_code(i):
+    """One byte for the first 124 entries, then 0x81..0x83 and a byte 0x01..0x3f (never a Shift-JIS pair)."""
+    if i < DICT_SHORT:
+        return bytes([DICT_FIRST + i])
+    lead, n = divmod(i - DICT_SHORT, 63)
+    return bytes([0x81 + lead, n + 1])
 
 
 def encode_run(run, use_dict=True):
@@ -116,8 +126,8 @@ def encode_run(run, use_dict=True):
         best[i] = (len(b) + best[i + 1][0], b + best[i + 1][1])
         for k in range(2, min(longest, n - i) + 1):
             code = words.get(run[i:i + k])
-            if code and 1 + best[i + k][0] < best[i][0]:
-                best[i] = (1 + best[i + k][0], bytes([code]) + best[i + k][1])
+            if code and len(code) + best[i + k][0] < best[i][0]:
+                best[i] = (len(code) + best[i + k][0], code + best[i + k][1])
     return best[0][1]
 
 
@@ -139,6 +149,20 @@ def encode(text, use_dict=True):
         out += bytes([code]) + args
 
 
+spilled = []  # whole encoded strings that tools/insert.py keeps in the slots after the dictionary
+
+
+def can_spill():
+    return len(load_dict()) + len(spilled) < DICT_MAX
+
+
+def spill(data):
+    """Move an encoded string into the font file; returns the string that draws it."""
+    assert data[0] == VWF and len(spilled) < DICT_MAX - len(load_dict())
+    spilled.append(data[1:])
+    return bytes([VWF]) + dict_code(len(load_dict()) + len(spilled) - 1)
+
+
 def font_blob(half_font):
     """DATAMAIN.BIN[2] with the English font and dictionary appended."""
     assert len(half_font) == F_WIDTH
@@ -148,24 +172,26 @@ def font_blob(half_font):
     for _, rows in g:
         blob += struct.pack(">12H", *rows)
     assert len(blob) == F_DICT
-    offs, strings = [], bytearray()
-    for w in load_dict() + [""] * (DICT_MAX - len(load_dict())):
-        offs.append(2 * DICT_MAX + len(strings))
-        strings += b"".join(map(plain, w)) + b"\0"
-    blob += struct.pack(f"<{DICT_MAX}H", *offs) + strings
+    offs, strings = [2 * DICT_SLOTS] * DICT_SLOTS, bytearray(b"\0")
+    for i, w in enumerate([b"".join(map(plain, w)) for w in load_dict()] + spilled):
+        slot = i if i < DICT_SHORT else i + 1 + (i - DICT_SHORT) // 63  # trail byte 0 would end the string
+        offs[slot] = 2 * DICT_SLOTS + len(strings)
+        strings += w + b"\0"
+    blob += struct.pack(f"<{DICT_SLOTS}H", *offs) + strings
     return bytes(blob.ljust((len(blob) + 3) & ~3, b"\0"))
 
 
 def build_dict(runs):
     """Greedy: repeatedly take the substring that saves most, replacing it by a separator."""
     runs, words = collections.Counter(runs), []
-    while len(words) < DICT_MAX:
+    while len(words) < DICT_WORDS:
         count = collections.Counter()
         for run, n in runs.items():
             for i in range(len(run)):
                 for k in range(2, min(14, len(run) - i) + 1):
                     count[run[i:i + k]] += n
-        word, save = max(((w, (n - 1) * (len(w) - 1) - 2) for w, n in count.items()), key=lambda t: (t[1], t[0]))
+        size = 1 if len(words) < DICT_SHORT else 2
+        word, save = max(((w, (n - 1) * (len(w) - size) - 2) for w, n in count.items()), key=lambda t: (t[1], t[0]))
         if save < 1:
             break
         words.append(word)
@@ -178,6 +204,15 @@ def build_dict(runs):
     return words
 
 
+def runs():
+    """The English text between control codes. The files with no room to grow count TIGHT times."""
+    for e in script_entries():
+        if e["en"] and e["status"] != "data":
+            for part in TOKEN_RE.sub("\0", e["en"]).split("\0"):
+                if part:
+                    yield from [part] * TIGHT.get(e["id"].split("_")[0], 1)
+
+
 def script_entries():
     for path in sorted((ROOT / "script").glob("*.json")):
         yield from json.loads(path.read_text(encoding="utf-8"))
@@ -185,8 +220,7 @@ def script_entries():
 
 if __name__ == "__main__":
     if sys.argv[1:] == ["dict"]:
-        words = build_dict(r for e in script_entries() if e["en"] and e["status"] != "data"
-                           for r in TOKEN_RE.split(e["en"]) if r)
+        words = build_dict(runs())
         DICT.write_text("".join(json.dumps(w, ensure_ascii=False) + "\n" for w in words), encoding="utf-8",
                         newline="\n")
         print(len(words), "entries")

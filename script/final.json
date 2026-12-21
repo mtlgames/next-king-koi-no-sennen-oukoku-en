@@ -79,7 +79,7 @@
    }
   ],
   "jp": "ではこれより{hsp}王様選挙を執り行う{half}!",
-  "en": "",
+  "en": "And now, let the Royal Election begin!",
   "status": "todo"
  },
  {
@@ -99,7 +99,7 @@
    }
   ],
   "jp": "有権者の{hsp}女の子たちは{nl}ひとりずつ{hsp}わしの前へ来なさい",
-  "en": "",
+  "en": "Girls, you're the voters! Step up before me, one at a time.",
   "status": "todo"
  },
  {
@@ -119,7 +119,7 @@
    }
   ],
   "jp": "そして{hsp}王様にふさわしいと思う{nl}{macro:01}の名を{hsp}告げるのじゃ{half}!",
-  "en": "",
+  "en": "Then tell me the name of the prince you think is fit to be king!",
   "status": "todo"
  },
  {
@@ -139,7 +139,7 @@
    }
   ],
   "jp": "うーむ{half}、同票{full}か{ellip}{hsp}これは困ったぞよ{nl}{kata}サイコロ{hira}でも振って{hsp}さっさと{nl}決めてしまいたい{hsp}ところじゃが{ellip}",
-  "en": "",
+  "en": "Hmmm, a tie, eh…? Now this is a pickle. I'd love to just roll some dice and be done with it, but…",
   "status": "todo"
  },
  {
@@ -159,7 +159,7 @@
    }
   ],
   "jp": "面倒くさいが{hsp}決戦投票じゃ{half}!",
-  "en": "",
+  "en": "It's a nuisance, but we'll have a runoff vote!",
   "status": "todo"
  },
  {
@@ -179,7 +179,7 @@
    }
   ],
   "jp": "そこで女の子たちに{hsp}お願いがある",
-  "en": "",
+  "en": "Now, girls, I've a favor to ask of you.",
   "status": "todo"
  },
  {
@@ -199,7 +199,7 @@
    }
   ],
   "jp": "前の投票では{hsp}評価しなかった{nl}{macro:01}たちの{hsp}違う面を{nl}なるべく{hsp}見てやってくれ！",
-  "en": "",
+  "en": "Do try your best to look at the sides of the princes you didn't give them credit for in the last vote!",
   "status": "todo"
  },
  {
@@ -219,7 +219,7 @@
    }
   ],
   "jp": "では今一度{hsp}王様選挙を執り行う！",
-  "en": "",
+  "en": "Then, once again, let the Royal Election begin!",
   "status": "todo"
  },
  {
@@ -239,7 +239,7 @@
    }
   ],
   "jp": "うむ{half}、同票{full}であるな！",
-  "en": "",
+  "en": "Mm-hmm, it's a tie, all right!",
   "status": "todo"
  },
  {
@@ -259,7 +259,7 @@
    }
   ],
   "jp": "こんなこともあろうかと{hsp}思い{nl}十三人目の有権者を{hsp}おまえたちに{nl}内緒で{hsp}用意しておったのだぞよ",
-  "en": "",
+  "en": "I had a feeling this might happen, so I went and got a thirteenth voter ready, and kept it a secret from you lads!",
   "status": "todo"
  },
  {
@@ -279,7 +279,7 @@
    }
   ],
   "jp": "実はお忍びで{hsp}隣の国の次期女王様が{nl}我が国に{hsp}ご遊学中でな",
-  "en": "",
+  "en": "The truth is, the next queen of the neighboring country has been studying here in our kingdom incognito, you see.",
   "status": "todo"
  },
  {
@@ -299,7 +299,7 @@
    }
   ],
   "jp": "彼女なら{hsp}最後の一票を{nl}投じるにふさわしい{hsp}人物じゃ！",
-  "en": "",
+  "en": "There's no one more fit to cast the final vote!",
   "status": "todo"
  },
  {
@@ -319,7 +319,7 @@
    }
   ],
   "jp": "では{hsp}紹介しよう！",
-  "en": "",
+  "en": "Now, allow me to introduce her!",
   "status": "todo"
  },
  {
@@ -339,7 +339,7 @@
    }
   ],
   "jp": "{kata}アンゼリカ姫！{hsp}{hira}これへ{hsp}どうぞ！",
-  "en": "",
+  "en": "Princess Angelica! Come right this way!",
   "status": "todo"
  },
  {
@@ -359,7 +359,7 @@
    }
   ],
   "jp": "よって{hsp}次の王様は{half}、",
-  "en": "",
+  "en": "And so, our next king is…",
   "status": "todo"
  },
  {
@@ -379,7 +379,7 @@
    }
   ],
   "jp": "{prince}{macro:01}！{wait}",
-  "en": "",
+  "en": "Prince {prince}!{wait}",
   "status": "todo"
  },
  {
@@ -399,7 +399,7 @@
    }
   ],
   "jp": "決定じゃ！",
-  "en": "",
+  "en": "It's settled!",
   "status": "todo"
  },
  {
@@ -419,7 +419,7 @@
    }
   ],
   "jp": "では{half}、結果{full}を発表する！",
-  "en": "",
+  "en": "And now, I'll announce the results!",
   "status": "todo"
  },
  {
@@ -439,7 +439,7 @@
    }
   ],
   "jp": "{str}{macro:01}{half}、{int:00}票{full}！{wait}",
-  "en": "",
+  "en": "Votes for Prince {str}: {int:00}!{wait}",
   "status": "todo"
  },
  {
@@ -480,7 +480,7 @@
    }
   ],
   "jp": "先鋒は{half}、{prince}{macro:01}{full}！",
-  "en": "",
+  "en": "Leading the charge, Prince {prince}!",
   "status": "todo"
  },
  {
@@ -500,7 +500,7 @@
    }
   ],
   "jp": "突撃じゃ！",
-  "en": "",
+  "en": "Chaaarge!",
   "status": "todo"
  },
  {
@@ -520,7 +520,7 @@
    }
   ],
   "jp": "二番手は{half}、{prince}{macro:01}{full}！",
-  "en": "",
+  "en": "Second into the fray, Prince {prince}!",
   "status": "todo"
  },
  {
@@ -540,7 +540,7 @@
    }
   ],
   "jp": "若者は{half}、{kata}{full}チャレンジスピリット{hira}じゃ！",
-  "en": "",
+  "en": "Youth is all about the challenge spirit!",
   "status": "todo"
  },
  {
@@ -560,7 +560,7 @@
    }
   ],
   "jp": "三番手は{half}、{prince}{macro:01}{full}！",
-  "en": "",
+  "en": "Third into the fray, Prince {prince}!",
   "status": "todo"
  },
  {
@@ -580,7 +580,7 @@
    }
   ],
   "jp": "骨は{half}、拾{full}ってやるぞよ！",
-  "en": "",
+  "en": "If you fall, I'll gather up your bones, lad!",
   "status": "todo"
  },
  {
@@ -600,7 +600,7 @@
    }
   ],
   "jp": "しんがりは{half}、{prince}{macro:01}!",
-  "en": "",
+  "en": "Bringing up the rear, Prince {prince}!",
   "status": "todo"
  },
  {
@@ -620,7 +620,7 @@
    }
   ],
   "jp": "最後じゃ{half}、笑{full}わせてくれい！",
-  "en": "",
+  "en": "You're the last one, so give us a good laugh!",
   "status": "todo"
  },
  {
@@ -661,7 +661,7 @@
    }
   ],
   "jp": "冗談が{hsp}過ぎるぞよ{ellip}{nl}では{half}、{full}もう一度",
-  "en": "",
+  "en": "That joke goes too far, my boy… Now, let's try that again.",
   "status": "todo"
  },
  {
@@ -702,7 +702,7 @@
    }
   ],
   "jp": "{kata}カモミール嬢{hira}で{hsp}よいのじゃな？",
-  "en": "",
+  "en": "Miss Chamomile it is, eh?",
   "status": "todo"
  },
  {
@@ -722,7 +722,7 @@
    }
   ],
   "jp": "{kata}キャラウェイ嬢{hira}で{hsp}よいのじゃな？",
-  "en": "",
+  "en": "Miss Caraway it is, eh?",
   "status": "todo"
  },
  {
@@ -742,7 +742,7 @@
    }
   ],
   "jp": "{kata}コリアンダー嬢{hira}で{hsp}よいのじゃな？",
-  "en": "",
+  "en": "Miss Coriander it is, eh?",
   "status": "todo"
  },
  {
@@ -762,7 +762,7 @@
    }
   ],
   "jp": "{kata}アニス嬢{hira}で{hsp}よいのじゃな？",
-  "en": "",
+  "en": "Miss Anise it is, eh?",
   "status": "todo"
  },
  {
@@ -782,7 +782,7 @@
    }
   ],
   "jp": "{kata}ディル嬢{hira}で{hsp}よいのじゃな？",
-  "en": "",
+  "en": "Miss Dill it is, eh?",
   "status": "todo"
  },
  {
@@ -802,7 +802,7 @@
    }
   ],
   "jp": "{kata}フェンネル嬢{hira}で{hsp}よいのじゃな？",
-  "en": "",
+  "en": "Miss Fennel it is, eh?",
   "status": "todo"
  },
  {
@@ -822,7 +822,7 @@
    }
   ],
   "jp": "{kata}マレイン嬢{hira}で{hsp}よいのじゃな？",
-  "en": "",
+  "en": "Miss Myeline it is, eh?",
   "status": "todo"
  },
  {
@@ -842,7 +842,7 @@
    }
   ],
   "jp": "{kata}サフラン嬢{hira}で{hsp}よいのじゃな？",
-  "en": "",
+  "en": "Miss Saffron it is, eh?",
   "status": "todo"
  },
  {
@@ -862,7 +862,7 @@
    }
   ],
   "jp": "{kata}チコリ嬢{hira}で{hsp}よいのじゃな？",
-  "en": "",
+  "en": "Miss Chicory it is, eh?",
   "status": "todo"
  },
  {
@@ -882,7 +882,7 @@
    }
   ],
   "jp": "{kata}ローズマリー嬢{hira}で{hsp}よいのじゃな？",
-  "en": "",
+  "en": "Miss Rosemary it is, eh?",
   "status": "todo"
  },
  {
@@ -902,7 +902,7 @@
    }
   ],
   "jp": "{kata}ジンジャー嬢{hira}で{hsp}よいのじゃな？",
-  "en": "",
+  "en": "Miss Ginger it is, eh?",
   "status": "todo"
  },
  {
@@ -922,7 +922,7 @@
    }
   ],
   "jp": "{kata}クミン嬢{hira}で{hsp}よいのじゃな？",
-  "en": "",
+  "en": "Miss Cumin it is, eh?",
   "status": "todo"
  },
  {
@@ -942,7 +942,7 @@
    }
   ],
   "jp": "{kata}アンゼリカ姫{hira}で{hsp}よいのじゃな？",
-  "en": "",
+  "en": "Princess Angelica it is, eh?",
   "status": "todo"
  },
  {
@@ -962,7 +962,7 @@
    }
   ],
   "jp": "{kata}カモミール嬢{half}、返事{hira}{full}はいかに{half}!?",
-  "en": "",
+  "en": "Miss Chamomile, what is your answer!?",
   "status": "todo"
  },
  {
@@ -982,7 +982,7 @@
    }
   ],
   "jp": "{kata}キャラウェイ嬢{half}、返事{hira}{full}はいかに{half}!?",
-  "en": "",
+  "en": "Miss Caraway, what is your answer!?",
   "status": "todo"
  },
  {
@@ -1002,7 +1002,7 @@
    }
   ],
   "jp": "{kata}コリアンダー嬢{half}、返事{hira}{full}はいかに{half}!?",
-  "en": "",
+  "en": "Miss Coriander, what is your answer!?",
   "status": "todo"
  },
  {
@@ -1022,7 +1022,7 @@
    }
   ],
   "jp": "{kata}アニス嬢{half}、返事{hira}{full}はいかに{half}!?",
-  "en": "",
+  "en": "Miss Anise, what is your answer!?",
   "status": "todo"
  },
  {
@@ -1042,7 +1042,7 @@
    }
   ],
   "jp": "{kata}ディル嬢{half}、返事{hira}{full}はいかに{half}!?",
-  "en": "",
+  "en": "Miss Dill, what is your answer!?",
   "status": "todo"
  },
  {
@@ -1062,7 +1062,7 @@
    }
   ],
   "jp": "{kata}フェンネル嬢{half}、返事{hira}{full}はいかに{half}!?",
-  "en": "",
+  "en": "Miss Fennel, what is your answer!?",
   "status": "todo"
  },
  {
@@ -1082,7 +1082,7 @@
    }
   ],
   "jp": "{kata}マレイン嬢{half}、返事{hira}{full}はいかに{half}!?",
-  "en": "",
+  "en": "Miss Myeline, what is your answer!?",
   "status": "todo"
  },
  {
@@ -1102,7 +1102,7 @@
    }
   ],
   "jp": "{kata}サフラン嬢{half}、返事{hira}{full}はいかに{half}!?",
-  "en": "",
+  "en": "Miss Saffron, what is your answer!?",
   "status": "todo"
  },
  {
@@ -1122,7 +1122,7 @@
    }
   ],
   "jp": "{kata}チコリ嬢{half}、返事{hira}{full}はいかに{half}!?",
-  "en": "",
+  "en": "Miss Chicory, what is your answer!?",
   "status": "todo"
  },
  {
@@ -1142,7 +1142,7 @@
    }
   ],
   "jp": "{kata}ローズマリー嬢{half}、返事{hira}{full}はいかに{half}!?",
-  "en": "",
+  "en": "Miss Rosemary, what is your answer!?",
   "status": "todo"
  },
  {
@@ -1162,7 +1162,7 @@
    }
   ],
   "jp": "{kata}ジンジャー嬢{half}、返事{hira}{full}はいかに{half}!?",
-  "en": "",
+  "en": "Miss Ginger, what is your answer!?",
   "status": "todo"
  },
  {
@@ -1182,7 +1182,7 @@
    }
   ],
   "jp": "{kata}クミン嬢{half}、返事{hira}{full}はいかに{half}!?",
-  "en": "",
+  "en": "Miss Cumin, what is your answer!?",
   "status": "todo"
  },
  {
@@ -1202,7 +1202,7 @@
    }
   ],
   "jp": "{kata}アンゼリカ姫{half}、返事{hira}{full}はいかに{half}!?",
-  "en": "",
+  "en": "Princess Angelica, what is your answer!?",
   "status": "todo"
  },
  {
@@ -1222,7 +1222,7 @@
    }
   ],
   "jp": "{prince}{macro:01}よ{half}、{nl}投票{full}してくれた{hsp}女の子たちの期待を{nl}裏切らぬように{hsp}{kata}ガンバ{hira}れよ！",
-  "en": "",
+  "en": "Prince {prince}, my boy, do your best not to let down the girls who voted for you!",
   "status": "todo"
  },
  {
@@ -1242,7 +1242,7 @@
    }
   ],
   "jp": "わしも{hsp}ちょびっと期待しておるぞ！{nl}この国の未来は{half}、{full}おまえ次第じゃ！{nl}さーて{half}、{full}お楽しみは{half}、{full}これからじゃ！",
-  "en": "",
+  "en": "I'm expecting a teensy bit of you too! This country's future is up to you! Now then, the real fun starts here!",
   "status": "todo"
  },
  {
@@ -1262,7 +1262,7 @@
    }
   ],
   "jp": "{kata}ラブ・アタック・チャーンス！",
-  "en": "",
+  "en": "It's Love Attack Chaaance!",
   "status": "todo"
  },
  {
@@ -1282,7 +1282,7 @@
    }
   ],
   "jp": "自分に投票してくれた{hsp}女の子の中から{nl}これからは{half}、{full}お友だち以上の関係で{nl}おつきあいしてみたい{hsp}あの{kata}コ{hira}に{ellip}",
-  "en": "",
+  "en": "Among the girls who voted for you, there's that special one you'd like to be more than friends with from now on…",
   "status": "todo"
  },
  {
@@ -1302,7 +1302,7 @@
    }
   ],
   "jp": "{macro:01}たちよ{half}、意中{full}の女の子を{nl}ひとり指名するのじゃ！{hsp}そして見事{half}、{nl}{full}その熱い{kata}ハート{hira}を{hsp}射止めてみせい！",
-  "en": "",
+  "en": "Princes, name the one girl who has your heart! Then let's see you hit the bull's-eye and win hers!",
   "status": "todo"
  },
  {
@@ -1322,7 +1322,7 @@
    }
   ],
   "jp": "言っとくけど{half}、{full}ここで{kata}ハズ{hira}すと{nl}{kata}メチャメチャ{hira}かっこ悪いぞよ",
-  "en": "",
+  "en": "Mind you, if you miss here, you'll look like an absolute fool.",
   "status": "todo"
  },
  {
@@ -1342,7 +1342,7 @@
    }
   ],
   "jp": "ほんじゃ{half}、適当{full}に{kata}ガンバ{hira}るように！",
-  "en": "",
+  "en": "Well, do your best, more or less!",
   "status": "todo"
  },
  {
@@ -1362,7 +1362,7 @@
    }
   ],
   "jp": "さて本当のお楽しみは{half}、{full}ここからじゃ！{nl}予告通り{half}、{macro:01}{full}たちのお妃選びを{nl}ひきつづき{half}、執{full}り行うぞーよー！",
-  "en": "",
+  "en": "Now the real fun begins! As promised, we'll go right on to choosing the princes' briiides!",
   "status": "todo"
  },
  {
@@ -1382,7 +1382,7 @@
    }
   ],
   "jp": "女の子の皆さんには{half}、{full}このことは{nl}秘密にしておったゆえ{half}、{nl}{full}さぞや{half}、驚{full}かれたことじゃろう",
-  "en": "",
+  "en": "We kept this a secret from all you girls, so I expect it's given you quite a shock.",
   "status": "todo"
  },
  {
@@ -1402,7 +1402,7 @@
    }
   ],
   "jp": "だが案ずることは{half}、{full}ない！{nl}気にいらない男からの{hsp}{kata}プロポーズ{hira}など{nl}『{kata}ゴメンナサイ』{hira}じゃ",
-  "en": "",
+  "en": "But never you fear! If a man you don't fancy proposes, just tell him \"So sorry!\"",
   "status": "todo"
  },
  {
@@ -1422,7 +1422,7 @@
    }
   ],
   "jp": "たとえ{half}、{full}それが王様になる男でも{nl}{kata}イヤ{hira}なもんは{half}、{kata}{full}イヤ{hira}じゃ{nl}遠慮も容赦もいらん{half}、断{full}ればよい！",
-  "en": "",
+  "en": "Even if he's to be king, no means no, eh? Don't hold back, show no mercy, and turn him down!",
   "status": "todo"
  },
  {
@@ -1442,7 +1442,7 @@
    }
   ],
   "jp": "わしが許す！{hsp}許すぞよ！{nl}そのほうが{hsp}見ていて楽しいしな！",
-  "en": "",
+  "en": "I'll allow it! Oh yes, I'll allow it! It's more fun to watch that way, too!",
   "status": "todo"
  },
  {
@@ -1462,7 +1462,7 @@
    }
   ],
   "jp": "では{half}、{macro:01}{full}たちよ！{nl}自分の一生の伴侶に{hsp}ふさわしい{half}、{nl}{full}と思う女性を{hsp}心して選ぶがよい",
-  "en": "",
+  "en": "Now, princes! Choose with care the woman you think fit to be your partner for life.",
   "status": "todo"
  },
  {
@@ -1482,7 +1482,7 @@
    }
   ],
   "jp": "{prince}{macro:01}よ{ellip}{nl}おまえ{half}、{full}す{kata}ン{hira}ごく{kata}カッコ悪{hira}かったぞよ{nl}まだまだ{hsp}若いのお",
-  "en": "",
+  "en": "Prince {prince}, my boy… You looked sooo uncool just now. You're still wet behind the ears, eh?",
   "status": "todo"
  },
  {
@@ -1502,7 +1502,7 @@
    }
   ],
   "jp": "結婚なんて{kata}モノ{hira}は{half}、{nl}自分{full}を慕ってくれる相手と{hsp}するのが{nl}一番幸せなのだ",
-  "en": "",
+  "en": "When it comes to marriage, you're happiest with someone who adores you.",
   "status": "todo"
  },
  {
@@ -1522,7 +1522,7 @@
    }
   ],
   "jp": "ここは{half}、{full}わしに任せておけ！{nl}悪いようにはせん{nl}では結婚式を{hsp}楽しみにしておれ！",
-  "en": "",
+  "en": "Leave this to me! I won't steer you wrong. Now, look forward to your wedding!",
   "status": "todo"
  },
  {
@@ -1584,7 +1584,7 @@
    }
   ],
   "jp": "私は{hsp}未知なる{kata}モノ{hira}への好奇心と{nl}新しい価値を{hsp}受け入れる心の広さが{nl}王様には{hsp}必要と考えました",
-  "en": "",
+  "en": "I concluded that a king requires curiosity toward the unknown and a mind broad enough to accept new values.",
   "status": "todo"
  },
  {
@@ -1604,7 +1604,7 @@
    }
   ],
   "jp": "その条件を{hsp}{kata}パス{hira}したのは{nl}彼だけです{ellip}",
-  "en": "",
+  "en": "Only one man met those conditions…",
   "status": "todo"
  },
  {
@@ -1624,7 +1624,7 @@
    }
   ],
   "jp": "しかし{hsp}条件が厳しすぎたようです{nl}ふさわしい方は{nl}発見できませんでした{ellip}",
-  "en": "",
+  "en": "However, my conditions appear to have been too strict. No suitable specimen could be found…",
   "status": "todo"
  },
  {
@@ -1662,7 +1662,7 @@
    }
   ],
   "jp": "保留いたします",
-  "en": "",
+  "en": "I shall abstain.",
   "status": "todo"
  },
  {
@@ -1682,7 +1682,7 @@
    }
   ],
   "jp": "私は{hsp}{macro:00}たちの盾となり{nl}騎士の名に恥じない{hsp}死を迎えたいと{nl}ずっと{hsp}欲してきました",
-  "en": "",
+  "en": "I have long desired to become the princes' shield, and to meet a death that would not shame the name of knight.",
   "status": "todo"
  },
  {
@@ -1702,7 +1702,7 @@
    }
   ],
   "jp": "しかし{hsp}今はちがいます{ellip}",
-  "en": "",
+  "en": "But now, it is different…",
   "status": "todo"
  },
  {
@@ -1722,7 +1722,7 @@
    }
   ],
   "jp": "この方の{hsp}お役に立つために{nl}生きようと{hsp}決めました！",
-  "en": "",
+  "en": "I have resolved to live, that I may be of service to this man!",
   "status": "todo"
  },
  {
@@ -1742,7 +1742,7 @@
    }
   ],
   "jp": "私を{hsp}変えてくださったのは{ellip}",
-  "en": "",
+  "en": "The one who changed me is…",
   "status": "todo"
  },
  {
@@ -1762,7 +1762,7 @@
    }
   ],
   "jp": "しかし{hsp}私の命を捧げて{nl}悔いのない方は{hsp}残念ですが{nl}見つかりませんでした{ellip}",
-  "en": "",
+  "en": "Yet, to my regret, I have found no one for whom I could lay down my life without remorse…",
   "status": "todo"
  },
  {
@@ -1782,7 +1782,7 @@
    }
   ],
   "jp": "保留させていただきます",
-  "en": "",
+  "en": "Permit me to abstain.",
   "status": "todo"
  },
  {
@@ -1802,7 +1802,7 @@
    }
   ],
   "jp": "花や鳥を{hsp}愛する心の豊かさと{nl}その大切な{kata}モノ{hira}を{hsp}しっかりと{nl}守ることができる{hsp}力の裏づけ{ellip}",
-  "en": "",
+  "en": "A heart rich enough to love the flowers and the birds, and the strength to keep those precious things safe…",
   "status": "todo"
  },
  {
@@ -1822,7 +1822,7 @@
    }
   ],
   "jp": "王様には{hsp}その両方が求められる{half}、{nl}私{full}には{hsp}そんな気がいたしました",
-  "en": "",
+  "en": "It seemed to me that a king needs both.",
   "status": "todo"
  },
  {
@@ -1842,7 +1842,7 @@
    }
   ],
   "jp": "ですから{hsp}私が推薦するのは{ellip}",
-  "en": "",
+  "en": "And so, the one I recommend is…",
   "status": "todo"
  },
  {
@@ -1862,7 +1862,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}王様に{nl}三つに折られた紙を{hsp}差し出した{wait}{page}王様が{hsp}紙を開くと{nl}自信に満ちた伸びやかな字で{hsp}三行{half}、{nl}{full}こう記されていた{ellip}∥{wait}",
-  "en": "",
+  "en": "Coriander held out a sheet of paper, folded in three, to the king.{wait}{page}The king opened it. There, in three lines of flowing, confident handwriting, it said…!!{wait}",
   "status": "todo"
  },
  {
@@ -1882,7 +1882,7 @@
    }
   ],
   "jp": "{prince}{macro:00}を{nl}次の王様に{hsp}推薦いたします{half}。{nl}{full}　　　{kata}コリアンダー{half}・{full}ウォータークレス{wait}",
-  "en": "",
+  "en": "I recommend Prince {prince} to be our next king.{wait}{page}Coriander Watercress{wait}",
   "status": "todo"
  },
  {
@@ -1902,7 +1902,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}王様に{nl}三つに折られた紙を{hsp}差し出した{wait}{page}王様が{hsp}紙を開くと{nl}美しく迷いのない字で{hsp}二行{half}、{nl}{full}こう記されていた{ellip}∥{wait}",
-  "en": "",
+  "en": "Coriander held out a sheet of paper, folded in three, to the king.{wait}{page}The king opened it. There, in two lines of beautiful, unwavering handwriting, it said…!!{wait}",
   "status": "todo"
  },
  {
@@ -1922,7 +1922,7 @@
    }
   ],
   "jp": "保留いたします{half}。{nl}{nl}{full}　　　{kata}コリアンダー{half}・{full}ウォータークレス{wait}",
-  "en": "",
+  "en": "I abstain.{wait}{page}Coriander Watercress{wait}",
   "status": "todo"
  },
  {
@@ -1942,7 +1942,7 @@
    }
   ],
   "jp": "人は{hsp}苦境のときこそ{nl}真価を{hsp}問われるものだと{nl}気づかせて{hsp}いただきました",
-  "en": "",
+  "en": "I have been made to realize that it is in times of hardship that one's true worth is tested.",
   "status": "todo"
  },
  {
@@ -1962,7 +1962,7 @@
    }
   ],
   "jp": "たぶん{hsp}この方なら{nl}たとえ{hsp}すべてを失っても{nl}光り輝いて{hsp}いらっしゃるはずです",
-  "en": "",
+  "en": "I believe that this gentleman would go on shining brilliantly, even were he to lose everything.",
   "status": "todo"
  },
  {
@@ -1982,7 +1982,7 @@
    }
   ],
   "jp": "この国の{hsp}未来を託せる{nl}王様に{hsp}ふさわしい方は{ellip}",
-  "en": "",
+  "en": "The one fit to be king, to whom we can entrust this country's future, is…",
   "status": "todo"
  },
  {
@@ -2002,7 +2002,7 @@
    }
   ],
   "jp": "ただ{hsp}この国の未来を託すには{nl}まだ{hsp}いささか{nl}不安が{hsp}残りますので{ellip}",
-  "en": "",
+  "en": "However, I do still have some slight misgivings about entrusting this country's future to anyone…",
   "status": "todo"
  },
  {
@@ -2022,7 +2022,7 @@
    }
   ],
   "jp": "何者にも負けない強さを{hsp}もちながら{nl}それを{hsp}いたずらに{nl}誇示することもない{ellip}",
-  "en": "",
+  "en": "Um… someone with the strength to lose to nobody… but who never flaunts it for no reason…",
   "status": "todo"
  },
  {
@@ -2042,7 +2042,7 @@
    }
   ],
   "jp": "そんな王様が{hsp}治めてくだされば{nl}この国も{hsp}安泰です",
-  "en": "",
+  "en": "If a king like that ruled over us… I think this country would be safe, too.",
   "status": "todo"
  },
  {
@@ -2062,7 +2062,7 @@
    }
   ],
   "jp": "適任の方が{hsp}いらっしゃいます！{nl}その人の名は{ellip}",
-  "en": "",
+  "en": "Th-there is someone who's right for it! His name is…",
   "status": "todo"
  },
  {
@@ -2082,7 +2082,7 @@
    }
   ],
   "jp": "でも今回は{hsp}適任と思える方が{nl}おふたりも{hsp}いらっしゃいまして{nl}絞り切れませんでした{ellip}",
-  "en": "",
+  "en": "But, um, this time there were two people I thought were right for it… and I couldn't narrow it down…",
   "status": "todo"
  },
  {
@@ -2102,7 +2102,7 @@
    }
   ],
   "jp": "保留します{half}、{full}すいません",
-  "en": "",
+  "en": "I abstain… I'm sorry.",
   "status": "todo"
  },
  {
@@ -2122,7 +2122,7 @@
    }
   ],
   "jp": "そばにいるだけで{hsp}人に希望を与える{nl}お陽様のような{hsp}暖かな方こそ{nl}王様にふさわしいなって{hsp}思います",
-  "en": "",
+  "en": "I think the right person to be king is somebody warm like the sun, who gives people hope just by being near!",
   "status": "todo"
  },
  {
@@ -2142,7 +2142,7 @@
    }
   ],
   "jp": "だから{ellip}",
-  "en": "",
+  "en": "So…",
   "status": "todo"
  },
  {
@@ -2162,7 +2162,7 @@
    }
   ],
   "jp": "私が{hsp}選んだのは{nl}笑顔が{hsp}一番{kata}ステキ{hira}な方{ellip}！",
-  "en": "",
+  "en": "The one I chose is the person with the most wonderful smile of all…!",
   "status": "todo"
  },
  {
@@ -2182,7 +2182,7 @@
    }
   ],
   "jp": "{kata}ヘンリー王様！",
-  "en": "",
+  "en": "King Henry!",
   "status": "todo"
  },
  {
@@ -2202,7 +2202,7 @@
    }
   ],
   "jp": "引退なんて{hsp}お考えにならず{nl}末長く{hsp}私たちの王様でいてください{nl}{ellip}という{kata}コト{hira}なので",
-  "en": "",
+  "en": "Please don't even think of retiring, and stay our king for ever and ever! …So, well, that means…",
   "status": "todo"
  },
  {
@@ -2222,7 +2222,7 @@
    }
   ],
   "jp": "私は{hsp}保留します",
-  "en": "",
+  "en": "I abstain!",
   "status": "todo"
  },
  {
@@ -2242,7 +2242,7 @@
    }
   ],
   "jp": "自分が血を流すことも{hsp}恐れず{nl}何もかも抱きとめられる{hsp}{kata}フトコロ{hira}の{nl}でっかさに{hsp}感腹しました！",
-  "en": "",
+  "en": "He ain't afraid to shed his own blood, and he's got a heart so big he can take in anything. I was floored, sir!",
   "status": "todo"
  },
  {
@@ -2262,7 +2262,7 @@
    }
   ],
   "jp": "{kata}オレ{ellip}{hsp}{hira}じゃなくて{half}、{nl}私{full}なんかより{hsp}ずっと強い人です{nl}男はこうでなきゃ！{hsp}って思います",
-  "en": "",
+  "en": "He's way stronger than m'self… I mean, than I am! That's how a man oughta be, if ya ask me!",
   "status": "todo"
  },
  {
@@ -2282,7 +2282,7 @@
    }
   ],
   "jp": "{kata}オレ{half}、{hira}{full}この人なら{hsp}ついていきます！{nl}その方の名は{ellip}",
-  "en": "",
+  "en": "Him, I'd follow anywhere! And his name is…",
   "status": "todo"
  },
  {
@@ -2302,7 +2302,7 @@
    }
   ],
   "jp": "でも{hsp}はっきり言わしてもらうと{nl}王様って{kata}ガラ{hira}じゃないです{half}、{full}その人！{nl}だから{ellip}",
-  "en": "",
+  "en": "But if ya want it straight, he just ain't cut out to be king, that guy! So…",
   "status": "todo"
  },
  {
@@ -2322,7 +2322,7 @@
    }
   ],
   "jp": "保留します！",
-  "en": "",
+  "en": "I abstain!",
   "status": "todo"
  },
  {
@@ -2342,7 +2342,7 @@
    }
   ],
   "jp": "どんなときでも{hsp}一緒にいるだけで{nl}まわりを元気に{hsp}しちゃうような{nl}そんな人が{hsp}私は好きです",
-  "en": "",
+  "en": "I like the kind of person who cheers up everyone around him just by being there, no matter what!",
   "status": "todo"
  },
  {
@@ -2362,7 +2362,7 @@
    }
   ],
   "jp": "悲しいことや{hsp}辛いことも{nl}ぜんぶ優しさに変えて{hsp}生きていく{half}、{nl}{full}それが{hsp}真の勇気です！",
-  "en": "",
+  "en": "Turning all the sad things and painful things into kindness, and living on… That's what real courage is!",
   "status": "todo"
  },
  {
@@ -2382,7 +2382,7 @@
    }
   ],
   "jp": "私が心から{hsp}信頼を{nl}寄せているのは{hsp}この方だけ{ellip}",
-  "en": "",
+  "en": "There's only one person I trust from the bottom of my heart…",
   "status": "todo"
  },
  {
@@ -2402,7 +2402,7 @@
    }
   ],
   "jp": "でも{hsp}{macro:00}たちって{nl}皆さん{half}、{full}そういう方なんですよね{nl}{kata}ホント{hsp}困{hira}っちゃっう{ellip}",
-  "en": "",
+  "en": "But all of you princes are like that, aren't you? Gosh, what's a girl to dooo…",
   "status": "todo"
  },
  {
@@ -2422,7 +2422,7 @@
    }
   ],
   "jp": "保留しまーす",
-  "en": "",
+  "en": "I'm abstaaaining!",
   "status": "todo"
  },
  {
@@ -2442,7 +2442,7 @@
    }
   ],
   "jp": "難しい{kata}コト{half}、{hira}{full}よくわかんないし{kata}ィ",
-  "en": "",
+  "en": "I don't, like, really get the hard stuffff…",
   "status": "todo"
  },
  {
@@ -2462,7 +2462,7 @@
    }
   ],
   "jp": "{macro:00}たちみんな{hsp}親切だし{kata}ィ",
-  "en": "",
+  "en": "And, like, all the princes are super niiice…",
   "status": "todo"
  },
  {
@@ -2482,7 +2482,7 @@
    }
   ],
   "jp": "どなたが{hsp}王様になられたって{nl}それなりに{hsp}大丈夫だと{nl}私なんか{hsp}思っちゃいますけど{ellip}",
-  "en": "",
+  "en": "So, like, whichever one gets to be king, I kinda figure it'll turn out okay, more or less…",
   "status": "todo"
  },
  {
@@ -2502,7 +2502,7 @@
    }
   ],
   "jp": "でもそれじゃ{hsp}{kata}メチャ無責人間{hira}だし{kata}ィ{nl}私{hira}にとって{hsp}一番{kata}カッコ{hira}よかった{nl}{macro:00}に{hsp}一票入れまーす！",
-  "en": "",
+  "en": "But that'd be, like, totally irresponsible, so I'm giving my vote to the prince I thought was the coolest!",
   "status": "todo"
  },
  {
@@ -2522,7 +2522,7 @@
    }
   ],
   "jp": "私のお気に入りは{hsp}この方{ellip}",
-  "en": "",
+  "en": "And my favorite is, like, this one…",
   "status": "todo"
  },
  {
@@ -2542,7 +2542,7 @@
    }
   ],
   "jp": "だから{hsp}みんなで決めていいよ！{nl}{kata}サフラン{half}、{hira}{full}あ{kata}ン{hira}ぽ{kata}ン{hira}た{kata}ン{hira}だから{nl}わ{kata}ッ{hira}か{kata}ン{hira}なーい！{hsp}ってことで{ellip}",
-  "en": "",
+  "en": "So you can all decide! Saffron's a total airhead, so she's, like, \"I dunnooo!\" And that means…",
   "status": "todo"
  },
  {
@@ -2562,7 +2562,7 @@
    }
   ],
   "jp": "保留しちゃいま[7E]す",
-  "en": "",
+  "en": "I'm, like, gonna abstaaain!",
   "status": "todo"
  },
  {
@@ -2582,7 +2582,7 @@
    }
   ],
   "jp": "物事の本当の姿を{hsp}見極める{kata}チカラ{hira}は{nl}強さと思いやりから{hsp}生まれます",
-  "en": "",
+  "en": "The power to see things as they truly are is, um, born of strength and compassion, if I may say so.",
   "status": "todo"
  },
  {
@@ -2602,7 +2602,7 @@
    }
   ],
   "jp": "このふたつを{hsp}兼ね備えた方こそ{nl}国民の尊敬を{hsp}集める{nl}王様と{hsp}なられることでしょう",
-  "en": "",
+  "en": "He who possesses both of these shall surely become a king who commands the respect of all the people!",
   "status": "todo"
  },
  {
@@ -2622,7 +2622,7 @@
    }
   ],
   "jp": "私が選んだのは{hsp}この方{ellip}",
-  "en": "",
+  "en": "The one I have, um, humbly chosen is…",
   "status": "todo"
  },
  {
@@ -2642,7 +2642,7 @@
    }
   ],
   "jp": "四人の{macro:00}{half}、{full}それぞれに素晴らしく{nl}私のような田舎者には{hsp}甲乙の{nl}つけようが{hsp}なかった次第です{ellip}",
-  "en": "",
+  "en": "All four princes are so splendid, each in his own way, that a bumpkin such as I could not, um, rank one above another…",
   "status": "todo"
  },
  {
@@ -2662,7 +2662,7 @@
    }
   ],
   "jp": "申し訳{hsp}ありません！",
-  "en": "",
+  "en": "I am most terribly sorry!",
   "status": "todo"
  },
  {
@@ -2682,7 +2682,7 @@
    }
   ],
   "jp": "一生つきあうなら{hsp}こんな男が{nl}気楽でいいやっていう{hsp}それくらいの{nl}{kata}イイ加減{hira}さで{hsp}決めてみました",
-  "en": "",
+  "en": "I picked him pretty casually. If I'm with a man for life, one like this would be nice and easy, that's all.",
   "status": "todo"
  },
  {
@@ -2702,7 +2702,7 @@
    }
   ],
   "jp": "でも{hsp}男を見る目には{nl}けっこう{hsp}自信ありますから{nl}きっと当たりだと{hsp}思います",
-  "en": "",
+  "en": "But I'm rather confident in my eye for men, so I'm sure I've picked a winner, honey.",
   "status": "todo"
  },
  {
@@ -2722,7 +2722,7 @@
    }
   ],
   "jp": "じゃ{hsp}その方のお名前を{nl}申し上げます",
-  "en": "",
+  "en": "Well then, darlings, I'll tell you the gentleman's name.",
   "status": "todo"
  },
  {
@@ -2742,7 +2742,7 @@
    }
   ],
   "jp": "王様になりたいなら{hsp}なりたいで{nl}もっとみっともなく{hsp}{kata}ジタバタ{hira}して{nl}欲しかったと{hsp}思います",
-  "en": "",
+  "en": "If you want to be king, then I wish you'd squirmed and struggled for it a whole lot more shamelessly.",
   "status": "todo"
  },
  {
@@ -2762,7 +2762,7 @@
    }
   ],
   "jp": "手段を選んでる{hsp}余裕のある{nl}若い男なんて{hsp}ろくな{kata}モン{hira}じゃないし{nl}ちっとも{kata}セクシー{hira}じゃ{hsp}ありません",
-  "en": "",
+  "en": "A young man who can afford to be choosy about his methods is no good at all, honey, and not one bit sexy.",
   "status": "todo"
  },
  {
@@ -2782,7 +2782,7 @@
    }
   ],
   "jp": "きれい{kata}ゴト{hira}を{hsp}いくら並べてみても{nl}しょせん{hsp}絵に描いた{kata}モチ{hira}じゃ{nl}人間のおなかは{hsp}膨れやしない",
-  "en": "",
+  "en": "Line up all the pretty words ye like, dearie, it's still just pie in the sky. Won't fill a body's belly.",
   "status": "todo"
  },
  {
@@ -2802,7 +2802,7 @@
    }
   ],
   "jp": "みんなの夢を{hsp}ひとつずつ{nl}本物に変えてくれる{hsp}裁量がなきゃ{nl}人様の上に{hsp}立っちゃいけませんよ",
-  "en": "",
+  "en": "If ye haven't the knack for turnin' folks' dreams into the real thing, one by one, ye've no business standin' over 'em!",
   "status": "todo"
  },
  {
@@ -2822,7 +2822,7 @@
    }
   ],
   "jp": "あたしゃ{hsp}そういう{kata}エネルギー{hira}が{nl}いっぱいに{hsp}あふれてる方を{nl}一所懸命{hsp}捜したつもりです！",
-  "en": "",
+  "en": "I did my level best to hunt up somebody just burstin' with that kind of energy, I did!",
   "status": "todo"
  },
  {
@@ -2842,7 +2842,7 @@
    }
   ],
   "jp": "{kata}イチ押{hira}しは{hsp}{kata}ズバリ{hira}この方！",
-  "en": "",
+  "en": "My top pick, and no hagglin', is this one here!",
   "status": "todo"
  },
  {
@@ -2862,7 +2862,7 @@
    }
   ],
   "jp": "そういう意味じゃ{hsp}{macro:00}たちは{nl}あたしに{hsp}言わせりゃ{nl}まだまだ{hsp}甘ちゃんだねぇ",
-  "en": "",
+  "en": "By that measure, if ye ask me, you princes are still wet behind the ears.",
   "status": "todo"
  },
  {
@@ -2882,7 +2882,7 @@
    }
   ],
   "jp": "そんな尻の青い{hsp}坊ちゃんたちに{nl}大切な国の{kata}マツリゴト{hira}を{hsp}任せるほど{nl}あたしゃ{hsp}{kata}モウロク{hira}してないよ",
-  "en": "",
+  "en": "I ain't gone so senile that I'd trust the runnin' of our precious country to a bunch of greenhorn rich boys!",
   "status": "todo"
  },
  {
@@ -2902,7 +2902,7 @@
    }
   ],
   "jp": "保留するよ",
-  "en": "",
+  "en": "I'm abstainin', dearie.",
   "status": "todo"
  },
  {
@@ -2922,7 +2922,7 @@
    }
   ],
   "jp": "普通の日は{hsp}太陽の下で汗をかいて{nl}悲しい日は{hsp}{kata}ワンワン泣{hira}いて{nl}嬉しい日は{hsp}大口あけて笑って{ellip}",
-  "en": "",
+  "en": "Sweat under the sun on regular days, bawl your eyes out on sad days, laugh out loud on happy days…",
   "status": "todo"
  },
  {
@@ -2942,7 +2942,7 @@
    }
   ],
   "jp": "そんな当たり前のことを{hsp}ずっと{nl}{kata}ボク{hira}たちと一緒に{hsp}やってくださる{nl}人間くさい王様に{hsp}なってください",
-  "en": "",
+  "en": "Please be a king who's really human, one who'll keep doing all those everyday things right along with us!",
   "status": "todo"
  },
  {
@@ -2962,7 +2962,7 @@
    }
   ],
   "jp": "{kata}ボク{hira}の一票を{hsp}しっかり{nl}受け取ってね！",
-  "en": "",
+  "en": "Hey, make sure you catch this vote of mine!",
   "status": "todo"
  },
  {
@@ -2982,7 +2982,7 @@
    }
   ],
   "jp": "そういう{macro:00}を{hsp}捜してましたけど{ellip}{half} {nl}{full}なんていうか{ellip}{hsp}皆さん妙にお利口さんで{ellip}{nl}保留します",
-  "en": "",
+  "en": "I was looking for a prince like that, but… how do I put it… you're all weirdly well-behaved… so I abstain.",
   "status": "todo"
  },
  {
@@ -3002,7 +3002,7 @@
    }
   ],
   "jp": "いずれの{macro:00}も{hsp}一国を担うに{nl}ふさわしい器の{hsp}人物と{nl}お見受け{hsp}いたしました",
-  "en": "",
+  "en": "I have judged each of the princes to be a man of the caliber to shoulder a nation.",
   "status": "todo"
  },
  {
@@ -3022,7 +3022,7 @@
    }
   ],
   "jp": "しかし{hsp}隣の国の王となる私とともに{nl}とわに平和を{hsp}築いてくださると{nl}確信できたのは{hsp}おひとりです",
-  "en": "",
+  "en": "Yet there is only one who I am certain will build a lasting peace with me, the future ruler of the neighboring country.",
   "status": "todo"
  },
  {
@@ -3042,7 +3042,7 @@
    }
   ],
   "jp": "王様には{hsp}この方を{ellip}",
-  "en": "",
+  "en": "For king, I choose this man…",
   "status": "todo"
  },
  {
@@ -3140,7 +3140,7 @@
    }
   ],
   "jp": "ごめんなさい！",
-  "en": "",
+  "en": "My apologies!",
   "status": "todo"
  },
  {
@@ -3160,7 +3160,7 @@
    }
   ],
   "jp": "はっきり言います{half}、{kata}{full}イヤ{hira}です",
-  "en": "",
+  "en": "I shall be frank. I do not wish to.",
   "status": "todo"
  },
  {
@@ -3180,7 +3180,7 @@
    }
   ],
   "jp": "ご冗談が{hsp}過ぎますよ",
-  "en": "",
+  "en": "Your jest goes too far.",
   "status": "todo"
  },
  {
@@ -3200,7 +3200,7 @@
    }
   ],
   "jp": "申し訳ありません{nl}私{half}、心{full}に決めた方が{ellip}",
-  "en": "",
+  "en": "I'm so very sorry. There is someone my heart has already chosen…",
   "status": "todo"
  },
  {
@@ -3220,7 +3220,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}返事の代わりに{nl}{kata}ハープ{hira}を弾いた{wait}",
-  "en": "",
+  "en": "Instead of answering, Coriander played her harp.{wait}",
   "status": "todo"
  },
  {
@@ -3240,7 +3240,7 @@
    }
   ],
   "jp": "どうやら{hsp}{kata}ダメ{hira}なようだ{ellip}{wait}",
-  "en": "",
+  "en": "Apparently, that's a no…{wait}",
   "status": "todo"
  },
  {
@@ -3260,7 +3260,7 @@
    }
   ],
   "jp": "{kata}ゼンゼン相手{hira}に{nl}されてなかったようだ{ellip}{wait}",
-  "en": "",
+  "en": "Apparently, she never gave him a second thought…{wait}",
   "status": "todo"
  },
  {
@@ -3280,7 +3280,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}の視線は{nl}{c16:04}{macro:01}の方に{nl}なぜか{ellip}{hsp}なぜか{hsp}向けられている{wait}",
-  "en": "",
+  "en": "Coriander's gaze is, for some reason… for some reason, turned toward Prince {c16:04}.{wait}",
   "status": "todo"
  },
  {
@@ -3300,7 +3300,7 @@
    }
   ],
   "jp": "お断り致します",
-  "en": "",
+  "en": "I must decline.",
   "status": "todo"
  },
  {
@@ -3320,7 +3320,7 @@
    }
   ],
   "jp": "ごめん{kata}ケロ{ellip}",
-  "en": "",
+  "en": "So sorrribbit…",
   "status": "todo"
  },
  {
@@ -3340,7 +3340,7 @@
    }
   ],
   "jp": "私には{hsp}{kata}ジョン君{hira}がいるから{ellip}",
-  "en": "",
+  "en": "Um… I have John-kun, so…",
   "status": "todo"
  },
  {
@@ -3360,7 +3360,7 @@
    }
   ],
   "jp": "嬉しいですけど{nl}私より{hsp}もっとふさわしい方が{nl}いらっしゃるはずですよ",
-  "en": "",
+  "en": "I'm really happy, but I'm sure there's somebody out there who's a much better match for you!",
   "status": "todo"
  },
  {
@@ -3380,7 +3380,7 @@
    }
   ],
   "jp": "{kata}オレ？{hsp}ダメ{hira}だよ{half}、{kata}{full}オレ{hira}なんて！",
-  "en": "",
+  "en": "Me? No way, not somebody like me!",
   "status": "todo"
  },
  {
@@ -3400,7 +3400,7 @@
    }
   ],
   "jp": "すみません{nl}{kata}フィーリング{hira}が{hsp}ちょっとね{ellip}",
-  "en": "",
+  "en": "I'm sorry! The feeling's just not quite there…",
   "status": "todo"
  },
  {
@@ -3420,7 +3420,7 @@
    }
   ],
   "jp": "ごめんなさーい！{nl}だって{kata}ウチ{hira}が{hsp}{kata}メチャ遠{hira}いんだもん",
-  "en": "",
+  "en": "I'm sooo sorry! It's just, like, my home is super-duper far away.",
   "status": "todo"
  },
  {
@@ -3440,7 +3440,7 @@
    }
   ],
   "jp": "私には{hsp}資格がありません",
-  "en": "",
+  "en": "I am, um, not worthy of it.",
   "status": "todo"
  },
  {
@@ -3460,7 +3460,7 @@
    }
   ],
   "jp": "年下の方は{hsp}ちょっと{ellip}",
-  "en": "",
+  "en": "Younger men aren't quite my thing, honey…",
   "status": "todo"
  },
  {
@@ -3480,7 +3480,7 @@
    }
   ],
   "jp": "ごめんなさい{ellip}{nl}あの{ellip}",
-  "en": "",
+  "en": "I'm sorry… Um…",
   "status": "todo"
  },
  {
@@ -3500,7 +3500,7 @@
    }
   ],
   "jp": "お詫びと言っては{hsp}何ですが{half}、{nl}昔{full}やってた{kata}ポエム{hira}を{hsp}少しだけ{nl}やらせていただきます",
-  "en": "",
+  "en": "It's not much of an apology, but let me give you just a bit of the poetry I used to do.",
   "status": "todo"
  },
  {
@@ -3541,7 +3541,7 @@
    }
   ],
   "jp": "あなたに初めて会ったのは{hsp}冬の公園{nl}悲しいくらい{hsp}青い空に{nl}落ち葉の妖精が{hsp}踊ってた",
-  "en": "",
+  "en": "The day I first met you, in a winter park, the sky so blue it made me sad, fairies of fallen leaves were dancing.",
   "status": "todo"
  },
  {
@@ -3561,7 +3561,7 @@
    }
   ],
   "jp": "{kata}ジョギング{hira}するあなたの{hsp}白い息が{nl}朝陽に溶けて{hsp}私の髪に{nl}光の{kata}リボン{hira}を{hsp}結んでくれた",
-  "en": "",
+  "en": "You were jogging, and your white breath melted in the morning sun and tied a ribbon of light in my hair.",
   "status": "todo"
  },
  {
@@ -3581,7 +3581,7 @@
    }
   ],
   "jp": "{ellip}なーんてね！{nl}ちょっと{hsp}懐かしかったでしょ？",
-  "en": "",
+  "en": "…Just kidding, darling! Took you back a little, didn't it?",
   "status": "todo"
  },
  {
@@ -3601,7 +3601,7 @@
    }
   ],
   "jp": "私{half}、立派過{full}ぎる男には{hsp}興味がないの{nl}ごめんあそばせ",
-  "en": "",
+  "en": "I've no interest in men who are too impressive. Do forgive me, darling.",
   "status": "todo"
  },
  {
@@ -3621,7 +3621,7 @@
    }
   ],
   "jp": "それだけは{hsp}ご{kata}カンベン{hira}を！",
-  "en": "",
+  "en": "Hey, anything but that! Have mercy!",
   "status": "todo"
  },
  {
@@ -3641,7 +3641,7 @@
    }
   ],
   "jp": "身分が{hsp}ちがい過ぎますよ",
-  "en": "",
+  "en": "We're from two different worlds, dearie. It'd never do.",
   "status": "todo"
  },
  {
@@ -3661,7 +3661,7 @@
    }
   ],
   "jp": "じゃーまあ{half}、{full}お友だちから{nl}始めましょうか",
-  "en": "",
+  "en": "Oh, very well. Shall we begin as friends?",
   "status": "todo"
  },
  {
@@ -3681,7 +3681,7 @@
    }
   ],
   "jp": "別に{hsp}かまわないけど{half}、{nl}実験台{full}に{hsp}なってくれる？",
-  "en": "",
+  "en": "I don't particularly mind, but will you be my test subject?",
   "status": "todo"
  },
  {
@@ -3719,7 +3719,7 @@
    }
   ],
   "jp": "お友だちから{hsp}始めましょう",
-  "en": "",
+  "en": "Let us begin as friends.",
   "status": "todo"
  },
  {
@@ -3739,7 +3739,7 @@
    }
   ],
   "jp": "しょうが{hsp}ないですねぇ{ellip}{nl}後悔しても{hsp}知りませんよ",
-  "en": "",
+  "en": "You leave me little choice… Do not blame me if you come to regret it.",
   "status": "todo"
  },
  {
@@ -3759,7 +3759,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}返事の代わりに{nl}{kata}ハープ{hira}を弾いた{wait}",
-  "en": "",
+  "en": "Instead of answering, Coriander played her harp.{wait}",
   "status": "todo"
  },
  {
@@ -3779,7 +3779,7 @@
    }
   ],
   "jp": "どうやら{hsp}ＯＫのようだ！{wait}",
-  "en": "",
+  "en": "Apparently, that's a yes!{wait}",
   "status": "todo"
  },
  {
@@ -3799,7 +3799,7 @@
    }
   ],
   "jp": "「ご学友」ですのね{nl}光栄ですわ",
-  "en": "",
+  "en": "\"Schoolmates of the prince,\" is it? I am honored.",
   "status": "todo"
  },
  {
@@ -3819,7 +3819,7 @@
    }
   ],
   "jp": "はい{half}、喜{kata}{full}ケロ{hira}ん{kata}グェ！",
-  "en": "",
+  "en": "Yes, with plearrribbit! Grrbt!",
   "status": "todo"
  },
  {
@@ -3839,7 +3839,7 @@
    }
   ],
   "jp": "よ{half}、{full}よ{half}、{full}よろしく{ellip}",
-  "en": "",
+  "en": "P-p-pleased to… um…",
   "status": "todo"
  },
  {
@@ -3859,7 +3859,7 @@
    }
   ],
   "jp": "はい{half}、{full}こちらこそ{nl}よろしく{hsp}お願いします",
-  "en": "",
+  "en": "Yes! I'm the one who should be saying it! I'm in your care!",
   "status": "todo"
  },
  {
@@ -3879,7 +3879,7 @@
    }
   ],
   "jp": "友達から{hsp}始めよう{kata}ゼ！",
-  "en": "",
+  "en": "Let's start off as pals!",
   "status": "todo"
  },
  {
@@ -3899,7 +3899,7 @@
    }
   ],
   "jp": "俺？{hsp}まっ{hsp}いいけど{kata}サ{nl}照{hira}れるなあ{ellip}",
-  "en": "",
+  "en": "Me? Well, I guess I don't mind… Aw, you're makin' me blush…",
   "status": "todo"
  },
  {
@@ -3919,7 +3919,7 @@
    }
   ],
   "jp": "お友だちから{hsp}始めましょ",
-  "en": "",
+  "en": "Let's start out as friends!",
   "status": "todo"
  },
  {
@@ -3939,7 +3939,7 @@
    }
   ],
   "jp": "お友だちから{hsp}始めましょうね",
-  "en": "",
+  "en": "Let's start out as friends, okay?",
   "status": "todo"
  },
  {
@@ -3959,7 +3959,7 @@
    }
   ],
   "jp": "もちろん{hsp}ＯＫよ！{nl}だって{hsp}{macro:00}の友だちなんて{nl}超{kata}メズラ{half}・{full}カッコイイ{hira}もん！",
-  "en": "",
+  "en": "Like, of course it's OK! I mean, being friends with a prince is totally rare and super cool!",
   "status": "todo"
  },
  {
@@ -3979,7 +3979,7 @@
    }
   ],
   "jp": "お友だちから{hsp}お願いいたします",
-  "en": "",
+  "en": "If it please you, um, might we begin as friends?",
   "status": "todo"
  },
  {
@@ -3999,7 +3999,7 @@
    }
   ],
   "jp": "はい{half}、仰{full}せつかりました",
-  "en": "",
+  "en": "Yes! I humbly accept this charge!",
   "status": "todo"
  },
  {
@@ -4019,7 +4019,7 @@
    }
   ],
   "jp": "あら{half}、{full}お安い御用よ{nl}でも{hsp}本当にお友だちでいいの？",
-  "en": "",
+  "en": "Oh, that's easy enough, honey. But are you really sure you just want to be friends?",
   "status": "todo"
  },
  {
@@ -4039,7 +4039,7 @@
    }
   ],
   "jp": "気が向いたら{hsp}店に飲みにいらして{nl}いつでも{hsp}大歓迎よ！",
-  "en": "",
+  "en": "Drop by the tavern for a drink when you're in the mood, darling. You're welcome anytime!",
   "status": "todo"
  },
  {
@@ -4065,7 +4065,7 @@
    }
   ],
   "jp": "お友だちから{hsp}始めようね！",
-  "en": "",
+  "en": "Let's start off as friends, dearie!",
   "status": "todo"
  },
  {
@@ -4085,7 +4085,7 @@
    }
   ],
   "jp": "あたしゃ{hsp}昔から{macro:00}の{nl}お友だちになるのが{hsp}夢でねぇ{nl}ほんに{hsp}嬉しいよ",
-  "en": "",
+  "en": "Makin' friends with a prince has been my dream since way back, it has. I'm tickled pink!",
   "status": "todo"
  },
  {
@@ -4105,7 +4105,7 @@
    }
   ],
   "jp": "いいよ！{nl}でもこれからも{hsp}秘宝集め{half}、{nl}手伝{full}ってね！",
-  "en": "",
+  "en": "Sure! But you gotta keep helping me hunt for treasures, okay?",
   "status": "todo"
  },
  {
@@ -4125,7 +4125,7 @@
    }
   ],
   "jp": "えー{kata}ッ{half}、私{full}ィ？{nl}頭{hira}が{hsp}おかしくな{ellip}{half}!?",
-  "en": "",
+  "en": "Whaaat, me? Have you lost your mi…!?",
   "status": "todo"
  },
  {
@@ -4145,7 +4145,7 @@
    }
   ],
   "jp": "あああああ∥{nl}きっと{hsp}あのときの薬のせいだわ",
-  "en": "",
+  "en": "Aaaaaah!! It must be the drug from that other time.",
   "status": "todo"
  },
  {
@@ -4165,7 +4165,7 @@
    }
   ],
   "jp": "責任を取らせて{hsp}いただきます{nl}結婚でも{hsp}何でもします！",
-  "en": "",
+  "en": "I shall take full responsibility. Marriage or whatever else you like!",
   "status": "todo"
  },
  {
@@ -4185,7 +4185,7 @@
    }
   ],
   "jp": "ちょうど{hsp}よかったわ！",
-  "en": "",
+  "en": "How very convenient!",
   "status": "todo"
  },
  {
@@ -4205,7 +4205,7 @@
    }
   ],
   "jp": "{prince}{macro:00}に似た{hsp}人間が{nl}あと数{kata}サンプル{hira}いれば{hsp}便利だなって{nl}考えていたところ{hsp}だったの",
-  "en": "",
+  "en": "I was just thinking how handy it would be to have a few more samples of humans resembling you, Prince {prince}.",
   "status": "todo"
  },
  {
@@ -4225,7 +4225,7 @@
    }
   ],
   "jp": "まかせて{half}! 二{kata}{full}ケタ{hira}は{hsp}いけるわ！",
-  "en": "",
+  "en": "Leave it to me! I can manage a two-digit number!",
   "status": "todo"
  },
  {
@@ -4266,7 +4266,7 @@
    }
   ],
   "jp": "いつまでも{hsp}そばにおいてください",
-  "en": "",
+  "en": "Please let me stay by your side for ever and ever!",
   "status": "todo"
  },
  {
@@ -4286,7 +4286,7 @@
    }
   ],
   "jp": "こちらこそ{hsp}よろしくお願いします",
-  "en": "",
+  "en": "I'm the one who should be asking you! Please take good care of me!",
   "status": "todo"
  },
  {
@@ -4306,7 +4306,7 @@
    }
   ],
   "jp": "はい{ellip}{hsp}お受け致します",
-  "en": "",
+  "en": "Yes… I accept.",
   "status": "todo"
  },
  {
@@ -4326,7 +4326,7 @@
    }
   ],
   "jp": "あの{ellip}{hsp}その{ellip}",
-  "en": "",
+  "en": "Um… well…",
   "status": "todo"
  },
  {
@@ -4346,7 +4346,7 @@
    }
   ],
   "jp": "ふつ{kata}ツツツツ{ellip}{hira}つか者ですが{nl}どうかよろしく{hsp}お願いします",
-  "en": "",
+  "en": "I'm inex-ex-ex-ex…perienced in so many ways, but… p-please take good care of me…",
   "status": "todo"
  },
  {
@@ -4366,7 +4366,7 @@
    }
   ],
   "jp": "私{ellip}？{nl}夢みたい{ellip}{nl}私{half}、{full}しあわせ者です！",
-  "en": "",
+  "en": "Me…? It is like a dream… I am, um, the luckiest girl alive!",
   "status": "todo"
  },
  {
@@ -4386,7 +4386,7 @@
    }
   ],
   "jp": "とっても嬉しい！{nl}生まれてきて{hsp}よかった！",
-  "en": "",
+  "en": "I am so very happy! I am glad I was born!",
   "status": "todo"
  },
  {
@@ -4406,7 +4406,7 @@
    }
   ],
   "jp": "俺{ellip}？",
-  "en": "",
+  "en": "Me…?",
   "status": "todo"
  },
  {
@@ -4426,7 +4426,7 @@
    }
   ],
   "jp": "本当に{hsp}俺？{nl}本当に本当に本当に{hsp}俺でいいの？",
-  "en": "",
+  "en": "Ya really mean me? Really, really, REALLY sure ya want me?",
   "status": "todo"
  },
  {
@@ -4446,7 +4446,7 @@
    }
   ],
   "jp": "絶対だな！{nl}男に{hsp}二言はないな！",
-  "en": "",
+  "en": "Ya swear it!? A man don't go back on his word, right!?",
   "status": "todo"
  },
  {
@@ -4466,7 +4466,7 @@
    }
   ],
   "jp": "やった{kata}ゼ∥",
-  "en": "",
+  "en": "Hell yeah!!",
   "status": "todo"
  },
  {
@@ -4507,7 +4507,7 @@
    }
   ],
   "jp": "おめでとう{half}、{full}お姉ちゃん！{nl}それから{hsp}ただいま！",
-  "en": "",
+  "en": "Congratulations, Sis! Oh, and I'm home!",
   "status": "todo"
  },
  {
@@ -4527,7 +4527,7 @@
    }
   ],
   "jp": "皆さん{half}、姉{full}が{hsp}いつも{nl}お世話に{hsp}なっています",
-  "en": "",
+  "en": "Everybody, thank you for always looking after my sister!",
   "status": "todo"
  },
  {
@@ -4547,7 +4547,7 @@
    }
   ],
   "jp": "私{half}、{kata}{full}マレイン{hira}の妹の{nl}{kata}ミノネット{hira}でーす！{nl}「{kata}ミノン」{hira}って{hsp}呼んでね",
-  "en": "",
+  "en": "I'm Myeline's sister, Mignonetteee! Just call me \"Mignon,\" okay?",
   "status": "todo"
  },
  {
@@ -4567,7 +4567,7 @@
    }
   ],
   "jp": "お{half}、{full}おまえは{half}、誰{full}だ{half}!?{nl}俺{full}の妹の{kata}ミノン{hira}は{hsp}十二年前に{ellip}",
-  "en": "",
+  "en": "Wh-who the hell are you!? My sister Mignon, twelve years ago, she…",
   "status": "todo"
  },
  {
@@ -4587,7 +4587,7 @@
    }
   ],
   "jp": "そうよ{half}、十二年前{full}に{ellip}",
-  "en": "",
+  "en": "That's right, twelve years ago…",
   "status": "todo"
  },
  {
@@ -4607,7 +4607,7 @@
    }
   ],
   "jp": "外国へお勉強しに{hsp}行ったのよ{nl}だって{hsp}お姉ちゃんと一緒にいたら{nl}{kata}タンコブ{hira}だらけに{hsp}されちゃうもの",
-  "en": "",
+  "en": "I went to study in a foreign country! I mean, if I'd stayed with you, Sis, I'd have ended up covered in lumps!",
   "status": "todo"
  },
  {
@@ -4627,7 +4627,7 @@
    }
   ],
   "jp": "ところで{ellip}{hsp}{kata}ナニ{hira}よ{half}、{full}その幽霊でも{nl}見るような{hsp}目つきは{half}!?{nl}{full}まさか死んだとでも{hsp}思ってたの？",
-  "en": "",
+  "en": "By the way… what's with that look, like you've seen a ghost!? You didn't think I was dead, did you?",
   "status": "todo"
  },
  {
@@ -4647,7 +4647,7 @@
    }
   ],
   "jp": "ま{half}、{full}まさかあ{ellip}{hsp}{kata}ハ{half}、{full}ハ{half}、{full}ハハハ{ellip}{nl}縁起{hira}でもない{kata}ゼ{ellip}{nl}ワハハハ{ellip}{hsp}ワハハハハハハ{ellip}",
-  "en": "",
+  "en": "N-no way… Ha, ha, hahaha… Don't go sayin' unlucky stuff… Wahahaha… Wahahahahahaha…",
   "status": "todo"
  },
  {
@@ -4667,7 +4667,7 @@
    }
   ],
   "jp": "そうよね{half}、{full}いくら私が外国行きのこと{nl}{kata}パパ{hira}に{hsp}口止めしたからって{nl}そう簡単には{hsp}だまされないよね？",
-  "en": "",
+  "en": "Right! Even if I did make Papa promise not to tell about my trip abroad, you wouldn't be fooled that easily, huh?",
   "status": "todo"
  },
  {
@@ -4687,7 +4687,7 @@
    }
   ],
   "jp": "{kata}ミノン{hira}ちゃん{half}、今{full}の話{half}、{kata}{full}ホント？",
-  "en": "",
+  "en": "Mignon-chan, is that, like, for real?",
   "status": "todo"
  },
  {
@@ -4707,7 +4707,7 @@
    }
   ],
   "jp": "う{kata}ッ{hira}そー{half}!?",
-  "en": "",
+  "en": "No waaay!?",
   "status": "todo"
  },
  {
@@ -4727,7 +4727,7 @@
    }
   ],
   "jp": "{kata}マジ？{hsp}マジ？{hsp}マジィ{hira}なの{half}!?",
-  "en": "",
+  "en": "Serious? Serious? Like, SERIOUSLY!?",
   "status": "todo"
  },
  {
@@ -4747,7 +4747,7 @@
    }
   ],
   "jp": "{kata}サフラン{half}、超{full}カンゲキ∥{nl}涙[82][52]リットル{half}、{full}ドバー{hira}って感じ{kata}ィ！",
-  "en": "",
+  "en": "Saffron is, like, super-duper moved!! It's like three liters of tears, just gushing out!",
   "status": "todo"
  },
  {
@@ -4767,7 +4767,7 @@
    }
   ],
   "jp": "まさか{ellip}{half}!?",
-  "en": "",
+  "en": "It cannot be…!?",
   "status": "todo"
  },
  {
@@ -4787,7 +4787,7 @@
    }
   ],
   "jp": "あの{ellip}{hsp}少し考えさせてください",
-  "en": "",
+  "en": "Um… please allow me a little time to think.",
   "status": "todo"
  },
  {
@@ -4807,7 +4807,7 @@
    }
   ],
   "jp": "結婚ねぇ{ellip}",
-  "en": "",
+  "en": "Marriage, hmm…",
   "status": "todo"
  },
  {
@@ -4827,7 +4827,7 @@
    }
   ],
   "jp": "まあ{hsp}一度くらい{hsp}話の{kata}タネ{hira}に{nl}しておくのも{hsp}おもしろいかもね",
-  "en": "",
+  "en": "Well, it might be fun to try it once, just to have a story to tell.",
   "status": "todo"
  },
  {
@@ -4847,7 +4847,7 @@
    }
   ],
   "jp": "こっちには{hsp}断る理由はないわよ",
-  "en": "",
+  "en": "I've got no reason to say no, honey.",
   "status": "todo"
  },
  {
@@ -4867,7 +4867,7 @@
    }
   ],
   "jp": "だって{half} {prince}{macro:00}{full}に{nl}私{half}、惚{full}れてるもの",
-  "en": "",
+  "en": "After all, Prince {prince}, I'm in love with you.",
   "status": "todo"
  },
  {
@@ -4887,7 +4887,7 @@
    }
   ],
   "jp": "やったあ！",
-  "en": "",
+  "en": "Hot diggity!",
   "status": "todo"
  },
  {
@@ -4907,7 +4907,7 @@
    }
   ],
   "jp": "さっそく結婚式の準備しなきゃ！{nl}とりあえず{hsp}明日からは{ellip}",
-  "en": "",
+  "en": "Gotta get the weddin' ready right away! First off, startin' tomorrow, it's the…",
   "status": "todo"
  },
  {
@@ -4927,7 +4927,7 @@
    }
   ],
   "jp": "「婚約記念大感謝{kata}セール」{hira}だーい！",
-  "en": "",
+  "en": "\"Grand Engagement Thank-You Sale\"!",
   "status": "todo"
  },
  {
@@ -4947,7 +4947,7 @@
    }
   ],
   "jp": "え{kata}ッ？{hsp}ボク？",
-  "en": "",
+  "en": "Huh? Me?",
   "status": "todo"
  },
  {
@@ -4967,7 +4967,7 @@
    }
   ],
   "jp": "ああ{ellip}",
-  "en": "",
+  "en": "Ohh…",
   "status": "todo"
  },
  {
@@ -4987,7 +4987,7 @@
    }
   ],
   "jp": "ありがと{ellip}",
-  "en": "",
+  "en": "Thanks…",
   "status": "todo"
  },
  {
@@ -5007,7 +5007,7 @@
    }
   ],
   "jp": "私も大好きよ{half}、{full}お兄ちゃん！",
-  "en": "",
+  "en": "I love you too, big brother!",
   "status": "todo"
  },
  {
@@ -5027,7 +5027,7 @@
    }
   ],
   "jp": "ずっと{hsp}仲良しでいてね",
-  "en": "",
+  "en": "Let's be best buddies forever, okay?",
   "status": "todo"
  },
  {
@@ -5831,7 +5831,7 @@
    }
   ],
   "jp": "有権者の女の子たちの{hsp}心の内が{nl}そろそろ{hsp}気になる頃でしょう",
-  "en": "",
+  "en": "By now, you must be getting curious about what the voters are thinking deep down in their hearts, right?",
   "status": "todo"
  },
  {
@@ -5851,7 +5851,7 @@
    }
   ],
   "jp": "{ellip}というわけで{half}、{nl}{kata}{full}サフラン{hira}さんに{hsp}先週末時点での{nl}投票結果を{hsp}占ってもらったわ！",
-  "en": "",
+  "en": "…And so, I had Saffron-san divine the results of the vote as of last weekend!",
   "status": "todo"
  },
  {
@@ -5871,7 +5871,7 @@
    }
   ],
   "jp": "それでは{hsp}発表しまーす∥",
-  "en": "",
+  "en": "And now, here they aaare!!",
   "status": "todo"
  },
  {
@@ -5891,7 +5891,7 @@
    }
   ],
   "jp": "{nl}{str}お兄ちゃん{half} {int:00}票∥{wait}",
-  "en": "",
+  "en": "Votes for Big Brother {str}: {int:00}!!{wait}",
   "status": "todo"
  },
  {
@@ -5911,7 +5911,7 @@
    }
   ],
   "jp": "{nl}それとまだ決めてない人{half} {int:00}名∥{wait}",
-  "en": "",
+  "en": "And girls who haven't decided yet: {int:00}!!{wait}",
   "status": "todo"
  },
  {
@@ -5931,7 +5931,7 @@
    }
   ],
   "jp": "じゃ{half}、{full}お兄ちゃんたち{half}、{full}がんばってね！",
-  "en": "",
+  "en": "Well, good luck, big brothers!",
   "status": "todo"
  },
  {

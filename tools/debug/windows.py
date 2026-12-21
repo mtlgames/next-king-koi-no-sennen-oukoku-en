@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.append(str(ROOT / "tools"))
 import callers  # noqa: E402
 from extract import TARGETS, TREE  # noqa: E402
+from wider import patched  # noqa: E402
 
 CALLS = {
     0x800246EC: ("WIN+frame", 4), 0x800240F8: ("WIN", 4), 0x80028A50: ("DRAW", 2), 0x80028C94: ("PRINTF", 4),
@@ -50,7 +51,7 @@ class Window(tuple):
 def calls(stem):
     """Yields (function, address, name, arguments): numbers, Windows, or None."""
     _, rel, base, _, code = next(t for t in TARGETS if t[0] == stem)
-    buf = (TREE / rel).read_bytes()
+    buf = patched(rel, (TREE / rel).read_bytes(), base)
     memory, known = {}, routines(stem)
     for lo, hi in code:
         reg, stack, pending, func = {0: 0}, {}, None, lo + base

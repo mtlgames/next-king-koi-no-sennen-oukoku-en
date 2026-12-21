@@ -261,7 +261,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "{delay:00}{color:01}［行き先設定］{nl}{cx:04}{choice}妖精の森　　　　　　　{choice}{kata}ヤロー族{hira}の村{nl}{cx:04}{choice}天空の塔　　　　　　　{choice}{kata}サボリー鉱山{nl}{cx:04}{choice}マジョラム{hira}の館　　　　{choice}{kata}アニス上水{nl}{cx:04}{choice}灼熱{hira}のほこら　　　　　{choice}人魚の島{nl}{cx:04}{choice}{kata}ステビア{hira}の墓　　　　　{choice}呪いの大聖堂{nl}{cx:04}{choice}海賊船{kata}ネプチョン号",
-  "en": "",
+  "en": "{delay:00}{color:01}[Set Destination]{nl}{cx:04}{choice}Fairy Forest              {choice}Yarrow Village{nl}{cx:04}{choice}Sky Tower                 {choice}Savory Mine{nl}{cx:04}{choice}Marjoram's Manor      {choice}Anise Waterworks{nl}{cx:04}{choice}Scorching Shrine        {choice}Mermaid Island{nl}{cx:04}{choice}Stevia's Tomb            {choice}Cursed Cathedral{nl}{cx:04}{choice}Pirate Ship Neptoon",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },
@@ -288,7 +288,7 @@
    }
   ],
   "jp": "{delay:00}{color:01}{kata}ビジュアルテスト",
-  "en": "",
+  "en": "{delay:00}{color:01}Visual Test",
   "status": "todo"
  },
  {
@@ -307,7 +307,7 @@
    }
   ],
   "jp": "{delay:00}{color:01}{cx:04}{choice}Ｂ{kata}パート{nl}{cx:04}{choice}Ｃパート{nl}{cx:04}{choice}Ｅパート",
-  "en": "",
+  "en": "{delay:00}{color:01}{cx:04}{choice}Part B{nl}{cx:04}{choice}Part C{nl}{cx:04}{choice}Part E",
   "status": "todo"
  },
  {
@@ -326,7 +326,7 @@
    }
   ],
   "jp": "{delay:00}{color:01}{cx:04}{choice}{kata}アニス　　{choice}キャラウェイ{nl}{cx:04}{choice}クミン　　{choice}コリアンダー{nl}{cx:04}{choice}チコリ　　{choice}カモミール{nl}{cx:04}{choice}サフラン　{choice}ジンジャー{nl}{cx:04}{choice}マレイン　{choice}フェンネル{nl}{cx:04}{choice}ディル　　{color:01}{choice}ローズマリー",
-  "en": "",
+  "en": "{delay:00}{color:01}{cx:04}{choice}Anise        {choice}Caraway{nl}{cx:04}{choice}Cumin        {choice}Coriander{nl}{cx:04}{choice}Chicory     {choice}Chamomile{nl}{cx:04}{choice}Saffron     {choice}Ginger{nl}{cx:04}{choice}Myeline     {choice}Fennel{nl}{cx:04}{choice}Dill            {color:01}{choice}Rosemary",
   "status": "todo"
  },
  {
@@ -345,7 +345,7 @@
    }
   ],
   "jp": "{delay:00}{color:01}{cx:04}{choice}{kata}チコリ{nl}{cx:04}{choice}カモミール[82][50]{nl}{cx:04}{choice}カモミール[82][51]{nl}{cx:04}{choice}アニス[82][50]{nl}{cx:04}{choice}アニス[82][51]{nl}{cx:04}{choice}フェンネル{nl}{cx:04}{choice}マレイン",
-  "en": "",
+  "en": "{delay:00}{color:01}{cx:04}{choice}Chicory{nl}{cx:04}{choice}Chamomile 1{nl}{cx:04}{choice}Chamomile 2{nl}{cx:04}{choice}Anise 1{nl}{cx:04}{choice}Anise 2{nl}{cx:04}{choice}Fennel{nl}{cx:04}{choice}Myeline",
   "status": "todo"
  },
  {
@@ -364,7 +364,7 @@
    }
   ],
   "jp": "{delay:00}{color:01}{cx:04}{choice}{kata}アニス　　{choice}キャラウェイ{nl}{cx:04}{choice}クミン　　{choice}コリアンダー{nl}{cx:04}{choice}チコリ　　{choice}カモミール{nl}{color:03}{cx:04}{choice}サフラン　{color:01}{choice}ジンジャー{nl}{cx:04}{choice}マレイン　{choice}フェンネル{nl}{cx:04}{choice}ディル　　{color:01}{choice}ローズマリー",
-  "en": "",
+  "en": "{delay:00}{color:01}{cx:04}{choice}Anise        {choice}Caraway{nl}{cx:04}{choice}Cumin        {choice}Coriander{nl}{cx:04}{choice}Chicory     {choice}Chamomile{nl}{color:03}{cx:04}{choice}Saffron     {color:01}{choice}Ginger{nl}{cx:04}{choice}Myeline     {choice}Fennel{nl}{cx:04}{choice}Dill            {color:01}{choice}Rosemary",
   "status": "todo"
  },
  {
@@ -383,7 +383,7 @@
    }
   ],
   "jp": "{delay:00}{color:01}［{half}{full}ＭＡＩＮ　ＭＥＮＵ{full}］{nl}{cx:04}{choice}{kata}エリア変更{nl}{cx:04}{choice}マップ変更{nl}{cx:04}{choice}移動モード{nl}{cx:04}{choice}汎用テスト",
-  "en": "",
+  "en": "{delay:00}{color:01}[MAIN MENU]{nl}{cx:04}{choice}Change Area{nl}{cx:04}{choice}Change Map{nl}{cx:04}{choice}Movement Mode{nl}{cx:04}{choice}General Test",
   "status": "todo"
  },
  {
@@ -402,7 +402,7 @@
    }
   ],
   "jp": "{delay:00}{color:01}［移動{kata}モード］{nl}{cx:04}{choice}ノーマル{nl}{cx:04}{choice}ドット{nl}{cx:04}{choice}キャラ",
-  "en": "",
+  "en": "{delay:00}{color:01}[Movement Mode]{nl}{cx:04}{choice}Normal{nl}{cx:04}{choice}Dot{nl}{cx:04}{choice}Character",
   "status": "todo"
  },
  {
@@ -421,7 +421,7 @@
    }
   ],
   "jp": "{delay:00}　［{kata}マップ選択］　{nl}{cx:04}{choice}城下町（春）　　　　　{choice}城下町（夏）{nl}{cx:04}{choice}城下町（秋）　　　　　{choice}城下町（冬）{nl}{cx:04}{choice}妖精{hira}の森（春）　　　　{choice}妖精の森（夏）{nl}{cx:04}{choice}妖精の森（秋）　　　　{choice}妖精の森（冬）{nl}{cx:04}{choice}天空の塔　　　　　　　{choice}{kata}サボリー鉱山{nl}{cx:04}{choice}マジョラム{hira}の館　　　　{choice}{kata}アニス上水{nl}{cx:04}{choice}灼熱{hira}のほこら　　　　　{choice}人魚の島{nl}{cx:04}{choice}{kata}ステビア{hira}の墓　　　　　{choice}呪いの大聖堂{nl}{cx:04}{choice}海賊船{kata}ネプチョン号　　{choice}王宮{nl}",
-  "en": "",
+  "en": "{delay:00} [Select Map] {nl}{cx:04}{choice}Castle Town (Spring)  {choice}Castle Town (Summer){nl}{cx:04}{choice}Castle Town (Autumn) {choice}Castle Town (Winter){nl}{cx:04}{choice}Fairy Forest (Spring)  {choice}Fairy Forest (Summer){nl}{cx:04}{choice}Fairy Forest (Autumn) {choice}Fairy Forest (Winter){nl}{cx:04}{choice}Sky Tower                 {choice}Savory Mine{nl}{cx:04}{choice}Marjoram's Manor      {choice}Anise Waterworks{nl}{cx:04}{choice}Scorching Shrine        {choice}Mermaid Island{nl}{cx:04}{choice}Stevia's Tomb            {choice}Cursed Cathedral{nl}{cx:04}{choice}Pirate Ship Neptoon   {choice}Palace{nl}",
   "status": "todo"
  },
  {
@@ -460,7 +460,7 @@
    }
   ],
   "jp": "{delay:00}{cx:04}{color:03}{choice}移動可能な{kata}マップ{hira}がありません{c0f}",
-  "en": "",
+  "en": "{delay:00}{cx:04}{color:03}{choice}There are no maps to move to{c0f}",
   "status": "todo"
  },
  {
@@ -479,7 +479,7 @@
    }
   ],
   "jp": "{delay:00}［天空の塔］{nl}{cx:04}{choice}中止{nl}{cx:04}{choice}[82][50]Ｆ{nl}{cx:04}{choice}[82][51]Ｆ{nl}{cx:04}{choice}[82][52]Ｆ{nl}{cx:04}{choice}[82][53]Ｆ{nl}{cx:04}{choice}[82][54]Ｆ{nl}{cx:04}{choice}[82][55]Ｆ{nl}{cx:04}{choice}[82][56]Ｆ{nl}{cx:04}{choice}[82][57]Ｆ",
-  "en": "",
+  "en": "{delay:00}[Sky Tower]{nl}{cx:04}{choice}Cancel{nl}{cx:04}{choice}1F{nl}{cx:04}{choice}2F{nl}{cx:04}{choice}3F{nl}{cx:04}{choice}4F{nl}{cx:04}{choice}5F{nl}{cx:04}{choice}6F{nl}{cx:04}{choice}7F{nl}{cx:04}{choice}8F",
   "status": "todo"
  },
  {
@@ -498,7 +498,7 @@
    }
   ],
   "jp": "{delay:00}［{kata}サボリー鉱山］{nl}{cx:04}{choice}中止{nl}{cx:04}{choice}地上{nl}{cx:04}{choice}地下{nl}{cx:04}{choice}ボス部屋",
-  "en": "",
+  "en": "{delay:00}[Savory Mine]{nl}{cx:04}{choice}Cancel{nl}{cx:04}{choice}Surface{nl}{cx:04}{choice}Underground{nl}{cx:04}{choice}Boss Room",
   "status": "todo"
  },
  {
@@ -517,7 +517,7 @@
    }
   ],
   "jp": "{delay:00}［{kata}マジョラム{hira}の館］{nl}{cx:04}{choice}中止{nl}{cx:04}{choice}[82][50]Ｆ{nl}{cx:04}{choice}[82][51]Ｆ{nl}{cx:04}{choice}地下",
-  "en": "",
+  "en": "{delay:00}[Marjoram's Manor]{nl}{cx:04}{choice}Cancel{nl}{cx:04}{choice}1F{nl}{cx:04}{choice}2F{nl}{cx:04}{choice}Basement",
   "status": "todo"
  },
  {
@@ -536,7 +536,7 @@
    }
   ],
   "jp": "{delay:00}［灼熱のほこら］{nl}{cx:04}{choice}中止{nl}{cx:04}{choice}地下[82][50]Ｆ{nl}{cx:04}{choice}地下[82][51]Ｆ",
-  "en": "",
+  "en": "{delay:00}[Scorching Shrine]{nl}{cx:04}{choice}Cancel{nl}{cx:04}{choice}Basement 1F{nl}{cx:04}{choice}Basement 2F",
   "status": "todo"
  },
  {
@@ -555,7 +555,7 @@
    }
   ],
   "jp": "{delay:00}［人魚の島］{nl}{cx:04}{choice}中止{nl}{cx:04}{choice}海岸{nl}{cx:04}{choice}{kata}エリア[82][50]{nl}{cx:04}{choice}エリア[82][51]",
-  "en": "",
+  "en": "{delay:00}[Mermaid Island]{nl}{cx:04}{choice}Cancel{nl}{cx:04}{choice}Beach{nl}{cx:04}{choice}Area 1{nl}{cx:04}{choice}Area 2",
   "status": "todo"
  },
  {
@@ -574,7 +574,7 @@
    }
   ],
   "jp": "{delay:00}［{kata}ステビア{hira}の墓］{nl}{cx:04}{choice}中止{nl}{cx:04}{choice}地上[82][50]Ｆ{nl}{cx:04}{choice}地下[82][50]Ｆ{nl}{cx:04}{choice}地下[82][51]Ｆ{nl}{cx:04}{choice}女王の間",
-  "en": "",
+  "en": "{delay:00}[Stevia's Tomb]{nl}{cx:04}{choice}Cancel{nl}{cx:04}{choice}Ground Floor{nl}{cx:04}{choice}Basement 1F{nl}{cx:04}{choice}Basement 2F{nl}{cx:04}{choice}Queen's Chamber",
   "status": "todo"
  },
  {
@@ -593,7 +593,7 @@
    }
   ],
   "jp": "{delay:00}［呪いの大聖堂］{nl}{cx:04}{choice}中止{nl}{cx:04}{choice}[82][50]Ｆ{nl}{cx:04}{choice}[82][51]Ｆ{nl}{cx:04}{choice}地下",
-  "en": "",
+  "en": "{delay:00}[Cursed Cathedral]{nl}{cx:04}{choice}Cancel{nl}{cx:04}{choice}1F{nl}{cx:04}{choice}2F{nl}{cx:04}{choice}Basement",
   "status": "todo"
  },
  {
@@ -612,7 +612,7 @@
    }
   ],
   "jp": "{delay:00}［海賊船{kata}ネプチョン号］{nl}{cx:04}{choice}中止{nl}{cx:04}{choice}港{nl}{cx:04}{choice}[82][50]Ｆ{nl}{cx:04}{choice}[82][51]Ｆ{nl}{cx:04}{choice}甲板",
-  "en": "",
+  "en": "{delay:00}[Pirate Ship Neptoon]{nl}{cx:04}{choice}Cancel{nl}{cx:04}{choice}Harbor{nl}{cx:04}{choice}1F{nl}{cx:04}{choice}2F{nl}{cx:04}{choice}Deck",
   "status": "todo"
  },
  {
@@ -631,7 +631,7 @@
    }
   ],
   "jp": "{delay:00}［妖精の森　春］{nl}{cx:04}{choice}中止{nl}{cx:04}{choice}{kata}メインブロック{nl}{cx:04}{choice}ドラゴン部屋",
-  "en": "",
+  "en": "{delay:00}[Fairy Forest: Spring]{nl}{cx:04}{choice}Cancel{nl}{cx:04}{choice}Main Block{nl}{cx:04}{choice}Dragon Room",
   "status": "todo"
  },
  {
@@ -650,7 +650,7 @@
    }
   ],
   "jp": "{delay:00}［妖精の森　夏］{nl}{cx:04}{choice}中止{nl}{cx:04}{choice}{kata}メインブロック{nl}{cx:04}{choice}ドラゴン部屋",
-  "en": "",
+  "en": "{delay:00}[Fairy Forest: Summer]{nl}{cx:04}{choice}Cancel{nl}{cx:04}{choice}Main Block{nl}{cx:04}{choice}Dragon Room",
   "status": "todo"
  },
  {
@@ -669,7 +669,7 @@
    }
   ],
   "jp": "{delay:00}［妖精の森　秋］{nl}{cx:04}{choice}中止{nl}{cx:04}{choice}{kata}メインブロック{nl}{cx:04}{choice}ドラゴン部屋",
-  "en": "",
+  "en": "{delay:00}[Fairy Forest: Autumn]{nl}{cx:04}{choice}Cancel{nl}{cx:04}{choice}Main Block{nl}{cx:04}{choice}Dragon Room",
   "status": "todo"
  },
  {
@@ -688,7 +688,7 @@
    }
   ],
   "jp": "{delay:00}［妖精の森　冬］{nl}{cx:04}{choice}中止{nl}{cx:04}{choice}{kata}メインブロック{nl}{cx:04}{choice}ドラゴン部屋",
-  "en": "",
+  "en": "{delay:00}[Fairy Forest: Winter]{nl}{cx:04}{choice}Cancel{nl}{cx:04}{choice}Main Block{nl}{cx:04}{choice}Dragon Room",
   "status": "todo"
  },
  {
@@ -701,7 +701,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "{delay:00}［{macro:01}選択］{nl}{cx:04}{choice}{kata}オレガノ{nl}{cx:04}{choice}リンデン{nl}{cx:04}{choice}バジル{nl}{cx:04}{choice}マグワート",
-  "en": "",
+  "en": "{delay:00}[Select Prince]{nl}{cx:04}{choice}Oregano{nl}{cx:04}{choice}Linden{nl}{cx:04}{choice}Basil{nl}{cx:04}{choice}Mugwort",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },
@@ -715,7 +715,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "{delay:00}［{macro:01}選択］{nl}{cx:04}{choice}{kata}オレガノ{nl}{cx:04}{choice}リンデン{nl}{cx:04}{choice}バジル{nl}{cx:04}{choice}マグワート",
-  "en": "",
+  "en": "{delay:00}[Select Prince]{nl}{cx:04}{choice}Oregano{nl}{cx:04}{choice}Linden{nl}{cx:04}{choice}Basil{nl}{cx:04}{choice}Mugwort",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },
@@ -736,7 +736,7 @@
    }
   ],
   "jp": "{delay:00}{cx:04}{choice}簡易{kata}イベント{nl}{cx:04}{choice}マップ閲覧{nl}{cx:04}{choice}ビジュアル{nl}{cx:04}{choice}[82][52][82][57]ｍｍ砲{hira}と私",
-  "en": "",
+  "en": "{delay:00}{cx:04}{choice}Simple Event{nl}{cx:04}{choice}Map Viewer{nl}{cx:04}{choice}Visuals{nl}{cx:04}{choice}38mm Gun & I",
   "status": "todo"
  },
  {
@@ -756,7 +756,7 @@
    }
   ],
   "jp": "{delay:00}{kata}ハハッ、芝{hira}であります{wait}{page}{kata}ハッ、{nl}{hira}どれがお好みでしょうか",
-  "en": "",
+  "en": "{delay:00}Haha! Shiba here, sir!{wait}{page}Yes, sir! Which one would you like?",
   "status": "todo"
  },
  {
@@ -769,7 +769,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "{page}{delay:01}{color:02}名前：",
-  "en": "",
+  "en": "{page}{delay:01}{color:02}Name:",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },
@@ -783,7 +783,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "{page}{delay:01}{color:01}名前：",
-  "en": "",
+  "en": "{page}{delay:01}{color:01}Name:",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },
@@ -797,7 +797,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "{nl}動作：",
-  "en": "",
+  "en": "{nl}Action:",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },
@@ -811,7 +811,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "{nl}動作：歩行専用",
-  "en": "",
+  "en": "{nl}Action: walking only",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },
@@ -825,7 +825,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "{page}{delay:01}{color:02}地図：",
-  "en": "",
+  "en": "{page}{delay:01}{color:02}Map:",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },
@@ -839,7 +839,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "{page}{delay:01}{color:01}地図：",
-  "en": "",
+  "en": "{page}{delay:01}{color:01}Map:",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },
@@ -853,7 +853,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "{page}{delay:01}画面は開発中のものです。",
-  "en": "",
+  "en": "{page}{delay:01}This screen is still in development.",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },
@@ -867,7 +867,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "{delay:02}操作説明　[82][50]／[82][51]{nl}方向{kata}キー　　：キャラクター{hira}の移動{nl}{kata}スタート　　：コマ送{hira}り{kata}モード{nl}Ｌ[82][50]Ｒ[82][50]　　：動作切{hira}り替え{nl}□＋方向{kata}キー：高速移動{nl}□＋スタート：歩行モード（入／切）{nl}□＋Ｌ[82][50]Ｒ[82][50]：人間切{hira}り替え{nl}×　　　　　：簡易{kata}ポーズ{nl}△　　　　　：コマ{hira}を送る／{kata}ブルブル{wait}{page}操作説明　[82][51]／[82][51]{nl}○＋Ｌ[82][50]Ｒ[82][50]：地図切{hira}り替え{nl}Ｌ[82][51]　　　　：線の（入／切）{nl}□＋Ｌ[82][51]　　：{kata}マップ{hira}の（入／切）{nl}□＋△　　　：背景色つけ（入／切）{nl}□＋○　　　：隠し{kata}メッセージ{nl}□＋×　　　：中央歩行モード{nl}×＋スタート：[82][51]体目スイッチ{nl}×＋Ｌ[82][50]Ｒ[82][50]：[82][51]体目{hira}の動作切り替え{wait}",
-  "en": "",
+  "en": "{delay:02}Controls 1 / 2{nl}D-Pad: move character{nl}Start: frame advance mode{nl}L1/R1: switch action{nl}Square + D-Pad: move fast{nl}Square + Start: walk mode (on/off){nl}Square + L1/R1: switch person{nl}X: simple pause{nl}Triangle: advance frame / shake{wait}{page}Controls 2 / 2{nl}Circle + L1/R1: switch map{nl}L2: lines (on/off){nl}Square + L2: map (on/off){nl}Square + Triangle: tint background (on/off){nl}Square + Circle: hidden message{nl}Square + X: centered walk mode{nl}X + Start: 2nd character switch{nl}X + L1/R1: switch 2nd character's action{wait}",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },

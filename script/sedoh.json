@@ -214,7 +214,7 @@
    }
   ],
   "jp": "そちらの{hsp}お嬢さんとは{half}、{nl}{full}いずこかで{hsp}お会いしましたかな？",
-  "en": "",
+  "en": "Pardon me, but have I not had the pleasure of meeting this young lady somewhere before?",
   "status": "todo"
  },
  {
@@ -234,7 +234,7 @@
    }
   ],
   "jp": "{kata}ククク{ellip}{hsp}{hira}さては{hsp}私とお嬢さんは{half}、{nl}前世{full}で心中した{hsp}恋人同士{nl}だったのやも{hsp}しれませんねぇ",
-  "en": "",
+  "en": "Kukuku… Why, perhaps the young lady and I were sweethearts who died together in a past life.",
   "status": "todo"
  },
  {
@@ -254,7 +254,7 @@
    }
   ],
   "jp": "この世は{hsp}因果なことばかり{ellip}{nl}せめて{hsp}私が{kata}ピリオド{hira}を{nl}打ってさしあげましょう",
-  "en": "",
+  "en": "This world is nothing but one cruel twist of fate after another… Do permit me, at least, to put a period to yours.",
   "status": "todo"
  },
  {
@@ -274,7 +274,7 @@
    }
   ],
   "jp": "待っていたのよ{half}、{kata}{full}コリアンダー{nl}寂{hira}しかったでしょ？",
-  "en": "",
+  "en": "I've been waiting for you, Coriander. You must have been so lonely.",
   "status": "todo"
  },
  {
@@ -294,7 +294,7 @@
    }
   ],
   "jp": "さあ{hsp}そばにいらっしゃい{ellip}",
-  "en": "",
+  "en": "Now, come here to my side…",
   "status": "todo"
  },
  {
@@ -314,7 +314,7 @@
    }
   ],
   "jp": "{ellip}ゆっくりと{hsp}あなたの血も{nl}吸ってさしあげましょう！{nl}{kata}アハハハハハハハ{ellip}",
-  "en": "",
+  "en": "…and I shall drink your blood too, nice and slowly! Ahahahahahaha…",
   "status": "todo"
  },
  {
@@ -334,7 +334,7 @@
    }
   ],
   "jp": "また来たのかい{half}、{kata}{full}コリアンダー？",
-  "en": "",
+  "en": "Back again, Coriander?",
   "status": "todo"
  },
  {
@@ -354,7 +354,7 @@
    }
   ],
   "jp": "どうしても{hsp}私のことが{nl}忘れられないんだね？",
-  "en": "",
+  "en": "You simply cannot forget me, can you?",
   "status": "todo"
  },
  {
@@ -374,7 +374,7 @@
    }
   ],
   "jp": "そうでしょう{half}、{kata}{full}コリアンダー？",
-  "en": "",
+  "en": "Is that not so, Coriander?",
   "status": "todo"
  },
  {
@@ -394,7 +394,7 @@
    }
   ],
   "jp": "この{kata}ベトニー男爵{hira}を{nl}ひと目でも見た女性は{hsp}生涯{nl}私を{hsp}忘れられなくなるのです",
-  "en": "",
+  "en": "Any woman who lays eyes on Baron Betony, even once, can never forget me for as long as she lives.",
   "status": "todo"
  },
  {
@@ -414,7 +414,7 @@
    }
   ],
   "jp": "自分の気持ちに{hsp}素直に{nl}おなりなさい{half}、{kata}{full}コリアンダー！{nl}アハハハハハハハ{ellip}",
-  "en": "",
+  "en": "Do be honest with your own feelings, Coriander! Ahahahahahaha…",
   "status": "todo"
  },
  {
@@ -434,7 +434,7 @@
    }
   ],
   "jp": "どうして来るの{half}、{kata}{full}コリアンダー？{nl}{hira}そんなに{hsp}私に会いたいのかい？",
-  "en": "",
+  "en": "Why do you keep coming, Coriander? Do you long to see me as much as that?",
   "status": "todo"
  },
  {
@@ -454,7 +454,7 @@
    }
   ],
   "jp": "ああ{ellip}{hsp}そうなんだね",
-  "en": "",
+  "en": "Ahh… So that is how it is.",
   "status": "todo"
  },
  {
@@ -474,7 +474,7 @@
    }
   ],
   "jp": "私も{hsp}あなたが好きですよ{nl}{kata}コリアンダー",
-  "en": "",
+  "en": "I am fond of you too, Coriander.",
   "status": "todo"
  },
  {
@@ -494,7 +494,7 @@
    }
   ],
   "jp": "さあ望み通り{hsp}あなたも闇の一族に{nl}加えて{hsp}さしあげましょう{nl}{kata}アハハハハハハハ{ellip}",
-  "en": "",
+  "en": "Come, then. Just as you wish, I shall welcome you into the clan of darkness as well. Ahahahahahaha…",
   "status": "todo"
  },
  {
@@ -514,7 +514,7 @@
    }
   ],
   "jp": "失礼ですが{hsp}あなた方は{nl}{kata}コリアンダー{hira}の{hsp}お友だちですか？",
-  "en": "",
+  "en": "Forgive my asking, but would you be friends of Coriander's?",
   "status": "todo"
  },
  {
@@ -534,7 +534,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}に{hsp}お伝えください",
-  "en": "",
+  "en": "Kindly give Coriander a message for me.",
   "status": "todo"
  },
  {
@@ -554,7 +554,7 @@
    }
   ],
   "jp": "ここには{hsp}{kata}ベトニー男爵{hira}という{nl}恐ろしい吸血鬼が{hsp}いるから{nl}絶対に{hsp}近づかないように{half}、{full}と",
-  "en": "",
+  "en": "Tell her a dreadful vampire by the name of Baron Betony lives here, and that she must never, ever come near.",
   "status": "todo"
  },
  {
@@ -574,7 +574,7 @@
    }
   ],
   "jp": "お願いしましたよ",
-  "en": "",
+  "en": "I'm counting on you.",
   "status": "todo"
  },
  {
@@ -594,7 +594,7 @@
    }
   ],
   "jp": "では{hsp}遠慮はいりませんね{ellip}",
-  "en": "",
+  "en": "In that case, I needn't hold back…",
   "status": "todo"
  },
  {
@@ -614,7 +614,7 @@
    }
   ],
   "jp": "あなた方は{hsp}幸せですよ！",
-  "en": "",
+  "en": "How very fortunate you are!",
   "status": "todo"
  },
  {
@@ -634,7 +634,7 @@
    }
   ],
   "jp": "この{kata}ベトニー男爵{hira}に{nl}血を{hsp}吸ってもらえるなんてね{nl}{kata}アハハハハハハハ{ellip}",
-  "en": "",
+  "en": "To think, you shall have your blood drunk by Baron Betony himself! Ahahahahahaha…",
   "status": "todo"
  },
  {
@@ -654,7 +654,7 @@
    }
   ],
   "jp": "ぐああああ{ellip}{nl}私に従えば{ellip}{hsp}永遠の命が{ellip}{nl}得られたものを{ellip}",
-  "en": "",
+  "en": "Gwaaaah… Had you only obeyed me… eternal life… would have been yours…",
   "status": "todo"
  },
  {
@@ -695,7 +695,7 @@
    }
   ],
   "jp": "大きくなったわね{half}、{kata}{full}コーリー",
-  "en": "",
+  "en": "My, how you've grown, Corey.",
   "status": "todo"
  },
  {
@@ -715,7 +715,7 @@
    }
   ],
   "jp": "あ{half}、{full}そうね{hsp}もう十二年も立つんだから{nl}大きくなって{hsp}当たり前よね{nl}{kata}ウフフ{ellip}",
-  "en": "",
+  "en": "Oh, that's right. It's been twelve whole years, so of course you've grown. Heehee…",
   "status": "todo"
  },
  {
@@ -735,7 +735,7 @@
    }
   ],
   "jp": "{kata}コーリー{half}、{nl}{hira}{full}せっかく{hsp}会えたんだから{nl}いいこと教えてあげるわ",
-  "en": "",
+  "en": "Corey, since we finally got to see each other, let me tell you something nice.",
   "status": "todo"
  },
  {
@@ -755,7 +755,7 @@
    }
   ],
   "jp": "覚えてる？{hsp}あなたが{nl}私の宝石箱から{hsp}持ち出して{nl}なくした{hsp}青い{kata}ネックレス{hira}のこと？",
-  "en": "",
+  "en": "Do you remember that blue necklace? The one you took out of my jewelry box and lost?",
   "status": "todo"
  },
  {
@@ -775,7 +775,7 @@
    }
   ],
   "jp": "{kata}パパ{hira}の{kata}ベッド{hira}の下を{hsp}探してごらん{nl}今のあなたなら{nl}きっと{hsp}似合うはず",
-  "en": "",
+  "en": "Try looking under Papa's bed. I'm sure it would look lovely on you now.",
   "status": "todo"
  },
  {
@@ -795,7 +795,7 @@
    }
   ],
   "jp": "{ellip}はずよ",
-  "en": "",
+  "en": "…I'm sure it would.",
   "status": "todo"
  },
  {
@@ -815,7 +815,7 @@
    }
   ],
   "jp": "{kata}コーリー{half}、愛{hira}{full}してるわ{nl}だから{hsp}泣かないでちょうだい",
-  "en": "",
+  "en": "I love you, Corey. So please, don't cry.",
   "status": "todo"
  },
  {
@@ -835,7 +835,7 @@
    }
   ],
   "jp": "あなたと過ごした{hsp}八年間で{nl}私は{half}、一生分幸{full}せだったんだから",
-  "en": "",
+  "en": "Those eight years I spent with you gave me a whole lifetime's worth of happiness.",
   "status": "todo"
  },
  {
@@ -855,7 +855,7 @@
    }
   ],
   "jp": "{macro:00}{half}、私{full}の{kata}コーリー{hira}も{nl}幸せに{hsp}してやってくださいね",
-  "en": "",
+  "en": "Prince, please make my Corey happy too, won't you?",
   "status": "todo"
  },
  {
@@ -875,7 +875,7 @@
    }
   ],
   "jp": "元気でね{half}、{kata}{full}コーリー",
-  "en": "",
+  "en": "Take care of yourself, Corey.",
   "status": "todo"
  },
  {
@@ -955,7 +955,7 @@
    }
   ],
   "jp": "{kata}ベトニー{hira}は{nl}{prince}{macro:01}の{hsp}精気を{nl}吸い取り、体力を回復した{wait}",
-  "en": "",
+  "en": "Betony drained Prince {prince}'s life force and recovered HP.{wait}",
   "status": "todo"
  },
  {
@@ -996,7 +996,7 @@
    }
   ],
   "jp": "{kata}ヒソップ{hira}は{nl}『{str}』を{nl}落としていった{wait}",
-  "en": "",
+  "en": "Hyssop dropped \"{str}\" as he left.{wait}",
   "status": "todo"
  },
  {
@@ -1106,7 +1106,7 @@
    }
   ],
   "jp": "ごきげんよう{half}、{kata}{full}アニス{hira}さん{nl}そして{half} {prince}{macro:00}",
-  "en": "",
+  "en": "Good day to you, Anise-san. And to you, Prince {prince}.",
   "status": "todo"
  },
  {
@@ -1126,7 +1126,7 @@
    }
   ],
   "jp": "さっそくですが『楽園の小枝』を{nl}お渡し願えますかな？",
-  "en": "",
+  "en": "To come straight to the point, would you kindly hand over the \"Twig of Paradise\"?",
   "status": "todo"
  },
  {
@@ -1146,7 +1146,7 @@
    }
   ],
   "jp": "物わかりが{hsp}よくて{nl}たいへんけっこう！",
-  "en": "",
+  "en": "How very sensible of you. Splendid!",
   "status": "todo"
  },
  {
@@ -1166,7 +1166,7 @@
    }
   ],
   "jp": "{kata}アニス{hira}は『楽園の小枝』を{nl}{kata}ヒソップ{hira}に{hsp}手渡した{wait}",
-  "en": "",
+  "en": "Anise handed Hyssop the \"Twig of Paradise\".{wait}",
   "status": "todo"
  },
  {
@@ -1186,7 +1186,7 @@
    }
   ],
   "jp": "たしかに",
-  "en": "",
+  "en": "Just so.",
   "status": "todo"
  },
  {
@@ -1212,7 +1212,7 @@
    }
   ],
   "jp": "ではこちらも{hsp}約束どおり{nl}{kata}カエル{hira}さんを{hsp}解放しましょう",
-  "en": "",
+  "en": "Then I, too, shall keep my promise and set Mr. Frog free.",
   "status": "todo"
  },
  {
@@ -1244,7 +1244,7 @@
    }
   ],
   "jp": "では{hsp}さらば！",
-  "en": "",
+  "en": "And now, farewell!",
   "status": "todo"
  },
  {
@@ -1264,7 +1264,7 @@
    }
   ],
   "jp": "おやおや{ellip}{hsp}いたしかたない{nl}腕ずくで{hsp}ちょうだい{nl}いたさねば{hsp}なりませんかな",
-  "en": "",
+  "en": "Dear, dear… Then it can't be helped. It seems I'll have to take it by force.",
   "status": "todo"
  },
  {
@@ -1284,7 +1284,7 @@
    }
   ],
   "jp": "{kata}ヒソップ{hira}は{nl}『楽園の小枝』を{nl}{kata}アニス{hira}から{hsp}奪った∥{wait}",
-  "en": "",
+  "en": "Hyssop stole the \"Twig of Paradise\" from Anise!!{wait}",
   "status": "todo"
  },
  {
@@ -1304,7 +1304,7 @@
    }
   ],
   "jp": "やりますな{half}、{prince}{macro:00}{nl}{full}この借りは{hsp}いずれ{nl}お返し致しますよ",
-  "en": "",
+  "en": "Well played, Prince {prince}. I shall repay you for this one of these days.",
   "status": "todo"
  },
  {
@@ -1324,7 +1324,7 @@
    }
   ],
   "jp": "確かに「楽園の小枝」は{nl}いただきましたよ",
-  "en": "",
+  "en": "The \"Twig of Paradise\" is now safely in my hands.",
   "status": "todo"
  },
  {
@@ -1344,7 +1344,7 @@
    }
   ],
   "jp": "やりますな{half}、{prince}{macro:00}、{nl}{full}この決着は{hsp}次の機会に{nl}つけましょう",
-  "en": "",
+  "en": "Well played, Prince {prince}. Let us settle this at the next opportunity.",
   "status": "todo"
  },
  {
@@ -1364,7 +1364,7 @@
    }
   ],
   "jp": "今は{hsp}あなたがたに{nl}とくに用事は{hsp}ございませんが{ellip}",
-  "en": "",
+  "en": "I have no particular business with you two at the moment…",
   "status": "todo"
  },
  {
@@ -1384,7 +1384,7 @@
    }
   ],
   "jp": "もしも腕比べがお望みなら{hsp}男として{nl}受けて立たねば{hsp}なりませんな",
-  "en": "",
+  "en": "But if you'd care for a contest of skill, then as a man I can hardly refuse the challenge.",
   "status": "todo"
  },
  {
@@ -1404,7 +1404,7 @@
    }
   ],
   "jp": "いざ！{nl}",
-  "en": "",
+  "en": "En garde!",
   "status": "todo"
  },
  {
@@ -1424,7 +1424,7 @@
    }
   ],
   "jp": "では{hsp}あちらで{nl}楽しい{kata}デート{hira}の続きを{hsp}どうぞ",
-  "en": "",
+  "en": "Then do carry on with your pleasant date over there.",
   "status": "todo"
  },
  {
@@ -1444,7 +1444,7 @@
    }
   ],
   "jp": "結局{hsp}取引には失敗したが{half}、{full}これ以上{nl}関係のない娘さんを{hsp}苦しめるのは{nl}私の{kata}モットー{hira}に{hsp}反する{ellip}",
-  "en": "",
+  "en": "The deal fell through in the end, but to torment an uninvolved young lady any further would go against my principles…",
   "status": "todo"
  },
  {
@@ -1464,7 +1464,7 @@
    }
   ],
   "jp": "そうそう{ellip}{nl}{kata}キミ{hira}にもお詫びを{hsp}しておこう",
-  "en": "",
+  "en": "Ah, yes… I should apologize to you as well.",
   "status": "todo"
  },
  {
@@ -1484,7 +1484,7 @@
    }
   ],
   "jp": "長い間{hsp}狭いところへ{nl}閉じ込めて{hsp}悪かったね{ellip}{nl}許せよ",
-  "en": "",
+  "en": "I'm sorry to have kept you shut up in such a cramped place for so long… Do pardon me.",
   "status": "todo"
  },
  {
@@ -1504,7 +1504,7 @@
    }
   ],
   "jp": "さあ{hsp}どこへでも行きたまえ！",
-  "en": "",
+  "en": "Now go, wherever you please!",
   "status": "todo"
  },
  {
@@ -1524,7 +1524,7 @@
    }
   ],
   "jp": "おや？{hsp}やっと薬の効果が切れたかな？{nl}まったく{half}、{kata}{full}カモミール{hira}の{kata}ヤツ{hira}には{nl}いつも驚かされますよ{half}、{kata}{full}アハハハ",
-  "en": "",
+  "en": "Oh? Has the drug finally worn off? Honestly, that Chamomile never fails to surprise me, ahahaha!",
   "status": "todo"
  },
  {
@@ -1544,7 +1544,7 @@
    }
   ],
   "jp": "いくら{hsp}人体実験がしたいからって{nl}実の父親の食事に{hsp}薬を混ぜますかね{nl}いい根性してますよ{half}、{kata}{full}アハハハ",
-  "en": "",
+  "en": "She may love her human experiments, but who slips drugs into her own father's dinner? That girl's got guts, ahahaha!",
   "status": "todo"
  },
  {
@@ -1564,7 +1564,7 @@
    }
   ],
   "jp": "ところで{hsp}私がお返しにかけた呪いは{nl}ちゃんと{hsp}{kata}カモミール{hira}の{kata}ヤツ{hira}に{nl}当りましたか？",
-  "en": "",
+  "en": "By the way, that curse I cast to pay her back, did it hit that Chamomile like it should?",
   "status": "todo"
  },
  {
@@ -1584,7 +1584,7 @@
    }
   ],
   "jp": "えっ？{hsp}はずれたの？{hsp}{kata}アニス{hira}って誰？{nl}こりゃ当分{half}、町{full}へは帰れませんな{nl}うーん{half}、困{full}った{half}、困{full}った{half}、{kata}{full}アハハハ",
-  "en": "",
+  "en": "Huh? It missed? Who's Anise? Guess I can't go back to town for a while. Hmm, what a pickle, what a pickle, ahahaha!",
   "status": "todo"
  },
  {
@@ -1604,7 +1604,7 @@
    }
   ],
   "jp": "おや？{hsp}やっと薬の効果が切れたかな？{nl}おっ！{hsp}{kata}カモミール{half}、元気{hira}{full}そうだな？{nl}今回はまいったぞ{half}、{kata}{full}アハハハ",
-  "en": "",
+  "en": "Oh? Has the drug finally worn off? Hey! Chamomile, you're looking well! You really got me this time, ahahaha!",
   "status": "todo"
  },
  {
@@ -1624,7 +1624,7 @@
    }
   ],
   "jp": "いくら{hsp}人体実験がしたいからって{nl}父親の食事に{hsp}薬を混ぜるか{half}、普通{full}？{nl}いい根性しやがって{half}、{kata}{full}アハハハ",
-  "en": "",
+  "en": "You may love human experiments, but who slips drugs into her father's dinner? You've got some nerve, ahahaha!",
   "status": "todo"
  },
  {
@@ -1644,7 +1644,7 @@
    }
   ],
   "jp": "ところで{hsp}私がお返しにかけた呪いは{nl}ちゃんと{hsp}おまえに当たったか？{nl}{kata}ケロケロ{hira}ってきただろ？{hsp}{kata}アハハハ",
-  "en": "",
+  "en": "By the way, did that curse I cast to pay you back hit you like it should? Had you going ribbit-ribbit, right? Ahahaha!",
   "status": "todo"
  },
  {
@@ -1664,7 +1664,7 @@
    }
   ],
   "jp": "えっ？{hsp}はずれたの？{hsp}{kata}アニス{hira}って誰？{nl}こりゃ当分{half}、町{full}へは帰れないなあ{nl}うーん{half}、困{full}った{half}、困{full}った{half}、{kata}{full}アハハハ",
-  "en": "",
+  "en": "Huh? It missed? Who's Anise? Guess I can't go back to town for a while. Hmm, what a pickle, what a pickle, ahahaha!",
   "status": "todo"
  },
  {
@@ -1684,7 +1684,7 @@
    }
   ],
   "jp": "じゃ{hsp}私は少しの間{half}、旅{full}に出るから{half}、{nl}{kata}{full}ママ{hira}に「愛してるよ」って{nl}言っといて{half}、{kata}{full}アハハハハハハ",
-  "en": "",
+  "en": "Well, I'm off on a little journey, so tell your mama \"I love you\" for me, ahahahahaha!",
   "status": "todo"
  },
  {
@@ -1704,7 +1704,7 @@
    }
   ],
   "jp": "{kata}チコリ{ellip}{hsp}{hira}また{hsp}おまえか{half}!?{nl}理由{full}は知らんが{half}、秘宝集{full}めに傾ける{nl}情熱だけは{hsp}認めてやろう",
-  "en": "",
+  "en": "Chicory… You again!? I don't know your reasons, but I'll grant you this: you do have a passion for collecting treasures.",
   "status": "todo"
  },
  {
@@ -1724,7 +1724,7 @@
    }
   ],
   "jp": "だが{hsp}いい加減{hsp}私の邪魔をするのを{nl}やめてくれないと{hsp}{kata}ケガ{hira}をするよ",
-  "en": "",
+  "en": "Even so, unless you kindly stop getting in my way, you're going to get hurt.",
   "status": "todo"
  },
  {
@@ -1744,7 +1744,7 @@
    }
   ],
   "jp": "罪のない女の子を{hsp}脅してまで{nl}お宝を集める{hsp}{kata}クソ野郎{hira}が{nl}聞いたふうな{kata}クチ{half}、{hira}{full}たたかないでよ！",
-  "en": "",
+  "en": "A bastard who threatens innocent girls just to collect treasures has no business lecturing me!",
   "status": "todo"
  },
  {
@@ -1764,7 +1764,7 @@
    }
   ],
   "jp": "確かに{kata}ナ{ellip}",
-  "en": "",
+  "en": "True enough…",
   "status": "todo"
  },
  {
@@ -1784,7 +1784,7 @@
    }
   ],
   "jp": "しかし{hsp}こっちも今さら{nl}引き下がるわけには{hsp}いかないのだよ",
-  "en": "",
+  "en": "But at this point, I can't very well back down either, my dear.",
   "status": "todo"
  },
  {
@@ -1825,7 +1825,7 @@
    }
   ],
   "jp": "ありがとうございました{nl}{prince}{macro:00}！",
-  "en": "",
+  "en": "Thank you ever so much, Prince {prince}!",
   "status": "todo"
  },
  {
@@ -1845,7 +1845,7 @@
    }
   ],
   "jp": "つまらないものですが{nl}せめてもの{hsp}お礼の気持ちです{nl}これを{hsp}お受け取りください",
-  "en": "",
+  "en": "It is but a trifle, yet it is the least I can do to show my gratitude. Please, you simply must accept it.",
   "status": "todo"
  },
  {
@@ -1865,7 +1865,7 @@
    }
   ],
   "jp": "{kata}アニス{hira}は「楽園の小枝」を{nl}{prince}{macro:01}に{hsp}手渡した{wait}",
-  "en": "",
+  "en": "Anise gave Prince {prince} the \"Twig of Paradise\".{wait}",
   "status": "todo"
  }
 ]

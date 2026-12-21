@@ -16,8 +16,10 @@ from pathlib import Path
 
 import en
 import fit
+import gfx
 from codec import TOKEN_RE
 from extract import NON_TEXT_RANGES, OP_NAMES, TARGETS, TREE, non_code_ranges, scan_refs
+from wider import WIDER
 
 ROOT = Path(__file__).resolve().parents[1]
 ARMIPS = ROOT / "tools/armips/armips.exe"
@@ -28,13 +30,6 @@ FONT = "DATA/DATAMAIN.BIN"
 # above slot 3 only the heap follows.
 SLOT2, SLOT3, HEAP = 0x800CA000, 0x800E7000, 0x80120000
 LIMIT = {"slps": None, "game": SLOT2, "title": SLOT2, "gopen": 0x800BD000, "gmain": HEAP}
-# Window x and width constants (ori $a0/$a2, $zero, n) widened for English: (file, address, old, new)
-WIDER = [
-    (EXE, 0x8002FFB8, 0x340400E2, 0x340400AE), (EXE, 0x8002FFC0, 0x34060050, 0x34060084),  # name tag, 80 -> 132 px
-    (EXE, 0x8003008C, 0x340400E2, 0x340400AE), (EXE, 0x80030094, 0x34060050, 0x34060084),
-    ("MOD/GAME.BIN", 0x800B0408, 0x34040070, 0x34040060),  # item name in the item ring, 96 -> 128 px
-    ("MOD/GAME.BIN", 0x800B0410, 0x34060060, 0x34060080),
-]
 BSS_MARGIN = 0x80  # past the last variable the code addresses behind the file
 
 
@@ -99,6 +94,22 @@ def foreign_refs(stem):
     return out
 
 
+def pack(strings, pieces, tail, top):
+    """Best fit into the free pieces, then from tail on. Returns ({string: offset}, end, bytes too many)."""
+    pieces, places, over = [list(p) for p in pieces], {}, 0
+    for data in sorted(strings, key=lambda d: (-len(d), d)):
+        fit = min((p for p in pieces if p[1] - p[0] >= len(data)), key=lambda p: p[1] - p[0], default=None)
+        if fit:
+            places[data] = fit[0]
+            fit[0] += len(data)
+        elif tail is not None:
+            places[data] = tail
+            tail += len(data)
+        else:
+            over += len(data)
+    return places, tail, over if tail is None else tail - top
+
+
 def insert_file(stem, texts, patches, log):
     """Write the strings of one binary into patches[rel]; texts = {id: English}."""
     _, rel, base, _, _ = next(t for t in TARGETS if t[0] == stem)
@@ -128,6 +139,8 @@ def insert_file(stem, texts, patches, log):
             continue
         kept.append(span)
         room = e["max"] if e["kind"] == "inline" else e["raw_len"]
+        if len(data) > room and e["kind"] == "unreferenced_text":
+            continue  # nothing in the code points at it, so it is never drawn: leave the Japanese
         if len(data) > room:
             problems.append(f"{e['id']}: {len(data)} bytes, the field holds {room}")
             continue
@@ -154,25 +167,22 @@ def insert_file(stem, texts, patches, log):
 
     top = limit(stem, base)
     tail = None if top is None else append_start(stem) - base
-    used, places = 0, {}
-    for data in sorted({d for _, d in moved.values()}, key=lambda d: (-len(d), d)):
-        fit = min((p for p in pieces if p[1] - p[0] >= len(data)), key=lambda p: p[1] - p[0], default=None)
-        if fit:
-            places[data] = fit[0]
-            fit[0] += len(data)
-        elif tail is not None:
-            places[data] = tail
-            tail += len(data)
-        else:
-            used += len(data)
-    if used:
-        problems.append(f"{stem}: {used} bytes don't fit in the EXE")
-        return problems
-    if tail is not None and places and max(places.values()) >= len(orig):
-        if base + tail > top:
-            problems.append(f"{stem}: {base + tail - top} bytes past {top:08x}")
+    # Strings that don't fit go into the font file whole, the longest first; a dictionary code stays behind.
+    # Not those that insert other strings: the engine keeps two levels of nesting over a wait.
+    spillable = sorted({d for e, d in moved.values() if not re.search(r"\{(macro|str)|%", texts[e["id"]])}
+                       - {d for e, d in moved.values() if re.search(r"\{(macro|str)|%", texts[e["id"]])}, key=len)
+    while True:
+        places, end, over = pack({d for _, d in moved.values()}, pieces, tail, None if top is None else top - base)
+        if over <= 0:
+            break
+        if not spillable or len(spillable[-1]) < 8 or not en.can_spill():
+            problems.append(f"{stem}: {over} bytes too many")
             return problems
-        buf.extend(bytes(((tail + 3) & ~3) - len(buf)))
+        long = spillable.pop()
+        short = en.spill(long[:-1]) + b"\0"
+        moved = {o: (e, short if d == long else d) for o, (e, d) in moved.items()}
+    if tail is not None and places and max(places.values()) >= len(orig):
+        buf.extend(bytes(((end + 3) & ~3) - len(buf)))
 
     for data, off in places.items():
         put(rel, off, data, "text")
@@ -225,6 +235,7 @@ def build_files(texts):
     """texts = {id: English}. Returns ({tree path: bytes}, write log)."""
     patches = {t[1]: bytearray(original(t[1])) for t in TARGETS}
     log, problems = [], []
+    en.spilled.clear()
     for rel, addr, old, new in WIDER:
         off = addr - next(t[2] for t in TARGETS if t[1] == rel)
         assert struct.unpack_from("<I", original(rel), off)[0] == old, hex(addr)
@@ -237,6 +248,7 @@ def build_files(texts):
     out = {rel: bytes(b) for rel, b in patches.items()}
     out[EXE] = assemble(out[EXE])
     out[FONT] = patch_font(original(FONT))
+    out = gfx.files(out)
     return {rel: b for rel, b in out.items() if b != original(rel)}, log
 
 

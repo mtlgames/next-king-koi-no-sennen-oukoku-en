@@ -53,6 +53,10 @@ Dry-run a line against its box: `python -X utf8 tools/batches.py fit "text" --id
 - Don't add "the" before an item placeholder, and don't write "a/an" before any placeholder.
 - The girls are adults or teens in a 1997 comedy: keep flirting and innuendo at the level of the Japanese, no stronger.
 
+- An item in a placeholder may be plural ("Red Shoes", "Spirit Dice") or a mass noun: no "it is"/"this" that points back
+  at it; write "that present", "the gift", or rephrase.
+- A trailing space in the Japanese must stay; if your file tool strips it, report `SPACE: id` and go on.
+
 ## Consistency
 Never edit `glossary.md`. For a recurring name or term not in it, pick a form, use it consistently, and report it.
 

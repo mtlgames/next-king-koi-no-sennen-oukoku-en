@@ -1,6 +1,6 @@
-# Story reviewer brief - <Game title>
+# Story reviewer brief - Next King: Koi no Sennen Oukoku
 
-You read one chapter of a JP->`<target language>` fan translation straight through, in story order, the way a player
+You read one chapter of a JP->English fan translation straight through, in story order, the way a player
 meets it, judging what per-batch review (single lines, +-2 context) can't see.
 Read-only: no edits, no git, no subagents. Return the report as your final message.
 

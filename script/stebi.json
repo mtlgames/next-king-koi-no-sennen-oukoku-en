@@ -16,7 +16,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}私{full}たちの{hsp}行く先は{nl}地下の奥の{hsp}禁断の部屋よ",
-  "en": "",
+  "en": "Prince {prince}, darling, you and I are headed for the forbidden chamber, deep underground.",
   "status": "todo"
  },
  {
@@ -36,7 +36,7 @@
    }
   ],
   "jp": "扉の封印なら{hsp}大丈夫！{nl}{macro:00}と私は{hsp}素通りできる{ellip}？{nl}から{ellip}{ellip}{half}???",
-  "en": "",
+  "en": "Don't you worry about the seal on the door! You and I can walk right through it…? Because……???",
   "status": "todo"
  },
  {
@@ -56,7 +56,7 @@
    }
   ],
   "jp": "うそ{ellip}{half}!? {full}なんで私が{nl}そんなこと{half}、知{full}ってるわけ？{nl}{kata}ヒィ{ellip}{hsp}{hira}うす気味悪いわ{ellip}",
-  "en": "",
+  "en": "No way…!? How would I know a thing like that? Eek… This is giving me the creeps…",
   "status": "todo"
  },
  {
@@ -76,7 +76,7 @@
    }
   ],
   "jp": "{half}すて[71]あ{full}の墓{half}(2){nl}{wait}",
-  "en": "",
+  "en": "Stevia's Tomb (2){wait}",
   "status": "todo"
  },
  {
@@ -96,7 +96,7 @@
    }
   ],
   "jp": "{page}{delay:00}扉には鍵がかかっている∥{wait}",
-  "en": "",
+  "en": "{page}{delay:00}The door is locked!!{wait}",
   "status": "todo"
  },
  {
@@ -116,7 +116,7 @@
    }
   ],
   "jp": "この日を{hsp}待っておったぞ！{nl}{kata}バレリアン公爵{hira}よ！{hsp}いや今は{ellip}{nl}{prince}{macro:01}じゃったのぉ",
-  "en": "",
+  "en": "Long have We awaited this day, Duke Valerian! Ah, but now… thou art Prince {prince}, art thou not?",
   "status": "todo"
  },
  {
@@ -136,7 +136,7 @@
    }
   ],
   "jp": "思えば{half}、{full}おぬしとこの部屋で{nl}人目を忍んで会うのも{hsp}久しぶりじゃ{nl}初めての時のように{hsp}胸が踊るわ！",
-  "en": "",
+  "en": "It has been an age since We last met thee in this room, hidden from all eyes. Our heart dances as it did the first time!",
   "status": "todo"
  },
  {
@@ -156,7 +156,7 @@
    }
   ],
   "jp": "{kata}オホホホ{ellip}{hsp}忘{hira}れたか{half}、{full}わらわを？{nl}よい{half}、無理{full}もないことじゃ{nl}千年は{hsp}長かったものなぁ{ellip}",
-  "en": "",
+  "en": "Ohohoho… Hast thou forgotten Us? No matter, thou canst hardly be blamed. A thousand years is a long time…",
   "status": "todo"
  },
  {
@@ -176,7 +176,7 @@
    }
   ],
   "jp": "わらわの名は{hsp}{kata}ステビア",
-  "en": "",
+  "en": "Our name is Stevia.",
   "status": "todo"
  },
  {
@@ -196,7 +196,7 @@
    }
   ],
   "jp": "{kata}ロベリア王朝{half}、{nl}最後{hira}{full}の女王{hsp}{kata}ステビア{hira}じゃ！",
-  "en": "",
+  "en": "Stevia, last queen of the Lobelia dynasty!",
   "status": "todo"
  },
  {
@@ -216,7 +216,7 @@
    }
   ],
   "jp": "わらわは{half}、千年前{full}ここで{nl}いとしい人を道連れに{hsp}死んだ{ellip}{nl}転生の魔法を{hsp}唱えながらのぉ{ellip}",
-  "en": "",
+  "en": "A thousand years ago We died here, and took Our beloved with Us… chanting a spell of rebirth all the while…",
   "status": "todo"
  },
  {
@@ -236,7 +236,7 @@
    }
   ],
   "jp": "そして今{half}、{full}わらわの目の前には{nl}あの頃と{hsp}寸分違わぬ{nl}おぬしがいる！",
-  "en": "",
+  "en": "And now thou standest before Our eyes, not a hair different from those days!",
   "status": "todo"
  },
  {
@@ -256,7 +256,7 @@
    }
   ],
   "jp": "思い出すがよい！",
-  "en": "",
+  "en": "Remember!",
   "status": "todo"
  },
  {
@@ -276,7 +276,7 @@
    }
   ],
   "jp": "わらわとおぬしの{hsp}最初の夜を！{nl}許されぬ愛に燃えた{hsp}幾百の夜を！{nl}そして{ellip}",
-  "en": "",
+  "en": "Remember our first night together! The hundreds of nights we burned with forbidden love! And…",
   "status": "todo"
  },
  {
@@ -296,7 +296,7 @@
    }
   ],
   "jp": "婚礼前夜の{hsp}あの最期の夜をな！",
-  "en": "",
+  "en": "…that last night of all, on the eve of the wedding!",
   "status": "todo"
  },
  {
@@ -316,7 +316,7 @@
    }
   ],
   "jp": "あの夜ここで{hsp}わらわは{nl}ひとつの問を発し{half}、{nl}{full}おぬしのあの返事を{hsp}聞いた{ellip}",
-  "en": "",
+  "en": "Here, on that night, We put a single question to thee, and heard thy answer…",
   "status": "todo"
  },
  {
@@ -357,7 +357,7 @@
    }
   ],
   "jp": "さあ{half}、今一度{nl}千年前{full}と同じ質問を{hsp}しよう{nl}こんどは{hsp}間違えるでないぞ！",
-  "en": "",
+  "en": "Come, let Us ask once more the same question as a thousand years ago. See that thou dost not get it wrong this time!",
   "status": "todo"
  },
  {
@@ -377,7 +377,7 @@
    }
   ],
   "jp": "明日{half}、{full}この国の王となる者に聞く",
-  "en": "",
+  "en": "We ask this of the one who shall be king of this land tomorrow.",
   "status": "todo"
  },
  {
@@ -397,7 +397,7 @@
    }
   ],
   "jp": "わらわと{hsp}おぬしが{nl}永遠に{hsp}愛し合うためならば{half}、{nl}国{full}を滅ぼすことが{hsp}できるか？",
-  "en": "",
+  "en": "If it meant that thou and We could love each other for all eternity, couldst thou bring this land to ruin?",
   "status": "todo"
  },
  {
@@ -417,7 +417,7 @@
    }
   ],
   "jp": "あの時{half}、女{full}としての{hsp}わらわが{nl}待っていた答は{hsp}「はい」であった{nl}しかし{half}、{full}わらわは王でもあった{ellip}",
-  "en": "",
+  "en": "That night, the answer We awaited as a woman was \"Yes\". And yet, We were also a monarch…",
   "status": "todo"
  },
  {
@@ -437,7 +437,7 @@
    }
   ],
   "jp": "返事は一月後{half}、{full}ここで聞こう{nl}ゆっくり{hsp}記憶の糸をたぐるがよい",
-  "en": "",
+  "en": "We shall hear thy reply here, one month from now. Take thy time, and draw in the threads of memory.",
   "status": "todo"
  },
  {
@@ -457,7 +457,7 @@
    }
   ],
   "jp": "つまらぬ答を出したなら{half}、{full}どうなるか{nl}ゆめゆめ{hsp}忘れぬようにのぉ{nl}{kata}オホホホ{ellip}{hsp}オホホホ{ellip}",
-  "en": "",
+  "en": "Never, ever forget what will become of thee, shouldst thou give Us a dull answer. Ohohoho… Ohohoho…",
   "status": "todo"
  },
  {
@@ -477,7 +477,7 @@
    }
   ],
   "jp": "{kata}オホホホ{ellip}{hira}ほお？{hsp}あれ{kata}ッ？{hsp}{hira}え{kata}ッ？",
-  "en": "",
+  "en": "Ohohoho…ho? Huh? What?",
   "status": "todo"
  },
  {
@@ -497,7 +497,7 @@
    }
   ],
   "jp": "私ったら{half}、何{full}をしてたの？{nl}{prince}{macro:00}と{nl}こんな{hsp}人気のない所で{ellip}",
-  "en": "",
+  "en": "What in the world was I doing? Here with you, Prince {prince}, in a place with nobody around…",
   "status": "todo"
  },
  {
@@ -517,7 +517,7 @@
    }
   ],
   "jp": "まあ{half}、{full}わざわざ人気のない所で{nl}若い男と女が{hsp}二人ですることなんて{nl}一つしか{hsp}ないわよね？",
-  "en": "",
+  "en": "Well now, when a young man and woman sneak off to be alone, there's only one thing they do, isn't there?",
   "status": "todo"
  },
  {
@@ -537,7 +537,7 @@
    }
   ],
   "jp": "で{ellip}{hsp}誘ったのは{half}、{prince}{macro:00}{full}？{nl}それとも{ellip}",
-  "en": "",
+  "en": "So… was it you who did the inviting, Prince {prince}? Or was it…",
   "status": "todo"
  },
  {
@@ -557,7 +557,7 @@
    }
   ],
   "jp": "あっちゃ{ellip}{hsp}私なのね{half}!?{nl}{full}どーして{hsp}覚えてないんだろ{ellip}？{nl}まっいいか{half}、済{full}んじゃったことは",
-  "en": "",
+  "en": "Oh, dear… It was me, wasn't it!? Now why can't I remember…? Oh well, honey, what's done is done.",
   "status": "todo"
  },
  {
@@ -577,7 +577,7 @@
    }
   ],
   "jp": "{page}{delay:00}扉には鍵がかかっている∥{wait}",
-  "en": "",
+  "en": "{page}{delay:00}The door is locked!!{wait}",
   "status": "todo"
  },
  {
@@ -618,7 +618,7 @@
    }
   ],
   "jp": "ほお{half}、懐{full}かしい人に{nl}思わぬ所で{hsp}会うものじゃのぉ",
-  "en": "",
+  "en": "Oho, one does meet dear old faces in the unlikeliest of places.",
   "status": "todo"
  },
  {
@@ -638,7 +638,7 @@
    }
   ],
   "jp": "昔のよしみじゃ{half}、無体{full}はせんゆえ{nl}今日のところは{hsp}わらわの顔を立てて{nl}手を{hsp}引いてくれぬか？",
-  "en": "",
+  "en": "For old times' sake, We shall do thee no violence. Wilt thou not spare Our honor, and withdraw for today?",
   "status": "todo"
  },
  {
@@ -658,7 +658,7 @@
    }
   ],
   "jp": "{prince}{macro:01}の{hsp}お相手{half}、{nl}{full}ごくろうであったのぉ{nl}おまえは{hsp}もう下がってよいぞ",
-  "en": "",
+  "en": "Thou hast done well to keep Prince {prince} company. Thou mayest leave Us now.",
   "status": "todo"
  },
  {
@@ -699,7 +699,7 @@
    }
   ],
   "jp": "さあ約束通り{half}、{prince}{macro:01}{full}に{nl}あの夜と同じ質問を{hsp}しようかのぉ{nl}覚悟は{hsp}よいな",
-  "en": "",
+  "en": "Now, Prince {prince}, as promised, We shall ask thee the same question as on that night. Art thou prepared?",
   "status": "todo"
  },
  {
@@ -719,7 +719,7 @@
    }
   ],
   "jp": "明日{half}、{full}この国の王となる者に聞く",
-  "en": "",
+  "en": "We ask this of the one who shall be king of this land tomorrow.",
   "status": "todo"
  },
  {
@@ -739,7 +739,7 @@
    }
   ],
   "jp": "わらわと{hsp}おぬしが{nl}永遠に{hsp}愛し合うためならば{half}、{nl}国{full}を滅ぼすことが{hsp}できるか？",
-  "en": "",
+  "en": "If it meant that thou and We could love each other for all eternity, couldst thou bring this land to ruin?",
   "status": "todo"
  },
  {
@@ -759,7 +759,7 @@
    }
   ],
   "jp": "さあ！{hsp}答えるがよい！",
-  "en": "",
+  "en": "Come! Give Us thine answer!",
   "status": "todo"
  },
  {
@@ -779,7 +779,7 @@
    }
   ],
   "jp": "「は　い」「いいえ」のどちらじゃ？",
-  "en": "",
+  "en": "Which is it, \"Yes\" or \"No\"?",
   "status": "todo"
  },
  {
@@ -799,7 +799,7 @@
    }
   ],
   "jp": "{kata}オホホホ{ellip}{hsp}{hira}もう一度{half}、聞{full}くぞ{nl}「は　い」「いいえ」のどちらじゃ？",
-  "en": "",
+  "en": "Ohohoho… We ask thee once again. Which is it, \"Yes\" or \"No\"?",
   "status": "todo"
  },
  {
@@ -819,7 +819,7 @@
    }
   ],
   "jp": "{kata}オホホホ{ellip}{hsp}本当{hira}に{hsp}よいのじゃな？{nl}後悔せんと{hsp}誓えるかえ？{nl}{kata}オホホホ{ellip}{hsp}オホホホ{ellip}",
-  "en": "",
+  "en": "Ohohoho… Art thou truly certain? Canst thou swear thou wilt not regret it? Ohohoho… Ohohoho…",
   "status": "todo"
  },
  {
@@ -839,7 +839,7 @@
    }
   ],
   "jp": "これで最後じゃ{half}、{full}もう一度だけ聞く{nl}「は　い」「いいえ」のどちらじゃ？",
-  "en": "",
+  "en": "This is the last time. We ask thee but once more. Which is it, \"Yes\" or \"No\"?",
   "status": "todo"
  },
  {
@@ -859,7 +859,7 @@
    }
   ],
   "jp": "おぬしは{hsp}あの夜もそう答えたのぉ",
-  "en": "",
+  "en": "That is the very answer thou gavest on that night, too.",
   "status": "todo"
  },
  {
@@ -879,7 +879,7 @@
    }
   ],
   "jp": "そして{hsp}わらわの{kata}チカラ{hira}は暴走し{half}、{nl}{full}この国を{hsp}焼き尽くしたのじゃ！{nl}{kata}オホホホ{ellip}{hsp}オホホホ{ellip}",
-  "en": "",
+  "en": "And then Our power ran wild, and burned this land to ashes! Ohohoho… Ohohoho…",
   "status": "todo"
  },
  {
@@ -899,7 +899,7 @@
    }
   ],
   "jp": "{kata}ウソ{hira}じゃ{half}、{kata}{full}ウソ{hira}じゃ！{nl}あの時は{hsp}逆じゃった！",
-  "en": "",
+  "en": "We jest, We jest! That time, it was the other way around!",
   "status": "todo"
  },
  {
@@ -940,7 +940,7 @@
    }
   ],
   "jp": "あぁ{ellip}{hsp}うれしや{ellip}{nl}おぬしのその答が{hsp}聞きとうて{nl}わらわは{hsp}千年待ったのじゃ！",
-  "en": "",
+  "en": "Ahh… What joy… To hear that answer from thy lips, We have waited a thousand years!",
   "status": "todo"
  },
  {
@@ -960,7 +960,7 @@
    }
   ],
   "jp": "心から礼を{hsp}言うぞ{half}、{nl}{prince}{macro:01}{full}！",
-  "en": "",
+  "en": "We thank thee from the bottom of Our heart, Prince {prince}!",
   "status": "todo"
  },
  {
@@ -980,7 +980,7 @@
    }
   ],
   "jp": "さっ{half}、{full}もう思い残すことはない！{nl}この娘の体を借りて{hsp}おぬしと{nl}楽しみたい気も{hsp}少しはするが{ellip}",
-  "en": "",
+  "en": "There, now We have no regrets left! We are a little tempted to borrow this girl's body and enjoy Ourselves with thee…",
   "status": "todo"
  },
  {
@@ -1000,7 +1000,7 @@
    }
   ],
   "jp": "男に生まれ変わった{hsp}おぬしでは{nl}そっちのほうは{hsp}興が乗らんでのぉ{nl}{kata}オホホホ{ellip}{hsp}オホホホ{ellip}",
-  "en": "",
+  "en": "…but now that thou art reborn a man, We cannot get in the mood for that sort of thing. Ohohoho… Ohohoho…",
   "status": "todo"
  },
  {
@@ -1020,7 +1020,7 @@
    }
   ],
   "jp": "さらばじゃ{half}、{prince}{macro:01}{full}！{nl}まさか{hsp}握手でお別れなどと{nl}そんな無粋は{hsp}言わせぬぞ！",
-  "en": "",
+  "en": "Farewell, Prince {prince}! Surely thou wouldst not part with a handshake? We will hear of nothing so crass!",
   "status": "todo"
  },
  {
@@ -1061,7 +1061,7 @@
    }
   ],
   "jp": "{kata}オホホホ{ellip}{hsp}オホホホ{ellip}{nl}恥{hira}ずかしいのかえ？{nl}ならば{hsp}まぶたは閉じてやろう",
-  "en": "",
+  "en": "Ohohoho… Ohohoho… Art thou shy? Then We shall close Our eyes for thee.",
   "status": "todo"
  },
  {
@@ -1102,7 +1102,7 @@
    }
   ],
   "jp": "まいったわねぇ{nl}私としたことが{ellip}",
-  "en": "",
+  "en": "Well, this is a fine mess. Me, of all people…",
   "status": "todo"
  },
  {
@@ -1122,7 +1122,7 @@
    }
   ],
   "jp": "{kata}キス{hira}くらい{hsp}{kata}チップ{hira}をくれた客と{nl}毎晩{hsp}何十回としてるんだけどな",
-  "en": "",
+  "en": "A kiss is nothing. I give them to customers who tip me, dozens of times a night.",
   "status": "todo"
  },
  {
@@ -1142,7 +1142,7 @@
    }
   ],
   "jp": "{prince}{macro:00}の{hsp}素人くさい{nl}{kata}キス{hira}で{hsp}初めての時みたいに{nl}{kata}ドキドキ{hira}させられるなんて{ellip}",
-  "en": "",
+  "en": "And here's Prince {prince}, with that amateur kiss of his, making my heart pound like it was my very first…",
   "status": "todo"
  },
  {
@@ -1162,7 +1162,7 @@
    }
   ],
   "jp": "あっ！{hsp}でも！{hsp}{kata}カン違{hira}いしないでよ！{nl}一回{kata}キス{hira}したくらいで{nl}つきまとわれちゃ{hsp}かなわないわよ",
-  "en": "",
+  "en": "Oh! But! Don't you get the wrong idea, honey! I won't have you hanging around me just because we kissed once!",
   "status": "todo"
  },
  {
@@ -1182,7 +1182,7 @@
    }
   ],
   "jp": "あんな{hsp}{kata}ヘタクソ{hira}な{kata}キス！{nl}次{hira}からは{half}、{full}ちゃんと{kata}チップ{hira}を{ellip}",
-  "en": "",
+  "en": "Such a clumsy kiss, too! Next time, I expect a proper tip…",
   "status": "todo"
  },
  {
@@ -1202,7 +1202,7 @@
    }
   ],
   "jp": "{kata}チップ{hira}か{ellip}",
-  "en": "",
+  "en": "A tip, hmm…",
   "status": "todo"
  },
  {
@@ -1222,7 +1222,7 @@
    }
   ],
   "jp": "{ellip}まあ{hsp}百回のうち{nl}四十九回くらいは{half}、{nl}私{full}が{hsp}払ってもいいけど",
-  "en": "",
+  "en": "…Well, maybe forty-nine times out of a hundred, I wouldn't mind being the one who pays.",
   "status": "todo"
  }
 ]

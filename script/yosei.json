@@ -16,7 +16,7 @@
    }
   ],
   "jp": "母さん！{hsp}いい夢{half}、見{full}てる？{nl}こちらは{half}、{prince}{macro:01}、{nl}彼{full}は{half}、次{full}の王様！",
-  "en": "",
+  "en": "Mom! Having sweet dreams? This here's Prince {prince}, and he's our next king!",
   "status": "todo"
  },
  {
@@ -36,7 +36,7 @@
    }
   ],
   "jp": "{ellip}の地位を{hsp}投げ捨てて{half}、{nl}一緒{full}に世界の七大秘宝を{hsp}集めてくれる{nl}{kata}チコリ{hira}の{hsp}頼もしい相棒よ",
-  "en": "",
+  "en": "…Or he was, till he threw that all away to hunt down the world's Seven Great Treasures with me!{wait}{page}He's Chicory's trusty partner!",
   "status": "todo"
  },
  {
@@ -56,7 +56,7 @@
    }
   ],
   "jp": "{prince}{macro:01}が{hsp}いれば{half}、{nl}{full}もう大丈夫！{hsp}きっと全部集めて{nl}母さんの目を{hsp}覚ましてあげるから！",
-  "en": "",
+  "en": "With Prince {prince} around, we've got it made! We'll collect every last one and open those eyes of yours, Mom!",
   "status": "todo"
  },
  {
@@ -76,7 +76,7 @@
    }
   ],
   "jp": "ねぇ{half}、母{full}さん{ellip}{hsp}気持ち良さそーうに{nl}寝てるとこ{half}、悪{full}いんだけど{ellip}{nl}そろそろ{hsp}起きてくれない？",
-  "en": "",
+  "en": "Hey, Mom… I hate to bug you when you're sleeping sooo comfily, but… d'you think you could wake up soon?",
   "status": "todo"
  },
  {
@@ -96,7 +96,7 @@
    }
   ],
   "jp": "だって{hsp}目が覚めた時に{nl}娘の{kata}ボク{hira}のほうが{hsp}年上だったりすると{nl}お互い{half}、気{kata}{full}マズイ{hira}と思うんだよね{ellip}",
-  "en": "",
+  "en": "I mean, if you wake up and your own daughter's older than you are, it's gonna be pretty awkward for both of us…",
   "status": "todo"
  },
  {
@@ -137,7 +137,7 @@
    }
   ],
   "jp": "みんなに{hsp}{kata}ボク{hira}の母さんを紹介します！{nl}えーっと{half}、{full}ここからじゃ{nl}ちょっと{hsp}見えないかな？",
-  "en": "",
+  "en": "Hey, everybody! Let me introduce my mom! Ummm, maybe you can't quite see her from here?",
   "status": "todo"
  },
  {
@@ -157,7 +157,7 @@
    }
   ],
   "jp": "真ん中の橋の向こう側に{hsp}のん気に{nl}十六年間も寝てる{hsp}困った人がいるの{nl}それが{hsp}{kata}ボク{hira}の母さんだよ",
-  "en": "",
+  "en": "Across that bridge in the middle, there's a hopeless case who's been snoozing away for sixteen years.{wait}{page}That's my mom!",
   "status": "todo"
  },
  {
@@ -177,7 +177,7 @@
    }
   ],
   "jp": "{kata}ボク{hira}を産んだ後{half}、誰{full}かに会いに{nl}この森に{hsp}ひとりで来て{ellip}{nl}たぶん{hsp}妖精にいたずらされたの",
-  "en": "",
+  "en": "After she had me, she came to this forest all alone to meet somebody… The fairies must've played a trick on her.",
   "status": "todo"
  },
  {
@@ -197,7 +197,7 @@
    }
   ],
   "jp": "{kata}マジョラム様{hira}の話だと{half}、母{full}さんは{nl}妖精の眠り粉に{hsp}過敏に反応する{nl}とても珍しい{hsp}体質なんだって{kata}サ{ellip}",
-  "en": "",
+  "en": "Lady Marjoram says Mom's got this super rare condition that makes her oversensitive to fairy sleeping dust…",
   "status": "todo"
  },
  {
@@ -238,7 +238,7 @@
    }
   ],
   "jp": "{kata}マジョラム様{hira}は{half}、母{full}さんの目を覚ます{nl}たったひとつの{hsp}方法も{nl}親切に{hsp}教えてくださったわ",
-  "en": "",
+  "en": "And Lady Marjoram was kind enough to tell me the one and only way to wake Mom up, too.",
   "status": "todo"
  },
  {
@@ -258,7 +258,7 @@
    }
   ],
   "jp": "世界の七大秘宝を{hsp}ぜーんぶ集めて{nl}母さんの前に{hsp}並べるだけ",
-  "en": "",
+  "en": "Just collect allll of the world's Seven Great Treasures and line 'em up in front of her.",
   "status": "todo"
  },
  {
@@ -278,7 +278,7 @@
    }
   ],
   "jp": "「だけじゃよ」って笑ったのよ{ellip}！{nl}あの{kata}クソ婆{hira}ばあ！{hsp}絶対{half}、全部{full}そろえて{half}、{nl}鼻{full}を{hsp}あかしてやるんだから！",
-  "en": "",
+  "en": "\"That's all there is to it,\" she says, and she laughed…! That damned old hag!{wait}{page}I'm gonna get every single one and wipe that smirk off her face!",
   "status": "todo"
  },
  {
@@ -298,7 +298,7 @@
    }
   ],
   "jp": "だから{half}、{full}みんなにお願い！{nl}どっかで{hsp}七大秘宝の噂とか聞いたら{nl}必ず{kata}チコリ{hira}に{hsp}教えてね！",
-  "en": "",
+  "en": "So I'm asking all of you! If you hear any rumors about the Seven Great Treasures, you've gotta tell Chicory!",
   "status": "todo"
  },
  {
@@ -339,7 +339,7 @@
    }
   ],
   "jp": "俺の名は{hsp}{kata}ウォー{hira}だ{nl}{kata}ピナータ{hira}という女を{hsp}捜している{nl}知ってるなら{half}、今{full}すぐ話しな",
-  "en": "",
+  "en": "The name's Woad. I'm huntin' for a woman called Pinata. If ya know somethin', spit it out right now.",
   "status": "todo"
  },
  {
@@ -359,7 +359,7 @@
    }
   ],
   "jp": "そうすりゃ{ellip}",
-  "en": "",
+  "en": "Do that, and…",
   "status": "todo"
  },
  {
@@ -379,7 +379,7 @@
    }
   ],
   "jp": "なるべく{hsp}痛くないように{nl}楽にしてやるからよお！",
-  "en": "",
+  "en": "I'll put ya outta your misery nice and easy, so it don't hurt too much!",
   "status": "todo"
  },
  {
@@ -399,7 +399,7 @@
    }
   ],
   "jp": "ずいぶんと{hsp}いい{kata}ニオイ{hira}じゃねぇか{nl}頭{kata}ン中トロトロ{half}、腹{hira}{full}の虫は{kata}グウグウ{nl}{ellip}{hira}たまんねぇよお！",
-  "en": "",
+  "en": "Well now, don't you smell good! My brain's all mush and my belly's growlin'… I can't take it no more!",
   "status": "todo"
  },
  {
@@ -419,7 +419,7 @@
    }
   ],
   "jp": "この{kata}メス{half}、生意気{hira}{full}に色気づきやがって！{nl}お仕置きだぁ！",
-  "en": "",
+  "en": "Cocky little female, gettin' all frisky on me! Time ya got punished!",
   "status": "todo"
  },
  {
@@ -439,7 +439,7 @@
    }
   ],
   "jp": "{kata}ククク{ellip}{nl}{hira}お気楽な{kata}モン{hira}だな{half}、人間{full}って{kata}ヤツ{hira}は",
-  "en": "",
+  "en": "Kukuku… You humans sure got it easy, don'tcha?",
   "status": "todo"
  },
  {
@@ -459,7 +459,7 @@
    }
   ],
   "jp": "魔物が{hsp}自分の町に{nl}棲みついてるのにも{nl}気が{hsp}つかないでよお{ellip}",
-  "en": "",
+  "en": "There's a monster livin' right there in your own town, and ya don't even notice…",
   "status": "todo"
  },
  {
@@ -479,7 +479,7 @@
    }
   ],
   "jp": "俺なんかと{hsp}遊んでる間に{nl}町の{kata}ヤツ{hira}ら全員{half}、喰{full}われてるかも{nl}しれね{kata}ェゼ{ellip}{hsp}ククク{ellip}",
-  "en": "",
+  "en": "While you're out here playin' with me, the whole town might be gettin' gobbled up… Kukuku…",
   "status": "todo"
  },
  {
@@ -499,7 +499,7 @@
    }
   ],
   "jp": "{kata}メス{hira}の魔物は{hsp}{kata}タチ{hira}が悪いから{ellip}{nl}{kata}ククク{ellip}{hsp}ククク{ellip}",
-  "en": "",
+  "en": "Them she-monsters are the nasty kind, see… Kukuku… Kukuku…",
   "status": "todo"
  },
  {
@@ -519,7 +519,7 @@
    }
   ],
   "jp": "ま{half}、{full}まさか{ellip}{hsp}なぜだ？{nl}{kata}ピナータ{hira}ぁ∥",
-  "en": "",
+  "en": "N-no way… Why…? Pinataaa!!",
   "status": "todo"
  },
  {
@@ -539,7 +539,7 @@
    }
   ],
   "jp": "{kata}ピナータ{ellip}？{nl}今{half}、{full}ピナータ{hira}って言いましたか？",
-  "en": "",
+  "en": "Pinata…? Um, did you say \"Pinata\" just now?",
   "status": "todo"
  },
  {
@@ -559,7 +559,7 @@
    }
   ],
   "jp": "もしかして{hsp}{macro:00}の{nl}{kata}ミドルネーム{hira}って{half}、{kata}{full}ピナータ？",
-  "en": "",
+  "en": "Might it be, Your Highness, that your middle name is Pinata?",
   "status": "todo"
  },
  {
@@ -579,7 +579,7 @@
    }
   ],
   "jp": "あっ！{hsp}なーんだ{half}、{full}そうなんですか{nl}{kata}ハイカラ{hira}な{hsp}お名前ですね",
-  "en": "",
+  "en": "Oh! So that's all it was! My, what a fashionable name you have.",
   "status": "todo"
  },
  {
@@ -599,7 +599,7 @@
    }
   ],
   "jp": "私は{half}、{kata}{full}クミン{hira}ですよ",
-  "en": "",
+  "en": "Me, I'm just Cumin, you know.",
   "status": "todo"
  },
  {
@@ -619,7 +619,7 @@
    }
   ],
   "jp": "{kata}ピナータ{hira}なんて{hsp}{kata}ハイカラ{hira}な名前{half}、{nl}田舎者{full}には{hsp}荷が重いですもの{nl}{kata}ウフフ{ellip}",
-  "en": "",
+  "en": "A fashionable name like Pinata would be far too much for a country girl like me to carry. Heehee…",
   "status": "todo"
  },
  {
@@ -849,7 +849,7 @@
    }
   ],
   "jp": "私の誘いに{hsp}応じ{nl}逃げずに{hsp}やって来るとは{nl}なかなか見所があるぞ{half}、{kata}{full}チコリ！",
-  "en": "",
+  "en": "So you accepted my invitation and came without running away. You show real promise, Chicory!",
   "status": "todo"
  },
  {
@@ -869,7 +869,7 @@
    }
   ],
   "jp": "{kata}ボク{hira}だって{hsp}{kata}トレジャーハンター{hira}の{nl}生き方くらい{hsp}知ってるつもりよ！",
-  "en": "",
+  "en": "Hey, even I know a thing or two about how a treasure hunter's supposed to live!",
   "status": "todo"
  },
  {
@@ -889,7 +889,7 @@
    }
   ],
   "jp": "好きで始めたわけじゃ{hsp}ないけど{half}、{nl}{full}こう見えたって{nl}もう{hsp}十年選手なんだからね！",
-  "en": "",
+  "en": "It's not like I got into this 'cause I wanted to, but I'm a ten-year veteran, believe it or not!",
   "status": "todo"
  },
  {
@@ -909,7 +909,7 @@
    }
   ],
   "jp": "そこらの{hsp}駆け出しの小僧{kata}ッ子{hira}と{nl}一緒に{hsp}しないでくれる！",
-  "en": "",
+  "en": "So don't go lumping me in with every little punk who's just starting out!",
   "status": "todo"
  },
  {
@@ -929,7 +929,7 @@
    }
   ],
   "jp": "{kata}フフフフ{ellip}{hsp}頼{hira}もしいな！{nl}それだけ{hsp}威勢がよければ{half}、{nl}念{full}を押す必要も{hsp}ないだろうが{ellip}",
-  "en": "",
+  "en": "Hu hu hu hu… How reassuring! With spirit like that, I hardly need to remind you, but…",
   "status": "todo"
  },
  {
@@ -949,7 +949,7 @@
    }
   ],
   "jp": "負けても勝っても{hsp}恨み{kata}ッコ{hira}なしだぞ",
-  "en": "",
+  "en": "Win or lose, no hard feelings.",
   "status": "todo"
  },
  {
@@ -969,7 +969,7 @@
    }
   ],
   "jp": "この先{hsp}女に恨まれたまま{nl}一生{hsp}暮らすのは{nl}さすがに{hsp}御免こうむりたいからな",
-  "en": "",
+  "en": "Living out the rest of my days with a woman bearing me a grudge is a fate I'd much rather be spared.",
   "status": "todo"
  },
  {
@@ -989,7 +989,7 @@
    }
   ],
   "jp": "心配いらないわ{half}、{kata}{full}ヒソップ{hira}さん{nl}{kata}ボク{hira}が{hsp}勝つから！",
-  "en": "",
+  "en": "No sweat, Hyssop-san. 'Cause I'm gonna win!",
   "status": "todo"
  },
  {
@@ -1009,7 +1009,7 @@
    }
   ],
   "jp": "{kata}フフフフ{ellip}{nl}チコリ{half}、{hira}{full}もうひとつ頼んでいいかな？",
-  "en": "",
+  "en": "Hu hu hu hu… Chicory, might I ask one more favor?",
   "status": "todo"
  },
  {
@@ -1029,7 +1029,7 @@
    }
   ],
   "jp": "負けても{hsp}泣くなよ{ellip}",
-  "en": "",
+  "en": "If you lose, don't cry…",
   "status": "todo"
  },
  {
@@ -1049,7 +1049,7 @@
    }
   ],
   "jp": "女に泣かれると{hsp}なぜかこっちが{nl}悪いような{hsp}気がしてくる{nl}{kata}アレ{hira}は{hsp}{kata}ヒキョー{hira}だぞ！",
-  "en": "",
+  "en": "When a woman cries at me, I somehow start to feel I'm the one at fault. That's just not playing fair!",
   "status": "todo"
  },
  {
@@ -1069,7 +1069,7 @@
    }
   ],
   "jp": "では{hsp}参る！",
-  "en": "",
+  "en": "Now then, en garde!",
   "status": "todo"
  },
  {
@@ -1110,7 +1110,7 @@
    }
   ],
   "jp": "{kata}ヒソップ{hira}は{hsp}{kata}チコリ{hira}に{nl}",
-  "en": "",
+  "en": "Hyssop handed Chicory{nl}",
   "status": "todo"
  },
  {
@@ -1130,7 +1130,7 @@
    }
   ],
   "jp": "「{str}」と{nl}",
-  "en": "",
+  "en": "\"{str}\" and{nl}",
   "status": "todo"
  },
  {
@@ -1150,7 +1150,7 @@
    }
   ],
   "jp": "「{str}」を{hsp}手渡した！{wait}",
-  "en": "",
+  "en": "\"{str}\"!{wait}",
   "status": "todo"
  },
  {
@@ -1191,7 +1191,7 @@
    }
   ],
   "jp": "見事だ{half}、{kata}{full}チコリ{ellip}",
-  "en": "",
+  "en": "Splendid, Chicory…",
   "status": "todo"
  },
  {
@@ -1211,7 +1211,7 @@
    }
   ],
   "jp": "男らしく{hsp}負けを認めよう！{nl}さっ{hsp}約束通り{half}、{full}お宝を渡そう！",
-  "en": "",
+  "en": "I'll admit defeat like a man! Come, the treasures are yours, as promised!",
   "status": "todo"
  },
  {
@@ -1231,7 +1231,7 @@
    }
   ],
   "jp": "あっ{ellip}！{hsp}最後に{hsp}ひとつだけ{half}、{nl}前々{full}から{hsp}不思議だったことがある{nl}教えてもらえると{hsp}あきらめもつく",
-  "en": "",
+  "en": "Ah…! Just one last thing. There's something I've long found curious. If you'd tell me, I could give up in peace.",
   "status": "todo"
  },
  {
@@ -1251,7 +1251,7 @@
    }
   ],
   "jp": "{kata}フフフフ{ellip}{hsp}{hira}やるな{half}、{kata}{full}チコリ！{nl}{hira}この私と{hsp}引き分けるとは{nl}大したものだ！{hsp}見直したぞ！",
-  "en": "",
+  "en": "Hu hu hu hu… Not bad, Chicory! Fighting me to a draw is quite a feat! I misjudged you!",
   "status": "todo"
  },
  {
@@ -1271,7 +1271,7 @@
    }
   ],
   "jp": "これまでの非礼の数々を{hsp}お詫びしよう{nl}決着は{hsp}いずれ日を改めて{nl}つけねばなるまいが{ellip}",
-  "en": "",
+  "en": "Allow me to apologize for all my past discourtesies. We'll have to settle this some other day, but…",
   "status": "todo"
  },
  {
@@ -1291,7 +1291,7 @@
    }
   ],
   "jp": "その前に{hsp}ひとつだけ{nl}聞いておきたいことが{hsp}ある{nl}前々から{hsp}気になっていたんだがね",
-  "en": "",
+  "en": "Before that, there's just one thing I'd like to ask you. It's been on my mind for quite some time.",
   "status": "todo"
  },
  {
@@ -1311,7 +1311,7 @@
    }
   ],
   "jp": "悪いが{hsp}私の勝ちのようだね{nl}約束通り{half}、{full}お宝を渡していただこうか",
-  "en": "",
+  "en": "Sorry, my dear, but it seems I win. I'll have those treasures now, as promised.",
   "status": "todo"
  },
  {
@@ -1331,7 +1331,7 @@
    }
   ],
   "jp": "いや{ellip}",
-  "en": "",
+  "en": "No…",
   "status": "todo"
  },
  {
@@ -1351,7 +1351,7 @@
    }
   ],
   "jp": "その前にひとつ{hsp}尋ねたいことがある{nl}答えたくなければ{hsp}答えずともよい{nl}ただの個人的な{hsp}好奇心だからな",
-  "en": "",
+  "en": "First, there's one thing I'd like to ask. You needn't answer if you'd rather not. It's mere personal curiosity.",
   "status": "todo"
  },
  {
@@ -1371,7 +1371,7 @@
    }
   ],
   "jp": "なぜ{half}、{full}おまえは{nl}私の邪魔ばかり{hsp}するのだ？",
-  "en": "",
+  "en": "Why is it that you do nothing but get in my way?",
   "status": "todo"
  },
  {
@@ -1391,7 +1391,7 @@
    }
   ],
   "jp": "金が欲しいだけなら{hsp}その根性があれば{nl}七大秘宝より{hsp}価値のある{kata}モノ{hira}は{nl}いくらでも{hsp}手に入るだろうに{ellip}",
-  "en": "",
+  "en": "If it's only money you want, with grit like yours…{wait}{page}you could have any number of things worth more than the Seven Great Treasures…",
   "status": "todo"
  },
  {
@@ -1411,7 +1411,7 @@
    }
   ],
   "jp": "それとも{hsp}この私に{nl}何か恨みでも{hsp}あるのなら{nl}いい機会だ{half}、{full}ぜひ教えてくれ！",
-  "en": "",
+  "en": "Or if you bear me some kind of grudge, this is a fine opportunity. By all means, tell me!",
   "status": "todo"
  },
  {
@@ -1431,7 +1431,7 @@
    }
   ],
   "jp": "私に少しでも{hsp}非があれば{nl}心から{hsp}謝りたい！",
-  "en": "",
+  "en": "If I've wronged you in even the smallest way, I want to apologize from the heart!",
   "status": "todo"
  },
  {
@@ -1451,7 +1451,7 @@
    }
   ],
   "jp": "別に{hsp}恨みなんてないよ！",
-  "en": "",
+  "en": "I don't have any grudge against you!",
   "status": "todo"
  },
  {
@@ -1471,7 +1471,7 @@
    }
   ],
   "jp": "ここでのん気に寝てる{hsp}母さんを{nl}起こすのに{hsp}七大秘宝を集めなきゃ{nl}なんなかったの！",
-  "en": "",
+  "en": "I had to collect the Seven Great Treasures to wake up my mom, who's snoozing away right here! That's why!",
   "status": "todo"
  },
  {
@@ -1491,7 +1491,7 @@
    }
   ],
   "jp": "ただ{hsp}それだけよ{ellip}",
-  "en": "",
+  "en": "That's all it is…",
   "status": "todo"
  },
  {
@@ -1511,7 +1511,7 @@
    }
   ],
   "jp": "{kata}フフフフフ{ellip}{nl}{hira}ただ{hsp}それだけか{ellip}？{nl}それだけの{hsp}{kata}コト{hira}でな{ellip}",
-  "en": "",
+  "en": "Hu hu hu hu hu… That's all it is…? Just for that…",
   "status": "todo"
  },
  {
@@ -1531,7 +1531,7 @@
    }
   ],
   "jp": "いや{half}、笑{full}って{hsp}すまなかった{nl}別に{hsp}おまえのことを{nl}笑ったわけじゃないんだ{half}、許{full}せよ！",
-  "en": "",
+  "en": "No, forgive me for laughing. It wasn't you I was laughing at, my dear. Do pardon me!",
   "status": "todo"
  },
  {
@@ -1551,7 +1551,7 @@
    }
   ],
   "jp": "{kata}フフフフ{ellip}{hsp}アハハハハ{ellip}{nl}{hira}それだけ聞けば{hsp}十分だ！",
-  "en": "",
+  "en": "Hu hu hu hu… Ahahahaha… That's all I needed to hear!",
   "status": "todo"
  },
  {
@@ -1571,7 +1571,7 @@
    }
   ],
   "jp": "ほら！{nl}私が集めたお宝は{hsp}おまえにやるよ！",
-  "en": "",
+  "en": "Here! The treasures I've collected are yours!",
   "status": "todo"
  },
  {
@@ -1591,7 +1591,7 @@
    }
   ],
   "jp": "同情されてるみたいで{hsp}{kata}イヤ{hira}だけど{half}、{nl}{full}この際{hsp}ありがたくもらっとくわ！",
-  "en": "",
+  "en": "Feels like you're taking pity on me, and I don't like it, but I'll take 'em this time, and thanks!",
   "status": "todo"
  },
  {
@@ -1611,7 +1611,7 @@
    }
   ],
   "jp": "あとから返せなんて{hsp}言っても{half}、{nl}{kata}{full}ゼーッタイ{hsp}返{hira}さないからね！",
-  "en": "",
+  "en": "And even if you ask for 'em back later, I'm neeever giving 'em back, got it?",
   "status": "todo"
  },
  {
@@ -1631,7 +1631,7 @@
    }
   ],
   "jp": "母さん{half}、待{full}たせて{kata}ゴメン{hira}ね{nl}今{half}、目{full}を覚ましてあげるから{nl}もう少しの{hsp}辛抱だよ！",
-  "en": "",
+  "en": "Sorry to keep you waiting, Mom. I'm gonna wake you up right now. Hang on just a little longer!",
   "status": "todo"
  },
  {
@@ -1651,7 +1651,7 @@
    }
   ],
   "jp": "{kata}ヒソップ{ellip}{half}!?",
-  "en": "",
+  "en": "Hyssop…!?",
   "status": "todo"
  },
  {
@@ -1671,7 +1671,7 @@
    }
   ],
   "jp": "ああ！{hsp}いとしい人！{nl}やっぱり{hsp}助けてくれるのは{nl}あなたしかいないと{hsp}信じてたわ！",
-  "en": "",
+  "en": "Oh! My darling! I always believed that if anyone came to save me, it could only be you!",
   "status": "todo"
  },
  {
@@ -1691,7 +1691,7 @@
    }
   ],
   "jp": "おはよう{half}、{kata}{full}イリス！{nl}キミ{hira}を起こしたのは{hsp}私じゃないよ{nl}{kata}チコリ{hira}さ！",
-  "en": "",
+  "en": "Good morning, Iris! I'm not the one who woke you, though. It was Chicory!",
   "status": "todo"
  },
  {
@@ -1711,7 +1711,7 @@
    }
   ],
   "jp": "{kata}チコリ{ellip}{half}??? {hira}{full}まさか{ellip}{ellip}{half}???",
-  "en": "",
+  "en": "Chicory…??? You can't mean…???",
   "status": "todo"
  },
  {
@@ -1731,7 +1731,7 @@
    }
   ],
   "jp": "いつの間に{hsp}こんなに{nl}大きくなって{ellip}{ellip}{ellip}{ellip}",
-  "en": "",
+  "en": "When did you get to be so big…?",
   "status": "todo"
  },
  {
@@ -1751,7 +1751,7 @@
    }
   ],
   "jp": "私{half}、{full}いったい{hsp}何年寝てたの？",
-  "en": "",
+  "en": "Just how many years was I asleep?",
   "status": "todo"
  },
  {
@@ -1771,7 +1771,7 @@
    }
   ],
   "jp": "でも{hsp}血は争えないものね{nl}父さんの{hsp}跡を継いで{nl}立派な盗賊に{hsp}なったんだから",
-  "en": "",
+  "en": "But blood will tell, won't it? You've followed in your father's footsteps and become a fine thief!",
   "status": "todo"
  },
  {
@@ -1791,7 +1791,7 @@
    }
   ],
   "jp": "父さん{ellip}{half}!?",
-  "en": "",
+  "en": "Father…!?",
   "status": "todo"
  },
  {
@@ -1811,7 +1811,7 @@
    }
   ],
   "jp": "今{half}、父{full}さんって言った{ellip}わよね？",
-  "en": "",
+  "en": "You just said \"father\"… didn't you?",
   "status": "todo"
  },
  {
@@ -1831,7 +1831,7 @@
    }
   ],
   "jp": "まっ{hsp}そういう{kata}コト{hira}のようだな{ellip}",
-  "en": "",
+  "en": "Well, that does seem to be how it is…",
   "status": "todo"
  },
  {
@@ -1851,7 +1851,7 @@
    }
   ],
   "jp": "ゆっくり{hsp}話したいところだが{half}、{nl}{full}ちょっと火急の用が{hsp}あってな{half}、{nl}{full}このへんで{hsp}失礼させていただくよ",
-  "en": "",
+  "en": "I'd love to have a nice long talk, but some urgent business has come up, so I must take my leave of you here.",
   "status": "todo"
  },
  {
@@ -1871,7 +1871,7 @@
    }
   ],
   "jp": "こんどは{hsp}私も{nl}意地でも{hsp}ついて行きますからね！",
-  "en": "",
+  "en": "This time I'm coming with you, no matter what you say!",
   "status": "todo"
  },
  {
@@ -1891,7 +1891,7 @@
    }
   ],
   "jp": "ふーむ{half}、{nl}{full}また{hsp}眠られても困るからな{ellip}{nl}仕方がない{half}、連{full}れていくか！",
-  "en": "",
+  "en": "Hmmm, it would be a problem if you fell asleep again… Oh, very well, I'll take you along!",
   "status": "todo"
  },
  {
@@ -1911,7 +1911,7 @@
    }
   ],
   "jp": "ではさらばだ{half}、我{full}が娘よ！",
-  "en": "",
+  "en": "Farewell then, daughter of mine!",
   "status": "todo"
  },
  {
@@ -1931,7 +1931,7 @@
    }
   ],
   "jp": "元気でね{half}、{kata}{full}チコリ！",
-  "en": "",
+  "en": "Take care, Chicory!",
   "status": "todo"
  },
  {
@@ -1951,7 +1951,7 @@
    }
   ],
   "jp": "{ellip}ところで{hsp}隣の彼氏も盗賊？{nl}なかなか見込み{half}、{full}ありそうじゃない！{nl}いいのを{hsp}つかまえたわね！",
-  "en": "",
+  "en": "…By the way, is that boyfriend next to you a thief, too? He looks pretty promising! You've caught a good one!",
   "status": "todo"
  },
  {
@@ -1971,7 +1971,7 @@
    }
   ],
   "jp": "こんど{hsp}紹介してね！",
-  "en": "",
+  "en": "Introduce us next time, okay?",
   "status": "todo"
  },
  {
@@ -2012,7 +2012,7 @@
    }
   ],
   "jp": "ちょ{half}、{full}ちょ{half}、{full}ちょっと待ってよ！{nl}そんなの{hsp}{kata}アリ{half}??",
-  "en": "",
+  "en": "W-w-wait a second! You can't just do that, can you??",
   "status": "todo"
  },
  {
@@ -2032,7 +2032,7 @@
    }
   ],
   "jp": "せっかく{hsp}母さんと父さんに{nl}会えたと思ったのに{ellip}{nl}また{hsp}ひとりぼっちに逆戻りなの？",
-  "en": "",
+  "en": "I finally got to meet my mom and my dad, and now… I'm right back to being all alone?",
   "status": "todo"
  },
  {
@@ -2052,7 +2052,7 @@
    }
   ],
   "jp": "{prince}{macro:01}{ellip}{nl}もう{kata}ボク{half}、{hira}{full}ひとりぼっちは{hsp}{kata}イヤ{hira}だよ",
-  "en": "",
+  "en": "Prince {prince}… I don't wanna be alone anymore.",
   "status": "todo"
  },
  {
@@ -2114,7 +2114,7 @@
    }
   ],
   "jp": "{prince}{macro:01}！",
-  "en": "",
+  "en": "Prince {prince}!",
   "status": "todo"
  },
  {
@@ -2134,7 +2134,7 @@
    }
   ],
   "jp": "{kata}ヒソップ{hira}の手紙には{hsp}橋の向こう側{half}、{nl}{full}つまり{hsp}眠っている母さんの前で{nl}落ち合おうって{hsp}書いてあったわ",
-  "en": "",
+  "en": "Hyssop's letter said to meet on the far side of the bridge. In other words, right in front of my sleeping mom.",
   "status": "todo"
  },
  {
@@ -2154,7 +2154,7 @@
    }
   ],
   "jp": "きっと{hsp}こっちの動揺を誘う{nl}心理作戦の{hsp}つもりなのよ",
-  "en": "",
+  "en": "I bet it's psychological warfare, to get us all rattled.",
   "status": "todo"
  },
  {
@@ -2174,7 +2174,7 @@
    }
   ],
   "jp": "いかにも{hsp}中年{kata}オヤジ{hira}が{nl}考えそうな{hsp}{kata}セコ{hira}い手でしょ？",
-  "en": "",
+  "en": "Isn't that just the kind of cheap trick some middle-aged geezer would think up?",
   "status": "todo"
  }
 ]
