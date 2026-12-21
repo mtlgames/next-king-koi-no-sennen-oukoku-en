@@ -1,2 +1,4 @@
 # SHA-1 of the supported dump, in sha1sum format (`sha1sum -c rom.sha1` works too). One line per file for discs.
-<sha1>  rom/<file>
+fff25e184d34fbab704d8bd2e49481f05a51e2c4  rom/Next King - Koi no Sennen Oukoku (Japan) (Genteiban) (Track 1).bin
+910f92c931288f7956b01ddcd1409d0ee53c68a6  rom/Next King - Koi no Sennen Oukoku (Japan) (Genteiban) (Track 2).bin
+6c4f6fb8526aa9a38f6f8ed9ea857ff459d448c1  rom/Next King - Koi no Sennen Oukoku (Japan) (Genteiban) (Track 3).bin

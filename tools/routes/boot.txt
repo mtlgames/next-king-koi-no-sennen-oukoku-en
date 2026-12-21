@@ -1,0 +1,4 @@
+# cold boot, skip the opening movie with circle, land on the title menu
+4300 -
+6 circle
+900 -
