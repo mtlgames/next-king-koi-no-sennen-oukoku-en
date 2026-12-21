@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build, not started. Debug tool (phase 2) done 2026-12-22.
+- **Phase:** 4. Extract, not started. Identity build (phase 3) done 2026-12-22.
 - **Done:**
   - Phase 0 (2026-12-22): repo wired (hooks, `rom.sha1` for all 3 tracks, `tools/sk.py`), tools fetched, guard blocks
     canary, emulator selfcheck and smoke pass.
@@ -17,8 +17,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
       `TEXT <hex addr>`, and queue screenshots (verified on `test2`).
     - `save.py` + `save_layout.md`: PS1 `.mcd` editor with byte-sum checksums (`0x8002caac` / `0x8002cad8`) and
       directory frame XOR updates.
+  - Phase 3 (2026-12-22): `tools/build.py` exposes `repack(out_bin, out_cue, layout=LAYOUT)`; `tests/test_identity.py`
+    repacks into a temp directory and verifies all 3 track slices byte-for-byte against `rom.sha1` (`613,573,296` B) plus
+    exact `.cue` MSF track offsets (runs inside `tools/check.py` in ~2.2s).
 - **Known so far:**
-  - `tools/build.py` unpacks and repacks byte-identical to all 3 dump tracks. Phase 3 only needs to turn that into a test.
+  - Keep `work/tree/` and `work/layout.xml` as the clean unmodified unpack so `tests/test_identity.py` stays green in
+    later phases; stage patched files in a separate directory (e.g. `work/build_tree/`).
   - `GAME.BIN` table[3] (`WEND 0x800d2a70`) and table[8] (`FINAL 0x800ccd54`) are empty `jr $ra; nop` stubs.
   - Both `BTL.BIN` (`0x800eab14`, battle test menu) and `TEST2.BIN` (`0x800cabdc`, boss/map test room) are built-in
     developer debug menus left in the retail game.
@@ -31,8 +35,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Visually verified `gmain`, `battle`, `world`, `wend_intro`, `wend_04`, `wend_12`, `wend_14`, `final_05`, `final_06`,
     `wedd_0`, `yaroh`, `test2`, `d_yosei/tenku/major` proof shots — no new untranslated image-text discovered beyond
     those already in `docs/re/graphics.md` (`秋 / 格闘大会` and `月` HUD confirmed live).
-- **Next:** phase 3 — turn `tools/build.py` identity repack into a test in `tools/check.py` and confirm byte-identical
-  output against `rom.sha1`.
+- **Next:** phase 4 — build the script extractor (`tbl/` + `script/` JSON + `encode(decode())` roundtrip test covering
+  `SLPS_008.58` and all `MOD/*.BIN` text ranges). Also verify no hidden text in decompressed `.BIN` archives.
 - **Open bugs:** none.
 - **Waiting on the user:**
   - Windows Defender blocks the qa-2 PCSX-Redux fork (`Trojan:Script/Wacatac.C!ml`) here and in the sibling repos that

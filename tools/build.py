@@ -33,11 +33,15 @@ def unpack():
     (LAYOUT.parent / "layout.tmp.xml").replace(LAYOUT)
 
 
+def repack(out_bin, out_cue, layout=LAYOUT):
+    Path(out_bin).parent.mkdir(parents=True, exist_ok=True)
+    run("mkpsxiso.exe", "-y", "-q", "-o", str(out_bin), "-c", str(out_cue), str(layout))
+
+
 def build():
     check_rom.check()
     unpack()
-    (ROOT / "build").mkdir(exist_ok=True)
-    run("mkpsxiso.exe", "-y", "-q", "-o", OUT + ".bin", "-c", OUT + ".cue", "work/layout.xml")
+    repack(ROOT / (OUT + ".bin"), ROOT / (OUT + ".cue"))
 
 
 if __name__ == "__main__":
