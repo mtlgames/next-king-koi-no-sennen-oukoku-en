@@ -4296,7 +4296,7 @@
    }
   ],
   "jp": "まあ{hsp}こんな{kata}トコロ{hira}でしょう{wait}",
-  "en": "Well, I suppose that's about right.{wait}",
+  "en": "Hm. That is about right, I suppose.{wait}",
   "status": "todo"
  },
  {
@@ -6890,7 +6890,7 @@
    }
   ],
   "jp": "{kata}ケロケロ{nl}{hira}お待ち{kata}ゲロリ{hira}ました{nl}{kata}ゲ{prince}{hsp}ゲロロザ{hira}ま{wait}",
-  "en": "Ribbit, ribbit! I have been exprrribbiting you, Prrrince {prince} grrbt.{wait}",
+  "en": "Ribbit, ribbit! I have been expec-rrribbit-ing you, Prrrince {prince} grrbt.{wait}",
   "status": "todo"
  },
  {
@@ -7170,7 +7170,7 @@
    }
   ],
   "jp": "もう{hsp}お帰り{kata}ケロゲロロ{hira}ですね{ellip}{nl}{kata}ツバラ{hira}ない{kata}ボノ{hira}で{kata}ゲーロ{nl}{hira}お{kata}ビヤゲ{hira}を{hsp}お{kata}ボ{hira}ち{kata}ゲロンパ{hira}ませ{wait}",
-  "en": "Leaving so soorrribbit…? It is only a trrrifle-croak, but do croake a souvenirrrbbit.{wait}",
+  "en": "Leaving so soorrribbit…? It is only a trrrifle-croak, but do trrrake a souvenirrrbbit.{wait}",
   "status": "todo"
  },
  {
@@ -8630,7 +8630,7 @@
    }
   ],
   "jp": "{kata}サイコロ{hira}を{hsp}お投げになる時の{nl}柔らかな物腰が{hsp}よございますね{wait}{page}きっと{hsp}国中のご婦人を{nl}{kata}トリコ{hira}にせずには{hsp}おきますまい{nl}{kata}オーホホホホ{wait}",
-  "en": "Your bearing as you throw the die is so very graceful.{wait}{page}No lady in the land could help but be captivated, I'm sure! Ohohohoho!{wait}",
+  "en": "Your bearing as you throw the die is so very graceful.{wait}{page}No lady in the land could help but be captivated, I am sure! Ohohohoho!{wait}",
   "status": "todo"
  },
  {
@@ -8970,7 +8970,7 @@
    }
   ],
   "jp": "{prince}{macro:00}の{hsp}お気持ちは{nl}たいへん{hsp}ありがたいのですが{ellip}{wait}{page}{kata}アニス{hira}が{hsp}誰にも会いたくないと{nl}申しておりますので{wait}",
-  "en": "Your kind concern is a tremendous honor, Prince {prince}, but…{wait}{page}Anise says that she does not wish to see anyone, I'm afraid.{wait}",
+  "en": "Your kind concern is a tremendous honor, Prince {prince}, but…{wait}{page}Anise says that she does not wish to see anyone, I fear.{wait}",
   "status": "todo"
  },
  {
@@ -9640,7 +9640,7 @@
    }
   ],
   "jp": "今日は{half} {int:02}月{int:02}日{full}よ{half}、{kata}{full}ジョン君{wait}{page}私{hira}が{half} {prince}{macro:01}{full}から{nl}辱めを受けた日を{hsp}しっかりと{nl}心に刻んで{hsp}おきましょうね{wait}",
-  "en": "Remember today's date, John-kun: month {int:02}, day {int:02}…{wait}{page}Let's carve it deep into our hearts… the day Prince {prince} humiliated me…{wait}",
+  "en": "Remember today's date, John-kun: {int:02}-{int:02}…{wait}{page}Let's carve it deep into our hearts… the day Prince {prince} humiliated me…{wait}",
   "status": "todo"
  },
  {
@@ -9720,7 +9720,7 @@
    }
   ],
   "jp": "{kata}ジョン君{ellip}{nl}{prince}{macro:00}{hira}って{kata}サ{wait}{page}噂通{hira}りの{hsp}{kata}ケチ{hira}なんだね{wait}",
-  "en": "John-kun… you know Prince {prince}…?{wait}{page}He really is as stingy as they say…{wait}",
+  "en": "John-kun… That Prince {prince}, you know…{wait}{page}He really is as stingy as they say…{wait}",
   "status": "todo"
  },
  {
@@ -9740,7 +9740,7 @@
    }
   ],
   "jp": "今日は{half} {int:00}月{int:00}日{full}よ{half}、{kata}{full}ジョン君{wait}{page}私{hira}が{half} {prince}{macro:01}{full}から{nl}辱めを受けた日を{hsp}しっかりと{nl}心に刻んで{hsp}おきましょうね{wait}",
-  "en": "Remember today's date, John-kun: month {int:00}, day {int:00}…{wait}{page}Let's carve it deep into our hearts… the day Prince {prince} humiliated me…{wait}",
+  "en": "Remember today's date, John-kun: {int:00}-{int:00}…{wait}{page}Let's carve it deep into our hearts… the day Prince {prince} humiliated me…{wait}",
   "status": "todo"
  },
  {
@@ -12704,7 +12704,7 @@
    }
   ],
   "jp": "俺より弱{kata}ッ{hira}ちい男は{hsp}お断りだな{nl}せめて{hsp}俺の半分くらいは{nl}強くなってからな{wait}",
-  "en": "I don't go out with guys weaker than me. Come back when you're at least half as strong as I am.{wait}",
+  "en": "I don't go out with guys weaker'n me. Come back when ya got at least half my strength.{wait}",
   "status": "todo"
  },
  {
@@ -14925,7 +14925,7 @@
    }
   ],
   "jp": "{prince}{macro:01}{half}、{nl}{full}これ{half}、{full}お守りの代わりに{nl}いつも{hsp}持っていてね■{wait}",
-  "en": "Prince {prince}, keep this on you, like, always, okay? It's sorta like a lucky charm♥{wait}",
+  "en": "Prince {prince}, keep this on you always, okay? It's, like, sorta a lucky charm♥{wait}",
   "status": "todo"
  },
  {
@@ -15331,7 +15331,7 @@
    }
   ],
   "jp": "{kata}サフラン{half}、{hira}{full}こんどの週末{hsp}暇なのね{wait}{page}{prince}{macro:01}も{nl}もしかして{hsp}暇だったりして？",
-  "en": "Saffron's, like, totally free this weekend.{wait}{page}Prince {prince}, are you maybe, like, free too?",
+  "en": "Saffron's, like, totally free this weekend.{wait}{page}Prince {prince}, are you maybe free too?",
   "status": "todo"
  },
  {
@@ -15511,7 +15511,7 @@
    }
   ],
   "jp": "道具袋の中に{hsp}{macro:01}を不幸に導く{nl}{kata}チョー危{hira}ない{kata}アイテム{hira}が{nl}潜んでるって{hsp}占いに出てるわよ{wait}{page}不吉な「{c16:0E}」{half}、{nl}私{full}が{hsp}処分しておいてあげようか{half}!?",
-  "en": "The fortune says there's, like, a super dangerous item hiding in your bag, and it'll lead you to misfortune, Prince!{wait}{page}That jinxed \"{c16:0E}\"… Want me to, like, get rid of that for you!?",
+  "en": "The fortune says there's, like, a super dangerous item hiding in your bag, and it'll lead you to misfortune, Prince!{wait}{page}That jinxed \"{c16:0E}\"… Want me to get rid of that for you!?",
   "status": "todo"
  },
  {
@@ -15631,7 +15631,7 @@
    }
   ],
   "jp": "そっかあ{half}、{full}そうなんだね{nl}私の{hsp}{kata}カン違{hira}いだったみたい{ellip}{wait}{page}{prince}{macro:01}って{hsp}私のこと{half}、{nl}少{full}しは好きなのかと{hsp}思ってた{nl}そっかあ{half}、{full}ごめんね{ellip}{wait}",
-  "en": "Ohhh. So that's how it is, huh? I guess I, like, got the wrong idea…{wait}{page}I kinda thought you liked me a little, Prince {prince}. Ohhh, okay. I'm sorry…{wait}",
+  "en": "Ohhh. So that's how it is, huh? I guess I got the wrong idea…{wait}{page}I kinda thought you liked me a little, Prince {prince}. Ohhh, okay. I'm sorry…{wait}",
   "status": "todo"
  },
  {
@@ -15651,7 +15651,7 @@
    }
   ],
   "jp": "あ{kata}ッ{hsp}{hira}そ{ellip}{hsp}でも{ellip}{wait}{c16:09}にだけは{hsp}あげないでね{nl}約束よ{half}、約束{full}だからね{wait}",
-  "en": "Oh. Okay… But…{wait}{page}Like, just don't give it to {c16:09}, okay? Promise me! You gotta promise!{wait}",
+  "en": "Oh. Okay… But…{wait}{page}Just don't give it to {c16:09}, okay? Promise me! You gotta promise!{wait}",
   "status": "todo"
  },
  {
@@ -15711,7 +15711,7 @@
    }
   ],
   "jp": "見{kata}ィ{hira}ちゃった∥{nl}{prince}{macro:01}と{nl}{c16:0B}の{hsp}密会発覚{kata}ゥ{half}!?{wait}{page}{ellip}{hira}{full}なんちゃって{nl}{prince}{macro:01}も{nl}{c16:0B}に{hsp}大切なご用事？{wait}",
-  "en": "Gotchaaa!! Prince {prince} and {c16:0B}, like, caught in a secret rendezvouuus!?{wait}{page}…Just kidding! Prince {prince}, have you got, like, important business with {c16:0B} too?{wait}",
+  "en": "Gotchaaa!! Prince {prince} and {c16:0B}, like, caught in a secret rendezvouuus!?{wait}{page}…Just kidding! Prince {prince}, have you got important business with {c16:0B} too?{wait}",
   "status": "todo"
  },
  {
@@ -15751,7 +15751,7 @@
    }
   ],
   "jp": "私の{kata}コト{hira}なら{hsp}気にしないで{nl}とっとと{hsp}ふたりの世界に{nl}入っちゃってよ{wait}",
-  "en": "Don't, like, mind me. Just hurry up and go off to your own little world, you two.{wait}",
+  "en": "Don't mind me. Just hurry up and go off to your own little world, you two.{wait}",
   "status": "todo"
  },
  {
@@ -16149,7 +16149,7 @@
    }
   ],
   "jp": "おまえさんの「{c16:06}」は{nl}育ち盛りのようじゃの{kata}ォ{nl}{hira}これから先が{hsp}楽しみじゃわい{wait}",
-  "en": "Your \"{c16:06}\" looks to be a growing lad, sonny. I can hardly wait to see what comes of it, heh heh!{wait}",
+  "en": "Your \"{c16:06}\" looks to be a growing lad. I can hardly wait to see what comes of it, heh heh!{wait}",
   "status": "todo"
  },
  {
@@ -16229,7 +16229,7 @@
    }
   ],
   "jp": "不吉な{kata}サイ{hira}の目じゃ{ellip}{ellip}{wait}",
-  "en": "Those pips bode ill, sonny……{wait}",
+  "en": "Those pips bode ill, they do……{wait}",
   "status": "todo"
  },
  {
@@ -16835,7 +16835,7 @@
    }
   ],
   "jp": "もったいない{hsp}お言葉です{nl}この身を{hsp}投げ打って{nl}ご奉公いたします{kata}ネ{wait}",
-  "en": "Such words are wasted on me. I'll lay down my very life in your service, okay?{wait}",
+  "en": "I am not worthy of such kind words. I'll lay down my very life in your service, okay?{wait}",
   "status": "todo"
  },
  {
@@ -18361,7 +18361,7 @@
    }
   ],
   "jp": "別に{hsp}お断りする理由はないけど{ellip}{nl}選挙用のご機嫌とりが{hsp}目的なら{half}、{nl}次{full}からは{hsp}他の{kata}コ{hira}を誘ってね{wait}{page}私{half}、{full}すぐ本気にしちゃうから{ellip}{wait}",
-  "en": "I've no reason to turn you down… But if you're only buttering me up for the election, ask another girl next time.{wait}{page}I tend to take these things seriously, honey…{wait}",
+  "en": "I've no reason to turn you down… But if you're only buttering me up for the election, ask another girl next time.{wait}{page}I tend to take these things seriously…{wait}",
   "status": "todo"
  },
  {
@@ -19138,7 +19138,7 @@
    }
   ],
   "jp": "{c16:04}{macro:00}なら{nl}きっと喜んで{hsp}{kata}プレゼント{hira}して{nl}くださった{hsp}でしょうね{wait}{page}彼と{half} {prince}{macro:00}{full}じゃ{nl}人間としての器が{nl}根本的に{hsp}違うのかもね{half}?{wait}",
-  "en": "I'm sure Prince {c16:04} would have been delighted to give me that present.{wait}{page}Maybe he and Prince {prince} are just of a fundamentally different caliber as human beings, honey?{wait}",
+  "en": "I'm sure Prince {c16:04} would have been delighted to give me that present.{wait}{page}Maybe you and he are just of a fundamentally different caliber as human beings, Prince {prince}?{wait}",
   "status": "todo"
  },
  {
@@ -24102,7 +24102,7 @@
    }
   ],
   "jp": "本日{half}、{idxint:00}月８日{full}は{half}、{nl}{kata}{full}ミス{half}・{full}ジンジャー{hira}の{hsp}お誕生日！",
-  "en": "Today, month {idxint:00}, day 8, is Miss Ginger's birthday!",
+  "en": "Today, {idxint:00}-8, is Miss Ginger's birthday!",
   "status": "todo"
  },
  {
@@ -24216,7 +24216,7 @@
    }
   ],
   "jp": "本日{half}、{idxint:00}月６日{full}は{half}、{nl}{kata}{full}ミス{half}・{full}ディル{hira}の{hsp}お誕生日！",
-  "en": "Today, month {idxint:00}, day 6, is Miss Dill's birthday!",
+  "en": "Today, {idxint:00}-6, is Miss Dill's birthday!",
   "status": "todo"
  },
  {
@@ -24254,7 +24254,7 @@
    }
   ],
   "jp": "本日{half}、{idxint:00}月{idxint:00}日{full}は{half}、{nl}{kata}{full}ミス{half}・{full}コリアンダー{hira}の{hsp}お誕生日！",
-  "en": "Today, month {idxint:00}, day {idxint:00}, is Miss Coriander's birthday!",
+  "en": "Today, {idxint:00}-{idxint:00}, is Miss Coriander's birthday!",
   "status": "todo"
  },
  {
@@ -24312,7 +24312,7 @@
    }
   ],
   "jp": "Ｈａｐｐｙ{hsp}Ｂｉｒｔｈｄａｙ！",
-  "en": "",
+  "en": "Happy Birthday!",
   "status": "todo"
  },
  {
@@ -25162,7 +25162,7 @@
    }
   ],
   "jp": "生まれたとき{kata}ケロ{hsp}欲{hira}しい{kata}モノ{hira}は{nl}周りに何でも{hsp}あるように{nl}錯覚してた{kata}ケロ{ellip}",
-  "en": "Everrr since I was born, I was under the illusion that all I could want was alrrribbit around me…",
+  "en": "Everrr since I was born, I was under the illusion that all I could want was alrrready-ribbit around me…",
   "status": "todo"
  },
  {
@@ -25362,7 +25362,7 @@
    }
   ],
   "jp": "今回の{kata}ビゾップ{hira}との{hsp}{kata}ドリ{hira}ひきに{nl}{kata}ジ{hira}っぱい{kata}ジ{hira}たら{half}、{nl}一生{kata}{full}ゴ{hira}のまま{kata}ダ{hira}んで{hsp}{kata}ゲーロロロ？",
-  "en": "If this trrrade with Hyssopribbit should fail, am I to stay like thrrribs all my life, grrrororo?",
+  "en": "If this trrrade with Hyssopribbit should fail, am I to stay like thrrribbs all my life, grrrororo?",
   "status": "todo"
  },
  {
@@ -25562,7 +25562,7 @@
    }
   ],
   "jp": "今年の夏は{hsp}たいへんな{kata}コト{hira}も{nl}数々{hsp}経験しましたが{half}、{nl}{full}その夏も{hsp}もうすぐ終わりですね",
-  "en": "This summer brought a great many dreadful experiences, but it too is nearly over now, isn't it?",
+  "en": "This summer brought a great many dreadful experiences, but it too is nearly over now, is it not?",
   "status": "todo"
  },
  {
@@ -31382,7 +31382,7 @@
    }
   ],
   "jp": "あの{ellip}{hsp}私{ellip}{nl}王様に提出した{hsp}履歴書の年令のとこ{nl}ちょっとだけ{hsp}{kata}サバ読{hira}んだんです",
-  "en": "Um… I… On the personal history I submitted to the king, in the space for my age, I fudged the number just a little.",
+  "en": "Um… I… On the profile I submitted to the king, in the space for my age, I fudged the number just a little.",
   "status": "todo"
  },
  {
@@ -33302,7 +33302,7 @@
    }
   ],
   "jp": "このあいだは{half}、{kata}{full}メチャクチャ{hira}なこと{nl}言ったあげくに{half}、取{full}り乱しちゃって{nl}本当にごめんね！",
-  "en": "I'm, like, super sorry about the other day! I said all this crazy stuff, and then I totally lost it!",
+  "en": "I'm super sorry about the other day! I said all this crazy stuff, and then I totally lost it!",
   "status": "todo"
  },
  {
@@ -33762,7 +33762,7 @@
    }
   ],
   "jp": "この国の繁栄を{hsp}祈りながら{ellip}",
-  "en": "She did it while praying for this country to, like, prosper…",
+  "en": "She did it while praying for this country to prosper…",
   "status": "todo"
  },
  {
@@ -33922,7 +33922,7 @@
    }
   ],
   "jp": "誰がそんな{hsp}一方的な{kata}ホーリツ{hira}を{nl}決めたか{half}、知{full}りたいんでしょ？",
-  "en": "I bet you wanna know who made up such a, like, totally one-sided law, huh?",
+  "en": "I bet you wanna know who made up such a totally one-sided law, huh?",
   "status": "todo"
  },
  {
@@ -34022,7 +34022,7 @@
    }
   ],
   "jp": "{ellip}なーんちゃって！{nl}でも胸騒ぎがするのは{hsp}{kata}ホント{hira}なの{nl}用心に越した{kata}コト{hira}は{hsp}ないと思うよ",
-  "en": "…Just kiiidding! But I've, like, really got this uneasy feeling. I think you'd better be super careful, 'kay?",
+  "en": "…Just kiiidding! But I really do have this uneasy feeling. I think you'd better be super careful, 'kay?",
   "status": "todo"
  },
  {
@@ -36782,7 +36782,7 @@
    }
   ],
   "jp": "　かわりに{hsp}{kata}ジョン君{hira}を首に巻いて{nl}　窓から吊るしてやるから{hsp}みんなに{nl}　{kata}チンチン{hira}でも{hsp}見せてやりな！」",
-  "en": " I'll hang you out the window with John-kun round your neck, and you can show them all your wiener!\"",
+  "en": " I'll hang you out the window with John-kun round your neck, so sit up, beg, and show them all your wiener!\"",
   "status": "todo"
  },
  {
@@ -37282,7 +37282,7 @@
    }
   ],
   "jp": "　そーうだ！{hsp}せっかくの{kata}クツ{hira}に{nl}　味がないのも{hsp}寂しいだろ？」",
-  "en": " Oh, I know! It'd be a shame if those lovely shoes had no flavor, now wouldn't it?\"",
+  "en": " Oh, I know! It'd be a shame if those lovely shoes had no flavor, now wouldn't it?",
   "status": "todo"
  },
  {
@@ -37842,7 +37842,7 @@
    }
   ],
   "jp": "お互いにむさぼりつくし{half}、飼{full}いならしあって{nl}完全に{hsp}私だけの{kata}モノ{hira}にしなきゃ{nl}たぶん{kata}ダメ{half}、対等{hira}{full}じゃないわ",
-  "en": "We have to devour each other, tame each other, until it's mine and only mine. Otherwise, um… we'd never be equals.",
+  "en": "We have to devour each other, tame each other, until it's mine and only mine. Otherwise, we'd never be equals.",
   "status": "todo"
  },
  {
@@ -37962,7 +37962,7 @@
    }
   ],
   "jp": "でも{hsp}そんなことにならないほうが{nl}いいに{hsp}決まってる{nl}{ellip}なるべくならね",
-  "en": "But, um, of course it'd be better if it never came to that… if at all possible.",
+  "en": "But of course it'd be better if it never came to that… if at all possible.",
   "status": "todo"
  },
  {
@@ -39528,7 +39528,7 @@
    }
   ],
   "jp": "昔{half}、{kata}{full}コリアンダー{hira}さんの{hsp}お母さんを{nl}おそった吸血鬼と{hsp}戦った時{half}、{nl}司祭様{full}も{hsp}お使いになったそうですもの",
-  "en": "I hear the priest used some too, long ago, when he fought the vampire that attacked Coriander-san's mother.",
+  "en": "I hear Father used some too, long ago, when he fought the vampire that attacked Coriander-san's mother.",
   "status": "todo"
  },
  {
@@ -39628,7 +39628,7 @@
    }
   ],
   "jp": "「痛いけど{hsp}祈るよりすぐ効く」って{nl}司祭様のお墨つきだから{half}、{macro:00}{full}も{nl}一度お願いしてみては{hsp}どうですか？",
-  "en": "The priest swears by it: \"It hurts, but it works faster than prayer.\" Why not ask her for a turn yourself, Prince?",
+  "en": "Father swears by it: \"It hurts, but it works faster than prayer.\" Why not ask her for a turn yourself, Prince?",
   "status": "todo"
  },
  {
@@ -39828,7 +39828,7 @@
    }
   ],
   "jp": "うふふふ{ellip}",
-  "en": "Heheheh…",
+  "en": "Heeheehee…",
   "status": "todo"
  },
  {
@@ -40374,7 +40374,7 @@
    }
   ],
   "jp": "かれこれ十二年が{hsp}たつかしら{ellip}",
-  "en": "It must be about twelve years ago now…",
+  "en": "It must've been about twelve years ago now…",
   "status": "todo"
  },
  {
@@ -42292,7 +42292,7 @@
    }
   ],
   "jp": "{kata}ステビア女王{hira}のお墓に{nl}なんか関係があると{hsp}私は{nl}にらんでるの{half}、{full}どうかしら？",
-  "en": "My hunch is, it's got something to do with Queen Stevia's tomb. What do you think?",
+  "en": "My hunch is, it's got something to do with Queen Stevia's Tomb. What do you think?",
   "status": "todo"
  },
  {
@@ -44817,7 +44817,7 @@
    }
   ],
   "jp": "{prince}{macro:00}だから{nl}こんな重大な{hsp}秘密を{nl}お話しちゃうんですけどね{ellip}",
-  "en": "I'm only spillin' a secret this big because it's you, Prince {prince}…",
+  "en": "I'm only letting you in on a secret this big because it's you, Prince {prince}…",
   "status": "todo"
  },
  {
@@ -45757,7 +45757,7 @@
    }
   ],
   "jp": "私の好きな物を{hsp}わざわざ選んで{nl}{kata}プレゼント{hira}してくださるとは{nl}物好きですね{ellip}",
-  "en": "To go to the trouble of choosing a present that I would like… You have curious tastes, my Prince…",
+  "en": "To go to the trouble of choosing a present that I would like… You have curious tastes…",
   "status": "todo"
  },
  {
@@ -47231,7 +47231,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}{full}あたしゃ{half}、弱{full}い者の味方だよ{wait}{page}あたし{kata}ン{hira}とこに{hsp}金目のお宝を{nl}持って来てくれれば{half}、{full}お礼に{nl}『{str}』あげっから{kata}サ{wait}{page}[82][52]{hira}つも足せば{half}、{full}さすがの{nl}{str}{macro:00}も{hsp}{kata}イチコロ∥{nl}人気{hira}の{kata}ガタ落{hira}ち{half}、間違{full}いなしだよ{wait}",
-  "en": "Prince {prince}, dearie, I'm always on the side of the underdog.{wait}{page}Bring me some treasure worth a bit o' coin, and I'll give ya \"{str}\" for it.{wait}{page}Add three of those, and even Prince {str} is done for!!{wait}{page}His popularity'll sink like a stone, guaranteed!{wait}",
+  "en": "Prince {prince}, dearie, I'm always on the side of the underdog.{wait}{page}Bring me some treasure worth a bit o' coin, and I'll give ya \"{str}\" for it.{wait}{page}Put three o' those together, and even Prince {str} is done for!!{wait}{page}His popularity'll sink like a stone, guaranteed!{wait}",
   "status": "todo"
  },
  {

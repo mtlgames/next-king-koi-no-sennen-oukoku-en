@@ -5878,7 +5878,7 @@
    }
   ],
   "jp": "まんいち{hsp}きさまたちか{hsp}こなけれは{nl}しようおう{hsp}あるかねつとの{nl}いのちわ{hsp}ないものと{hsp}おもえ！",
-  "en": "If by sum chanse you do not kum, say gudby to the life of Kween Alkanet!",
+  "en": "If by sum chanse you do not kome, say gudby to the life of Kween Alkanet!",
   "status": "todo"
  },
  {
@@ -8016,7 +8016,7 @@
    }
   ],
   "jp": "{macro:00}の思い出を{hsp}いっぱいください{nl}私{half}、{full}その思い出を{hsp}知らない土地へ{nl}ひとりで行く勇気に{hsp}変えますから",
-  "en": "Please give me lots of memories of you! I'll turn them into the courage to go to a strange land all alone.",
+  "en": "Please give me lots of memories of you. I'll turn them into the courage to go to a strange land all alone.",
   "status": "todo"
  },
  {
@@ -8076,7 +8076,7 @@
    }
   ],
   "jp": "私{half}、天界{full}へ行く！{nl}{kata}セルリアック{hira}を倒して{half}、天界{full}へ行く！",
-  "en": "I'm going to heaven! I'll defeat Celeriac, and I'll go to heaven!",
+  "en": "I'm going up to heaven! I'll defeat Celeriac, and I'll make it all the way there!",
   "status": "todo"
  },
  {
@@ -8456,7 +8456,7 @@
    }
   ],
   "jp": "この日のために{hsp}苦労して集めた{nl}私の{hsp}銀の{kata}コレクション{hira}が{nl}ついに{hsp}日の目を見るのですわ！",
-  "en": "The silver collection I worked so hard to gather for this very day will finally see the light of day!",
+  "en": "The silver collection I worked so hard to gather for this moment shall see the light of day at last!",
   "status": "todo"
  },
  {
@@ -9817,7 +9817,7 @@
    }
   ],
   "jp": "だから{hsp}あの{ellip}{nl}{prince}{macro:00}と{hsp}私で{nl}やっつけちゃいましょうよ！",
-  "en": "So, um… Prince {prince}, let's you and I go give him what for!",
+  "en": "So, um… Prince {prince}, let's you and me go give him what for!",
   "status": "todo"
  },
  {
@@ -13457,7 +13457,7 @@
    }
   ],
   "jp": "とにかく{hsp}今週の人魚の島へは{nl}私たちを{hsp}連れていってください！",
-  "en": "Anyway, um, please take us with you to Mermaid Island this week!",
+  "en": "Anyway, please take us with you to Mermaid Island this week!",
   "status": "todo"
  },
  {
@@ -13797,7 +13797,7 @@
    }
   ],
   "jp": "あのさ{half}、{kata}{full}キツイ{hira}ことも言ってきたけど{nl}本当はあんたのこと{half}、{macro:01}{full}の中じゃ{nl}一番{hsp}買ってたんだ{kata}ゼ！",
-  "en": "Look, I've said some rough stuff to ya, but truth is, outta all the princes, you're the one I rated highest!",
+  "en": "Look, I've said some rough stuff to ya, but truth is, outta all the princes, you're the one I always thought the most of!",
   "status": "todo"
  },
  {

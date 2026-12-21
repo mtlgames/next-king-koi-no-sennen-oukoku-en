@@ -148,6 +148,8 @@ def boxes():
 
 
 def wrap(line, px):
+    if line_px(line) <= px:
+        return [line]  # with its leading spaces: some memos are drawn with them
     out = [""]
     for word in line.split(" "):
         trial = f"{out[-1]} {word}" if out[-1] else word
