@@ -2993,7 +2993,7 @@
    }
   ],
   "jp": "{page}{delay:00}　勝利　　完勝　　完敗　　得点　　失点",
-  "en": "{page}{delay:00}  Wins      Sweeps  Swept     Scored    Allowed",
+  "en": "{page}{delay:00}    Wins   Sweeps  Swept  Scored Allowed",
   "status": "todo"
  },
  {
@@ -4081,7 +4081,7 @@
    }
   ],
   "jp": "{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{nl}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}■　{wait}",
-  "en": "",
+  "en": "……………………………………{nl}…………………………………♥{wait}",
   "status": "todo"
  },
  {

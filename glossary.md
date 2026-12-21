@@ -66,6 +66,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | マジョラム | Marjoram | | archmage, Chamomile's grandmother | Majoram |
 | セルリアック | Celeriac | | demon general of heaven | |
 | チャービル | Chervil | | sorcerer who cursed Caraway | |
+| チャビン | Gerbil | | Ginger's slip for Chervil, always the same | Chirpy |
 | ベトニー男爵 | Baron Betony | | vampire | |
 | ベトニー | Betony | | | |
 | ヒソップ | Hyssop | | phantom thief | |

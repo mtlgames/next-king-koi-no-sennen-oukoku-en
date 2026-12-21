@@ -34,6 +34,19 @@ the patched engine without English (title, gmain, yaroh, test2, nepti, wend scen
 - `docs/boxes/WxH.png`: a window of that size in the test room, rows filled to the exact limit (`tools/debug/boxshots.py`).
   They prove the size, not the surroundings: neighbours on the real screens are phase 8's job.
 
+## Speakers (`tools/debug/speakers.py`, `script/speakers.tsv`)
+- `SPEAK` (`0x800be54c`) takes the speaker's number, the voice clip and the text, so the code proves who says 2,859 lines:
+  0 Chamomile, 1 Caraway, 2 Coriander, 3 Anise, 4 Dill, 5 Fennel, 6 Myeline, 7 Saffron, 8 Cumin, 9 Rosemary, 10 Ginger,
+  11 Chicory, 12 Angelica, 0x12 King Henry, 0x17 Mignonette. The tests fail when `speakers.tsv` names someone else.
+- A line several people share (`FINAL_001520` "I'm sorry!", 14 voices) must stay neutral: no "dearie", no "like,".
+- 21 calls build the text or the speaker at run time and are not checked, nor are lines drawn without `SPEAK`.
+
+## Left without English on purpose
+- `YAROH_000E40`, the scoreboard's number row: spaces and `{str}` only. Its numbers are padded with byte `0x20`, 12 px in
+  the Japanese mode but 4 px in mode 3, where the columns would drift. The header `YAROH_000E1C` is spaced to sit over
+  the columns instead (each word's middle within 2 px of its numbers; seen in the test room with the real bytes).
+- `BTL_0015F4`, `GAME_000648`, `GAME_000A10`, `GAME_000A54`, `GAME_000E94`, `TITLE_0000CC`: Latin letters, digits, blanks.
+
 ## Hazards for phases 6 and 7
 - **Fixed buffers.** The girl profile copies each field into 32 B (`0x800b2b54..`), the prince status screen into 32 B slots
   (`0x800b37b4`), with `王子` and the two level lines copied by constant length (5, 21, 21 B). Byte limits are in `boxes_manual.tsv`.

@@ -42,12 +42,13 @@
       "phase": 6,
       "name": "Translate",
       "check": "python -X utf8 tools/batches.py check",
-      "passes": true
+      "passes": true,
+      "deferred": "88 name-entry strings (TITLE_001018, TITLE_001030, TITLE_001100..001560) have no English: they need a Latin input grid and new name lists, which is engine work and phase 7's first job. This check skips them; batches.py lint lists them and exits 1 until they are done, and phase 7's check must include it."
     },
     {
       "phase": 7,
       "name": "Insert, fit, check",
-      "check": "<one-command check>",
+      "check": "python -X utf8 tools/batches.py lint && python -X utf8 tools/check.py",
       "passes": false
     },
     {

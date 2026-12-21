@@ -2242,7 +2242,7 @@
    }
   ],
   "jp": "自分が血を流すことも{hsp}恐れず{nl}何もかも抱きとめられる{hsp}{kata}フトコロ{hira}の{nl}でっかさに{hsp}感腹しました！",
-  "en": "He ain't afraid to shed his own blood, and he's got a heart so big he can take in anything. I was floored, sir!",
+  "en": "He ain't afraid to shed his own blood, and he's got a heart so big he can take in anything. I was floored, Your Majesty!",
   "status": "todo"
  },
  {
@@ -2262,7 +2262,7 @@
    }
   ],
   "jp": "{kata}オレ{ellip}{hsp}{hira}じゃなくて{half}、{nl}私{full}なんかより{hsp}ずっと強い人です{nl}男はこうでなきゃ！{hsp}って思います",
-  "en": "He's way stronger than the likes o' me… I mean, than I am! That's how a man oughta be, if ya ask me!",
+  "en": "He's way stronger than a guy like m… I mean, than a lady like me! That's how a man oughta be, if ya ask me!",
   "status": "todo"
  },
  {
@@ -2682,7 +2682,7 @@
    }
   ],
   "jp": "一生つきあうなら{hsp}こんな男が{nl}気楽でいいやっていう{hsp}それくらいの{nl}{kata}イイ加減{hira}さで{hsp}決めてみました",
-  "en": "I picked him pretty casually. If I'm with a man for life, one like this would be nice and easy, that's all.",
+  "en": "I picked him pretty casually, honey. If I'm with a man for life, one like this would be nice and easy, that's all.",
   "status": "todo"
  },
  {
@@ -3140,7 +3140,7 @@
    }
   ],
   "jp": "ごめんなさい！",
-  "en": "My apologies!",
+  "en": "I'm sorry!",
   "status": "todo"
  },
  {
@@ -3160,7 +3160,7 @@
    }
   ],
   "jp": "はっきり言います{half}、{kata}{full}イヤ{hira}です",
-  "en": "I shall be frank. I do not wish to.",
+  "en": "Let me be perfectly clear. I do not want to.",
   "status": "todo"
  },
  {
@@ -3400,7 +3400,7 @@
    }
   ],
   "jp": "すみません{nl}{kata}フィーリング{hira}が{hsp}ちょっとね{ellip}",
-  "en": "I'm sorry! The feeling's just not quite there…",
+  "en": "Sorry! The vibe is, like, just not there…",
   "status": "todo"
  },
  {
@@ -3460,7 +3460,7 @@
    }
   ],
   "jp": "年下の方は{hsp}ちょっと{ellip}",
-  "en": "Younger men aren't quite my thing, honey…",
+  "en": "Um… someone younger than me is, well… a little…",
   "status": "todo"
  },
  {
@@ -3500,7 +3500,7 @@
    }
   ],
   "jp": "お詫びと言っては{hsp}何ですが{half}、{nl}昔{full}やってた{kata}ポエム{hira}を{hsp}少しだけ{nl}やらせていただきます",
-  "en": "It's not much of an apology, but let me give you just a bit of the poetry I used to do.",
+  "en": "It is a poor sort of apology, but please allow me to perform a little of the poetry I used to do.",
   "status": "todo"
  },
  {
@@ -3581,7 +3581,7 @@
    }
   ],
   "jp": "{ellip}なーんてね！{nl}ちょっと{hsp}懐かしかったでしょ？",
-  "en": "…Just kidding, darling! Took you back a little, didn't it?",
+  "en": "…J-Just kidding! That did take you back a little, did it not?",
   "status": "todo"
  },
  {
@@ -3601,7 +3601,7 @@
    }
   ],
   "jp": "私{half}、立派過{full}ぎる男には{hsp}興味がないの{nl}ごめんあそばせ",
-  "en": "I've no interest in men who are too impressive. Do forgive me.",
+  "en": "I've no interest in men who are too impressive, darling. Do forgive me.",
   "status": "todo"
  },
  {
@@ -3621,7 +3621,7 @@
    }
   ],
   "jp": "それだけは{hsp}ご{kata}カンベン{hira}を！",
-  "en": "Hey, anything but that! Have mercy!",
+  "en": "Oh, anythin' but that, dearie! Have mercy!",
   "status": "todo"
  },
  {
@@ -3641,7 +3641,7 @@
    }
   ],
   "jp": "身分が{hsp}ちがい過ぎますよ",
-  "en": "We're from two different worlds, dearie. It'd never do.",
+  "en": "You and me? Our stations in life are way too different.",
   "status": "todo"
  },
  {
@@ -3719,7 +3719,7 @@
    }
   ],
   "jp": "お友だちから{hsp}始めましょう",
-  "en": "Let us begin as friends.",
+  "en": "Let's begin as friends.",
   "status": "todo"
  },
  {
@@ -3939,7 +3939,7 @@
    }
   ],
   "jp": "お友だちから{hsp}始めましょうね",
-  "en": "Let's start out as friends, okay?",
+  "en": "Let's, like, start out as friends, 'kay?",
   "status": "todo"
  },
  {
@@ -4065,7 +4065,7 @@
    }
   ],
   "jp": "お友だちから{hsp}始めようね！",
-  "en": "Let's start off as friends, dearie!",
+  "en": "Let's start off as friends!",
   "status": "todo"
  },
  {
@@ -4266,7 +4266,7 @@
    }
   ],
   "jp": "いつまでも{hsp}そばにおいてください",
-  "en": "Please let me stay by your side forever and ever!",
+  "en": "Please let me stay by your side, always.",
   "status": "todo"
  },
  {
@@ -4286,7 +4286,7 @@
    }
   ],
   "jp": "こちらこそ{hsp}よろしくお願いします",
-  "en": "I'm the one who should be asking you! Please take good care of me!",
+  "en": "No, the honor is mine. Please take good care of me.",
   "status": "todo"
  },
  {
@@ -4366,7 +4366,7 @@
    }
   ],
   "jp": "私{ellip}？{nl}夢みたい{ellip}{nl}私{half}、{full}しあわせ者です！",
-  "en": "Me…? It is like a dream… I am, um, the luckiest girl alive!",
+  "en": "Me…? It's like a dream… I'm the luckiest girl alive!",
   "status": "todo"
  },
  {
@@ -4386,7 +4386,7 @@
    }
   ],
   "jp": "とっても嬉しい！{nl}生まれてきて{hsp}よかった！",
-  "en": "I am so very happy! I am glad I was born!",
+  "en": "I'm so, so happy! I'm glad I was born!",
   "status": "todo"
  },
  {
@@ -4687,7 +4687,7 @@
    }
   ],
   "jp": "{kata}ミノン{hira}ちゃん{half}、今{full}の話{half}、{kata}{full}ホント？",
-  "en": "Mignon-chan, is that, like, for real?",
+  "en": "Mignon-chan, what ya just said… is that for real?",
   "status": "todo"
  },
  {

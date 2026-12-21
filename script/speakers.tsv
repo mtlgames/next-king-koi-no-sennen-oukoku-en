@@ -1,4 +1,4 @@
-# first id	last id	speaker	scene (tools/batches.py shows them to translators; read by agents, not proven)
+# first id	last id	speaker	scene (tools/batches.py shows them to translators; spoken lines checked by tools/debug/speakers.py, the rest read by agents)
 FINAL_000038	FINAL_000150	King Henry	voting, tie, runoff
 FINAL_000160	FINAL_0001FC	King Henry	introduces thirteenth voter Angelica
 FINAL_000210	FINAL_000238	King Henry	result declared
@@ -10,7 +10,8 @@ FINAL_0005E8	FINAL_00061C	King Henry	congratulates winner
 FINAL_000660	FINAL_000724	King Henry	love attack chance
 FINAL_00073C	FINAL_000854	King Henry	proposals open, refusals allowed
 FINAL_000890	FINAL_0008F0	King Henry	failed prince, arranged wedding
-FINAL_000950	FINAL_0009E4	Chamomile	vote reasons, abstain
+FINAL_000950	FINAL_0009B8	Chamomile	vote reasons, abstain
+FINAL_0009E4	FINAL_0009E4	Chamomile / Anise / Cumin / Rosemary	abstain, one line for four voices
 FINAL_0009F0	FINAL_000A98	Caraway	knight's vote, abstain
 FINAL_000AA8	FINAL_000B10	Coriander	spoken vote
 FINAL_000B24	FINAL_000C10	Coriander	written vote (system narration included)
@@ -26,8 +27,9 @@ FINAL_001230	FINAL_001264	Rosemary	young men not sexy
 FINAL_0012A0	FINAL_0013CC	Ginger	practical-minded vote, abstain
 FINAL_0013D4	FINAL_00146C	Chicory	human king, abstain
 FINAL_0014A4	FINAL_001510	Angelica	deciding vote
-FINAL_001520	FINAL_001520	Chamomile	refusal
-FINAL_001528	FINAL_00153C	Caraway	refusal
+FINAL_001520	FINAL_001520	Chamomile / Caraway / Coriander / Anise / Dill / Fennel / Myeline / Saffron / Cumin / Rosemary / Ginger / Chicory / Angelica / Mignonette	refusal, one line for every voice
+FINAL_001528	FINAL_001528	Chamomile	refusal
+FINAL_00153C	FINAL_00153C	Caraway	refusal
 FINAL_00154C	FINAL_00154C	Coriander	refusal: loves another
 FINAL_001568	FINAL_0015B8	system	Coriander plays harp, rejects
 FINAL_0015E4	FINAL_0015E4	Anise	refusal
@@ -35,17 +37,17 @@ FINAL_0015F0	FINAL_0015F0	Anise	refusal while frog
 FINAL_0015F8	FINAL_0015F8	Dill	refusal: has Jon
 FINAL_00160C	FINAL_00160C	Fennel	refusal
 FINAL_001634	FINAL_001634	Myeline	refusal
-FINAL_00164C	FINAL_00164C	Mignonette	refusal
+FINAL_00164C	FINAL_00164C	Saffron	refusal
 FINAL_001664	FINAL_001664	Saffron	refusal: home too far
 FINAL_001684	FINAL_001684	Cumin	refusal: unworthy
-FINAL_001694	FINAL_001694	Rosemary	refusal: too young
-FINAL_0016A4	FINAL_001770	Rosemary	apology poem
-FINAL_00178C	FINAL_00178C	Anise	refusal
-FINAL_0017B0	FINAL_0017B0	Chicory	refusal
-FINAL_0017C0	FINAL_0017C0	Ginger	refusal: status gap
+FINAL_001694	FINAL_001694	Cumin	refusal: he is younger than her, a slip about her real age
+FINAL_0016A4	FINAL_001770	Cumin	apology poem
+FINAL_00178C	FINAL_00178C	Rosemary	refusal
+FINAL_0017B0	FINAL_0017B0	Ginger	refusal
+FINAL_0017C0	FINAL_0017C0	Chicory	refusal: status gap
 FINAL_0017E4	FINAL_0017E4	Chamomile	accepts as friends
 FINAL_001800	FINAL_001800	Chamomile	accepts as test subject
-FINAL_001820	FINAL_001820	Caraway	accepts as friends
+FINAL_001820	FINAL_001820	Caraway / Anise / Dill / Fennel	accepts as friends, one line for four voices
 FINAL_001830	FINAL_001830	Caraway	reluctant acceptance
 FINAL_001850	FINAL_001874	system	Coriander plays harp, accepts
 FINAL_001884	FINAL_001884	Anise	accepts
@@ -53,29 +55,32 @@ FINAL_001898	FINAL_001898	Anise	accepts while frog
 FINAL_0018AC	FINAL_0018AC	Dill	accepts
 FINAL_0018BC	FINAL_0018BC	Fennel	accepts
 FINAL_0018D4	FINAL_0018E4	Myeline	accepts
-FINAL_0018FC	FINAL_00190C	Mignonette	accepts
+FINAL_0018FC	FINAL_0018FC	Mignonette	accepts
+FINAL_00190C	FINAL_00190C	Saffron	accepts as friends
 FINAL_001920	FINAL_001920	Saffron	accepts
 FINAL_00194C	FINAL_001960	Cumin	accepts
 FINAL_001970	FINAL_001994	Rosemary	accepts, invites to bar
-FINAL_0019B8	FINAL_0019C8	Ginger	accepts
+FINAL_0019B8	FINAL_0019B8	Ginger / Chicory	accepts as friends, one line for two voices
+FINAL_0019C8	FINAL_0019C8	Ginger	accepts
 FINAL_0019F0	FINAL_0019F0	Chicory	accepts
 FINAL_001A14	FINAL_001AB0	Chamomile	proposal accepted
-FINAL_001ADC	FINAL_001AF0	Fennel	proposal accepted
-FINAL_001B04	FINAL_001B04	Caraway	proposal accepted
+FINAL_001ADC	FINAL_001AF0	Coriander	proposal accepted, spoken
+FINAL_001B04	FINAL_001B04	Anise	proposal accepted
 FINAL_001B14	FINAL_001B1C	Dill	stammered acceptance
-FINAL_001B40	FINAL_001B5C	Cumin	overjoyed acceptance
+FINAL_001B40	FINAL_001B5C	Fennel	overjoyed acceptance
 FINAL_001B74	FINAL_001BC8	Myeline	proposal accepted
 FINAL_001BE0	FINAL_001C1C	Mignonette	returns, greets everyone
 FINAL_001C48	FINAL_001C48	Myeline	stunned
 FINAL_001C74	FINAL_001CC4	Mignonette	says she studied abroad
 FINAL_001D00	FINAL_001D00	Myeline	nervous laugh
 FINAL_001D34	FINAL_001D34	Mignonette	gagged Papa
-FINAL_001D74	FINAL_001D74	Saffron	asks if true
+FINAL_001D74	FINAL_001D74	Myeline	asks Mignonette if it is true
 FINAL_001D90	FINAL_001DB0	Saffron	moved to tears
 FINAL_001DDC	FINAL_001DE4	Cumin	asks time
 FINAL_001DF8	FINAL_001E38	Rosemary	accepts, in love
 FINAL_001E50	FINAL_001E7C	Ginger	engagement sale
-FINAL_001E98	FINAL_001EC4	Chicory	accepts
+FINAL_001E98	FINAL_001EA8	Chicory	accepts
+FINAL_001EB0	FINAL_001EC4	Angelica	answers a proposal
 FINAL_002864	FINAL_002900	Angelica	Saffron's divined poll
 GMAIN_000000	GMAIN_0003C0	system	menus, visit messages (000000 speaker unknown)
 GMAIN_0003D0	GMAIN_000E20	Chamomile	greetings, date replies, gifts, walk
@@ -139,7 +144,9 @@ GMAIN_01391C	GMAIN_014534	Dill	events: Jon, mother, dragons
 GMAIN_01454C	GMAIN_0150C0	Fennel	events: heaven, tower, silver
 GMAIN_0150D4	GMAIN_0153D0	Myeline	events: tsundere, farewell
 GMAIN_0153E0	GMAIN_015B5C	Mignonette	events: her story, tag team
-GMAIN_015B90	GMAIN_015EAC	Myeline	events: cooking, summer (015D6C-015DA8)
+GMAIN_015B90	GMAIN_015D3C	Myeline	events: cooking, summer (015D6C-015DA8)
+GMAIN_015D6C	GMAIN_015DA8	Mignonette	events: cooking, summer (015D6C-015DA8)
+GMAIN_015DC4	GMAIN_015EAC	Myeline	events: cooking, summer (015D6C-015DA8)
 GMAIN_015EB4	GMAIN_015FA4	Mignonette	she alone remains
 GMAIN_015FBC	GMAIN_0160F4	Myeline	learning makeup
 GMAIN_016100	GMAIN_0170D0	Rosemary	events: Stevia, mother, Caraway, Mignonette
@@ -154,12 +161,14 @@ GMAIN_0177C4	GMAIN_0177C4	system	Coriander passes memo
 GMAIN_0177E8	GMAIN_0177E8	Coriander	promises song
 GMAIN_01781C	GMAIN_017850	Anise	Christmas
 GMAIN_01787C	GMAIN_017894	Dill	Christmas
-GMAIN_0178B0	GMAIN_0178EC	Fennel	Christmas
+GMAIN_0178B0	GMAIN_0178B0	Fennel / Myeline / Saffron / Cumin / Rosemary / Ginger / Chicory	Merry Christmas, one line for seven voices
+GMAIN_0178BC	GMAIN_0178EC	Fennel	Christmas
 GMAIN_017920	GMAIN_017950	Myeline	Christmas
 GMAIN_01796C	GMAIN_01797C	Mignonette	Christmas
 GMAIN_0179A4	GMAIN_017A0C	Saffron	Christmas fortune
 GMAIN_017A2C	GMAIN_017A50	Cumin	Christmas farewell
-GMAIN_017A60	GMAIN_017AF4	Rosemary	Christmas, tavern party
+GMAIN_017A60	GMAIN_017ABC	Rosemary	Christmas, tavern party
+GMAIN_017AF4	GMAIN_017AF4	Ginger	Christmas, vote hint
 GMAIN_017B1C	GMAIN_017B54	Ginger	Christmas, vote hint
 GMAIN_017B90	GMAIN_017C00	Chicory	Christmas
 GMAIN_017C2C	GMAIN_017C6C	Chamomile	Valentine
@@ -178,7 +187,7 @@ GMAIN_018014	GMAIN_01804C	Chicory	Valentine
 GMAIN_01806C	GMAIN_01806C	Angelica	Valentine
 GMAIN_01809C	GMAIN_0180F8	Chamomile	present thanks
 GMAIN_018128	GMAIN_018194	Caraway	present thanks
-GMAIN_0181BC	GMAIN_0181BC	Coriander	present thanks
+GMAIN_0181BC	GMAIN_0181BC	Caraway	present thanks
 GMAIN_0181D8	GMAIN_0181D8	system	Coriander passes memo
 GMAIN_01820C	GMAIN_01820C	Coriander	present thanks
 GMAIN_01825C	GMAIN_01825C	system	Coriander passes memo
@@ -298,7 +307,7 @@ WEND_001348	WEND_0014BC	Chamomile	mansion traps, Ginger "memorial"
 WEND_0014F0	WEND_00169C	Chamomile	researching kerokero disease
 WEND_0016D0	WEND_0016D0	Chamomile	treasure vaults would take years
 WEND_0016F8	WEND_001728	Saffron	crystal ball shows waterway
-WEND_001758	WEND_001758	Angelica	frog hunt this weekend
+WEND_001758	WEND_001758	Saffron	frog hunt this weekend
 WEND_001790	WEND_0017B0	Saffron	wants to join frog hunt
 WEND_0017E0	WEND_001824	Chamomile	plans drugging the waterworks
 WEND_00182C	WEND_00184C	Chamomile	wants to join
@@ -326,19 +335,19 @@ WEND_002E30	WEND_002EBC	Chicory	second try against Ruddar
 WEND_002EC4	WEND_002FA8	Chicory	Hyssop's treasure wager
 WEND_002FC8	WEND_00302C	Chicory	wants to punch Nigella
 WEND_003054	WEND_003054	Angelica	odd letter arrived
-WEND_00308C	WEND_00310C	Nigella	kana-only challenge letter, read aloud
+WEND_00308C	WEND_00310C	Angelica	reads aloud Nigella's kana-only challenge letter
 WEND_003130	WEND_0031BC	Angelica	reaction; second letter arrives
-WEND_0031FC	WEND_003284	Nigella	second letter: island, Alkanet hostage
+WEND_0031FC	WEND_003284	Angelica	reads aloud Nigella's second letter: island, Alkanet hostage
 WEND_0032B0	WEND_003394	Angelica	describes Saffron's laughing fit
 WEND_0033CC	WEND_0033FC	Angelica	threat letter at Anise's
-WEND_00340C	WEND_003478	Hyssop	ransom letter, read aloud
+WEND_00340C	WEND_003478	Angelica	reads aloud Hyssop's ransom letter
 WEND_0034B0	WEND_0035FC	Angelica	advice; second threat arrives
 WEND_003638	WEND_0036DC	Angelica	advises caution
 WEND_0036E8	WEND_003760	Angelica	third threat arrives
-WEND_003790	WEND_0037FC	Hyssop	second letter
-WEND_003820	WEND_003908	Hyssop	third letter, exchange locations
+WEND_003790	WEND_0037FC	Angelica	reads aloud Hyssop's second letter
+WEND_003820	WEND_003908	Angelica	reads aloud Hyssop's third letter, exchange locations
 WEND_003924	WEND_003924	Angelica	party invitation arrived
-WEND_003960	WEND_003A54	Tarragon	invitation: Saffron "kidnapped"
+WEND_003960	WEND_003A54	Angelica	reads aloud Tarragon's invitation: Saffron "kidnapped"
 WEND_003A7C	WEND_003AE8	Angelica	wants star's autograph
 WEND_003AFC	WEND_003BA8	Angelica	Anise hopping on roof
 WEND_003BC8	WEND_003C74	Rosemary	admires Queen Stevia, tomb trip

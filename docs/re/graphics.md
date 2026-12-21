@@ -19,10 +19,10 @@ Opening movie: `tools/movie.py` (section 3).
 | 4 | `DATA/DATAMAIN.BIN[9]` + `[11]` | 252×134 + 58×134 | Loading banner | ちょっとまっててネ♥ | in scope — redraw (e.g. "Just a moment! ♥") |
 | 5 | `DATA/DATA.BIN[0]` | 120×168 | Calendar HUD header strip | 月火水木金土日 (note: `January`..`December` already English below it) | in scope — redraw as `Mo Tu We Th Fr Sa Su` or single-letter days |
 | 6 | `DATA/DATAIT.BIN[1]` | 256×256 | UI bitmap font sheet | 年月火水木金土日 | in scope — check where drawn in-game (Phase 2/5) |
-| 7 | `DATA/DATACAL.BIN[0]` | 254×224 | Calendar HUD & dice button | 月火水木金土日, さいころ | in scope — redraw |
+| 7 | `DATA/DATACAL.BIN[0]` | 254×224 | Calendar HUD & dice button | 月, 日, 残り日数, 日, 月火水木金土日 | in scope — redraw |
 | 8 | `DATA/DATACAL.BIN[4,8,12,16,20,24,28,32,36,40,44,48]` | 256×160 ×12 | 12 monthly calendar grids | 月 火 水 木 金 土 日 (column headers) | in scope — redraw headers on all 12 sheets |
 | 9 | `DATA/DATAPRIN.BIN[14]` | 204×208 | Status/Item screen frame | `-ITEM-` / `NEXT KING` / ネクストキング / 恋の千年王国 | in scope — match logo decision with #2 |
-| 10 | `DATA/DATAPRIN.BIN[20]` + `[22]` | 256×227 + 56×226 | Prince status screen — 12 stat labels | 知識, 気品, 勇気, 正義, 指導力, 運勢, 芸術性, 道徳心, 忍耐力, 社交性, 容姿, 探求心 | in scope — redraw all 12 stat labels |
+| 10 | `DATA/DATAPRIN.BIN[20]` + `[22]` | 256×227 + 56×226 | Prince status screen — 12 stat labels | 知識, 気品, 勇気, 正義, 指導力, 運勢, 芸術性, 道徳心, 忍耐力, 社交性, 商才, 探求心 | in scope — redraw all 12 stat labels |
 | 11 | `DATA/YAROTTL.BIN[0]` | 234×215 | Tournament season card (Autumn) | 秋 | in scope — redraw (`Autumn`) |
 | 12 | `DATA/YAROTTL.BIN[1]` | 244×239 | Tournament season card (Winter) | 冬 | in scope — redraw (`Winter`) |
 | 13 | `DATA/YAROTTL.BIN[2]` | 240×224 | Tournament season card (Spring) | 春 | in scope — redraw (`Spring`) |
@@ -31,14 +31,14 @@ Opening movie: `tools/movie.py` (section 3).
 
 Already English (no redraw needed):
 - `DATA/DATATTL.BIN[8]` (`© PLEX © BANDAI·MARS 1997`)
-- `DATA/DATATTL.BIN[16]` (`No!`)
 - `DATA/DATATTL.BIN[2]`/`[18]` (`HERB LAND` crest)
 - `DATA/DATAGR.BIN[0]` (`Birthday:`, `Age:`, `Blood`, `Height:`, `cm`, `B:`, `W:`, `H:`, `Collection`)
 - `DATA/DATAPRIN.BIN[16]` (`[Status]`)
-- `BATTLE/DATAIT.BIN[1]` (ASCII digits & uppercase letters only)
 - `DATA/DATACAL.BIN[2]` (digits 1..31 only), `DATA/DATAPRIN.BIN[24]` (0..99 digits only)
 
-## 2. Not yet visually swept (to check in Phase 2/6/8)
+## 2. Swept in phase 6 (`work/sweep.py`, all image chunks): no other Japanese
+
+What the sweep covered, and what phase 8 still confirms on screen:
 
 - Mid-game/dungeon/ending/game-over screens reached via Phase 2 debug warps (e.g. `DATA/FLOG.BIN`, `DATA/TOWN.BIN`, `DATA/KINGSET.BIN`, `DATA/YAROBTL.BIN`, `DATA/DATASTEV.BIN`, `VISUAL/*.BIN`, `MAP/*.BIN`, `ROOM/*.BIN`).
 - `DATA/DATATTL.BIN` & `DATA/DATAMAIN.BIN` 4bpp chunks (none flagged so far; confirm with runtime VRAM/PPU dumps in Phase 2).

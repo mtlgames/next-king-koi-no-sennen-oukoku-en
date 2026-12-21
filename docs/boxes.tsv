@@ -1,6 +1,6 @@
 # group	wrap	line_max	shot	note   (written by tools/debug/boxshots.py; pixel lint: tools/fit.py)
 NAME ENTRY	px	984	docs/boxes/304x16.png	1 rows
-battle/fighter name	px	120	docs/boxes/120x16.png	1 rows
+battle/fighter name	px	132	docs/boxes/132x16.png	1 rows
 battle/message	px	240	docs/boxes/240x48.png	3 rows
 battle/shout	px	240	docs/boxes/240x48.png	3 rows
 credits	px	320	docs/boxes/304x16.png	1 rows
@@ -18,12 +18,12 @@ gsub/rival list	px	96	docs/boxes/96x32.png	2 rows
 item/description	px	240	docs/boxes/240x16.png	1 rows
 item/kind	px	48	docs/boxes/48x16.png	1 rows
 item/list row	px	128	docs/boxes/128x16.png	1 rows
-item/trait	px	96	docs/boxes/96x16.png	1 rows
+item/trait	px	106	docs/boxes/108x16.png	1 rows
 memory card title	px	252	docs/boxes/252x16.png	1 rows
 name tag	px	148	docs/boxes/148x16.png	1 rows
 name/girl	px	72	docs/boxes/72x16.png	1 rows
 name/item	px	124	docs/boxes/124x16.png	1 rows
-name/macro	px	56	docs/boxes/56x16.png	1 rows
+name/macro	px	60	docs/boxes/60x16.png	1 rows
 name/monster	px	132	docs/boxes/132x16.png	1 rows
 name/place	px	108	docs/boxes/108x16.png	1 rows
 name/place on map	px	128	docs/boxes/128x16.png	1 rows
@@ -105,7 +105,6 @@ win288x16	px	288	docs/boxes/288x16.png	1 rows
 win304x208	px	304	docs/boxes/304x208.png	13 rows
 win32x16	px	32	docs/boxes/32x16.png	1 rows
 win36x64	px	36	docs/boxes/36x64.png	4 rows
-win40x144	px	40	docs/boxes/40x144.png	9 rows
 win48x32	px	48	docs/boxes/48x32.png	2 rows
 win48x64	px	48	docs/boxes/48x64.png	4 rows
 win52x32	px	52	docs/boxes/52x32.png	2 rows
@@ -118,6 +117,7 @@ win64x64	px	64	docs/boxes/64x64.png	4 rows
 win72x48	px	72	docs/boxes/72x48.png	3 rows
 win72x64	px	72	docs/boxes/72x64.png	4 rows
 win72x96	px	72	docs/boxes/72x96.png	6 rows
+win80x144	px	80	docs/boxes/80x144.png	9 rows
 win80x32	px	80	docs/boxes/80x32.png	2 rows
 win80x48	px	80	docs/boxes/80x48.png	3 rows
 win80x64	px	80	docs/boxes/80x64.png	4 rows

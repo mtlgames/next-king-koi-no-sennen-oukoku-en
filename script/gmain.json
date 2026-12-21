@@ -4980,7 +4980,7 @@
    }
   ],
   "jp": "{nl}　　　　　　　■{wait}",
-  "en": "",
+  "en": "{nl}                             ♥{wait}",
   "status": "todo"
  },
  {
@@ -30682,7 +30682,7 @@
    }
   ],
   "jp": "「尻の大きな女性にも{hsp}意外と{nl}　尻軽な女は{half}、多{full}いわよ」の定理",
-  "en": "The theorem that \"even among women with a weighty seat, a surprising number are flighty\".",
+  "en": "Theorem: \"Even among women with a weighty seat, a surprising number are easy.\"",
   "status": "todo"
  },
  {
@@ -30722,7 +30722,7 @@
    }
   ],
   "jp": "あら？{hsp}たまには{hsp}大人のＨな話を{nl}存分に{hsp}してさしあげようかと{nl}思いましたのに{half}、残念{full}だわ",
-  "en": "Oh? And here I'd thought I would treat you to a good long grown-up talk, for once. What a pity.",
+  "en": "Oh? And here I'd thought I would treat you to a good long talk of the naughty, grown-up sort, for once. What a pity.",
   "status": "todo"
  },
  {
@@ -34042,7 +34042,7 @@
    }
   ],
   "jp": "{kata}チャビン{hira}を{hsp}やっつけたら{nl}{kata}キャラウェイ{hira}さん{half}、{full}あたしに{nl}あのお面{half}、{kata}{full}タダ{hira}でくれるよね？",
-  "en": "Once we've licked that Chirpy fella, Caraway-san'll let me have that mask o' hers for nothin', won't she?",
+  "en": "Once we've licked that Gerbil fella, Caraway-san'll let me have that mask o' hers for nothin', won't she?",
   "status": "todo"
  },
  {
@@ -41352,7 +41352,7 @@
    }
   ],
   "jp": "子供だましの{hsp}{kata}ヒーローショー{hira}を{nl}横目で見ながら{half}、気{full}が向いたときだけ{nl}いかにもだるそうに{hsp}泳ぐ{ellip}",
-  "en": "Ya watch some dumb kiddie hero show outta the corner of your eye, and swim real lazy-like, only when ya feel like it…",
+  "en": "You half-watch some silly kiddie hero show, and go for a lazy little swim only when you feel like it…",
   "status": "todo"
  },
  {
@@ -41372,7 +41372,7 @@
    }
   ],
   "jp": "やっぱ{half}、夏休{full}みの基本は{kata}コレ{hira}でしょ？",
-  "en": "Now that's what summer vacation's all about, right?",
+  "en": "That's what summer vacation's all about, don't you think?",
   "status": "todo"
  },
  {
@@ -44817,7 +44817,7 @@
    }
   ],
   "jp": "{prince}{macro:00}だから{nl}こんな重大な{hsp}秘密を{nl}お話しちゃうんですけどね{ellip}",
-  "en": "I'm only letting you in on a secret this big because it's you, Prince {prince}…",
+  "en": "I'm only lettin' ya in on a secret this big 'cause it's you, Prince {prince}…",
   "status": "todo"
  },
  {
@@ -45837,7 +45837,7 @@
    }
   ],
   "jp": "{kata}ステキ{hira}な{hsp}{kata}プレゼント{hira}を{nl}どうも{hsp}ありがとう！",
-  "en": "What a lovely present! Thank you so much!",
+  "en": "I thank you most sincerely for this lovely present!",
   "status": "todo"
  },
  {

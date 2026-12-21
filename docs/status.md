@@ -17,6 +17,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Opening movie: prologue, voice credits and profile taglines in English (`tools/movie.py`).
     - Everything fits: the longest GSUB strings are kept in the font file ("spilled", `docs/re/english.md`).
     - The build boots, 26/26 scenes load, spilled strings verified in the test room.
+    - Phase review fixes: speakers proven from the code (`tools/debug/speakers.py`, in the tests) and 20-odd lines that
+      were in the wrong girl's voice rewritten; scoreboard header aligned; `docs/polish.md` holds the open Minor findings.
 - **Known so far:**
   - Keep `work/tree/` and `work/layout.xml` as the clean unpack; the build stages changed files in `work/build/`.
   - `script/dict.txt` was built from the text before the review fixes. If the build runs out of spill slots, run
@@ -30,10 +32,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   1. Latin name entry: grid, random names, default princes' names, colours. Notes in `docs/re/english.md`, Hazards.
      `batches.py lint` lists the 88 strings and fails until each has English or a `script/keep_jp.txt` line with a reason.
      Then `en.encode` must not be used for strings that go into the name buffer.
-  2. The one-command check: `batches.py lint`, `tools/check.py`, `romdiff.py` on the build's `build/*.writes.txt`. Set it as
-     phase 7's `check` in `docs/status.json`.
+  2. The one-command check: phase 7's `check` in `docs/status.json` has `batches.py lint` and `tools/check.py`; add
+     `romdiff.py` on the build's `build/*.writes.txt`.
   3. Phase 8, look at in-game: `GAME_000EB4..000ECC` (verbs put into a template), `GAME_0041C4`/`0041E8` (`{str}` taken to be
-     "tournament" or "adventure"), `FINAL_000B84`/`000C10` (Coriander's ballots), the memory card titles.
+     "tournament" or "adventure"), `FINAL_000B84`/`000C10` (Coriander's ballots), the memory card titles, the tournament
+     scoreboard (the `yaroh` warp stalls before the matches, in the original too; cause not traced).
 - **Open bugs:** none known. No name-entry screen and no save has been tested with the English build yet.
 - **Waiting on the user:**
   - The ten ending movies have spoken Japanese and no text on screen (`docs/re/ending_voices.tsv`, a machine

@@ -2748,7 +2748,7 @@
    }
   ],
   "jp": "{page}{delay:00}{choice}つかう{nl}{choice}すてる{nl}{choice}もらう{nl}{choice}戦闘用{nl}{choice}あげる{nl}{choice}お好焼{nl}{choice}{kata}ジュー{nl}{choice}{hira}もち■{nl}{choice}{half}い[73]んと",
-  "en": "{page}{delay:00}{choice}Use{nl}{choice}Toss{nl}{choice}Take{nl}{choice}Battle{nl}{choice}Give{nl}{choice}Grill{nl}{choice}Ju{nl}{choice}Moti♥{nl}{choice}Event",
+  "en": "{page}{delay:00}{choice}Use{nl}{choice}Toss{nl}{choice}Take{nl}{choice}Battle{nl}{choice}Give{nl}{choice}Okonomiyaki{nl}{choice}Sizzle{nl}{choice}Mochi♥{nl}{choice}Event",
   "status": "todo"
  },
  {

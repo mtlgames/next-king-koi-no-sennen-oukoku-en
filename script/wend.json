@@ -2954,7 +2954,7 @@
    }
   ],
   "jp": "あら{half}、偶然{full}ね！{hsp}こんどの{macro:02}先だわ！{nl}じゃ{hsp}週末は{ellip}{nl}みんなで{hsp}{kata}カエル探{hira}しって{kata}コト{hira}ね",
-  "en": "Oh, what a coincidence! That's the next adventure! So this weekend… everybody's going on a frog hunt!",
+  "en": "Oh, what a coincidence! That's, like, our next adventure spot! So this weekend… everybody's on a frog hunt!",
   "status": "todo"
  },
  {
@@ -3714,7 +3714,7 @@
    }
   ],
   "jp": "あ{kata}ッ{ellip}{hsp}{hira}そ{ellip}",
-  "en": "Oh… I see…",
+  "en": "Ah…! Th-That's…",
   "status": "todo"
  },
  {
@@ -11997,7 +11997,7 @@
    }
   ],
   "jp": "{prince}{macro:00}{half}、{nl}{full}あたしも{hsp}{kata}チャビン{hira}とかいう{kata}ヤツ{half}、{nl}{hira}{full}やっつけに{hsp}行きたいな！",
-  "en": "Prince {prince}, I'd like to go give that Chirpy fella, or whatever he's called, a good thrashin' myself!",
+  "en": "Prince {prince}, I'd like to go give that Gerbil fella, or whatever he's called, a good thrashin' myself!",
   "status": "todo"
  },
  {
@@ -12017,7 +12017,7 @@
    }
   ],
   "jp": "その{kata}チャビン{hira}を{hsp}倒せば{nl}{kata}キャラウェイ{hira}さんの{hsp}お面って{half}、{nl}{full}はずれるんでしょ？",
-  "en": "Beat that Chirpy, and Caraway-san's mask'll pop right off, won't it now?",
+  "en": "Beat that Gerbil, and Caraway-san's mask'll pop right off, won't it now?",
   "status": "todo"
  },
  {
@@ -12037,7 +12037,7 @@
    }
   ],
   "jp": "行く{half}、行{full}く{half}、行{full}きますよお！{nl}お面{half}、{full}お面{half}、{kata}{full}チャビン{hira}のお面と！{nl}{ellip}おいくらくらい{hsp}だろうね？",
-  "en": "I'm goin', I'm goin', you bet I'm goin'! That mask, that mask, ol' Chirpy's mask! …How much would it fetch, d'you think?",
+  "en": "I'm goin', I'm goin', you bet I'm goin'! That mask, that mask, ol' Gerbil's mask! …How much would it fetch, d'you think?",
   "status": "todo"
  },
  {
@@ -12057,7 +12057,7 @@
    }
   ],
   "jp": "じゃ{hsp}店番しながら待ってるから{nl}必ず迎えに{hsp}きて{kata}チャビン！",
-  "en": "Well, I'll be mindin' the shop till then, dearie, so be sure 'n' come fetch me, chirpy-chirp!",
+  "en": "Well, I'll be mindin' the shop till then, dearie, so be sure 'n' come fetch me, Gerbil or no Gerbil!",
   "status": "todo"
  },
  {

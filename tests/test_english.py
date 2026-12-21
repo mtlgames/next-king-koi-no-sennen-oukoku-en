@@ -24,6 +24,9 @@ class English(unittest.TestCase):
     def test_width_gate(self):
         self.run_tool("fit.py")
 
+    def test_speakers(self):
+        self.run_tool("debug/speakers.py")
+
     def test_wrap(self):
         sid = "GMAIN_0008F8"  # dialogue window
         text = fit.layout(sid, "The quick brown fox jumps over the lazy dog and runs away.{wait}{page}Bye.")

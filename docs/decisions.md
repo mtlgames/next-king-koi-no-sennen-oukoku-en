@@ -4,7 +4,7 @@ The user's rulings on scope, style and trade-offs, newest last. Read before aski
 decision replaces one, mark the old one "replaced by D<n>" instead of deleting it. Binding term spellings live in
 `glossary.md`; this file holds the why.
 
-D1-D6 and D8 come from the owner's harness prompt; D7 was made by the agent and is the owner's to overrule.
+D1-D6 and D8 come from the owner's harness prompt; D7 and D9 were made by the agent and are the owner's to overrule.
 
 | # | Date | Question | Options offered | Decision and reason |
 |---|---|---|---|---|
@@ -16,3 +16,4 @@ D1-D6 and D8 come from the owner's harness prompt; D7 was made by the agent and 
 | D6 | 2026-12-22 | Specs and plans | need approval, pre-approved | Pre-approved; keep going through checkpoints. Never `gh release create`, never change the repo's visibility |
 | D7 | 2026-12-22 | Emulator build | qa-2 fork (fetch_emu.py default), upstream nightly | Upstream nightly build 1047: Windows Defender blocks qa-2's `pcsx-redux.exe` as `Trojan:Script/Wacatac.C!ml`. Probably a false positive, but clearing it is the owner's call. Costs speed, and Lua hooks need `--debugger` |
 | D8 | 2026-12-22 | Review agent | any `agent:model:effort` | `antigravity:gemini-helium-high` |
+| D9 | 2026-12-22 | Bust joke in `GMAIN_012964` (Ginger, 13, about Anise, 16) | restore it plainly (phase 6 review), keep it mild | Keep it mild: both are minors. Made by the agent; the owner's to overrule |
