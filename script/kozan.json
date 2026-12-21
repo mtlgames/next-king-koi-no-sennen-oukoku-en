@@ -1,0 +1,2009 @@
+[
+ {
+  "id": "KOZAN_000384",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000384",
+  "addr": "0x800e7384",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0014f8",
+    "lo_off": "0x0014fc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "だがど＝％ぺ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: kao=%x\n"
+ },
+ {
+  "id": "KOZAN_00038C",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x00038c",
+  "addr": "0x800e738c",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001800",
+    "lo_off": "0x001804",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＣＨＡ＿ＣＡＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\CHA_CAR.BIN"
+ },
+ {
+  "id": "KOZAN_0003A0",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0003a0",
+  "addr": "0x800e73a0",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001b54",
+    "lo_off": "0x001b58",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お{half}、終{full}わったあああ{ellip}{nl}やった{half}、{full}やった{half}、{full}やったあ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_0003C0",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0003c0",
+  "addr": "0x800e73c0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001b64",
+    "lo_off": "0x001b68",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0024c4",
+    "lo_off": "0x0024c8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｂ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08B.BIN"
+ },
+ {
+  "id": "KOZAN_0003D0",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0003d0",
+  "addr": "0x800e73d0",
+  "raw_len": 50,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001c00",
+    "lo_off": "0x001c04",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私{half}、{full}ずっと待ってたのよ{nl}この忌まわしい{hsp}{kata}マスク{hira}を{nl}取ってくれる人が{hsp}現れる日を",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000404",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000404",
+  "addr": "0x800e7404",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001c2c",
+    "lo_off": "0x001c30",
+    "op": "addiu"
+   }
+  ],
+  "jp": "何度も何度も{hsp}夢に見たわ！{nl}ああ{half}、{prince}{macro:00}、{nl}{full}まさか{hsp}あなただったなんて！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000434",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000434",
+  "addr": "0x800e7434",
+  "raw_len": 66,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001c58",
+    "lo_off": "0x001c5c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "この気持ち{half}、声{full}にせずにいられない{nl}あなたが{hsp}私のこと嫌いでもいい！{nl}愛してるわ{half}、世界中{full}で一番好きよ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000478",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000478",
+  "addr": "0x800e7478",
+  "raw_len": 57,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001c8c",
+    "lo_off": "0x001c90",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ああ{half}、私{full}の{prince}{macro:00}{half}、{nl}{full}お願いを聞いて！{hsp}{kata}マスク{hira}がはずれた{nl}その瞬間に{hsp}{kata}キス{hira}してちょうだい！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_0004B4",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0004b4",
+  "addr": "0x800e74b4",
+  "raw_len": 63,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001ca0",
+    "lo_off": "0x001ca4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}マスク{hira}をつけて{half}、生{full}まれてきたんだもの{nl}額も頬も鼻も{ellip}{hsp}{kata}ホント{hira}は唇も{nl}ぜーんぶ{half}、{kata}{full}ファーストキス{hira}よ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_0004F4",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0004f4",
+  "addr": "0x800e74f4",
+  "raw_len": 48,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001d34",
+    "lo_off": "0x001d38",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:1E}{kata}ヒューヒュー{half}、{hira}{full}お熱いねぇ{nl}おふたりさん{ellip}{nl}若いって{half}、{full}いいねぇ{ellip}{nl}{ellip}{ellip}{ellip}{ellip}{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000528",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000528",
+  "addr": "0x800e7528",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001e54",
+    "lo_off": "0x001e58",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｅ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08E.BIN"
+ },
+ {
+  "id": "KOZAN_000538",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000538",
+  "addr": "0x800e7538",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001eac",
+    "lo_off": "0x001eb0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:1E}聞こえなかった？{nl}もう一度{half}、言{full}おっか？{nl}{ellip}{ellip}{ellip}{ellip}{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_00055C",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x00055c",
+  "addr": "0x800e755c",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002058",
+    "lo_off": "0x00205c",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x002fcc",
+    "lo_off": "0x002fd0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｆ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08F.BIN"
+ },
+ {
+  "id": "KOZAN_00056C",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x00056c",
+  "addr": "0x800e756c",
+  "raw_len": 47,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002088",
+    "lo_off": "0x00208c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}オレ{hira}を倒したくらいじゃ{nl}そいつは{hsp}はずれねぇって{half}、{nl}言{full}ったんだよお！{hsp}{kata}クククク{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_00059C",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x00059c",
+  "addr": "0x800e759c",
+  "raw_len": 57,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00209c",
+    "lo_off": "0x0020a0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "だけど{kata}オレ{half}、{full}キミ{hira}たちを見てて{nl}感動しちゃった！{hsp}だから{ellip}{nl}その{kata}マスク{hira}のはずし方{half}、教{full}えるよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_0005D8",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0005d8",
+  "addr": "0x800e75d8",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0020b4",
+    "lo_off": "0x0020b8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}カンタン{half}、{full}カンタン{half}、{full}カンタンタン！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_0005F0",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0005f0",
+  "addr": "0x800e75f0",
+  "raw_len": 63,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0020c8",
+    "lo_off": "0x0020cc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}キャラウェイ！{hsp}{hira}おまえを心から{nl}愛してくれる男が{hsp}現れさえすれば{half}、{nl}{full}その{kata}マスク{hira}は{half}、自然{full}に消えるよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000630",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000630",
+  "addr": "0x800e7630",
+  "raw_len": 55,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0020ec",
+    "lo_off": "0x0020f0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そんな醜い{kata}マスク{hira}を{hsp}つけた女を{nl}愛してくれる{hsp}物好きな男が{nl}果してこの世に{hsp}いるや否や！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000668",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000668",
+  "addr": "0x800e7668",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002100",
+    "lo_off": "0x002104",
+    "op": "addiu"
+   }
+  ],
+  "jp": "その答は{half}、{kata}{full}キャラウェイ！{nl}{hira}おまえが{hsp}誰より知ってるよなあ？{nl}{kata}ククク{ellip}{hsp}ククク{ellip}{hsp}ククク{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_0006A0",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0006a0",
+  "addr": "0x800e76a0",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0021c0",
+    "lo_off": "0x0021c4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おまえなんか{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_0006A8",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0006a8",
+  "addr": "0x800e76a8",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0023bc",
+    "lo_off": "0x0023c0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おまえなんか！{hsp}おまえなんか！{nl}おまえなんか{ellip}{hsp}{kata}チクショー{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_0006C8",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0006c8",
+  "addr": "0x800e76c8",
+  "raw_len": 59,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002784",
+    "lo_off": "0x002788",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}アハハハ{ellip}{hsp}何{hira}やってるんだろ{half}、私{full}？{nl}この{macro:02}に{half} {prince}{macro:00}{full}と{nl}来たこと{half}、少{full}しだけ後悔しています",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000704",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000704",
+  "addr": "0x800e7704",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0027d4",
+    "lo_off": "0x0027d8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:00}じゃなけりゃ{half}、{nl}{full}ここで{hsp}死ねたのに{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000720",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000720",
+  "addr": "0x800e7720",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002820",
+    "lo_off": "0x002824",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｂ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06B.BIN"
+ },
+ {
+  "id": "KOZAN_000730",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000730",
+  "addr": "0x800e7730",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002834",
+    "lo_off": "0x002838",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私{half}、投票{full}しなきゃ！{nl}王様になれると{hsp}いいですね",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000750",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000750",
+  "addr": "0x800e7750",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00303c",
+    "lo_off": "0x003040",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ほ{kata}ォー{half}、{hira}{full}その{kata}マスク{ellip}{nl}クックックックック",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_00076C",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x00076c",
+  "addr": "0x800e776c",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003050",
+    "lo_off": "0x003054",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ゴールデンロッド家{hira}のね{kata}ェー",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000780",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000780",
+  "addr": "0x800e7780",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003064",
+    "lo_off": "0x003068",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あの時、お腹の中に居たのが{nl}お{kata}ネェ{hira}ちゃんかい？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_0007A0",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0007a0",
+  "addr": "0x800e77a0",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003078",
+    "lo_off": "0x00307c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}クックックック{ellip}{nl}{hira}いやま{kata}ァー{hsp}大{hira}きくなったね{kata}ェー",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_0007C0",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0007c0",
+  "addr": "0x800e77c0",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0030ec",
+    "lo_off": "0x0030f0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お{kata}ネェ{hira}ちゃん{half}。 {full}その{kata}マスク{hira}お似合いだよ{half}。",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_0007E0",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0007e0",
+  "addr": "0x800e77e0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00314c",
+    "lo_off": "0x003150",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ありゃ！{hsp}こいつは驚いた！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_0007F0",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0007f0",
+  "addr": "0x800e77f0",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003160",
+    "lo_off": "0x003164",
+    "op": "addiu"
+   }
+  ],
+  "jp": "たかだが二十年{half}、壷{full}の中に{nl}いただけなのに{hsp}ずいぶんと{nl}発展家の{macro:01}が{hsp}現れたもんだ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000828",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000828",
+  "addr": "0x800e7828",
+  "raw_len": 45,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003174",
+    "lo_off": "0x003178",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お{kata}ネエ{hira}ちゃん{half}、{kata}{full}シャレ{hira}になんないから{nl}おじちゃんには{nl}お手柔らかに{hsp}頼むよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000858",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000858",
+  "addr": "0x800e7858",
+  "raw_len": 41,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0031cc",
+    "lo_off": "0x0031d0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "最初に{hsp}言っとくけど{nl}一発で倒せなきゃ{nl}{kata}オレ{hira}は{hsp}{kata}トンズラ{hira}こくよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000884",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000884",
+  "addr": "0x800e7884",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0031e0",
+    "lo_off": "0x0031e4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "逃げるのは{hsp}{kata}ヒキョー{hira}だとは{nl}{kata}ゼンゼン{hsp}思{hira}わないよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_0008A4",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0008a4",
+  "addr": "0x800e78a4",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0031f4",
+    "lo_off": "0x0031f8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "だって{kata}オレ{half}、{nl}騎士{hira}{full}でも{hsp}戦士でもない{kata}モン{hira}ね！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_0008C8",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0008c8",
+  "addr": "0x800e78c8",
+  "raw_len": 49,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003720",
+    "lo_off": "0x003724",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ケッ{ellip}{hsp}二十年待{hira}って{nl}やっと{kata}シャバ{hira}に{hsp}出られたのに{nl}{kata}オレ{hira}は{hsp}もう死ぬのか{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_0008FC",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0008fc",
+  "addr": "0x800e78fc",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003734",
+    "lo_off": "0x003738",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あぁ{ellip}{hsp}これじゃ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000908",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000908",
+  "addr": "0x800e7908",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003748",
+    "lo_off": "0x00374c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "これじゃあああ{ellip}！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000914",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000914",
+  "addr": "0x800e7914",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00375c",
+    "lo_off": "0x003760",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ミーンミーン{nl}ミンミンゼミ{hira}のほうが{hsp}まだ{kata}マシ{hira}だ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000934",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000934",
+  "addr": "0x800e7934",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003be0",
+    "lo_off": "0x003be4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "じゃ{hsp}またね！{hsp}{kata}チャオ∥",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000B38",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000b38",
+  "addr": "0x800e7b38",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x000d6c",
+    "addr": "0x800e7d6c"
+   }
+  ],
+  "jp": "丈{c10:00}蝉{color:00}台{color:00}剃{c10:00}台{color:00}蝉{color:00}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000B7C",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000b7c",
+  "addr": "0x800e7b7c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x000d74",
+    "addr": "0x800e7d74"
+   }
+  ],
+  "jp": "倶　",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000D34",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000d34",
+  "addr": "0x800e7d34",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00436c",
+    "lo_off": "0x004370",
+    "op": "lw"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0045a8",
+    "lo_off": "0x0045ac",
+    "op": "lw"
+   }
+  ],
+  "jp": "Ｄぽ{color:80}Ｐぽ{color:80}ぼぽ{color:80}笥{color:80}ずぽ{color:80}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000D3C",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000d3c",
+  "addr": "0x800e7d3c",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0050e0",
+    "lo_off": "0x0050e4",
+    "op": "lw"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x005228",
+    "lo_off": "0x00522c",
+    "op": "lw"
+   }
+  ],
+  "jp": "ぼぽ{color:80}笥{color:80}ずぽ{color:80}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000D40",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000d40",
+  "addr": "0x800e7d40",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00514c",
+    "lo_off": "0x005150",
+    "op": "lw"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0052bc",
+    "lo_off": "0x0052c0",
+    "op": "lw"
+   }
+  ],
+  "jp": "笥{color:80}ずぽ{color:80}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000D6C",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000d6c",
+  "addr": "0x800e7d6c",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005114",
+    "lo_off": "0x005118",
+    "op": "lw"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x005254",
+    "lo_off": "0x005258",
+    "op": "lw"
+   }
+  ],
+  "jp": "８[7B]{color:80}Ｔ[7B]{color:80}[7C][7B]{color:80}悳{color:80}{delay:7B}{color:80}，[7B]{color:80}謎",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000D74",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000d74",
+  "addr": "0x800e7d74",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005218",
+    "lo_off": "0x00521c",
+    "op": "lw"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x005428",
+    "lo_off": "0x00542c",
+    "op": "lw"
+   }
+  ],
+  "jp": "[7C][7B]{color:80}悳{color:80}{delay:7B}{color:80}，[7B]{color:80}謎",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000D78",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000d78",
+  "addr": "0x800e7d78",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004a0c",
+    "lo_off": "0x004a10",
+    "op": "lw"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x00552c",
+    "lo_off": "0x005530",
+    "op": "lw"
+   }
+  ],
+  "jp": "悳{color:80}{delay:7B}{color:80}，[7B]{color:80}謎",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000D84",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000d84",
+  "addr": "0x800e7d84",
+  "raw_len": 2,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004a14",
+    "lo_off": "0x004a18",
+    "op": "lhu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x00511c",
+    "lo_off": "0x005120",
+    "op": "lhu"
+   }
+  ],
+  "jp": "謎",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000DD4",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000dd4",
+  "addr": "0x800e7dd4",
+  "raw_len": 1,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004e48",
+    "lo_off": "0x004e4c",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x004f50",
+    "lo_off": "0x004f54",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ぁ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000E00",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000e00",
+  "addr": "0x800e7e00",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004214",
+    "lo_off": "0x004218",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x00434c",
+    "lo_off": "0x004350",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｆ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08F.BIN"
+ },
+ {
+  "id": "KOZAN_000E10",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000e10",
+  "addr": "0x800e7e10",
+  "raw_len": 43,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004284",
+    "lo_off": "0x004288",
+    "op": "addiu"
+   }
+  ],
+  "jp": "その衣装の色{half}、第一印象{full}が悪い{kata}ゼ{ellip}{nl}{hira}とてもまずそうに{hsp}見える！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000E3C",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000e3c",
+  "addr": "0x800e7e3c",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004298",
+    "lo_off": "0x00429c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "気が利かない{hsp}{kata}ヤツ{hira}だなあ！{nl}今は{hsp}腹がいっぱいなのによお！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000E60",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000e60",
+  "addr": "0x800e7e60",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0042ac",
+    "lo_off": "0x0042b0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "男は頭から{hsp}女は脚から{nl}喰うことに{hsp}決めてんだよなあ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000E84",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000e84",
+  "addr": "0x800e7e84",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00432c",
+    "lo_off": "0x004330",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0049f4",
+    "lo_off": "0x0049f8",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0050ac",
+    "lo_off": "0x0050b0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＫＵＭ＿ＭＡＮ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\KUM_MAN.BIN"
+ },
+ {
+  "id": "KOZAN_000E98",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000e98",
+  "addr": "0x800e7e98",
+  "raw_len": 39,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0043c8",
+    "lo_off": "0x0043cc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "壷の中は{half}、狭{full}くてな{ellip}{nl}暗いんだ{ellip}{nl}三百年は{hsp}長かった{kata}ゼ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000EC0",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000ec0",
+  "addr": "0x800e7ec0",
+  "raw_len": 45,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0043dc",
+    "lo_off": "0x0043e0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "会いたかったよ{half}、{kata}{full}ピナータ！{nl}一日{hira}だって{hsp}おまえのことを{nl}忘れたことは{hsp}ない",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000EF0",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000ef0",
+  "addr": "0x800e7ef0",
+  "raw_len": 50,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0043f0",
+    "lo_off": "0x0043f4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "毎日{half}、{full}おまえの{hsp}かわいい{nl}肩や腕や胸や腰や尻や脚を{nl}ひとつずつ{hsp}思い出して{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000F24",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000f24",
+  "addr": "0x800e7f24",
+  "raw_len": 54,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004404",
+    "lo_off": "0x004408",
+    "op": "addiu"
+   }
+  ],
+  "jp": "かたっぱしから{hsp}喰ってたよお！{nl}おまえの{hsp}苦痛にゆがむ{nl}愛らしい顔も{hsp}何度{half}、夢{full}に見たか",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000F5C",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000f5c",
+  "addr": "0x800e7f5c",
+  "raw_len": 56,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004418",
+    "lo_off": "0x00441c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "やっと本物が{hsp}拝めるわけか{nl}だが{hsp}その人間の姿じゃ{hsp}興ざめだ{kata}ゼ！{nl}{hira}さて{half}、{full}どうしてやろうか{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000F98",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000f98",
+  "addr": "0x800e7f98",
+  "raw_len": 56,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0045d8",
+    "lo_off": "0x0045dc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ピナータ{ellip}{hsp}俺{hira}は悲しいよ{ellip}{nl}弱味をさらすと{half}、喰{full}われるって{nl}あの時にも{hsp}教えたはずだろうが？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_000FD4",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x000fd4",
+  "addr": "0x800e7fd4",
+  "raw_len": 57,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0045ec",
+    "lo_off": "0x0045f0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "こんな{kata}マズ{hira}そうな{hsp}人間のために{nl}そんないい{kata}ニオイ{hira}を{hsp}不用意に{nl}出すなんて{hsp}おまえらしくない{kata}ゼ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_001020",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x001020",
+  "addr": "0x800e8020",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0047bc",
+    "lo_off": "0x0047c0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}フビン{hira}だ{kata}ゼ{hsp}ピナータ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_001030",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x001030",
+  "addr": "0x800e8030",
+  "raw_len": 53,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0047d0",
+    "lo_off": "0x0047d4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "いとしい男に{hsp}魔物の姿を{nl}見られたくない{hsp}ばかりによお{nl}手も足も角も{hsp}出せないなんてなあ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_001068",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x001068",
+  "addr": "0x800e8068",
+  "raw_len": 51,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0047e4",
+    "lo_off": "0x0047e8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "せめて{hsp}ふたりまとめて喰って{half}、{nl}同{full}じ{kata}クソ{hira}に{hsp}してやらあ！{nl}あの世で{hsp}俺に感謝しな！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_00109C",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x00109c",
+  "addr": "0x800e809c",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00480c",
+    "lo_off": "0x004810",
+    "op": "addiu"
+   }
+  ],
+  "jp": "もう{half}、堪忍{full}して{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_0010AC",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0010ac",
+  "addr": "0x800e80ac",
+  "raw_len": 21,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004828",
+    "lo_off": "0x00482c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私のこと{ellip}{nl}好きにしていいから{ellip}{ellip}{ellip}{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_0010C4",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0010c4",
+  "addr": "0x800e80c4",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004844",
+    "lo_off": "0x004848",
+    "op": "addiu"
+   }
+  ],
+  "jp": "なーんて{hsp}言って欲しかったのかい？{nl}あははは{ellip}{hsp}笑わせないでよ！{nl}{kata}マンダー坊{hira}や！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_0010F4",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0010f4",
+  "addr": "0x800e80f4",
+  "raw_len": 50,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004858",
+    "lo_off": "0x00485c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "女心の{kata}イロハ{hira}も{hsp}知らないで{half}、{nl}{full}あんた{half}、三百年{full}も{nl}いったい{hsp}何やってたのよ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_001128",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x001128",
+  "addr": "0x800e8128",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004b64",
+    "lo_off": "0x004b68",
+    "op": "addiu"
+   }
+  ],
+  "jp": "もし{ellip}{hsp}どこかで{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_001134",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x001134",
+  "addr": "0x800e8134",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004b78",
+    "lo_off": "0x004b7c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ピナータ{hira}っという女に{hsp}会ったら{ellip}{nl}伝えてくれ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_001154",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x001154",
+  "addr": "0x800e8154",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004b8c",
+    "lo_off": "0x004b90",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}サボリー鉱山{hira}に{ellip}{nl}{kata}マンダー{hira}の死体が{hsp}あるから{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_001174",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x001174",
+  "addr": "0x800e8174",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004ba0",
+    "lo_off": "0x004ba4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "残さず{hsp}片づけて欲しいと{half}、{full}な{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_00118C",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x00118c",
+  "addr": "0x800e818c",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005094",
+    "lo_off": "0x005098",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｌ１．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06L1.BIN"
+ },
+ {
+  "id": "KOZAN_00119C",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x00119c",
+  "addr": "0x800e819c",
+  "raw_len": 43,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005270",
+    "lo_off": "0x005274",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ククク{ellip}{hsp}ククク{ellip}{nl}ピナータ{hira}ちゃんよお{half}、{nl}{full}さっきの威勢は{half}、{full}どうしたよ？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_0011C8",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0011c8",
+  "addr": "0x800e81c8",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005284",
+    "lo_off": "0x005288",
+    "op": "addiu"
+   }
+  ],
+  "jp": "三百年の間に{hsp}腕が鈍ったか？{nl}それとも{hsp}これが{nl}女の恥じらいって{kata}ヤツ{hira}か？{hsp}あー{kata}ン？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_001200",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x001200",
+  "addr": "0x800e8200",
+  "raw_len": 40,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005298",
+    "lo_off": "0x00529c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "笑わせるなよ！{nl}どうすれば{hsp}こんな弱い攻撃で{nl}この俺が{hsp}倒せるんだ？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_00122C",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x00122c",
+  "addr": "0x800e822c",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0052ac",
+    "lo_off": "0x0052b0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "教えていただきたいねえ{half}、{full}えー？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_001240",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x001240",
+  "addr": "0x800e8240",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0052d8",
+    "lo_off": "0x0052dc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "こうするのよ{half}、坊{full}や！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_001250",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x001250",
+  "addr": "0x800e8250",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0054bc",
+    "lo_off": "0x0054c0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}グアアアア∥",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_00125C",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x00125c",
+  "addr": "0x800e825c",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005678",
+    "lo_off": "0x00567c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｅ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08E.BIN"
+ },
+ {
+  "id": "KOZAN_00126C",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x00126c",
+  "addr": "0x800e826c",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005694",
+    "lo_off": "0x005698",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ピナータ{hira}よ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_001278",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x001278",
+  "addr": "0x800e8278",
+  "raw_len": 58,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0056a8",
+    "lo_off": "0x0056ac",
+    "op": "addiu"
+   }
+  ],
+  "jp": "生き残ったおまえも{hsp}死ぬ俺も{nl}魔物に生まれた者の{hsp}行きつく先は{nl}結局{half}、{full}あそこだけだ{kata}ゼ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_0012B4",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0012b4",
+  "addr": "0x800e82b4",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0056bc",
+    "lo_off": "0x0056c0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "地獄{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_0012BC",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0012bc",
+  "addr": "0x800e82bc",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0056d0",
+    "lo_off": "0x0056d4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "愛した男の前で{hsp}醜い姿をさらして{nl}これから先{half}、{full}どう生きる？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_0012E4",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0012e4",
+  "addr": "0x800e82e4",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0056e4",
+    "lo_off": "0x0056e8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "まさに地獄だな{ellip}{hsp}{kata}ククク{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_0012F8",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0012f8",
+  "addr": "0x800e82f8",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0056f8",
+    "lo_off": "0x0056fc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}バカ{hira}な女よ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_001304",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x001304",
+  "addr": "0x800e8304",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005850",
+    "lo_off": "0x005854",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｂ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08B.BIN"
+ },
+ {
+  "id": "KOZAN_001314",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x001314",
+  "addr": "0x800e8314",
+  "raw_len": 48,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005870",
+    "lo_off": "0x005874",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あーあ{half}、{kata}{full}バレ{hira}ちゃいましたね{ellip}{nl}{prince}{macro:00}にだけは{half}、{nl}死{full}んでも{hsp}見られたくなかったのに",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_001348",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x001348",
+  "addr": "0x800e8348",
+  "raw_len": 55,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005884",
+    "lo_off": "0x005888",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私{half}、昔{full}から{hsp}頭に血が昇ると{half}、{nl}{full}わけがわかんなく{hsp}なっちゃって{nl}いつも{hsp}後悔ばっかりして{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_001380",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x001380",
+  "addr": "0x800e8380",
+  "raw_len": 54,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005898",
+    "lo_off": "0x00589c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ニンジャ{hira}の修行で{hsp}堪えることを{nl}少しは{hsp}覚えたつもりだったのに{half}、{nl}直{full}ってませんでしたね{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_0013B8",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0013b8",
+  "addr": "0x800e83b8",
+  "raw_len": 55,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0058b4",
+    "lo_off": "0x0058b8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私{half}、{full}ご迷惑は{hsp}おかけしませんから{nl}ちゃんと{hsp}いなくなりますから{nl}自分のこと{hsp}よくわかってますから",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_0013F0",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0013f0",
+  "addr": "0x800e83f0",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0058d0",
+    "lo_off": "0x0058d4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "だから{half}、{full}お願い{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_0013FC",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x0013fc",
+  "addr": "0x800e83fc",
+  "raw_len": 41,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0058e4",
+    "lo_off": "0x0058e8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あと少しだけ{ellip}{hsp}普通の女の子のままで{nl}{prince}{macro:00}の{nl}そばに{hsp}いさせてください",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "KOZAN_001428",
+  "file": "MOD/KOZAN.BIN",
+  "offset": "0x001428",
+  "addr": "0x800e8428",
+  "raw_len": 50,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0058f8",
+    "lo_off": "0x0058fc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "選挙が終わったら{half}、{full}すぐに消えます{nl}二度と{hsp}戻って来ません{nl}お約束しますから{ellip}",
+  "en": "",
+  "status": "todo"
+ }
+]

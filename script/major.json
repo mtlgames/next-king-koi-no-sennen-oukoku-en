@@ -1,0 +1,4668 @@
+[
+ {
+  "id": "MAJOR_000000",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000000",
+  "addr": "0x800e7000",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0027fc",
+    "lo_off": "0x002800",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０７Ｆ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M07F.BIN"
+ },
+ {
+  "id": "MAJOR_000010",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000010",
+  "addr": "0x800e7010",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002d5c",
+    "lo_off": "0x002d60",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:01}と{nl}{kata}マジョラム{hira}は{nl}何ごとか{hsp}話している{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_00002C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x00002c",
+  "addr": "0x800e702c",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002d1c",
+    "lo_off": "0x002d20",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:01}は{nl}{kata}マジョラム{hira}に{half} {c16:0C}{full}の{nl}本心を{hsp}占ってもらった{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000050",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000050",
+  "addr": "0x800e7050",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0035c8",
+    "lo_off": "0x0035cc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ケ{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000074",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000074",
+  "addr": "0x800e7074",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0035f8",
+    "lo_off": "0x0035fc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｄ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08D.BIN"
+ },
+ {
+  "id": "MAJOR_000084",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000084",
+  "addr": "0x800e7084",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003630",
+    "lo_off": "0x003634",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ありがと{kata}ネ{half}、{hira}{full}お嬢ちゃん！{nl}{kata}チャービル{hira}おじちゃんは{nl}とっても{hsp}うれ{kata}チ{hira}いよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0000B4",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0000b4",
+  "addr": "0x800e70b4",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003644",
+    "lo_off": "0x003648",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}チカラ{hira}が{hsp}戻ってきたら{nl}何か{kata}プレゼント{hira}を{hsp}するから{kata}ネ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0000D8",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0000d8",
+  "addr": "0x800e70d8",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003658",
+    "lo_off": "0x00365c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そうだね{kata}ェ{ellip}？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0000E4",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0000e4",
+  "addr": "0x800e70e4",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00366c",
+    "lo_off": "0x003670",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お嬢ちゃんに{hsp}国中のお金を{nl}全部あげるってのは{hsp}どうかな？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000108",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000108",
+  "addr": "0x800e7108",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003680",
+    "lo_off": "0x003684",
+    "op": "addiu"
+   }
+  ],
+  "jp": "この国の連中{hsp}みーんな{nl}ぶち殺してあげるから{hsp}その後で{nl}ゆっくり{hsp}集めるといいや",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000138",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000138",
+  "addr": "0x800e7138",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003694",
+    "lo_off": "0x003698",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ウン！{hsp}{hira}それがいい{kata}ネ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000148",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000148",
+  "addr": "0x800e7148",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0037a8",
+    "lo_off": "0x0037ac",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＭＡＪＯＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\MAJOR.BIN"
+ },
+ {
+  "id": "MAJOR_0004DC",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0004dc",
+  "addr": "0x800e74dc",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0038cc",
+    "lo_off": "0x0038d0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "だがど＝％ぺ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: kao=%x\n"
+ },
+ {
+  "id": "MAJOR_0004E4",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0004e4",
+  "addr": "0x800e74e4",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003bd4",
+    "lo_off": "0x003bd8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＣＨＡ＿ＣＡＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\CHA_CAR.BIN"
+ },
+ {
+  "id": "MAJOR_0004F8",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0004f8",
+  "addr": "0x800e74f8",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003f28",
+    "lo_off": "0x003f2c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お{half}、終{full}わったあああ{ellip}{nl}やった{half}、{full}やった{half}、{full}やったあ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000518",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000518",
+  "addr": "0x800e7518",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003f38",
+    "lo_off": "0x003f3c",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x004898",
+    "lo_off": "0x00489c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｂ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08B.BIN"
+ },
+ {
+  "id": "MAJOR_000528",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000528",
+  "addr": "0x800e7528",
+  "raw_len": 50,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003fd4",
+    "lo_off": "0x003fd8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私{half}、{full}ずっと待ってたのよ{nl}この忌まわしい{hsp}{kata}マスク{hira}を{nl}取ってくれる人が{hsp}現れる日を",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_00055C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x00055c",
+  "addr": "0x800e755c",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004000",
+    "lo_off": "0x004004",
+    "op": "addiu"
+   }
+  ],
+  "jp": "何度も何度も{hsp}夢に見たわ！{nl}ああ{half}、{prince}{macro:00}、{nl}{full}まさか{hsp}あなただったなんて！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_00058C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x00058c",
+  "addr": "0x800e758c",
+  "raw_len": 66,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00402c",
+    "lo_off": "0x004030",
+    "op": "addiu"
+   }
+  ],
+  "jp": "この気持ち{half}、声{full}にせずにいられない{nl}あなたが{hsp}私のこと嫌いでもいい！{nl}愛してるわ{half}、世界中{full}で一番好きよ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0005D0",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0005d0",
+  "addr": "0x800e75d0",
+  "raw_len": 57,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004060",
+    "lo_off": "0x004064",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ああ{half}、私{full}の{prince}{macro:00}{half}、{nl}{full}お願いを聞いて！{hsp}{kata}マスク{hira}がはずれた{nl}その瞬間に{hsp}{kata}キス{hira}してちょうだい！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_00060C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x00060c",
+  "addr": "0x800e760c",
+  "raw_len": 63,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004074",
+    "lo_off": "0x004078",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}マスク{hira}をつけて{half}、生{full}まれてきたんだもの{nl}額も頬も鼻も{ellip}{hsp}{kata}ホント{hira}は唇も{nl}ぜーんぶ{half}、{kata}{full}ファーストキス{hira}よ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_00064C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x00064c",
+  "addr": "0x800e764c",
+  "raw_len": 48,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004108",
+    "lo_off": "0x00410c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:1E}{kata}ヒューヒュー{half}、{hira}{full}お熱いねぇ{nl}おふたりさん{ellip}{nl}若いって{half}、{full}いいねぇ{ellip}{nl}{ellip}{ellip}{ellip}{ellip}{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000680",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000680",
+  "addr": "0x800e7680",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004228",
+    "lo_off": "0x00422c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｅ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08E.BIN"
+ },
+ {
+  "id": "MAJOR_000690",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000690",
+  "addr": "0x800e7690",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004280",
+    "lo_off": "0x004284",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:1E}聞こえなかった？{nl}もう一度{half}、言{full}おっか？{nl}{ellip}{ellip}{ellip}{ellip}{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0006B4",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0006b4",
+  "addr": "0x800e76b4",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00442c",
+    "lo_off": "0x004430",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0053a0",
+    "lo_off": "0x0053a4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｆ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08F.BIN"
+ },
+ {
+  "id": "MAJOR_0006C4",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0006c4",
+  "addr": "0x800e76c4",
+  "raw_len": 47,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00445c",
+    "lo_off": "0x004460",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}オレ{hira}を倒したくらいじゃ{nl}そいつは{hsp}はずれねぇって{half}、{nl}言{full}ったんだよお！{hsp}{kata}クククク{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0006F4",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0006f4",
+  "addr": "0x800e76f4",
+  "raw_len": 57,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004470",
+    "lo_off": "0x004474",
+    "op": "addiu"
+   }
+  ],
+  "jp": "だけど{kata}オレ{half}、{full}キミ{hira}たちを見てて{nl}感動しちゃった！{hsp}だから{ellip}{nl}その{kata}マスク{hira}のはずし方{half}、教{full}えるよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000730",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000730",
+  "addr": "0x800e7730",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004488",
+    "lo_off": "0x00448c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}カンタン{half}、{full}カンタン{half}、{full}カンタンタン！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000748",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000748",
+  "addr": "0x800e7748",
+  "raw_len": 63,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00449c",
+    "lo_off": "0x0044a0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}キャラウェイ！{hsp}{hira}おまえを心から{nl}愛してくれる男が{hsp}現れさえすれば{half}、{nl}{full}その{kata}マスク{hira}は{half}、自然{full}に消えるよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000788",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000788",
+  "addr": "0x800e7788",
+  "raw_len": 55,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0044c0",
+    "lo_off": "0x0044c4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そんな醜い{kata}マスク{hira}を{hsp}つけた女を{nl}愛してくれる{hsp}物好きな男が{nl}果してこの世に{hsp}いるや否や！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0007C0",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0007c0",
+  "addr": "0x800e77c0",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0044d4",
+    "lo_off": "0x0044d8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "その答は{half}、{kata}{full}キャラウェイ！{nl}{hira}おまえが{hsp}誰より知ってるよなあ？{nl}{kata}ククク{ellip}{hsp}ククク{ellip}{hsp}ククク{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0007F8",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0007f8",
+  "addr": "0x800e77f8",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004594",
+    "lo_off": "0x004598",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おまえなんか{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000800",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000800",
+  "addr": "0x800e7800",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004790",
+    "lo_off": "0x004794",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おまえなんか！{hsp}おまえなんか！{nl}おまえなんか{ellip}{hsp}{kata}チクショー{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000820",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000820",
+  "addr": "0x800e7820",
+  "raw_len": 59,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004b58",
+    "lo_off": "0x004b5c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}アハハハ{ellip}{hsp}何{hira}やってるんだろ{half}、私{full}？{nl}この{macro:02}に{half} {prince}{macro:00}{full}と{nl}来たこと{half}、少{full}しだけ後悔しています",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_00085C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x00085c",
+  "addr": "0x800e785c",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004ba8",
+    "lo_off": "0x004bac",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:00}じゃなけりゃ{half}、{nl}{full}ここで{hsp}死ねたのに{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000878",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000878",
+  "addr": "0x800e7878",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004bf4",
+    "lo_off": "0x004bf8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｂ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06B.BIN"
+ },
+ {
+  "id": "MAJOR_000888",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000888",
+  "addr": "0x800e7888",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004c08",
+    "lo_off": "0x004c0c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私{half}、投票{full}しなきゃ！{nl}王様になれると{hsp}いいですね",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0008A8",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0008a8",
+  "addr": "0x800e78a8",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005410",
+    "lo_off": "0x005414",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ほ{kata}ォー{half}、{hira}{full}その{kata}マスク{ellip}{nl}クックックックック",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0008C4",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0008c4",
+  "addr": "0x800e78c4",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005424",
+    "lo_off": "0x005428",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ゴールデンロッド家{hira}のね{kata}ェー",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0008D8",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0008d8",
+  "addr": "0x800e78d8",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005438",
+    "lo_off": "0x00543c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あの時、お腹の中に居たのが{nl}お{kata}ネェ{hira}ちゃんかい？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0008F8",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0008f8",
+  "addr": "0x800e78f8",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00544c",
+    "lo_off": "0x005450",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}クックックック{ellip}{nl}{hira}いやま{kata}ァー{hsp}大{hira}きくなったね{kata}ェー",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000918",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000918",
+  "addr": "0x800e7918",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0054c0",
+    "lo_off": "0x0054c4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お{kata}ネェ{hira}ちゃん{half}。 {full}その{kata}マスク{hira}お似合いだよ{half}。",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000938",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000938",
+  "addr": "0x800e7938",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005520",
+    "lo_off": "0x005524",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ありゃ！{hsp}こいつは驚いた！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000948",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000948",
+  "addr": "0x800e7948",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005534",
+    "lo_off": "0x005538",
+    "op": "addiu"
+   }
+  ],
+  "jp": "たかだが二十年{half}、壷{full}の中に{nl}いただけなのに{hsp}ずいぶんと{nl}発展家の{macro:01}が{hsp}現れたもんだ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000980",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000980",
+  "addr": "0x800e7980",
+  "raw_len": 45,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005548",
+    "lo_off": "0x00554c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お{kata}ネエ{hira}ちゃん{half}、{kata}{full}シャレ{hira}になんないから{nl}おじちゃんには{nl}お手柔らかに{hsp}頼むよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0009B0",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0009b0",
+  "addr": "0x800e79b0",
+  "raw_len": 41,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0055a0",
+    "lo_off": "0x0055a4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "最初に{hsp}言っとくけど{nl}一発で倒せなきゃ{nl}{kata}オレ{hira}は{hsp}{kata}トンズラ{hira}こくよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0009DC",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0009dc",
+  "addr": "0x800e79dc",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0055b4",
+    "lo_off": "0x0055b8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "逃げるのは{hsp}{kata}ヒキョー{hira}だとは{nl}{kata}ゼンゼン{hsp}思{hira}わないよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0009FC",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0009fc",
+  "addr": "0x800e79fc",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0055c8",
+    "lo_off": "0x0055cc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "だって{kata}オレ{half}、{nl}騎士{hira}{full}でも{hsp}戦士でもない{kata}モン{hira}ね！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000A20",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000a20",
+  "addr": "0x800e7a20",
+  "raw_len": 49,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005af4",
+    "lo_off": "0x005af8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ケッ{ellip}{hsp}二十年待{hira}って{nl}やっと{kata}シャバ{hira}に{hsp}出られたのに{nl}{kata}オレ{hira}は{hsp}もう死ぬのか{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000A54",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000a54",
+  "addr": "0x800e7a54",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005b08",
+    "lo_off": "0x005b0c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あぁ{ellip}{hsp}これじゃ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000A60",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000a60",
+  "addr": "0x800e7a60",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005b1c",
+    "lo_off": "0x005b20",
+    "op": "addiu"
+   }
+  ],
+  "jp": "これじゃあああ{ellip}！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000A6C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000a6c",
+  "addr": "0x800e7a6c",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005b30",
+    "lo_off": "0x005b34",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ミーンミーン{nl}ミンミンゼミ{hira}のほうが{hsp}まだ{kata}マシ{hira}だ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000A8C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000a8c",
+  "addr": "0x800e7a8c",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005fb4",
+    "lo_off": "0x005fb8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "じゃ{hsp}またね！{hsp}{kata}チャオ∥",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000A9C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000a9c",
+  "addr": "0x800e7a9c",
+  "raw_len": 58,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006314",
+    "lo_off": "0x006318",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ダンデライオン家{hira}の{hsp}ひとり娘か{ellip}{nl}まさか{hsp}わしに家出のやり方でも{nl}教わりに来たのでは{hsp}あるまいね？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000AD8",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000ad8",
+  "addr": "0x800e7ad8",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00633c",
+    "lo_off": "0x006340",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}オーホホホホホ{ellip}{nl}確{hira}かに私自身が{hsp}消える方法に{nl}当ては{hsp}ございませんが{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000B08",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000b08",
+  "addr": "0x800e7b08",
+  "raw_len": 53,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006358",
+    "lo_off": "0x00635c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "当家を愚弄した者が{hsp}いつの間にか{nl}消えて行く{hsp}仕組みは{nl}よーく{hsp}存じておりますことよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000B40",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000b40",
+  "addr": "0x800e7b40",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006380",
+    "lo_off": "0x006384",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そういえば{hsp}あんたの母親の{nl}逐電の手際は{hsp}実に見事じゃった",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000B68",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000b68",
+  "addr": "0x800e7b68",
+  "raw_len": 45,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006394",
+    "lo_off": "0x006398",
+    "op": "addiu"
+   }
+  ],
+  "jp": "見つかりそうになるや{hsp}いなや{nl}誰にも追えぬ所へ{nl}行きおったしな{half}、{kata}{full}ヒヒヒヒ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000B98",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000b98",
+  "addr": "0x800e7b98",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0063ec",
+    "lo_off": "0x0063f0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ケロケロ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000BA0",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000ba0",
+  "addr": "0x800e7ba0",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006414",
+    "lo_off": "0x006418",
+    "op": "addiu"
+   }
+  ],
+  "jp": "かわいい声じゃの{kata}ォ{nl}{hira}さすがは{hsp}{kata}ダンデライオン家{hira}の娘",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000BC4",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000bc4",
+  "addr": "0x800e7bc4",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00643c",
+    "lo_off": "0x006440",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ゲーロ！{hsp}グワグワッ∥",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000BD4",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000bd4",
+  "addr": "0x800e7bd4",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006464",
+    "lo_off": "0x006468",
+    "op": "addiu"
+   }
+  ],
+  "jp": "悪いが{hsp}わしのつたない魔法では{nl}直してやれぬ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000BF0",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000bf0",
+  "addr": "0x800e7bf0",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006478",
+    "lo_off": "0x00647c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{ellip}という{kata}コト{hira}に{hsp}しておいたほうが{nl}おもしろいでなぁ{half}、{kata}{full}ヒヒヒヒヒ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000C18",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000c18",
+  "addr": "0x800e7c18",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0064a0",
+    "lo_off": "0x0064a4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ゲ{half}、{full}ゲ{half}、{full}ゲ{half}、{full}ゲ{ellip}{nl}ゲロリン{half}、{full}グワッガ{half}、{full}クーウ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000C3C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000c3c",
+  "addr": "0x800e7c3c",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0064c8",
+    "lo_off": "0x0064cc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "うむ{half}、美{full}しい声じゃ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000C4C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000c4c",
+  "addr": "0x800e7c4c",
+  "raw_len": 39,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0064dc",
+    "lo_off": "0x0064e0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "わしの屁の{hsp}音の次に{nl}{kata}チャーミング{hira}な{hsp}響きじゃの{kata}ォ{nl}ヒヒヒヒヒ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000C74",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000c74",
+  "addr": "0x800e7c74",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0065a8",
+    "lo_off": "0x0065ac",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おお{half}、{kata}{full}カモミ一ル{hira}かよ{nl}久かたぶりじゃの？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000C90",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000c90",
+  "addr": "0x800e7c90",
+  "raw_len": 39,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0065d0",
+    "lo_off": "0x0065d4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お元気そうで何よりね{half}、{full}お婆ちゃん！{nl}それは{hsp}そうと{ellip}{hsp}{kata}アレ{hira}は？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000CB8",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000cb8",
+  "addr": "0x800e7cb8",
+  "raw_len": 48,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0065f8",
+    "lo_off": "0x0065fc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}アレ{hira}じゃろ？{hsp}できとるとも{kata}サ{half}、{nl}{hira}{full}かわいい孫の頼みじゃ{nl}ちゃんと{hsp}調べておいたよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000CEC",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000cec",
+  "addr": "0x800e7cec",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00660c",
+    "lo_off": "0x006610",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}メモ{hira}の用意は{hsp}いいかい？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000D00",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000d00",
+  "addr": "0x800e7d00",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006620",
+    "lo_off": "0x006624",
+    "op": "addiu"
+   }
+  ],
+  "jp": "では{hsp}ありふれた{kata}ヤツ{hira}からいくぞ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000D14",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000d14",
+  "addr": "0x800e7d14",
+  "raw_len": 51,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006634",
+    "lo_off": "0x006638",
+    "op": "addiu"
+   }
+  ],
+  "jp": "『{kata}ブルーストーン』{half}、『{full}レッドストーン』{half}、{nl}『{full}ヘビアカネ』{half}、『{full}ブタスミレ』",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000D48",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000d48",
+  "addr": "0x800e7d48",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006648",
+    "lo_off": "0x00664c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ここから先は{hsp}{kata}チト{hira}やっかいじゃ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000D5C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000d5c",
+  "addr": "0x800e7d5c",
+  "raw_len": 59,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00665c",
+    "lo_off": "0x006660",
+    "op": "addiu"
+   }
+  ],
+  "jp": "『大地の背骨』{half}、『純潔{full}の翼』{half}、{nl}『{kata}{full}ラキア{hira}の瞳』{half}、『涙{full}の{kata}クリスタル』",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000D98",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000d98",
+  "addr": "0x800e7d98",
+  "raw_len": 55,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006670",
+    "lo_off": "0x006674",
+    "op": "addiu"
+   }
+  ],
+  "jp": "八つのうち六つも{hsp}集まりゃ御の字！{nl}それなりに{hsp}気が利いていて{nl}派手な薬が{hsp}できるはずじゃ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000DD0",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000dd0",
+  "addr": "0x800e7dd0",
+  "raw_len": 42,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006684",
+    "lo_off": "0x006688",
+    "op": "addiu"
+   }
+  ],
+  "jp": "しかし{half}、{kata}{full}カモミール{ellip}{nl}{hira}わしゃ{hsp}そんな{kata}モン{nl}今{hira}は{hsp}いらんと思うがの{kata}ォ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000DFC",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000dfc",
+  "addr": "0x800e7dfc",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0066ac",
+    "lo_off": "0x0066b0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "いいえ！{nl}お婆ちゃんには{hsp}わからないのよ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000E14",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000e14",
+  "addr": "0x800e7e14",
+  "raw_len": 50,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0066c0",
+    "lo_off": "0x0066c4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "五十も離れた恋人を作って{nl}七十過ぎてから{hsp}{kata}ママ{hira}を産んだ{nl}お婆ちゃんにはね！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000E48",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000e48",
+  "addr": "0x800e7e48",
+  "raw_len": 64,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0066e8",
+    "lo_off": "0x0066ec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おやおや{half}、{kata}{full}カモ{hira}ちゃんは{kata}キツイ{hira}の{kata}ォ{nl}女{hira}の幸せにも{hsp}そろそろ色んな形が{nl}出て来ても{hsp}{kata}エエ頃{hira}じゃ{kata}ゾ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000E8C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000e8c",
+  "addr": "0x800e7e8c",
+  "raw_len": 61,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0066fc",
+    "lo_off": "0x006700",
+    "op": "addiu"
+   }
+  ],
+  "jp": "泥棒{kata}ネコ{hira}に{hsp}だまされた{kata}フリ{hira}をして{nl}石{kata}コロ{hira}みたいな幸せで{hsp}手を打つよか{nl}{kata}ナンボ{hira}か{hsp}おもしろいわ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000ECC",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000ecc",
+  "addr": "0x800e7ecc",
+  "raw_len": 53,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006724",
+    "lo_off": "0x006728",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お婆ちゃん！{hsp}私の前で二度と{nl}泥棒{kata}ネコ{ellip}{hira}じゃなくて{nl}{kata}パパ{hira}の悪口を{hsp}言わないで！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000F04",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000f04",
+  "addr": "0x800e7f04",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006790",
+    "lo_off": "0x006794",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}キャラウェイ{hira}か{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000F10",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000f10",
+  "addr": "0x800e7f10",
+  "raw_len": 56,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0067a4",
+    "lo_off": "0x0067a8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "わしが{hsp}あんたの父親に頼まれて{nl}{kata}チャービル{hira}を{hsp}封印したばかりに{nl}その面が{hsp}取れんようになった{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000F4C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000f4c",
+  "addr": "0x800e7f4c",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0067b8",
+    "lo_off": "0x0067bc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "許せよ{ellip}{nl}わしでよければ{hsp}憎んで{kata}エエ{hira}ぞ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000F64",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000f64",
+  "addr": "0x800e7f64",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0067e0",
+    "lo_off": "0x0067e4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そんな{ellip}{hsp}滅相もない{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000F74",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000f74",
+  "addr": "0x800e7f74",
+  "raw_len": 59,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0067f4",
+    "lo_off": "0x0067f8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "自らを殺してでも{hsp}人を救うことが{nl}騎士の家に{hsp}生まれた者の務め{half}、{nl}{full}そして{hsp}誉れにございます！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000FB0",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000fb0",
+  "addr": "0x800e7fb0",
+  "raw_len": 55,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00681c",
+    "lo_off": "0x006820",
+    "op": "addiu"
+   }
+  ],
+  "jp": "その気の強さは{hsp}父親ゆずり{nl}じゃが{half}、面{full}の下に隠れた{nl}優しい顔は{hsp}母親によぉ似とるぞ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_000FE8",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x000fe8",
+  "addr": "0x800e7fe8",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006830",
+    "lo_off": "0x006834",
+    "op": "addiu"
+   }
+  ],
+  "jp": "とびきりの{hsp}{kata}ベッピン{hira}さんが{nl}女のわしにしか{hsp}見通せぬとは{nl}業腹で{hsp}ならんわ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001018",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001018",
+  "addr": "0x800e8018",
+  "raw_len": 41,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006858",
+    "lo_off": "0x00685c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お気づかいには{hsp}及びません{nl}幼い頃より{hsp}絶望には{nl}慣れておりますゆえ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001044",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001044",
+  "addr": "0x800e8044",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006880",
+    "lo_off": "0x006884",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}キャラウェイ{hira}よ{half}、{nl}{full}もう少しだけ{hsp}信じてみい",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001060",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001060",
+  "addr": "0x800e8060",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0068a8",
+    "lo_off": "0x0068ac",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お言葉ですが{half}、{nl}今{full}さら{hsp}何を信じろと{ellip}{nl}神ですか？{hsp}それとも未来とでも？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001090",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001090",
+  "addr": "0x800e8090",
+  "raw_len": 57,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0068d0",
+    "lo_off": "0x0068d4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そんな{kata}モン{half}、一番当{hira}{full}てにならんわ！{nl}そうよな{ellip}{hsp}とりあえずは{ellip}{nl}あんたの中の「女」でも信じるか？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0010CC",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0010cc",
+  "addr": "0x800e80cc",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0068f8",
+    "lo_off": "0x0068fc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}フッ{ellip}{hsp}{hira}おもしろい{nl}それなら{hsp}裏切られようが{nl}ありませんな",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0010F0",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0010f0",
+  "addr": "0x800e80f0",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006964",
+    "lo_off": "0x006968",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おや{half}、{kata}{full}チコリ？{nl}世界{hira}の七大秘宝は{hsp}集まったかよ？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001114",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001114",
+  "addr": "0x800e8114",
+  "raw_len": 41,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00698c",
+    "lo_off": "0x006990",
+    "op": "addiu"
+   }
+  ],
+  "jp": "七つも{hsp}あるんだからね！{nl}{kata}ボク{hira}ひとりじゃ{hsp}そう簡単に{nl}集まんないわよ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001140",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001140",
+  "addr": "0x800e8140",
+  "raw_len": 59,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0069b4",
+    "lo_off": "0x0069b8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ヒヒヒヒ{ellip}{hsp}{hira}ひとりで無理そうなら{nl}横にいる{hsp}{kata}バカ{hira}づらさげた男でも{nl}だまくらかして{hsp}手伝わせるんだね",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_00117C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x00117c",
+  "addr": "0x800e817c",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0069dc",
+    "lo_off": "0x0069e0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そんな{kata}コト{hira}くらい{hsp}言われなくても{nl}もう{hsp}やってますよーだ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0011A0",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0011a0",
+  "addr": "0x800e81a0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006a04",
+    "lo_off": "0x006a08",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ほお{half}、{full}なかなかやるねえ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0011B0",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0011b0",
+  "addr": "0x800e81b0",
+  "raw_len": 48,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006a18",
+    "lo_off": "0x006a1c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "じゃ{hsp}{kata}バカ{hira}づら{macro:01}のために{nl}七大秘宝を{hsp}もう一度{nl}おさらいしといて{hsp}やるかの{kata}ォ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0011E4",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0011e4",
+  "addr": "0x800e81e4",
+  "raw_len": 80,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006a2c",
+    "lo_off": "0x006a30",
+    "op": "addiu"
+   }
+  ],
+  "jp": "「女神の牙」{half}、{full}「太陽のたまご」{half}、{nl}{full}「秩序の{kata}オーブ」{half}、{full}「天使{hira}の水晶」{half}、{nl}{full}「楽園の小枝」{half}、{full}「{kata}ラキア{hira}の瞳」",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001238",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001238",
+  "addr": "0x800e8238",
+  "raw_len": 63,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006a40",
+    "lo_off": "0x006a44",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そして七つめが「道徳の毛皮」じゃ！{nl}まっ{hsp}全部集めるのは{kata}ムリ{hira}よな{nl}あきらめるんなら{hsp}早いほうが{kata}エエ{hira}ぞ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001278",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001278",
+  "addr": "0x800e8278",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006a68",
+    "lo_off": "0x006a6c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}クソ婆{hira}ばあ！{nl}{kata}ゼッタイ{hsp}集{hira}めてやるわよ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001294",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001294",
+  "addr": "0x800e8294",
+  "raw_len": 41,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006a90",
+    "lo_off": "0x006a94",
+    "op": "addiu"
+   }
+  ],
+  "jp": "七つ集まったとて{hsp}母さんが{nl}あんたのところに{nl}帰って来るとは{hsp}限らんぞ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0012C0",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0012c0",
+  "addr": "0x800e82c0",
+  "raw_len": 47,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006aa4",
+    "lo_off": "0x006aa8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "目覚めたばかりに{hsp}もっと遠くへ{nl}行ってしまうことに{hsp}なるやもしれん{nl}{kata}ヒヒヒヒヒヒヒ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0012F0",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0012f0",
+  "addr": "0x800e82f0",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006acc",
+    "lo_off": "0x006ad0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "それ{half}、{full}どういうことよ{half}!?",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001300",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001300",
+  "addr": "0x800e8300",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006af4",
+    "lo_off": "0x006af8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "誰が{hsp}教えるかよ{nl}{kata}ヒヒヒヒヒヒヒヒヒ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001318",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001318",
+  "addr": "0x800e8318",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006b50",
+    "lo_off": "0x006b54",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:01}の{hsp}お連れは{nl}もしや{hsp}歌姫の{kata}コリアンダー{hira}かい？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001344",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001344",
+  "addr": "0x800e8344",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006b9c",
+    "lo_off": "0x006ba0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ああ{half}、相変{full}わらずの{hsp}だんまりかよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_00135C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x00135c",
+  "addr": "0x800e835c",
+  "raw_len": 59,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006bb0",
+    "lo_off": "0x006bb4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あんたくらいの{hsp}年頃の女は{nl}起きてる間中{half}、何{full}か食べているか{nl}男の{kata}ウワサ{hira}を{hsp}しているものなのに",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001398",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001398",
+  "addr": "0x800e8398",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006bc4",
+    "lo_off": "0x006bc8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "かわいそうに{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0013A0",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0013a0",
+  "addr": "0x800e83a0",
+  "raw_len": 56,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006c08",
+    "lo_off": "0x006c0c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "わしの見立てじゃ{hsp}体のほうには{nl}とくに声が出んような{hsp}理由は{nl}何も{hsp}見受けられんのじゃがなあ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0013DC",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0013dc",
+  "addr": "0x800e83dc",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006c4c",
+    "lo_off": "0x006c50",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そうじゃ！{half} {prince}{macro:01}{full}よ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0013EC",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0013ec",
+  "addr": "0x800e83ec",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006c60",
+    "lo_off": "0x006c64",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あんたが{ellip}{nl}いや、子供には{hsp}ちと無理かのぉ{nl}{kata}ヒヒヒヒヒヒヒ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001410",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001410",
+  "addr": "0x800e8410",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006cbc",
+    "lo_off": "0x006cc0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "声は戻れど{half}、{nl}{kata}{full}カナリヤ{hira}は{hsp}鳴かずか{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_00142C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x00142c",
+  "addr": "0x800e842c",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006cd0",
+    "lo_off": "0x006cd4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あの歌が{hsp}聞けんのは{nl}誠{half}、惜{full}しいわい{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001448",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001448",
+  "addr": "0x800e8448",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006cf8",
+    "lo_off": "0x006cfc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "すいません{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001450",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001450",
+  "addr": "0x800e8450",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006d20",
+    "lo_off": "0x006d24",
+    "op": "addiu"
+   }
+  ],
+  "jp": "まったく{hsp}{kata}ベトニー{hira}ちゅう{kata}ヤツ{hira}も{nl}罪作りな男よのぉ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001474",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001474",
+  "addr": "0x800e8474",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006d34",
+    "lo_off": "0x006d38",
+    "op": "addiu"
+   }
+  ],
+  "jp": "まっ{hsp}しょせん男が女に与える{nl}影響なんて{hsp}長続きはせん",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001498",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001498",
+  "addr": "0x800e8498",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006d48",
+    "lo_off": "0x006d4c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "男が変われば{hsp}女も髪形を変える{nl}その程度の{kata}モン{hira}じゃ{half}、安心{full}おし",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0014C8",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0014c8",
+  "addr": "0x800e84c8",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006d5c",
+    "lo_off": "0x006d60",
+    "op": "addiu"
+   }
+  ],
+  "jp": "時間がたてば{hsp}そのうちまた{nl}歌えるようになるわ{kata}サ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0014E8",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0014e8",
+  "addr": "0x800e84e8",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006d84",
+    "lo_off": "0x006d88",
+    "op": "addiu"
+   }
+  ],
+  "jp": "はい{ellip}{hsp}でも{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0014F0",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0014f0",
+  "addr": "0x800e84f0",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006dac",
+    "lo_off": "0x006db0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そういえば{hsp}あんたの母親も{nl}歌が{hsp}うまかったっけな{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001510",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001510",
+  "addr": "0x800e8510",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006dc0",
+    "lo_off": "0x006dc4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}オハコ{hira}の歌の中に{hsp}確か{nl}こんな{kata}フレーズ{hira}が{hsp}あったよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001534",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001534",
+  "addr": "0x800e8534",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006dd4",
+    "lo_off": "0x006dd8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "「ありがとう{half}、{full}さようなら」{nl}だったけなあ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_00154C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x00154c",
+  "addr": "0x800e854c",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006de8",
+    "lo_off": "0x006dec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "まっ{hsp}そういうこと{kata}サ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001558",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001558",
+  "addr": "0x800e8558",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006e10",
+    "lo_off": "0x006e14",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ありがとう{ellip}？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001560",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001560",
+  "addr": "0x800e8560",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006e24",
+    "lo_off": "0x006e28",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さようなら{ellip}？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001568",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001568",
+  "addr": "0x800e8568",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006e38",
+    "lo_off": "0x006e3c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "どうして{nl}「ありがとう」と「さようなら」が{nl}一緒なのでしょう？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_00158C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x00158c",
+  "addr": "0x800e858c",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006e60",
+    "lo_off": "0x006e64",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さあねぇ{hsp}自分の{kata}オツム{hira}で考えな{nl}{kata}ヒヒヒヒヒヒ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0015AC",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0015ac",
+  "addr": "0x800e85ac",
+  "raw_len": 42,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006f2c",
+    "lo_off": "0x006f30",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おや{half}、{kata}{full}サイコロ{hira}で{hsp}身上つぶした{nl}大{kata}バカ者{hira}の娘が{hsp}何用じゃ？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0015D8",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0015d8",
+  "addr": "0x800e85d8",
+  "raw_len": 53,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006f54",
+    "lo_off": "0x006f58",
+    "op": "addiu"
+   }
+  ],
+  "jp": "教えて欲しいことがあるの{nl}お父ちゃんが{hsp}最後に勝負して{nl}負けたお相手は{hsp}いったい誰？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001610",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001610",
+  "addr": "0x800e8610",
+  "raw_len": 61,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006f68",
+    "lo_off": "0x006f6c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "娘のあたしが言うのも{hsp}{kata}ヘン{hira}だけど{half}、{nl}{full}お父ちゃんの{hsp}せこい{kata}イカサマ{hira}は{nl}当代{kata}イチ{hira}だと{hsp}今も思うわ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001650",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001650",
+  "addr": "0x800e8650",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006f7c",
+    "lo_off": "0x006f80",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そのお父ちゃんを{hsp}{kata}コテンパン{hira}に{nl}負かせるとしたら{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001670",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001670",
+  "addr": "0x800e8670",
+  "raw_len": 58,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006fa4",
+    "lo_off": "0x006fa8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "わしを恨んどるなら{hsp}見当{kata}ハズレ{hira}じゃ{nl}あんたの親父の{hsp}尻の穴の毛まで{nl}抜いて行きおったのはな{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0016AC",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0016ac",
+  "addr": "0x800e86ac",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006fcc",
+    "lo_off": "0x006fd0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お婆ちゃんじゃなけりゃ{hsp}誰なの？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0016C0",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0016c0",
+  "addr": "0x800e86c0",
+  "raw_len": 42,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006ff4",
+    "lo_off": "0x006ff8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "家庭のある男を{hsp}そこまで容赦なく{nl}追い詰める{hsp}性悪女と言えば{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0016EC",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0016ec",
+  "addr": "0x800e86ec",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00701c",
+    "lo_off": "0x007020",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{ellip}と言えば？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0016F4",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0016f4",
+  "addr": "0x800e86f4",
+  "raw_len": 62,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007044",
+    "lo_off": "0x007048",
+    "op": "addiu"
+   }
+  ],
+  "jp": "「{kata}ア」{hira}のつく女に{hsp}決まっとろうが！{nl}ほれ{half}、怒{full}ると雷{half}、落{full}とす女なんて{nl}この世に{hsp}ひとりしかおらんわい",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001734",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001734",
+  "addr": "0x800e8734",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00706c",
+    "lo_off": "0x007070",
+    "op": "addiu"
+   }
+  ],
+  "jp": "「{kata}ア」{hira}といえば{ellip}{ellip}{ellip}{half}??",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001744",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001744",
+  "addr": "0x800e8744",
+  "raw_len": 21,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007080",
+    "lo_off": "0x007084",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{ellip}{ellip}{ellip}{ellip}{ellip}わかったわ∥{nl}そうだったのね！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_00175C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x00175c",
+  "addr": "0x800e875c",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00709c",
+    "lo_off": "0x0070a0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "いつか必ず{hsp}仕返ししてやる{half}!{nl}覚{full}えてらっしゃい！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_00177C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x00177c",
+  "addr": "0x800e877c",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0070b0",
+    "lo_off": "0x0070b4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "「{kata}ア」ンゼリカ{hira}め∥",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_00178C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x00178c",
+  "addr": "0x800e878c",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00711c",
+    "lo_off": "0x007120",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:01}よ{half}、{nl}{full}あんた{half}、{full}ずいぶんとかわいい{kata}コ{hira}を{nl}お連れだね",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0017B0",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0017b0",
+  "addr": "0x800e87b0",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007130",
+    "lo_off": "0x007134",
+    "op": "addiu"
+   }
+  ],
+  "jp": "その{kata}コ{hira}の名前は{ellip}？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0017C0",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0017c0",
+  "addr": "0x800e87c0",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007144",
+    "lo_off": "0x007148",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}クミン{hira}ねぇ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0017CC",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0017cc",
+  "addr": "0x800e87cc",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007158",
+    "lo_off": "0x00715c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "じゃ{hsp}{kata}クミン{half}、{nl}{hira}{full}あんたらの{hsp}事情なんて{nl}知りたくもないけど{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0017F4",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0017f4",
+  "addr": "0x800e87f4",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00716c",
+    "lo_off": "0x007170",
+    "op": "addiu"
+   }
+  ],
+  "jp": "自分で望んだ{hsp}{kata}イバラ{hira}の道なら{half}、{nl}最後{full}まで女の意地を{hsp}通してごらん",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001824",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001824",
+  "addr": "0x800e8824",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007194",
+    "lo_off": "0x007198",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あの{ellip}{hsp}ありがとうございます{nl}今日の分は{hsp}お借りしておきます",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001848",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001848",
+  "addr": "0x800e8848",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0071bc",
+    "lo_off": "0x0071c0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "わしが{hsp}あんたに貸しを？{nl}悪い冗談は{hsp}よしとくれ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001868",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001868",
+  "addr": "0x800e8868",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0071d0",
+    "lo_off": "0x0071d4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "わしも{hsp}あと百年くらいは{nl}生きたいんだからね",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001884",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001884",
+  "addr": "0x800e8884",
+  "raw_len": 55,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00723c",
+    "lo_off": "0x007240",
+    "op": "addiu"
+   }
+  ],
+  "jp": "元気そうじゃな{half}、{kata}{full}サフラン{nl}{hira}その後{hsp}体の調子はどうじゃ？{nl}真っすぐひとりで{hsp}歩けるかよ？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0018BC",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0018bc",
+  "addr": "0x800e88bc",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007264",
+    "lo_off": "0x007268",
+    "op": "addiu"
+   }
+  ],
+  "jp": "はい！{hsp}{kata}マジョラム様{half}、{nl}{hira}{full}その節は{hsp}{kata}チョーサンキュー{hira}ね",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0018E0",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0018e0",
+  "addr": "0x800e88e0",
+  "raw_len": 61,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00728c",
+    "lo_off": "0x007290",
+    "op": "addiu"
+   }
+  ],
+  "jp": "占いのほうの{hsp}調子はどうじゃ？{nl}なかなか{kata}スジ{hira}が{hsp}{kata}エエ{hira}からな{half}、{nl}本格的{full}に{hsp}仕込んでやってもよいぞ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001920",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001920",
+  "addr": "0x800e8920",
+  "raw_len": 48,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0072b4",
+    "lo_off": "0x0072b8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そっちは{hsp}{kata}ノーサンキュー！{nl}知{hira}らなくて{hsp}いいことまで{nl}知っちゃうと{half}、{full}やっかいでしょ？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001954",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001954",
+  "addr": "0x800e8954",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0072dc",
+    "lo_off": "0x0072e0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "くだらん男に{hsp}だまされることも{nl}失望することも{hsp}なくなるぞ{nl}心{half}、静{full}かに{hsp}生きられるがのぉ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_00198C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x00198c",
+  "addr": "0x800e898c",
+  "raw_len": 47,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007304",
+    "lo_off": "0x007308",
+    "op": "addiu"
+   }
+  ],
+  "jp": "少しくらい{hsp}だまされたって{nl}せっかくの人生を{hsp}自分から{nl}つまんなく{hsp}したくないし{kata}ィ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0019BC",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0019bc",
+  "addr": "0x800e89bc",
+  "raw_len": 61,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007318",
+    "lo_off": "0x00731c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}マジョラム様{hira}みたくぅ{hsp}{kata}イイ歳{hira}こいて{nl}独身なーんてことに{hsp}なっちゃったら{nl}私{half}、舌{full}かんで{hsp}死んじゃう",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0019FC",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0019fc",
+  "addr": "0x800e89fc",
+  "raw_len": 66,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007340",
+    "lo_off": "0x007344",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ふん！{hsp}世間の荒波に{hsp}おまえの泳ぎが{nl}どれほど通用するか{hsp}見物よの{kata}ォ{nl}陸{hira}で溺れ死んだら{hsp}大笑いじゃ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001A40",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001a40",
+  "addr": "0x800e8a40",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0073b0",
+    "lo_off": "0x0073b4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "その{kata}ムチ{hira}から{hsp}察するに{ellip}{nl}{prince}{macro:01}の{hsp}連れが{nl}人間嫌いの「{kata}ディル」{hira}かい？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001A70",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001a70",
+  "addr": "0x800e8a70",
+  "raw_len": 42,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0073d8",
+    "lo_off": "0x0073dc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "は{half}、{full}は{half}、{full}はじめましてってって{nl}{kata}ディディディル{hira}です{ellip}{nl}お見知りおきを{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001A9C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001a9c",
+  "addr": "0x800e8a9c",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007400",
+    "lo_off": "0x007404",
+    "op": "addiu"
+   }
+  ],
+  "jp": "その{kata}ムチ{hira}が{hsp}有名な{kata}ジョン君{hira}だね？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001AB4",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001ab4",
+  "addr": "0x800e8ab4",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007414",
+    "lo_off": "0x007418",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ジョン君{hira}と{hsp}話していいかい？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001AC8",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001ac8",
+  "addr": "0x800e8ac8",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00743c",
+    "lo_off": "0x007440",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ジョン君{hira}と{ellip}？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001AD4",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001ad4",
+  "addr": "0x800e8ad4",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007450",
+    "lo_off": "0x007454",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}マジョラム様{hira}は{hsp}{kata}ジョン君{hira}と{nl}お話が{hsp}できるんですか{half}!?",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001AF8",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001af8",
+  "addr": "0x800e8af8",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007478",
+    "lo_off": "0x00747c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "少しはな{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001B00",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001b00",
+  "addr": "0x800e8b00",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00748c",
+    "lo_off": "0x007490",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ジョン君{half}、{nl}{hira}{full}あんたと{hsp}{kata}ディル{hira}のことを{nl}まずは{hsp}教えておくれ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001B28",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001b28",
+  "addr": "0x800e8b28",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00749c",
+    "lo_off": "0x0074a0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: zzzzzzzzzz"
+ },
+ {
+  "id": "MAJOR_001B34",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001b34",
+  "addr": "0x800e8b34",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0074b0",
+    "lo_off": "0x0074b4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ほぉ{half}、{full}そりゃ初恋って{kata}ヤツ{hira}かい{ellip}？{nl}近ごろの{kata}ガキ{hira}は{hsp}色気づくのが{nl}早いんじゃの{kata}ォ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001B6C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001b6c",
+  "addr": "0x800e8b6c",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0074c4",
+    "lo_off": "0x0074c8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "で{half}、{full}これから{hsp}どうするつもりじゃ？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001B80",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001b80",
+  "addr": "0x800e8b80",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0074e0",
+    "lo_off": "0x0074e4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ふむ{half}、{full}あいわかったぞ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001B90",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001b90",
+  "addr": "0x800e8b90",
+  "raw_len": 51,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0074f4",
+    "lo_off": "0x0074f8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "聞いたか？{hsp}{kata}ディル{hira}よ{ellip}{nl}優しく{hsp}そして勇気がある子じゃ{nl}死なすには{hsp}惜しかったの{kata}ォ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001BC4",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001bc4",
+  "addr": "0x800e8bc4",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00751c",
+    "lo_off": "0x007520",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あああ{ellip}{nl}ありがとう{hsp}ございます！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001BD8",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001bd8",
+  "addr": "0x800e8bd8",
+  "raw_len": 49,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007544",
+    "lo_off": "0x007548",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:01}よ{nl}{kata}ディル{hira}と{kata}ジョン君{hira}の間に{hsp}入るには{nl}今のあんたじゃ{hsp}まだまだ役不足！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001C0C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001c0c",
+  "addr": "0x800e8c0c",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007558",
+    "lo_off": "0x00755c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "しっかり{hsp}男を磨くことじゃ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001C20",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001c20",
+  "addr": "0x800e8c20",
+  "raw_len": 47,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0075c8",
+    "lo_off": "0x0075cc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おやおや{half}、{prince}{macro:01}、{nl}{full}あんたのお連れの{hsp}お嬢さんは{nl}このままじゃ{hsp}風邪をひきそうだね",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001C50",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001c50",
+  "addr": "0x800e8c50",
+  "raw_len": 50,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0075dc",
+    "lo_off": "0x0075e0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "背中の辺りが{hsp}寒そうだよ{nl}羽毛の{kata}ショール{hira}でも{nl}{kata}プレゼント{hira}してやったら{hsp}どうだい？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001C84",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001c84",
+  "addr": "0x800e8c84",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007604",
+    "lo_off": "0x007608",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お気づかい{hsp}ありがとうございます{nl}でも××は{half}、風邪{full}をひかない{nl}そうですから{hsp}大丈夫！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001CBC",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001cbc",
+  "addr": "0x800e8cbc",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007620",
+    "lo_off": "0x007624",
+    "op": "addiu"
+   }
+  ],
+  "jp": "それに{hsp}私には{nl}羽毛なんて{hsp}もったいないですよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001CD8",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001cd8",
+  "addr": "0x800e8cd8",
+  "raw_len": 40,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007648",
+    "lo_off": "0x00764c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そんなことは{hsp}ないだろ？{nl}あんたの背中には{hsp}羽がお似合いさ{nl}それとね{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001D04",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001d04",
+  "addr": "0x800e8d04",
+  "raw_len": 54,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00765c",
+    "lo_off": "0x007660",
+    "op": "addiu"
+   }
+  ],
+  "jp": "たまに{kata}ワガママ{hira}を{hsp}言ってやるのも{nl}かわいい女の{hsp}務めだよ{nl}男への{hsp}{kata}サービス{hira}みたいな{kata}モノ{hira}さ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001D3C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001d3c",
+  "addr": "0x800e8d3c",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007670",
+    "lo_off": "0x007674",
+    "op": "addiu"
+   }
+  ],
+  "jp": "なあ{half}、{prince}{macro:01}、{nl}女{full}の{kata}ワガママ{hira}が{hsp}大好きだろ？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001D5C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001d5c",
+  "addr": "0x800e8d5c",
+  "raw_len": 50,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007690",
+    "lo_off": "0x007694",
+    "op": "addiu"
+   }
+  ],
+  "jp": "じゃ{hsp}わしにも{kata}フェンネル{hira}ちゃんと{nl}おそろいの{hsp}羽毛の{kata}ショール{hira}を{nl}{kata}プレゼント{hira}しておくれ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001D90",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001d90",
+  "addr": "0x800e8d90",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0076a4",
+    "lo_off": "0x0076a8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ヒヒヒ{ellip}{hsp}冗談{hira}じゃ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001DA0",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001da0",
+  "addr": "0x800e8da0",
+  "raw_len": 47,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0076b4",
+    "lo_off": "0x0076b8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "了見の狭い{hsp}男だねえ{ellip}{nl}そんなこっちゃ{hsp}誰もあんたを{nl}王様に{hsp}推してくれないよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001DD0",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001dd0",
+  "addr": "0x800e8dd0",
+  "raw_len": 65,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0076cc",
+    "lo_off": "0x0076d0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "だいたい{hsp}王様になろうかなんて{kata}バカ{hira}は{nl}{kata}ウソ{hira}でも{hsp}見栄{kata}ッ張{hira}りじゃなきゃねぇ{nl}投票するほうも{hsp}つまらない{kata}サ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001E14",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001e14",
+  "addr": "0x800e8e14",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007728",
+    "lo_off": "0x00772c",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x00785c",
+    "lo_off": "0x007860",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ふーむ？{half} {prince}{macro:01}{full}よ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001E20",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001e20",
+  "addr": "0x800e8e20",
+  "raw_len": 47,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00773c",
+    "lo_off": "0x007740",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x007870",
+    "lo_off": "0x007874",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あんたが連れとる{nl}{kata}ガタイ{hira}のえらくええ{hsp}{kata}オナゴ{hira}は{nl}「{kata}マ」{hira}と「{kata}ミ」{hira}のどっちじゃ？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001E50",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001e50",
+  "addr": "0x800e8e50",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007764",
+    "lo_off": "0x007768",
+    "op": "addiu"
+   }
+  ],
+  "jp": "く{kata}ッ{ellip}！{nl}ババア{hira}には{hsp}関係ねぇだろ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001E68",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001e68",
+  "addr": "0x800e8e68",
+  "raw_len": 43,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00778c",
+    "lo_off": "0x007790",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0078c0",
+    "lo_off": "0x0078c4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "わしの占いでは{half}、{nl}片{full}われは{hsp}どこぞの遠い所で{nl}今も{hsp}元気にしておるぞ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001E94",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001e94",
+  "addr": "0x800e8e94",
+  "raw_len": 43,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0077a0",
+    "lo_off": "0x0077a4",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0078d4",
+    "lo_off": "0x0078d8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "それに{hsp}いずれ必ず帰ってくるの{kata}ォ{nl}{hira}その日を{hsp}楽しみにしておれ{nl}{kata}ヒヒヒヒ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001EC0",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001ec0",
+  "addr": "0x800e8ec0",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0077c8",
+    "lo_off": "0x0077cc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "帰って{half}、来{full}るだと{kata}ォ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001ED0",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001ed0",
+  "addr": "0x800e8ed0",
+  "raw_len": 42,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0077dc",
+    "lo_off": "0x0077e0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "それ以上{hsp}くだらねぇ{kata}コト{hira}を{nl}ほざきやがると{nl}その舌{half}、引{full}っこ抜くぞ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001EFC",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001efc",
+  "addr": "0x800e8efc",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007804",
+    "lo_off": "0x007808",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x007938",
+    "lo_off": "0x00793c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "かまわんよ{half}、{nl}{full}わしゃ{hsp}二枚舌じゃ！{nl}{kata}ヒヒヒヒ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001F1C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001f1c",
+  "addr": "0x800e8f1c",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007898",
+    "lo_off": "0x00789c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "え{kata}ッ{ellip}！{hsp}ウソ{half}!?{nl}{hira}{full}お婆さんには{hsp}関係ないでしょ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001F40",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001f40",
+  "addr": "0x800e8f40",
+  "raw_len": 21,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0078fc",
+    "lo_off": "0x007900",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あら{half}、{kata}{full}ヤー{hira}だ！{hsp}帰って来るの？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001F58",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001f58",
+  "addr": "0x800e8f58",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007910",
+    "lo_off": "0x007914",
+    "op": "addiu"
+   }
+  ],
+  "jp": "それ以上{hsp}ごたくを並べてると{nl}お婆さんの舌{half}、{nl}引{full}っこ抜いちゃうんだからね！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001F88",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001f88",
+  "addr": "0x800e8f88",
+  "raw_len": 48,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007a14",
+    "lo_off": "0x007a18",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ほぉー{half} {prince}{macro:01}、{nl}{kata}{full}ローズマリー{hira}は{hsp}男を{kata}ダメ{hira}にする{nl}いい眼の輝きを{hsp}しておるなあ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001FBC",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001fbc",
+  "addr": "0x800e8fbc",
+  "raw_len": 45,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007a28",
+    "lo_off": "0x007a2c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "満たされているようで{ellip}{nl}飢えているようで{ellip}{nl}まるで{hsp}人を狂わせる三日月の光",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_001FEC",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x001fec",
+  "addr": "0x800e8fec",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007a3c",
+    "lo_off": "0x007a40",
+    "op": "addiu"
+   }
+  ],
+  "jp": "かの伝説の女王が{nl}よみがえったようじゃ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_002008",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x002008",
+  "addr": "0x800e9008",
+  "raw_len": 42,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007a50",
+    "lo_off": "0x007a54",
+    "op": "addiu"
+   }
+  ],
+  "jp": "それに{hsp}満たされているようで{ellip}{nl}飢えているような{nl}満月のように{hsp}まあるい尻",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_002034",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x002034",
+  "addr": "0x800e9034",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007a64",
+    "lo_off": "0x007a68",
+    "op": "addiu"
+   }
+  ],
+  "jp": "こっちも{nl}人を狂わせる力{half}、{full}ありと見た{nl}{kata}ヒヒヒ{ellip}{hsp}先{hira}が楽しみな{hsp}娘よなあ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_002064",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x002064",
+  "addr": "0x800e9064",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007a8c",
+    "lo_off": "0x007a90",
+    "op": "addiu"
+   }
+  ],
+  "jp": "まあ！{nl}お誉めにあずかって{hsp}{kata}ウレシイ{hira}わ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_00207C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x00207c",
+  "addr": "0x800e907c",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007aa0",
+    "lo_off": "0x007aa4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おばあちゃん！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_002084",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x002084",
+  "addr": "0x800e9084",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007ac8",
+    "lo_off": "0x007acc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おばあちゃん{half}、{full}じゃとぉ{ellip}{half}!?",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_002098",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x002098",
+  "addr": "0x800e9098",
+  "raw_len": 60,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007adc",
+    "lo_off": "0x007ae0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "こやつ{half}、眼{full}はよいが{hsp}{kata}クチ{hira}は最悪！{nl}尻は丸いが{hsp}言葉に{kata}トゲ{hira}がある{nl}ろくな死に方{half}、{full}せんぞ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0020D8",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0020d8",
+  "addr": "0x800e90d8",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007b04",
+    "lo_off": "0x007b08",
+    "op": "addiu"
+   }
+  ],
+  "jp": "いろいろためになる{hsp}{kata}アドバイス{half}、{nl}重{hira}{full}ね重ね{hsp}ありがとう{half}、{nl}{full}おばあちゃん！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_002108",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x002108",
+  "addr": "0x800e9108",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007b18",
+    "lo_off": "0x007b1c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "せいぜい死ぬまで{hsp}長生きしてね{nl}お{half}、{full}ば{half}、{full}あ{half}、{full}ちゃん！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_002300",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x002300",
+  "addr": "0x800e9300",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00848c",
+    "addr": "0x800ef48c"
+   }
+  ],
+  "jp": "掘{cx:00}Ｔけ{cx:00}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_00230C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x00230c",
+  "addr": "0x800e930c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00847c",
+    "addr": "0x800ef47c"
+   }
+  ],
+  "jp": "曄＃",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_00235C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x00235c",
+  "addr": "0x800e935c",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x008454",
+    "addr": "0x800ef454"
+   }
+  ],
+  "jp": "{c1e}け{delay:00}{macro:B9}{delay:00}　け{delay:00}{macro:B9}{delay:00}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_002370",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x002370",
+  "addr": "0x800e9370",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x008444",
+    "addr": "0x800ef444"
+   }
+  ],
+  "jp": "そ＠げ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0023B0",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0023b0",
+  "addr": "0x800e93b0",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00845c",
+    "addr": "0x800ef45c"
+   }
+  ],
+  "jp": "！け{c14}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0023CC",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0023cc",
+  "addr": "0x800e93cc",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x008494",
+    "addr": "0x800ef494"
+   }
+  ],
+  "jp": "ろ＠２",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_002418",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x002418",
+  "addr": "0x800e9418",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x008484",
+    "addr": "0x800ef484"
+   }
+  ],
+  "jp": "Ｑけ{cx:00}Ｐけ{choice}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_00245C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x00245c",
+  "addr": "0x800e945c",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007fd8",
+    "lo_off": "0x007fdc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さっ{hsp}{kata}ゲーム{hira}を始めようかの{kata}ォ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_002470",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x002470",
+  "addr": "0x800e9470",
+  "raw_len": 60,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x007fec",
+    "lo_off": "0x007ff0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "わしを見事{hsp}負かすことができたら{nl}好きな女の子の{hsp}{kata}ラブラブ度{hira}を{nl}{kata}サイコロ[82][53]{hira}つ分{hsp}上げてやるぞ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0024B0",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0024b0",
+  "addr": "0x800e94b0",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008000",
+    "lo_off": "0x008004",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さあ{hsp}ゆくぞ！{hsp}{kata}ヒヒヒヒヒ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0024C0",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0024c0",
+  "addr": "0x800e94c0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008078",
+    "lo_off": "0x00807c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＭＡＪＯＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\MAJOR.BIN"
+ },
+ {
+  "id": "MAJOR_0024D0",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0024d0",
+  "addr": "0x800e94d0",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0080a0",
+    "lo_off": "0x0080a4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:01}よ{half}、{nl}{full}お年寄りには{hsp}花を持たせるのが{nl}礼儀という{hsp}{kata}モノ{hira}じゃぞ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_002500",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x002500",
+  "addr": "0x800e9500",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0080b4",
+    "lo_off": "0x0080b8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "まっ{hsp}約束じゃ仕方ないわ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_002514",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x002514",
+  "addr": "0x800e9514",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0080d0",
+    "lo_off": "0x0080d4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "どの女の子の{hsp}{kata}ラブラブ度{hira}を{nl}上げてしんぜよう",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_002534",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x002534",
+  "addr": "0x800e9534",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008104",
+    "lo_off": "0x008108",
+    "op": "addiu"
+   }
+  ],
+  "jp": "その{kata}コ{hira}で{hsp}{kata}エエ{hira}んじゃな{half}?",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_002548",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x002548",
+  "addr": "0x800e9548",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008124",
+    "lo_off": "0x008128",
+    "op": "addiu"
+   }
+  ],
+  "jp": "では{hsp}恋の{kata}サイコロ{hira}を{nl}あんたの人生を{hsp}投げるように{nl}思いきり{hsp}投げるがよいわ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_002578",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x002578",
+  "addr": "0x800e9578",
+  "raw_len": 21,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00817c",
+    "lo_off": "0x008180",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ヒヒヒヒヒヒ{ellip}{nl}{hira}まっ{hsp}仲良ぉになあ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_002590",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x002590",
+  "addr": "0x800e9590",
+  "raw_len": 39,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0081d4",
+    "lo_off": "0x0081d8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}マジョラム{hira}は{nl}{prince}{macro:01}の{hsp}精気を{nl}吸い取り、体力を回復した{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0025B8",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0025b8",
+  "addr": "0x800e95b8",
+  "raw_len": 43,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00822c",
+    "lo_off": "0x008230",
+    "op": "addiu"
+   }
+  ],
+  "jp": "この{kata}マジョラム{half}、{hira}{full}まだまだ{nl}若い{kata}モン{hira}には{hsp}負けやせんわ！{nl}{kata}ヒヒヒヒヒ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0025E4",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0025e4",
+  "addr": "0x800e95e4",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0082e0",
+    "lo_off": "0x0082e4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あんたには{hsp}さっき渡したろうがよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_0025F8",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x0025f8",
+  "addr": "0x800e95f8",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0082f4",
+    "lo_off": "0x0082f8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "どうしても{hsp}もっと欲しいんなら{nl}他の{macro:01}から{hsp}奪えば{kata}エエ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_00261C",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x00261c",
+  "addr": "0x800e961c",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008308",
+    "lo_off": "0x00830c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "わしゃ{hsp}止めんぞ{nl}{kata}ヒヒヒヒヒヒ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_002630",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x002630",
+  "addr": "0x800e9630",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008320",
+    "lo_off": "0x008324",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ちと{hsp}早いが{ellip}{nl}{kata}メリークリスマス{hira}じゃ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "MAJOR_002648",
+  "file": "MOD/MAJOR.BIN",
+  "offset": "0x002648",
+  "addr": "0x800e9648",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008334",
+    "lo_off": "0x008338",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さっ{half} {prince}{macro:01}{full}よ{half}、{nl}{full}わしからの{hsp}{kata}プレゼント{hira}じゃ{nl}遠慮なく{hsp}受け取るが{kata}エエ",
+  "en": "",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,1141 @@
+[
+ {
+  "id": "HOKORA_000000",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000000",
+  "addr": "0x800e7000",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000cd8",
+    "lo_off": "0x000cdc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｆ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08F.BIN"
+ },
+ {
+  "id": "HOKORA_000010",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000010",
+  "addr": "0x800e7010",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000d18",
+    "lo_off": "0x000d1c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "俺の名は{half}、{kata}{full}ルダー",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000020",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000020",
+  "addr": "0x800e7020",
+  "raw_len": 57,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000d2c",
+    "lo_off": "0x000d30",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おせっかいな{hsp}あんたの先祖の{nl}おかげで　三百年も壷の中に{nl}閉じ込められていた{hsp}{kata}マヌケ{hira}な竜さ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_00005C",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x00005c",
+  "addr": "0x800e705c",
+  "raw_len": 40,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000d40",
+    "lo_off": "0x000d44",
+    "op": "addiu"
+   }
+  ],
+  "jp": "俺は{hsp}人間を見ると{half}、{nl}急{full}に{hsp}腹{kata}ペコ{hira}になるんだよ！{nl}{kata}ケケケ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000088",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000088",
+  "addr": "0x800e7088",
+  "raw_len": 45,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000d50",
+    "lo_off": "0x000d54",
+    "op": "addiu"
+   }
+  ],
+  "jp": "人間の男よ{half}、{nl}同{full}じ女に{hsp}二度裏切られたことは{nl}あるかい？{hsp}{kata}ケケケ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_0000B8",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x0000b8",
+  "addr": "0x800e70b8",
+  "raw_len": 36,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000d68",
+    "lo_off": "0x000d6c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "俺は今{half}、{full}ちょうどそんな気分だ{kata}ゼ{nl}{hira}だから{hsp}あんたを殺す！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_0000E0",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x0000e0",
+  "addr": "0x800e70e0",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0011d0",
+    "lo_off": "0x0011d4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ちがうなあ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_0000E8",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x0000e8",
+  "addr": "0x800e70e8",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0011e4",
+    "lo_off": "0x0011e8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "俺を{hsp}殺してもいいのは{ellip}{nl}その女じゃ{hsp}ねぇんだけどな{ellip}{nl}{kata}ケケケ{ellip}{hsp}{hira}まあ{half}、{full}いいや",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000118",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000118",
+  "addr": "0x800e7118",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001204",
+    "lo_off": "0x001208",
+    "op": "addiu"
+   }
+  ],
+  "jp": "人間の{ellip}{hsp}男よ{ellip}{nl}女にだけは{hsp}気をつけな{ellip}{nl}{kata}ケケケ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_00013C",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x00013c",
+  "addr": "0x800e713c",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001218",
+    "lo_off": "0x00121c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "魔物の俺の{hsp}言うことなど{ellip}{nl}信用できねぇ{hsp}かもしれないが{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000160",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000160",
+  "addr": "0x800e7160",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00122c",
+    "lo_off": "0x001230",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あんたの隣の女を{hsp}信じるよりは{ellip}{nl}よほどましな{hsp}死に方ができる{kata}ゼ{ellip}{nl}ケケケ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000190",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000190",
+  "addr": "0x800e7190",
+  "raw_len": 56,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001254",
+    "lo_off": "0x001258",
+    "op": "addiu"
+   }
+  ],
+  "jp": "えっ{half}!? 私{full}が{kata}ウソ{hira}つきですって！{nl}どさくさにまぎれて{nl}人聞きの悪い{kata}コト{half}、言{hira}{full}わないでよ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_0001CC",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x0001cc",
+  "addr": "0x800e71cc",
+  "raw_len": 36,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001270",
+    "lo_off": "0x001274",
+    "op": "addiu"
+   }
+  ],
+  "jp": "田舎じゃ「正直{kata}クミン」{hira}って{nl}呼ばれてたん{hsp}ですからねーだ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000520",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000520",
+  "addr": "0x800e7520",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001a54",
+    "lo_off": "0x001a58",
+    "op": "lw"
+   }
+  ],
+  "jp": "腕{color:80}{half}[73]{color:80}D[73]{color:80}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000528",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000528",
+  "addr": "0x800e7528",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0021c0",
+    "lo_off": "0x0021c4",
+    "op": "lw"
+   }
+  ],
+  "jp": "Ｄべ{color:80}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000578",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000578",
+  "addr": "0x800e7578",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0013c4",
+    "lo_off": "0x0013c8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "だがど＝％ぺ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: kao=%x\n"
+ },
+ {
+  "id": "HOKORA_000580",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000580",
+  "addr": "0x800e7580",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0016cc",
+    "lo_off": "0x0016d0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＣＨＡ＿ＣＡＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\CHA_CAR.BIN"
+ },
+ {
+  "id": "HOKORA_000594",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000594",
+  "addr": "0x800e7594",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001a20",
+    "lo_off": "0x001a24",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お{half}、終{full}わったあああ{ellip}{nl}やった{half}、{full}やった{half}、{full}やったあ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_0005B4",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x0005b4",
+  "addr": "0x800e75b4",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001a30",
+    "lo_off": "0x001a34",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x002390",
+    "lo_off": "0x002394",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｂ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08B.BIN"
+ },
+ {
+  "id": "HOKORA_0005C4",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x0005c4",
+  "addr": "0x800e75c4",
+  "raw_len": 50,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001acc",
+    "lo_off": "0x001ad0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私{half}、{full}ずっと待ってたのよ{nl}この忌まわしい{hsp}{kata}マスク{hira}を{nl}取ってくれる人が{hsp}現れる日を",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_0005F8",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x0005f8",
+  "addr": "0x800e75f8",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001af8",
+    "lo_off": "0x001afc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "何度も何度も{hsp}夢に見たわ！{nl}ああ{half}、{prince}{macro:00}、{nl}{full}まさか{hsp}あなただったなんて！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000628",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000628",
+  "addr": "0x800e7628",
+  "raw_len": 66,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001b24",
+    "lo_off": "0x001b28",
+    "op": "addiu"
+   }
+  ],
+  "jp": "この気持ち{half}、声{full}にせずにいられない{nl}あなたが{hsp}私のこと嫌いでもいい！{nl}愛してるわ{half}、世界中{full}で一番好きよ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_00066C",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x00066c",
+  "addr": "0x800e766c",
+  "raw_len": 57,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001b58",
+    "lo_off": "0x001b5c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ああ{half}、私{full}の{prince}{macro:00}{half}、{nl}{full}お願いを聞いて！{hsp}{kata}マスク{hira}がはずれた{nl}その瞬間に{hsp}{kata}キス{hira}してちょうだい！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_0006A8",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x0006a8",
+  "addr": "0x800e76a8",
+  "raw_len": 63,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001b6c",
+    "lo_off": "0x001b70",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}マスク{hira}をつけて{half}、生{full}まれてきたんだもの{nl}額も頬も鼻も{ellip}{hsp}{kata}ホント{hira}は唇も{nl}ぜーんぶ{half}、{kata}{full}ファーストキス{hira}よ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_0006E8",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x0006e8",
+  "addr": "0x800e76e8",
+  "raw_len": 48,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001c00",
+    "lo_off": "0x001c04",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:1E}{kata}ヒューヒュー{half}、{hira}{full}お熱いねぇ{nl}おふたりさん{ellip}{nl}若いって{half}、{full}いいねぇ{ellip}{nl}{ellip}{ellip}{ellip}{ellip}{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_00071C",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x00071c",
+  "addr": "0x800e771c",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001d20",
+    "lo_off": "0x001d24",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｅ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08E.BIN"
+ },
+ {
+  "id": "HOKORA_00072C",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x00072c",
+  "addr": "0x800e772c",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001d78",
+    "lo_off": "0x001d7c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:1E}聞こえなかった？{nl}もう一度{half}、言{full}おっか？{nl}{ellip}{ellip}{ellip}{ellip}{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000750",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000750",
+  "addr": "0x800e7750",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001f24",
+    "lo_off": "0x001f28",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x002e98",
+    "lo_off": "0x002e9c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｆ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08F.BIN"
+ },
+ {
+  "id": "HOKORA_000760",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000760",
+  "addr": "0x800e7760",
+  "raw_len": 47,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001f54",
+    "lo_off": "0x001f58",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}オレ{hira}を倒したくらいじゃ{nl}そいつは{hsp}はずれねぇって{half}、{nl}言{full}ったんだよお！{hsp}{kata}クククク{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000790",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000790",
+  "addr": "0x800e7790",
+  "raw_len": 57,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001f68",
+    "lo_off": "0x001f6c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "だけど{kata}オレ{half}、{full}キミ{hira}たちを見てて{nl}感動しちゃった！{hsp}だから{ellip}{nl}その{kata}マスク{hira}のはずし方{half}、教{full}えるよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_0007CC",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x0007cc",
+  "addr": "0x800e77cc",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001f80",
+    "lo_off": "0x001f84",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}カンタン{half}、{full}カンタン{half}、{full}カンタンタン！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_0007E4",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x0007e4",
+  "addr": "0x800e77e4",
+  "raw_len": 63,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001f94",
+    "lo_off": "0x001f98",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}キャラウェイ！{hsp}{hira}おまえを心から{nl}愛してくれる男が{hsp}現れさえすれば{half}、{nl}{full}その{kata}マスク{hira}は{half}、自然{full}に消えるよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000824",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000824",
+  "addr": "0x800e7824",
+  "raw_len": 55,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001fb8",
+    "lo_off": "0x001fbc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そんな醜い{kata}マスク{hira}を{hsp}つけた女を{nl}愛してくれる{hsp}物好きな男が{nl}果してこの世に{hsp}いるや否や！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_00085C",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x00085c",
+  "addr": "0x800e785c",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001fcc",
+    "lo_off": "0x001fd0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "その答は{half}、{kata}{full}キャラウェイ！{nl}{hira}おまえが{hsp}誰より知ってるよなあ？{nl}{kata}ククク{ellip}{hsp}ククク{ellip}{hsp}ククク{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000894",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000894",
+  "addr": "0x800e7894",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00208c",
+    "lo_off": "0x002090",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おまえなんか{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_00089C",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x00089c",
+  "addr": "0x800e789c",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002288",
+    "lo_off": "0x00228c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おまえなんか！{hsp}おまえなんか！{nl}おまえなんか{ellip}{hsp}{kata}チクショー{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_0008BC",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x0008bc",
+  "addr": "0x800e78bc",
+  "raw_len": 59,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002650",
+    "lo_off": "0x002654",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}アハハハ{ellip}{hsp}何{hira}やってるんだろ{half}、私{full}？{nl}この{macro:02}に{half} {prince}{macro:00}{full}と{nl}来たこと{half}、少{full}しだけ後悔しています",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_0008F8",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x0008f8",
+  "addr": "0x800e78f8",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0026a0",
+    "lo_off": "0x0026a4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:00}じゃなけりゃ{half}、{nl}{full}ここで{hsp}死ねたのに{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000914",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000914",
+  "addr": "0x800e7914",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0026ec",
+    "lo_off": "0x0026f0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｂ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06B.BIN"
+ },
+ {
+  "id": "HOKORA_000924",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000924",
+  "addr": "0x800e7924",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002700",
+    "lo_off": "0x002704",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私{half}、投票{full}しなきゃ！{nl}王様になれると{hsp}いいですね",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000944",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000944",
+  "addr": "0x800e7944",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002f08",
+    "lo_off": "0x002f0c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ほ{kata}ォー{half}、{hira}{full}その{kata}マスク{ellip}{nl}クックックックック",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000960",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000960",
+  "addr": "0x800e7960",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002f1c",
+    "lo_off": "0x002f20",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ゴールデンロッド家{hira}のね{kata}ェー",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000974",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000974",
+  "addr": "0x800e7974",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002f30",
+    "lo_off": "0x002f34",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あの時、お腹の中に居たのが{nl}お{kata}ネェ{hira}ちゃんかい？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000994",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000994",
+  "addr": "0x800e7994",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002f44",
+    "lo_off": "0x002f48",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}クックックック{ellip}{nl}{hira}いやま{kata}ァー{hsp}大{hira}きくなったね{kata}ェー",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_0009B4",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x0009b4",
+  "addr": "0x800e79b4",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002fb8",
+    "lo_off": "0x002fbc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お{kata}ネェ{hira}ちゃん{half}。 {full}その{kata}マスク{hira}お似合いだよ{half}。",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_0009D4",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x0009d4",
+  "addr": "0x800e79d4",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003018",
+    "lo_off": "0x00301c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ありゃ！{hsp}こいつは驚いた！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_0009E4",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x0009e4",
+  "addr": "0x800e79e4",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00302c",
+    "lo_off": "0x003030",
+    "op": "addiu"
+   }
+  ],
+  "jp": "たかだが二十年{half}、壷{full}の中に{nl}いただけなのに{hsp}ずいぶんと{nl}発展家の{macro:01}が{hsp}現れたもんだ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000A1C",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000a1c",
+  "addr": "0x800e7a1c",
+  "raw_len": 45,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003040",
+    "lo_off": "0x003044",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お{kata}ネエ{hira}ちゃん{half}、{kata}{full}シャレ{hira}になんないから{nl}おじちゃんには{nl}お手柔らかに{hsp}頼むよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000A4C",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000a4c",
+  "addr": "0x800e7a4c",
+  "raw_len": 41,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003098",
+    "lo_off": "0x00309c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "最初に{hsp}言っとくけど{nl}一発で倒せなきゃ{nl}{kata}オレ{hira}は{hsp}{kata}トンズラ{hira}こくよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000A78",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000a78",
+  "addr": "0x800e7a78",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0030ac",
+    "lo_off": "0x0030b0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "逃げるのは{hsp}{kata}ヒキョー{hira}だとは{nl}{kata}ゼンゼン{hsp}思{hira}わないよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000A98",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000a98",
+  "addr": "0x800e7a98",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0030c0",
+    "lo_off": "0x0030c4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "だって{kata}オレ{half}、{nl}騎士{hira}{full}でも{hsp}戦士でもない{kata}モン{hira}ね！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000ABC",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000abc",
+  "addr": "0x800e7abc",
+  "raw_len": 49,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0035ec",
+    "lo_off": "0x0035f0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ケッ{ellip}{hsp}二十年待{hira}って{nl}やっと{kata}シャバ{hira}に{hsp}出られたのに{nl}{kata}オレ{hira}は{hsp}もう死ぬのか{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000AF0",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000af0",
+  "addr": "0x800e7af0",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003600",
+    "lo_off": "0x003604",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あぁ{ellip}{hsp}これじゃ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000AFC",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000afc",
+  "addr": "0x800e7afc",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003614",
+    "lo_off": "0x003618",
+    "op": "addiu"
+   }
+  ],
+  "jp": "これじゃあああ{ellip}！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000B08",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000b08",
+  "addr": "0x800e7b08",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003628",
+    "lo_off": "0x00362c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ミーンミーン{nl}ミンミンゼミ{hira}のほうが{hsp}まだ{kata}マシ{hira}だ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "HOKORA_000B28",
+  "file": "MOD/HOKORA.BIN",
+  "offset": "0x000b28",
+  "addr": "0x800e7b28",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003aac",
+    "lo_off": "0x003ab0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "じゃ{hsp}またね！{hsp}{kata}チャオ∥",
+  "en": "",
+  "status": "todo"
+ }
+]

@@ -1,0 +1,2171 @@
+[
+ {
+  "id": "YOSEI_000000",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000000",
+  "addr": "0x800e7000",
+  "raw_len": 45,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001158",
+    "lo_off": "0x00115c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "母さん！{hsp}いい夢{half}、見{full}てる？{nl}こちらは{half}、{prince}{macro:01}、{nl}彼{full}は{half}、次{full}の王様！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000030",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000030",
+  "addr": "0x800e7030",
+  "raw_len": 64,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001174",
+    "lo_off": "0x001178",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{ellip}の地位を{hsp}投げ捨てて{half}、{nl}一緒{full}に世界の七大秘宝を{hsp}集めてくれる{nl}{kata}チコリ{hira}の{hsp}頼もしい相棒よ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000074",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000074",
+  "addr": "0x800e7074",
+  "raw_len": 54,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001190",
+    "lo_off": "0x001194",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:01}が{hsp}いれば{half}、{nl}{full}もう大丈夫！{hsp}きっと全部集めて{nl}母さんの目を{hsp}覚ましてあげるから！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_0000AC",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x0000ac",
+  "addr": "0x800e70ac",
+  "raw_len": 56,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0011d0",
+    "lo_off": "0x0011d4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ねぇ{half}、母{full}さん{ellip}{hsp}気持ち良さそーうに{nl}寝てるとこ{half}、悪{full}いんだけど{ellip}{nl}そろそろ{hsp}起きてくれない？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_0000E8",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x0000e8",
+  "addr": "0x800e70e8",
+  "raw_len": 62,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0011e4",
+    "lo_off": "0x0011e8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "だって{hsp}目が覚めた時に{nl}娘の{kata}ボク{hira}のほうが{hsp}年上だったりすると{nl}お互い{half}、気{kata}{full}マズイ{hira}と思うんだよね{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000128",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000128",
+  "addr": "0x800e7128",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00126c",
+    "lo_off": "0x001270",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｂ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08B.BIN"
+ },
+ {
+  "id": "YOSEI_000138",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000138",
+  "addr": "0x800e7138",
+  "raw_len": 51,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0013cc",
+    "lo_off": "0x0013d0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "みんなに{hsp}{kata}ボク{hira}の母さんを紹介します！{nl}えーっと{half}、{full}ここからじゃ{nl}ちょっと{hsp}見えないかな？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_00016C",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x00016c",
+  "addr": "0x800e716c",
+  "raw_len": 63,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001428",
+    "lo_off": "0x00142c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "真ん中の橋の向こう側に{hsp}のん気に{nl}十六年間も寝てる{hsp}困った人がいるの{nl}それが{hsp}{kata}ボク{hira}の母さんだよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_0001AC",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x0001ac",
+  "addr": "0x800e71ac",
+  "raw_len": 55,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00143c",
+    "lo_off": "0x001440",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ボク{hira}を産んだ後{half}、誰{full}かに会いに{nl}この森に{hsp}ひとりで来て{ellip}{nl}たぶん{hsp}妖精にいたずらされたの",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_0001E4",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x0001e4",
+  "addr": "0x800e71e4",
+  "raw_len": 67,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001450",
+    "lo_off": "0x001454",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}マジョラム様{hira}の話だと{half}、母{full}さんは{nl}妖精の眠り粉に{hsp}過敏に反応する{nl}とても珍しい{hsp}体質なんだって{kata}サ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000228",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000228",
+  "addr": "0x800e7228",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001578",
+    "lo_off": "0x00157c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｉ２．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06I2.BIN"
+ },
+ {
+  "id": "YOSEI_000238",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000238",
+  "addr": "0x800e7238",
+  "raw_len": 56,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001674",
+    "lo_off": "0x001678",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}マジョラム様{hira}は{half}、母{full}さんの目を覚ます{nl}たったひとつの{hsp}方法も{nl}親切に{hsp}教えてくださったわ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000274",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000274",
+  "addr": "0x800e7274",
+  "raw_len": 39,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001688",
+    "lo_off": "0x00168c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "世界の七大秘宝を{hsp}ぜーんぶ集めて{nl}母さんの前に{hsp}並べるだけ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_00029C",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x00029c",
+  "addr": "0x800e729c",
+  "raw_len": 64,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0016a4",
+    "lo_off": "0x0016a8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "「だけじゃよ」って笑ったのよ{ellip}！{nl}あの{kata}クソ婆{hira}ばあ！{hsp}絶対{half}、全部{full}そろえて{half}、{nl}鼻{full}を{hsp}あかしてやるんだから！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_0002E0",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x0002e0",
+  "addr": "0x800e72e0",
+  "raw_len": 56,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0016c0",
+    "lo_off": "0x0016c4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "だから{half}、{full}みんなにお願い！{nl}どっかで{hsp}七大秘宝の噂とか聞いたら{nl}必ず{kata}チコリ{hira}に{hsp}教えてね！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_00031C",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x00031c",
+  "addr": "0x800e731c",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001a44",
+    "lo_off": "0x001a48",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｆ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08F.BIN"
+ },
+ {
+  "id": "YOSEI_00032C",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x00032c",
+  "addr": "0x800e732c",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001a88",
+    "lo_off": "0x001a8c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "俺の名は{hsp}{kata}ウォー{hira}だ{nl}{kata}ピナータ{hira}という女を{hsp}捜している{nl}知ってるなら{half}、今{full}すぐ話しな",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000364",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000364",
+  "addr": "0x800e7364",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001a9c",
+    "lo_off": "0x001aa0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そうすりゃ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_00036C",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x00036c",
+  "addr": "0x800e736c",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001ab0",
+    "lo_off": "0x001ab4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "なるべく{hsp}痛くないように{nl}楽にしてやるからよお！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000388",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000388",
+  "addr": "0x800e7388",
+  "raw_len": 55,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001ac4",
+    "lo_off": "0x001ac8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ずいぶんと{hsp}いい{kata}ニオイ{hira}じゃねぇか{nl}頭{kata}ン中トロトロ{half}、腹{hira}{full}の虫は{kata}グウグウ{nl}{ellip}{hira}たまんねぇよお！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_0003C0",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x0003c0",
+  "addr": "0x800e73c0",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001adc",
+    "lo_off": "0x001ae0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "この{kata}メス{half}、生意気{hira}{full}に色気づきやがって！{nl}お仕置きだぁ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_0003E8",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x0003e8",
+  "addr": "0x800e73e8",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001ed4",
+    "lo_off": "0x001ed8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ククク{ellip}{nl}{hira}お気楽な{kata}モン{hira}だな{half}、人間{full}って{kata}ヤツ{hira}は",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_00040C",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x00040c",
+  "addr": "0x800e740c",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001ee8",
+    "lo_off": "0x001eec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "魔物が{hsp}自分の町に{nl}棲みついてるのにも{nl}気が{hsp}つかないでよお{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000434",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000434",
+  "addr": "0x800e7434",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001efc",
+    "lo_off": "0x001f00",
+    "op": "addiu"
+   }
+  ],
+  "jp": "俺なんかと{hsp}遊んでる間に{nl}町の{kata}ヤツ{hira}ら全員{half}、喰{full}われてるかも{nl}しれね{kata}ェゼ{ellip}{hsp}ククク{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_00046C",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x00046c",
+  "addr": "0x800e746c",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001f10",
+    "lo_off": "0x001f14",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}メス{hira}の魔物は{hsp}{kata}タチ{hira}が悪いから{ellip}{nl}{kata}ククク{ellip}{hsp}ククク{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000490",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000490",
+  "addr": "0x800e7490",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001f34",
+    "lo_off": "0x001f38",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ま{half}、{full}まさか{ellip}{hsp}なぜだ？{nl}{kata}ピナータ{hira}ぁ∥",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_0004A8",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x0004a8",
+  "addr": "0x800e74a8",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001f5c",
+    "lo_off": "0x001f60",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ピナータ{ellip}？{nl}今{half}、{full}ピナータ{hira}って言いましたか？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_0004C8",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x0004c8",
+  "addr": "0x800e74c8",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001f78",
+    "lo_off": "0x001f7c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "もしかして{hsp}{macro:00}の{nl}{kata}ミドルネーム{hira}って{half}、{kata}{full}ピナータ？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_0004E8",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x0004e8",
+  "addr": "0x800e74e8",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001fa4",
+    "lo_off": "0x001fa8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あっ！{hsp}なーんだ{half}、{full}そうなんですか{nl}{kata}ハイカラ{hira}な{hsp}お名前ですね",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_00050C",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x00050c",
+  "addr": "0x800e750c",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001fc0",
+    "lo_off": "0x001fc4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私は{half}、{kata}{full}クミン{hira}ですよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_00051C",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x00051c",
+  "addr": "0x800e751c",
+  "raw_len": 50,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001fe0",
+    "lo_off": "0x001fe4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ピナータ{hira}なんて{hsp}{kata}ハイカラ{hira}な名前{half}、{nl}田舎者{full}には{hsp}荷が重いですもの{nl}{kata}ウフフ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000550",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000550",
+  "addr": "0x800e7550",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002cdc",
+    "lo_off": "0x002ce0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ａお{kata}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000570",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000570",
+  "addr": "0x800e7570",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0029fc",
+    "lo_off": "0x002a00",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ｆお{kata}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_00059C",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x00059c",
+  "addr": "0x800e759c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00316c",
+    "lo_off": "0x003170",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}オ（",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_0005B8",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x0005b8",
+  "addr": "0x800e75b8",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003480",
+    "lo_off": "0x003484",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{wait}お{half}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000658",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000658",
+  "addr": "0x800e7658",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003548",
+    "lo_off": "0x00354c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "）お{nl}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_00066C",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x00066c",
+  "addr": "0x800e766c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0035e0",
+    "lo_off": "0x0035e4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "，お（",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000688",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000688",
+  "addr": "0x800e7688",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003b00",
+    "lo_off": "0x003b04",
+    "op": "addiu"
+   }
+  ],
+  "jp": "１お{half}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000698",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000698",
+  "addr": "0x800e7698",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003bf8",
+    "lo_off": "0x003bfc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "３お{half}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_0006A8",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x0006a8",
+  "addr": "0x800e76a8",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003d48",
+    "lo_off": "0x003d4c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ｍお{half}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_0006CC",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x0006cc",
+  "addr": "0x800e76cc",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00235c",
+    "lo_off": "0x002360",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｉ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06I.BIN"
+ },
+ {
+  "id": "YOSEI_0006DC",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x0006dc",
+  "addr": "0x800e76dc",
+  "raw_len": 47,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0023d8",
+    "lo_off": "0x0023dc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私の誘いに{hsp}応じ{nl}逃げずに{hsp}やって来るとは{nl}なかなか見所があるぞ{half}、{kata}{full}チコリ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_00071C",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x00071c",
+  "addr": "0x800e771c",
+  "raw_len": 40,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002440",
+    "lo_off": "0x002444",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ボク{hira}だって{hsp}{kata}トレジャーハンター{hira}の{nl}生き方くらい{hsp}知ってるつもりよ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000748",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000748",
+  "addr": "0x800e7748",
+  "raw_len": 48,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002454",
+    "lo_off": "0x002458",
+    "op": "addiu"
+   }
+  ],
+  "jp": "好きで始めたわけじゃ{hsp}ないけど{half}、{nl}{full}こう見えたって{nl}もう{hsp}十年選手なんだからね！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_00077C",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x00077c",
+  "addr": "0x800e777c",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002468",
+    "lo_off": "0x00246c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そこらの{hsp}駆け出しの小僧{kata}ッ子{hira}と{nl}一緒に{hsp}しないでくれる！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_0007A4",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x0007a4",
+  "addr": "0x800e77a4",
+  "raw_len": 53,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002490",
+    "lo_off": "0x002494",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}フフフフ{ellip}{hsp}頼{hira}もしいな！{nl}それだけ{hsp}威勢がよければ{half}、{nl}念{full}を押す必要も{hsp}ないだろうが{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_0007DC",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x0007dc",
+  "addr": "0x800e77dc",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0024a4",
+    "lo_off": "0x0024a8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "負けても勝っても{hsp}恨み{kata}ッコ{hira}なしだぞ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_0007F4",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x0007f4",
+  "addr": "0x800e77f4",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0024b8",
+    "lo_off": "0x0024bc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "この先{hsp}女に恨まれたまま{nl}一生{hsp}暮らすのは{nl}さすがに{hsp}御免こうむりたいからな",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000824",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000824",
+  "addr": "0x800e7824",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0024e0",
+    "lo_off": "0x0024e4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "心配いらないわ{half}、{kata}{full}ヒソップ{hira}さん{nl}{kata}ボク{hira}が{hsp}勝つから！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000848",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000848",
+  "addr": "0x800e7848",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002508",
+    "lo_off": "0x00250c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}フフフフ{ellip}{nl}チコリ{half}、{hira}{full}もうひとつ頼んでいいかな？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000868",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000868",
+  "addr": "0x800e7868",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00251c",
+    "lo_off": "0x002520",
+    "op": "addiu"
+   }
+  ],
+  "jp": "負けても{hsp}泣くなよ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000878",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000878",
+  "addr": "0x800e7878",
+  "raw_len": 48,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002530",
+    "lo_off": "0x002534",
+    "op": "addiu"
+   }
+  ],
+  "jp": "女に泣かれると{hsp}なぜかこっちが{nl}悪いような{hsp}気がしてくる{nl}{kata}アレ{hira}は{hsp}{kata}ヒキョー{hira}だぞ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_0008B8",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x0008b8",
+  "addr": "0x800e78b8",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002554",
+    "lo_off": "0x002558",
+    "op": "addiu"
+   }
+  ],
+  "jp": "では{hsp}参る！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_0008C0",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x0008c0",
+  "addr": "0x800e78c0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00269c",
+    "lo_off": "0x0026a0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ１１Ｇ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M11G.BIN"
+ },
+ {
+  "id": "YOSEI_0008D0",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x0008d0",
+  "addr": "0x800e78d0",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002734",
+    "lo_off": "0x002738",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ヒソップ{hira}は{hsp}{kata}チコリ{hira}に{nl}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_0008E0",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x0008e0",
+  "addr": "0x800e78e0",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00279c",
+    "lo_off": "0x0027a0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "「{str}」と{nl}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_0008E8",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x0008e8",
+  "addr": "0x800e78e8",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0027c4",
+    "lo_off": "0x0027c8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "「{str}」を{hsp}手渡した！{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_0008F8",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x0008f8",
+  "addr": "0x800e78f8",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0033f0",
+    "lo_off": "0x0033f4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０７Ｄ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M07D.BIN"
+ },
+ {
+  "id": "YOSEI_000908",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000908",
+  "addr": "0x800e7908",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0036a4",
+    "lo_off": "0x0036a8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "見事だ{half}、{kata}{full}チコリ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000918",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000918",
+  "addr": "0x800e7918",
+  "raw_len": 39,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0036b8",
+    "lo_off": "0x0036bc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "男らしく{hsp}負けを認めよう！{nl}さっ{hsp}約束通り{half}、{full}お宝を渡そう！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000940",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000940",
+  "addr": "0x800e7940",
+  "raw_len": 59,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0036cc",
+    "lo_off": "0x0036d0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あっ{ellip}！{hsp}最後に{hsp}ひとつだけ{half}、{nl}前々{full}から{hsp}不思議だったことがある{nl}教えてもらえると{hsp}あきらめもつく",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_00097C",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x00097c",
+  "addr": "0x800e797c",
+  "raw_len": 54,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003750",
+    "lo_off": "0x003754",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}フフフフ{ellip}{hsp}{hira}やるな{half}、{kata}{full}チコリ！{nl}{hira}この私と{hsp}引き分けるとは{nl}大したものだ！{hsp}見直したぞ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_0009B4",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x0009b4",
+  "addr": "0x800e79b4",
+  "raw_len": 51,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003764",
+    "lo_off": "0x003768",
+    "op": "addiu"
+   }
+  ],
+  "jp": "これまでの非礼の数々を{hsp}お詫びしよう{nl}決着は{hsp}いずれ日を改めて{nl}つけねばなるまいが{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_0009E8",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x0009e8",
+  "addr": "0x800e79e8",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003778",
+    "lo_off": "0x00377c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "その前に{hsp}ひとつだけ{nl}聞いておきたいことが{hsp}ある{nl}前々から{hsp}気になっていたんだがね",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000A18",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000a18",
+  "addr": "0x800e7a18",
+  "raw_len": 41,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0037d4",
+    "lo_off": "0x0037d8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "悪いが{hsp}私の勝ちのようだね{nl}約束通り{half}、{full}お宝を渡していただこうか",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000A44",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000a44",
+  "addr": "0x800e7a44",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0037e8",
+    "lo_off": "0x0037ec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "いや{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000A48",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000a48",
+  "addr": "0x800e7a48",
+  "raw_len": 60,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0037fc",
+    "lo_off": "0x003800",
+    "op": "addiu"
+   }
+  ],
+  "jp": "その前にひとつ{hsp}尋ねたいことがある{nl}答えたくなければ{hsp}答えずともよい{nl}ただの個人的な{hsp}好奇心だからな",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000A88",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000a88",
+  "addr": "0x800e7a88",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0038c4",
+    "lo_off": "0x0038c8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "なぜ{half}、{full}おまえは{nl}私の邪魔ばかり{hsp}するのだ？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000AA4",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000aa4",
+  "addr": "0x800e7aa4",
+  "raw_len": 64,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0038d8",
+    "lo_off": "0x0038dc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "金が欲しいだけなら{hsp}その根性があれば{nl}七大秘宝より{hsp}価値のある{kata}モノ{hira}は{nl}いくらでも{hsp}手に入るだろうに{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000AE8",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000ae8",
+  "addr": "0x800e7ae8",
+  "raw_len": 45,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0038ec",
+    "lo_off": "0x0038f0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "それとも{hsp}この私に{nl}何か恨みでも{hsp}あるのなら{nl}いい機会だ{half}、{full}ぜひ教えてくれ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000B18",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000b18",
+  "addr": "0x800e7b18",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003900",
+    "lo_off": "0x003904",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私に少しでも{hsp}非があれば{nl}心から{hsp}謝りたい！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000B34",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000b34",
+  "addr": "0x800e7b34",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003930",
+    "lo_off": "0x003934",
+    "op": "addiu"
+   }
+  ],
+  "jp": "別に{hsp}恨みなんてないよ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000B44",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000b44",
+  "addr": "0x800e7b44",
+  "raw_len": 50,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003944",
+    "lo_off": "0x003948",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ここでのん気に寝てる{hsp}母さんを{nl}起こすのに{hsp}七大秘宝を集めなきゃ{nl}なんなかったの！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000B78",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000b78",
+  "addr": "0x800e7b78",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003958",
+    "lo_off": "0x00395c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ただ{hsp}それだけよ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000B84",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000b84",
+  "addr": "0x800e7b84",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003988",
+    "lo_off": "0x00398c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}フフフフフ{ellip}{nl}{hira}ただ{hsp}それだけか{ellip}？{nl}それだけの{hsp}{kata}コト{hira}でな{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000BA8",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000ba8",
+  "addr": "0x800e7ba8",
+  "raw_len": 49,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00399c",
+    "lo_off": "0x0039a0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "いや{half}、笑{full}って{hsp}すまなかった{nl}別に{hsp}おまえのことを{nl}笑ったわけじゃないんだ{half}、許{full}せよ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000BDC",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000bdc",
+  "addr": "0x800e7bdc",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0039b0",
+    "lo_off": "0x0039b4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}フフフフ{ellip}{hsp}アハハハハ{ellip}{nl}{hira}それだけ聞けば{hsp}十分だ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000BFC",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000bfc",
+  "addr": "0x800e7bfc",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0039c4",
+    "lo_off": "0x0039c8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ほら！{nl}私が集めたお宝は{hsp}おまえにやるよ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000C18",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000c18",
+  "addr": "0x800e7c18",
+  "raw_len": 41,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0039f4",
+    "lo_off": "0x0039f8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "同情されてるみたいで{hsp}{kata}イヤ{hira}だけど{half}、{nl}{full}この際{hsp}ありがたくもらっとくわ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000C44",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000c44",
+  "addr": "0x800e7c44",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003a08",
+    "lo_off": "0x003a0c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あとから返せなんて{hsp}言っても{half}、{nl}{kata}{full}ゼーッタイ{hsp}返{hira}さないからね！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000C6C",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000c6c",
+  "addr": "0x800e7c6c",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003a4c",
+    "lo_off": "0x003a50",
+    "op": "addiu"
+   }
+  ],
+  "jp": "母さん{half}、待{full}たせて{kata}ゴメン{hira}ね{nl}今{half}、目{full}を覚ましてあげるから{nl}もう少しの{hsp}辛抱だよ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000CA4",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000ca4",
+  "addr": "0x800e7ca4",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003a7c",
+    "lo_off": "0x003a80",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ヒソップ{ellip}{half}!?",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000CB0",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000cb0",
+  "addr": "0x800e7cb0",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003a90",
+    "lo_off": "0x003a94",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ああ！{hsp}いとしい人！{nl}やっぱり{hsp}助けてくれるのは{nl}あなたしかいないと{hsp}信じてたわ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000CE0",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000ce0",
+  "addr": "0x800e7ce0",
+  "raw_len": 40,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003ab8",
+    "lo_off": "0x003abc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おはよう{half}、{kata}{full}イリス！{nl}キミ{hira}を起こしたのは{hsp}私じゃないよ{nl}{kata}チコリ{hira}さ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000D0C",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000d0c",
+  "addr": "0x800e7d0c",
+  "raw_len": 21,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003ae0",
+    "lo_off": "0x003ae4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}チコリ{ellip}{half}??? {hira}{full}まさか{ellip}{ellip}{half}???",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000D24",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000d24",
+  "addr": "0x800e7d24",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003b28",
+    "lo_off": "0x003b2c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "いつの間に{hsp}こんなに{nl}大きくなって{ellip}{ellip}{ellip}{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000D3C",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000d3c",
+  "addr": "0x800e7d3c",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003b3c",
+    "lo_off": "0x003b40",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私{half}、{full}いったい{hsp}何年寝てたの？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000D54",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000d54",
+  "addr": "0x800e7d54",
+  "raw_len": 47,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003b50",
+    "lo_off": "0x003b54",
+    "op": "addiu"
+   }
+  ],
+  "jp": "でも{hsp}血は争えないものね{nl}父さんの{hsp}跡を継いで{nl}立派な盗賊に{hsp}なったんだから",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000D84",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000d84",
+  "addr": "0x800e7d84",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003b90",
+    "lo_off": "0x003b94",
+    "op": "addiu"
+   }
+  ],
+  "jp": "父さん{ellip}{half}!?",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000D90",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000d90",
+  "addr": "0x800e7d90",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003ba4",
+    "lo_off": "0x003ba8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "今{half}、父{full}さんって言った{ellip}わよね？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000DA8",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000da8",
+  "addr": "0x800e7da8",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003bcc",
+    "lo_off": "0x003bd0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "まっ{hsp}そういう{kata}コト{hira}のようだな{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000DBC",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000dbc",
+  "addr": "0x800e7dbc",
+  "raw_len": 58,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003be0",
+    "lo_off": "0x003be4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ゆっくり{hsp}話したいところだが{half}、{nl}{full}ちょっと火急の用が{hsp}あってな{half}、{nl}{full}このへんで{hsp}失礼させていただくよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000DF8",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000df8",
+  "addr": "0x800e7df8",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003c20",
+    "lo_off": "0x003c24",
+    "op": "addiu"
+   }
+  ],
+  "jp": "こんどは{hsp}私も{nl}意地でも{hsp}ついて行きますからね！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000E18",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000e18",
+  "addr": "0x800e7e18",
+  "raw_len": 42,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003c48",
+    "lo_off": "0x003c4c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ふーむ{half}、{nl}{full}また{hsp}眠られても困るからな{ellip}{nl}仕方がない{half}、連{full}れていくか！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000E44",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000e44",
+  "addr": "0x800e7e44",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003c5c",
+    "lo_off": "0x003c60",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ではさらばだ{half}、我{full}が娘よ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000E58",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000e58",
+  "addr": "0x800e7e58",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003c94",
+    "lo_off": "0x003c98",
+    "op": "addiu"
+   }
+  ],
+  "jp": "元気でね{half}、{kata}{full}チコリ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000E68",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000e68",
+  "addr": "0x800e7e68",
+  "raw_len": 55,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003ca8",
+    "lo_off": "0x003cac",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{ellip}ところで{hsp}隣の彼氏も盗賊？{nl}なかなか見込み{half}、{full}ありそうじゃない！{nl}いいのを{hsp}つかまえたわね！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000EA0",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000ea0",
+  "addr": "0x800e7ea0",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003cbc",
+    "lo_off": "0x003cc0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "こんど{hsp}紹介してね！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000EB0",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000eb0",
+  "addr": "0x800e7eb0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003de0",
+    "lo_off": "0x003de4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｂ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08B.BIN"
+ },
+ {
+  "id": "YOSEI_000EC0",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000ec0",
+  "addr": "0x800e7ec0",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003e18",
+    "lo_off": "0x003e1c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ちょ{half}、{full}ちょ{half}、{full}ちょっと待ってよ！{nl}そんなの{hsp}{kata}アリ{half}??",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000EE4",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000ee4",
+  "addr": "0x800e7ee4",
+  "raw_len": 47,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003e34",
+    "lo_off": "0x003e38",
+    "op": "addiu"
+   }
+  ],
+  "jp": "せっかく{hsp}母さんと父さんに{nl}会えたと思ったのに{ellip}{nl}また{hsp}ひとりぼっちに逆戻りなの？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000F14",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000f14",
+  "addr": "0x800e7f14",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003e98",
+    "lo_off": "0x003e9c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:01}{ellip}{nl}もう{kata}ボク{half}、{hira}{full}ひとりぼっちは{hsp}{kata}イヤ{hira}だよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000F34",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000f34",
+  "addr": "0x800e7f34",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004064",
+    "lo_off": "0x004068",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＹＯＳＥＩ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\YOSEI.BIN"
+ },
+ {
+  "id": "YOSEI_000F44",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000f44",
+  "addr": "0x800e7f44",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00415c",
+    "lo_off": "0x004160",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０３Ｇ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M03G.BIN"
+ },
+ {
+  "id": "YOSEI_000F54",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000f54",
+  "addr": "0x800e7f54",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004280",
+    "lo_off": "0x004284",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:01}！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000F5C",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000f5c",
+  "addr": "0x800e7f5c",
+  "raw_len": 64,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004294",
+    "lo_off": "0x004298",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ヒソップ{hira}の手紙には{hsp}橋の向こう側{half}、{nl}{full}つまり{hsp}眠っている母さんの前で{nl}落ち合おうって{hsp}書いてあったわ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000FA0",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000fa0",
+  "addr": "0x800e7fa0",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0042b0",
+    "lo_off": "0x0042b4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "きっと{hsp}こっちの動揺を誘う{nl}心理作戦の{hsp}つもりなのよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YOSEI_000FC4",
+  "file": "MOD/YOSEI.BIN",
+  "offset": "0x000fc4",
+  "addr": "0x800e7fc4",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0042c4",
+    "lo_off": "0x0042c8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "いかにも{hsp}中年{kata}オヤジ{hira}が{nl}考えそうな{hsp}{kata}セコ{hira}い手でしょ？",
+  "en": "",
+  "status": "todo"
+ }
+]

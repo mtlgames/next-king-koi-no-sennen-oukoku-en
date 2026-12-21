@@ -1,0 +1,1244 @@
+[
+ {
+  "id": "WORLD_00000C",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x00000c",
+  "addr": "0x800ca00c",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002150",
+    "addr": "0x800cc150"
+   }
+  ],
+  "jp": "{wait}＄{cy:00}{page}＄{cy:00}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000024",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000024",
+  "addr": "0x800ca024",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002168",
+    "addr": "0x800cc168"
+   }
+  ],
+  "jp": "{full}＄{cy:00}{choice}＄{cy:00}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000044",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000044",
+  "addr": "0x800ca044",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000c58",
+    "lo_off": "0x000c5c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＷＯＲＬＤＤＡＴ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\WORLDDAT.BIN"
+ },
+ {
+  "id": "WORLD_000058",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000058",
+  "addr": "0x800ca058",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000df4",
+    "lo_off": "0x000df8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０７Ｃ１．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M07C1.BIN"
+ },
+ {
+  "id": "WORLD_000068",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000068",
+  "addr": "0x800ca068",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0021a0",
+    "addr": "0x800cc1a0"
+   },
+   {
+    "type": "word",
+    "off": "0x0021bc",
+    "addr": "0x800cc1bc"
+   },
+   {
+    "type": "word",
+    "off": "0x0021d8",
+    "addr": "0x800cc1d8"
+   },
+   {
+    "type": "word",
+    "off": "0x0021f4",
+    "addr": "0x800cc1f4"
+   }
+  ],
+  "jp": "{delay:00}{color:01}{cx:02}　　妖精の森",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000078",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000078",
+  "addr": "0x800ca078",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002210",
+    "addr": "0x800cc210"
+   }
+  ],
+  "jp": "{delay:00}{color:01}{cx:02}　　天空の塔",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000088",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000088",
+  "addr": "0x800ca088",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00222c",
+    "addr": "0x800cc22c"
+   }
+  ],
+  "jp": "{delay:00}{color:01}{cx:02}　{kata}サボリー鉱山",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_00009C",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x00009c",
+  "addr": "0x800ca09c",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002248",
+    "addr": "0x800cc248"
+   }
+  ],
+  "jp": "{delay:00}{color:01}　{kata}マジョラム{hira}の館",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_0000AC",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x0000ac",
+  "addr": "0x800ca0ac",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002264",
+    "addr": "0x800cc264"
+   }
+  ],
+  "jp": "{delay:00}{color:01}　　{kata}アニス上水",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_0000BC",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x0000bc",
+  "addr": "0x800ca0bc",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002280",
+    "addr": "0x800cc280"
+   }
+  ],
+  "jp": "{delay:00}{color:01}{cx:02}　灼熱のほこら",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_0000CC",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x0000cc",
+  "addr": "0x800ca0cc",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00229c",
+    "addr": "0x800cc29c"
+   }
+  ],
+  "jp": "{delay:00}{color:01}{cx:02}　　人魚の島",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_0000DC",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x0000dc",
+  "addr": "0x800ca0dc",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0022b8",
+    "addr": "0x800cc2b8"
+   }
+  ],
+  "jp": "{delay:00}{color:01}{cx:02}　{kata}ステビア{hira}の墓",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_0000F0",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x0000f0",
+  "addr": "0x800ca0f0",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0022d4",
+    "addr": "0x800cc2d4"
+   }
+  ],
+  "jp": "{delay:00}{color:01}{cx:02}　呪いの大聖堂",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000104",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000104",
+  "addr": "0x800ca104",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0022f0",
+    "addr": "0x800cc2f0"
+   }
+  ],
+  "jp": "{delay:00}{color:01}海賊船{kata}ネプチョン号",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000118",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000118",
+  "addr": "0x800ca118",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00230c",
+    "addr": "0x800cc30c"
+   }
+  ],
+  "jp": "{delay:00}{color:01}{cx:02}　{kata}ヤロー族{hira}の村",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_00012C",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x00012c",
+  "addr": "0x800ca12c",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0012f4",
+    "lo_off": "0x0012f8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:01}は{nl}{kata}アンゼリカ{hira}から{nl}{c16:05}を{hsp}紹介された{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000148",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000148",
+  "addr": "0x800ca148",
+  "raw_len": 60,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0013f4",
+    "lo_off": "0x0013f8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私{half}、{c14}{full}でーす！{nl}よろしくね{half}、{prince}{macro:01}■{nl}{kata}{full}ムフフフ{ellip}{wait}{page}私{half}、{c14}{hira}{full}でーす！{nl}{kata}ムフフフ{ellip}{hsp}ムフフフフフ{ellip}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000188",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000188",
+  "addr": "0x800ca188",
+  "raw_len": 84,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00140c",
+    "lo_off": "0x001410",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私{half}、本当{full}は{c14}なのよ！{nl}{kata}カモミール{hira}さんの{hsp}お薬を{nl}飲んだら{ellip}{wait}{page}姿が{kata}カモミール{hira}さん{nl}そっくりに{hsp}なっちゃったのよ{nl}信じてくれる？{hsp}{kata}ムフフフ{ellip}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_0001E0",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x0001e0",
+  "addr": "0x800ca1e0",
+  "raw_len": 64,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001424",
+    "lo_off": "0x001428",
+    "op": "addiu"
+   }
+  ],
+  "jp": "貴重な研究時間を{hsp}犠牲にして{nl}わざわざ来てあげた{half}、{full}という{kata}コト{hira}を{nl}肝に銘じて{hsp}いただきたいですわね{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000224",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000224",
+  "addr": "0x800ca224",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00142c",
+    "lo_off": "0x001430",
+    "op": "addiu"
+   }
+  ],
+  "jp": "よろしくね{half}、{prince}{macro:01}{nl}{kata}{full}ムフフフ{ellip}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000238",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000238",
+  "addr": "0x800ca238",
+  "raw_len": 61,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001434",
+    "lo_off": "0x001438",
+    "op": "addiu"
+   }
+  ],
+  "jp": "よりによって{hsp}{kata}ナゼ私{hira}が現れたのか{half}、{nl}{full}その理由を{hsp}よーく考えてみると{nl}ためになるかもね{half}、{kata}{full}ムフフフ{ellip}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000278",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000278",
+  "addr": "0x800ca278",
+  "raw_len": 51,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001478",
+    "lo_off": "0x00147c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:00}{half}、私{full}では{nl}ご不満でしょうが{half}、運命{full}と思って{nl}四日ほど{hsp}我慢なさいませ{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_0002AC",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x0002ac",
+  "addr": "0x800ca2ac",
+  "raw_len": 94,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001468",
+    "lo_off": "0x00146c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "週末の{kata}パートナー{hira}を{nl}自分で決めることすら{hsp}できない{nl}{kata}ブザマ{hira}な{macro:00}と{hsp}仮面女{ellip}{wait}{page}これ以上{hsp}{kata}ピッタリ{hira}の組み合わせは{nl}なかなか{hsp}ないでしょうね{nl}{kata}フフフ{ellip}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_00031C",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x00031c",
+  "addr": "0x800ca31c",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001504",
+    "lo_off": "0x001508",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x001548",
+    "lo_off": "0x00154c",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x001568",
+    "lo_off": "0x00156c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}美しい字で{hsp}こう書かれていた{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000344",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000344",
+  "addr": "0x800ca344",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001514",
+    "lo_off": "0x001518",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お察しくださいませ{half}。{nl}今{full}の気持ちは{hsp}こんな感じです{half}。{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000368",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000368",
+  "addr": "0x800ca368",
+  "raw_len": 47,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001558",
+    "lo_off": "0x00155c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:00}{half}、{nl}至{full}らぬ点は多々あると{hsp}存じますが{nl}よろしく{hsp}ご指導くださいね{half}。{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000398",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000398",
+  "addr": "0x800ca398",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001578",
+    "lo_off": "0x00157c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:00}{half}、{nl}{full}とにかく{hsp}頑張ってくださいね{half}。{nl}応援{full}させて{hsp}いただきますから{half}。{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_0003C8",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x0003c8",
+  "addr": "0x800ca3c8",
+  "raw_len": 71,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0015cc",
+    "lo_off": "0x0015d0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あら{half}!? {macro:02}{full}の{kata}パートナー{hira}が{nl}見つからなかった{hsp}{macro:00}って{nl}{prince}{macro:00}でしたのね{wait}{page}{kata}ウフフフ{ellip}{nl}何{hira}だか{hsp}得しちゃった気分■{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000410",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000410",
+  "addr": "0x800ca410",
+  "raw_len": 96,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0015bc",
+    "lo_off": "0x0015c0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あら{half}!? {macro:02}{full}の{kata}パートナー{hira}が{nl}見つからなかった{hsp}間抜けな{ellip}{wait}{page}いえ{half}、失礼{ellip} {macro:00}{full}って{nl}{prince}{macro:00}でしたのね{wait}{page}{kata}ウフフフ{ellip}{nl}長{hira}い人生{half}、{full}そんな{kata}コト{hira}もありますよ{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000474",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000474",
+  "addr": "0x800ca474",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0015dc",
+    "lo_off": "0x0015e0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "よろしく{hsp}お願いいたします{nl}{prince}{macro:00}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000488",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000488",
+  "addr": "0x800ca488",
+  "raw_len": 73,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001628",
+    "lo_off": "0x00162c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:00}が{nl}お困りと{hsp}聞きましたので{ellip}{wait}{page}今朝は{hsp}少し熱っぽいのですが{nl}無理をおして{hsp}参りました{ellip}{nl}よろしく{hsp}お願いいたします{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_0004D4",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x0004d4",
+  "addr": "0x800ca4d4",
+  "raw_len": 84,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001648",
+    "lo_off": "0x00164c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:00}と{nl}{macro:02}してみたくて{nl}{c16:0F}さんに{hsp}相談したら{ellip}{wait}{page}たった馬車{int:00}台分の{hsp}宝物で{nl}快く{hsp}代わってくださいましたのよ{nl}欲のない{hsp}いい方ですね{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_00052C",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x00052c",
+  "addr": "0x800ca52c",
+  "raw_len": 75,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001694",
+    "lo_off": "0x001698",
+    "op": "addiu"
+   }
+  ],
+  "jp": "は{half}、{full}は{half}、初{full}めまして{nl}{prince}{macro:00}∥{wait}{page}{ellip}ねぇ{kata}ジョン君{half}、初{hira}{full}めましてって{nl}{prince}{macro:00}に{hsp}ごあいさつ{nl}したのは{hsp}今ので何回目かしら{ellip}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000588",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000588",
+  "addr": "0x800ca588",
+  "raw_len": 143,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0016e8",
+    "lo_off": "0x0016ec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ねぇねぇ{hsp}{kata}ジョン君{half}、{nl}{prince}{macro:00}{hira}{full}のこと{nl}お慰めしたほうが{hsp}いいよね{wait}{page}{c16:0F}に{hsp}すっぽかされて{nl}相当{hsp}{kata}ガッカリ{hira}されてるようだし{ellip}{wait}{page}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}∥{wait}{page}「忘れさせてやるよ{nl}　この四日間で{hsp}何も考えられない{nl}　体にしてやるよ！{hsp}{kata}アハハハ{ellip}」{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000618",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000618",
+  "addr": "0x800ca618",
+  "raw_len": 127,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0016f8",
+    "lo_off": "0x0016fc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ねぇねぇ{hsp}{kata}ジョン君{half}、{nl}{hira}{full}ここは{half} {prince}{macro:00}{full}を{nl}私が{kata}リード{hira}したほうが{hsp}よさそうね{wait}{page}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}∥{wait}{page}「この役立たずの{hsp}{kata}ロバ{hira}め！{nl}　歩く元気がないのなら{hsp}{kata}ジョン君{hira}に{nl}　手伝わせてあげようか{half}!?{full}」{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000698",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000698",
+  "addr": "0x800ca698",
+  "raw_len": 54,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00173c",
+    "lo_off": "0x001740",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あの{kata}ォ{ellip}{half} {prince}{macro:00}、{nl}私{hira}{full}に何か至らない点が{hsp}ありましたら{nl}遠慮なく{hsp}おっしゃってください{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_0006D0",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x0006d0",
+  "addr": "0x800ca6d0",
+  "raw_len": 48,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00174c",
+    "lo_off": "0x001750",
+    "op": "addiu"
+   }
+  ],
+  "jp": "すぐに{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{wait}「その口を{hsp}引き裂いてやるからね∥{nl}　{kata}アハハハハ{ellip}」{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000704",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000704",
+  "addr": "0x800ca704",
+  "raw_len": 53,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00175c",
+    "lo_off": "0x001760",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あの{kata}ォ{ellip}{half} {prince}{macro:00}、{nl}私{hira}{full}に何か至らない点が{hsp}ありましたら遠慮なく{hsp}おっしゃってください{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_00073C",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x00073c",
+  "addr": "0x800ca73c",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001784",
+    "lo_off": "0x001788",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:00}{half}、{nl}{full}よろしく{hsp}お願いしまーす！{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000754",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000754",
+  "addr": "0x800ca754",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0017cc",
+    "lo_off": "0x0017d0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "よかったな{half}、{prince}{macro:01}{nl}俺{full}がついてりゃ{hsp}百人力だ{kata}ゼ{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000774",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000774",
+  "addr": "0x800ca774",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0017f4",
+    "lo_off": "0x0017f8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ハーイ！{hsp}私{hira}が来ちゃった！{nl}ねぇ驚いた？{nl}{prince}{macro:00}■{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000798",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000798",
+  "addr": "0x800ca798",
+  "raw_len": 63,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0017fc",
+    "lo_off": "0x001800",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お姉ちゃんみたいな{hsp}活躍を{nl}私に期待しても{hsp}土台は無理な話よ{nl}何しろ中身は{hsp}{kata}ミノン{hira}なんだから{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_0007D8",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x0007d8",
+  "addr": "0x800ca7d8",
+  "raw_len": 61,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00184c",
+    "lo_off": "0x001850",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ナーン{hira}だあ{half}、{prince}{macro:01}{full}なの{nl}{kata}アンゼリカ{hira}ちゃんに{nl}だまされちゃったか{kata}ナ{ellip}{wait}{page}{hira}ま{kata}ッ{half}、{hira}{full}いいか{ellip}{hsp}{kata}ハハハ{ellip}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000818",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000818",
+  "addr": "0x800ca818",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001880",
+    "lo_off": "0x001884",
+    "op": "addiu"
+   }
+  ],
+  "jp": "やったあ！{half} {prince}{macro:01}{full}なの！{nl}残り物には{hsp}福があるって{kata}トコ{hira}ね■{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000840",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000840",
+  "addr": "0x800ca840",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001890",
+    "lo_off": "0x001894",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:01}{half}、{full}よろしくね！{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000850",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000850",
+  "addr": "0x800ca850",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0018dc",
+    "lo_off": "0x0018e0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "女は{hsp}{kata}ウソ{hira}つき{ellip}{nl}そういう{kata}モノ{hira}ですよ{nl}うふふ{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000870",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000870",
+  "addr": "0x800ca870",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0018f4",
+    "lo_off": "0x0018f8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:00}{half}、{nl}助太刀{full}に{hsp}参りました{nl}よろしく{hsp}お願いいたします{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000898",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000898",
+  "addr": "0x800ca898",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0018fc",
+    "lo_off": "0x001900",
+    "op": "addiu"
+   }
+  ],
+  "jp": "よろしく{hsp}お願いいたします{kata}ネ{nl}{prince}{macro:00}{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_0008B0",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x0008b0",
+  "addr": "0x800ca8b0",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001924",
+    "lo_off": "0x001928",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ウフフ{ellip}{hsp}色恋沙汰{hira}のほとんどは{nl}こういう偶然が{hsp}たび重なって{nl}始まる{kata}モノ{hira}なのよ{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_0008E8",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x0008e8",
+  "addr": "0x800ca8e8",
+  "raw_len": 55,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00192c",
+    "lo_off": "0x001930",
+    "op": "addiu"
+   }
+  ],
+  "jp": "大丈夫よ■{hsp}思い出すたびに{nl}熱い吐息が出るような{hsp}週末に{nl}私が{hsp}変えてあげるから{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000920",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000920",
+  "addr": "0x800ca920",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001934",
+    "lo_off": "0x001938",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x00195c",
+    "lo_off": "0x001960",
+    "op": "addiu"
+   }
+  ],
+  "jp": "よろしくね{half}、{prince}{macro:00}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_00092C",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x00092c",
+  "addr": "0x800ca92c",
+  "raw_len": 54,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00199c",
+    "lo_off": "0x0019a0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さてと{half} {prince}{macro:01}、{nl}表彰台{full}の一番上まで{hsp}{kata}ボク{hira}と{nl}軽ーく{hsp}駆け上がってみようか{half}!?{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000964",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000964",
+  "addr": "0x800ca964",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00198c",
+    "lo_off": "0x001990",
+    "op": "addiu"
+   }
+  ],
+  "jp": "よろしくね{half}、{prince}{macro:01}{full}！{nl}鍵のかかった扉は{nl}{kata}ボク{hira}に{hsp}お任せよ！{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_00098C",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x00098c",
+  "addr": "0x800ca98c",
+  "raw_len": 54,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001a48",
+    "lo_off": "0x001a4c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{c16:0F}さんは{nl}急に都合が{hsp}悪くなったそうなの{wait}{page}だから{half} {c16:0C}{full}さんに{nl}代わりを{hsp}お願いしたのよ{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_0009C4",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x0009c4",
+  "addr": "0x800ca9c4",
+  "raw_len": 58,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001a58",
+    "lo_off": "0x001a5c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{c16:0F}さんは{nl}風邪を{hsp}こじらせちゃったらしいの{wait}{page}大丈夫よ！{nl}{c16:0C}さんに{nl}代わりを{hsp}頼んでおいたから！{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000A00",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000a00",
+  "addr": "0x800caa00",
+  "raw_len": 71,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001a68",
+    "lo_off": "0x001a6c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{c16:0F}さんは{nl}親戚にご不幸が{hsp}あったらしいの{ellip}{wait}{page}それで急きょ{half} {c16:0C}{full}さんに{nl}代役を{hsp}お願いしたの{nl}仲良くしてあげてね！{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000A48",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000a48",
+  "addr": "0x800caa48",
+  "raw_len": 107,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001a78",
+    "lo_off": "0x001a7c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{c16:0F}さん{half}、悪{full}いけど{nl}今週は{kata}パス{hira}だって！{hsp}理由については{nl}お兄ちゃんの胸に{hsp}聞いてって{kata}サ{ellip}{wait}{page}{hira}だから{half} {c16:0C}{full}さんに{nl}代わりに{hsp}来てもらったから！{nl}むしろ{hsp}{kata}ラッキー{hira}だったりして！{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000AB4",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000ab4",
+  "addr": "0x800caab4",
+  "raw_len": 95,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001ac0",
+    "lo_off": "0x001ac4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ひとりで{hsp}{kata}デート{hira}のお相手も捜せない{nl}{prince}お兄ちゃんの{nl}妹じゃ{hsp}楽できないわね{wait}{page}{c16:0C}さんに{hsp}お願いして{nl}やっと{hsp}来てもらったんだから{nl}ちょっとは{hsp}私に感謝してよね！{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000B14",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000b14",
+  "addr": "0x800cab14",
+  "raw_len": 82,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001ad0",
+    "lo_off": "0x001ad4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "今回は{half} {c16:0C}{full}さんが{nl}来てくれたから{hsp}いいけど{kata}サ{ellip}{wait}{page}{prince}{hira}お兄ちゃん{half}、{nl}{kata}{full}デート{hira}のお相手くらい{hsp}自分で{nl}決められるように{hsp}なってよね！{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000B68",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000b68",
+  "addr": "0x800cab68",
+  "raw_len": 96,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001ae0",
+    "lo_off": "0x001ae4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "誰も{hsp}相手にしてくれない{nl}世界中で一番{half}、{kata}{full}ミジメー{hira}な{nl}{prince}お兄ちゃん！{wait}{page}{kata}ウフフ{ellip}{hsp}安心{hira}していいわよ！{nl}私の顔で{half} {c16:0C}{full}さんに{nl}来てもらってあげたから！{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WORLD_000BCC",
+  "file": "MOD/WORLD.BIN",
+  "offset": "0x000bcc",
+  "addr": "0x800cabcc",
+  "raw_len": 87,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001af0",
+    "lo_off": "0x001af4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}お兄ちゃんの{hsp}良さが{nl}わかんないなんて{hsp}有権者の{nl}女の子たちにも{hsp}困ったもんね{wait}{page}でも心配しなくても{hsp}大丈夫！{nl}{c16:0C}さんが{nl}来てくれたからね！{wait}",
+  "en": "",
+  "status": "todo"
+ }
+]

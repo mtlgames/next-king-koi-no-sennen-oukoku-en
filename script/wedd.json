@@ -1,0 +1,3145 @@
+[
+ {
+  "id": "WEDD_000000",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000000",
+  "addr": "0x800ca000",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0036c8",
+    "addr": "0x800cd6c8"
+   }
+  ],
+  "jp": "制作[81][45]アルファシステム",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000068",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000068",
+  "addr": "0x800ca068",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0036a4",
+    "addr": "0x800cd6a4"
+   }
+  ],
+  "jp": "コ[81][5B]ラス[81][46]吉岡[81][40]小鼓音",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000080",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000080",
+  "addr": "0x800ca080",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0036a0",
+    "addr": "0x800cd6a0"
+   }
+  ],
+  "jp": "[81][40][81][40][81][40]歌[81][46]井上[81][40]喜久子",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000098",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000098",
+  "addr": "0x800ca098",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00369c",
+    "addr": "0x800cd69c"
+   }
+  ],
+  "jp": "[81][40][81][40]編曲[81][46]神尾[81][40]憲一[81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0000B0",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0000b0",
+  "addr": "0x800ca0b0",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003698",
+    "addr": "0x800cd698"
+   }
+  ],
+  "jp": "[81][40][81][40]作曲[81][46]神尾[81][40]憲一[81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0000C8",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0000c8",
+  "addr": "0x800ca0c8",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003694",
+    "addr": "0x800cd694"
+   }
+  ],
+  "jp": "[81][40][81][40]作詞[81][46]浅井[81][40]雪[81][40][81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0000FC",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0000fc",
+  "addr": "0x800ca0fc",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00368c",
+    "addr": "0x800cd68c"
+   }
+  ],
+  "jp": "エンディングテ[81][5B]マ曲",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000114",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000114",
+  "addr": "0x800ca114",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003680",
+    "addr": "0x800cd680"
+   }
+  ],
+  "jp": "笠井英年{hsp}{hsp}{hsp}{half} (AVEX D.D.,INC.)  ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000134",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000134",
+  "addr": "0x800ca134",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00367c",
+    "addr": "0x800cd67c"
+   }
+  ],
+  "jp": "藤井貴礼{hsp}{hsp}{hsp}{half} (WHITE ATLAS,INC.)",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000154",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000154",
+  "addr": "0x800ca154",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003678",
+    "addr": "0x800cd678"
+   }
+  ],
+  "jp": "久保田恭史{hsp}{half} (AVEX D.D.,INC.)  ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000174",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000174",
+  "addr": "0x800ca174",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003674",
+    "addr": "0x800cd674"
+   }
+  ],
+  "jp": "北島靖之{hsp}{hsp}{hsp}{half} (AVEX D.D.,INC.)  ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000194",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000194",
+  "addr": "0x800ca194",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00366c",
+    "addr": "0x800cd66c"
+   }
+  ],
+  "jp": "[81][40]歌[81][46]翠玲[81][40][81][40][81][40][81][40][81][40][81][40][81][40][81][40][81][40][81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0001B4",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0001b4",
+  "addr": "0x800ca1b4",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003668",
+    "addr": "0x800cd668"
+   }
+  ],
+  "jp": "編曲[81][46]庄野[81][40]賢一[81][40][81][40][81][40][81][40][81][40][81][40][81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0001D4",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0001d4",
+  "addr": "0x800ca1d4",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003664",
+    "addr": "0x800cd664"
+   }
+  ],
+  "jp": "作曲[81][46]庄野[81][40]賢一[81][40][81][40][81][40][81][40][81][40][81][40][81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0001F4",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0001f4",
+  "addr": "0x800ca1f4",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003660",
+    "addr": "0x800cd660"
+   }
+  ],
+  "jp": "作詞[81][46][82][A6][82][D1][82][CB][81][40]遊子[81][41]庄野[81][40]賢一",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000224",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000224",
+  "addr": "0x800ca224",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003658",
+    "addr": "0x800cd658"
+   }
+  ],
+  "jp": "オ[81][5B]プニングテ[81][5B]マ曲",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_00023C",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x00023c",
+  "addr": "0x800ca23c",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00364c",
+    "addr": "0x800cd64c"
+   }
+  ],
+  "jp": "西沢[81][40]冬樹",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000248",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000248",
+  "addr": "0x800ca248",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003648",
+    "addr": "0x800cd648"
+   }
+  ],
+  "jp": "江川[81][40]好一",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000254",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000254",
+  "addr": "0x800ca254",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003644",
+    "addr": "0x800cd644"
+   }
+  ],
+  "jp": "田中[81][40]庸介",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000260",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000260",
+  "addr": "0x800ca260",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003640",
+    "addr": "0x800cd640"
+   }
+  ],
+  "jp": "西沢[81][40]誠[81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_00026C",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x00026c",
+  "addr": "0x800ca26c",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00363c",
+    "addr": "0x800cd63c"
+   }
+  ],
+  "jp": "薮崎[81][40]久也",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000278",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000278",
+  "addr": "0x800ca278",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003638",
+    "addr": "0x800cd638"
+   }
+  ],
+  "jp": "柳川[81][40]絵奈",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000284",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000284",
+  "addr": "0x800ca284",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003634",
+    "addr": "0x800cd634"
+   }
+  ],
+  "jp": "鹿住[81][40]淳[81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000290",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000290",
+  "addr": "0x800ca290",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003630",
+    "addr": "0x800cd630"
+   }
+  ],
+  "jp": "スペシャルサンクス",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0002A4",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0002a4",
+  "addr": "0x800ca2a4",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003624",
+    "addr": "0x800cd624"
+   }
+  ],
+  "jp": "大塚[81][40]賢一郎",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0002B4",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0002b4",
+  "addr": "0x800ca2b4",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003620",
+    "addr": "0x800cd620"
+   }
+  ],
+  "jp": "渡辺[81][40]浩孝",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0002C0",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0002c0",
+  "addr": "0x800ca2c0",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00361c",
+    "addr": "0x800cd61c"
+   }
+  ],
+  "jp": "宣伝",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0002C8",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0002c8",
+  "addr": "0x800ca2c8",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003610",
+    "addr": "0x800cd610"
+   }
+  ],
+  "jp": "笹野井[81][40]隆広",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0002D8",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0002d8",
+  "addr": "0x800ca2d8",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00360c",
+    "addr": "0x800cd60c"
+   }
+  ],
+  "jp": "河阪[81][40]由美子",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0002E8",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0002e8",
+  "addr": "0x800ca2e8",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003608",
+    "addr": "0x800cd608"
+   }
+  ],
+  "jp": "久保[81][40]勝範",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0002F4",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0002f4",
+  "addr": "0x800ca2f4",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003604",
+    "addr": "0x800cd604"
+   }
+  ],
+  "jp": "広報",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0002FC",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0002fc",
+  "addr": "0x800ca2fc",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0035f4",
+    "addr": "0x800cd5f4"
+   }
+  ],
+  "jp": "桑[81][40]良人",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000308",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000308",
+  "addr": "0x800ca308",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0035f0",
+    "addr": "0x800cd5f0"
+   }
+  ],
+  "jp": "[82][62][82][66]デ[81][5B]タ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000314",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000314",
+  "addr": "0x800ca314",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0035e4",
+    "addr": "0x800cd5e4"
+   }
+  ],
+  "jp": "脇威[81][40]志",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000320",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000320",
+  "addr": "0x800ca320",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0035e0",
+    "addr": "0x800cd5e0"
+   }
+  ],
+  "jp": "背景美術監督",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000330",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000330",
+  "addr": "0x800ca330",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0035d4",
+    "addr": "0x800cd5d4"
+   }
+  ],
+  "jp": "中村[81][40]恵里",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_00033C",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x00033c",
+  "addr": "0x800ca33c",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0035d0",
+    "addr": "0x800cd5d0"
+   }
+  ],
+  "jp": "本間[81][40]匠[81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000348",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000348",
+  "addr": "0x800ca348",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0035cc",
+    "addr": "0x800cd5cc"
+   }
+  ],
+  "jp": "安田[81][40][82][E4][82][A9][82][E8]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000358",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000358",
+  "addr": "0x800ca358",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0035c8",
+    "addr": "0x800cd5c8"
+   }
+  ],
+  "jp": "森川[81][40]裕美",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000364",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000364",
+  "addr": "0x800ca364",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0035c4",
+    "addr": "0x800cd5c4"
+   }
+  ],
+  "jp": "下村[81][40]省一",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000370",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000370",
+  "addr": "0x800ca370",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0035c0",
+    "addr": "0x800cd5c0"
+   }
+  ],
+  "jp": "小林[81][40]美代子",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000380",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000380",
+  "addr": "0x800ca380",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0035bc",
+    "addr": "0x800cd5bc"
+   }
+  ],
+  "jp": "和気[81][40]礼里",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_00038C",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x00038c",
+  "addr": "0x800ca38c",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0035b8",
+    "addr": "0x800cd5b8"
+   }
+  ],
+  "jp": "菱沼[81][40]由典",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000398",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000398",
+  "addr": "0x800ca398",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0035b4",
+    "addr": "0x800cd5b4"
+   }
+  ],
+  "jp": "別宮[81][40]篤幾",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0003A4",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0003a4",
+  "addr": "0x800ca3a4",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0035b0",
+    "addr": "0x800cd5b0"
+   }
+  ],
+  "jp": "阿野[81][40]聴[81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0003B0",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0003b0",
+  "addr": "0x800ca3b0",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0035ac",
+    "addr": "0x800cd5ac"
+   }
+  ],
+  "jp": "黒田[81][40]淳一",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0003BC",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0003bc",
+  "addr": "0x800ca3bc",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0035a8",
+    "addr": "0x800cd5a8"
+   }
+  ],
+  "jp": "背景",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0003C4",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0003c4",
+  "addr": "0x800ca3c4",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00359c",
+    "addr": "0x800cd59c"
+   }
+  ],
+  "jp": "斉藤[81][40]裕之",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0003D0",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0003d0",
+  "addr": "0x800ca3d0",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003598",
+    "addr": "0x800cd598"
+   }
+  ],
+  "jp": "動画チェック",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0003E0",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0003e0",
+  "addr": "0x800ca3e0",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00358c",
+    "addr": "0x800cd58c"
+   }
+  ],
+  "jp": "玉[81][40][81][40]郁夫",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0003EC",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0003ec",
+  "addr": "0x800ca3ec",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003588",
+    "addr": "0x800cd588"
+   }
+  ],
+  "jp": "大田[81][40]拓見",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0003F8",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0003f8",
+  "addr": "0x800ca3f8",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003584",
+    "addr": "0x800cd584"
+   }
+  ],
+  "jp": "松原[81][40]豊[81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000404",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000404",
+  "addr": "0x800ca404",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003580",
+    "addr": "0x800cd580"
+   }
+  ],
+  "jp": "新井[81][40]達郎",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000410",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000410",
+  "addr": "0x800ca410",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00357c",
+    "addr": "0x800cd57c"
+   }
+  ],
+  "jp": "川田[81][40]勇誠",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_00041C",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x00041c",
+  "addr": "0x800ca41c",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003578",
+    "addr": "0x800cd578"
+   }
+  ],
+  "jp": "動画",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000424",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000424",
+  "addr": "0x800ca424",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00356c",
+    "addr": "0x800cd56c"
+   }
+  ],
+  "jp": "岡村[81][40]玲子",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000430",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000430",
+  "addr": "0x800ca430",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003568",
+    "addr": "0x800cd568"
+   }
+  ],
+  "jp": "相沢[81][40]昌弘",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_00043C",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x00043c",
+  "addr": "0x800ca43c",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003564",
+    "addr": "0x800cd564"
+   }
+  ],
+  "jp": "佐藤[81][40]昌文",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000448",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000448",
+  "addr": "0x800ca448",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003560",
+    "addr": "0x800cd560"
+   }
+  ],
+  "jp": "柴田[81][40]志朗",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000454",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000454",
+  "addr": "0x800ca454",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00355c",
+    "addr": "0x800cd55c"
+   }
+  ],
+  "jp": "二瓶[81][40]勇一",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000460",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000460",
+  "addr": "0x800ca460",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003558",
+    "addr": "0x800cd558"
+   }
+  ],
+  "jp": "林[81][40][81][40]康弘",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_00046C",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x00046c",
+  "addr": "0x800ca46c",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003554",
+    "addr": "0x800cd554"
+   }
+  ],
+  "jp": "村松[81][40]尚雄",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000478",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000478",
+  "addr": "0x800ca478",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003550",
+    "addr": "0x800cd550"
+   }
+  ],
+  "jp": "平山[81][40]智[81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000484",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000484",
+  "addr": "0x800ca484",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00354c",
+    "addr": "0x800cd54c"
+   }
+  ],
+  "jp": "原画",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_00048C",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x00048c",
+  "addr": "0x800ca48c",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003540",
+    "addr": "0x800cd540"
+   }
+  ],
+  "jp": "内野[81][40]明雄",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000498",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000498",
+  "addr": "0x800ca498",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00353c",
+    "addr": "0x800cd53c"
+   }
+  ],
+  "jp": "キャラクタ[81][5B]デザイン[81][45]作画監督",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0004B8",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0004b8",
+  "addr": "0x800ca4b8",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003530",
+    "addr": "0x800cd530"
+   }
+  ],
+  "jp": "五月女[81][40]有作",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0004C8",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0004c8",
+  "addr": "0x800ca4c8",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00352c",
+    "addr": "0x800cd52c"
+   }
+  ],
+  "jp": "演出",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0004D0",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0004d0",
+  "addr": "0x800ca4d0",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003520",
+    "addr": "0x800cd520"
+   }
+  ],
+  "jp": "熊野[81][40]竜二",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0004DC",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0004dc",
+  "addr": "0x800ca4dc",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00351c",
+    "addr": "0x800cd51c"
+   }
+  ],
+  "jp": "山田[81][40]哲久",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0004E8",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0004e8",
+  "addr": "0x800ca4e8",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003518",
+    "addr": "0x800cd518"
+   }
+  ],
+  "jp": "アニメ[81][5B]ション制作",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0004FC",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0004fc",
+  "addr": "0x800ca4fc",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003508",
+    "addr": "0x800cd508"
+   }
+  ],
+  "jp": "柴田[81][40]一樹",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000508",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000508",
+  "addr": "0x800ca508",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003504",
+    "addr": "0x800cd504"
+   }
+  ],
+  "jp": "コ[81][5B]ディネ[81][5B]ト",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000518",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000518",
+  "addr": "0x800ca518",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0034f8",
+    "addr": "0x800cd4f8"
+   }
+  ],
+  "jp": "杉野[81][40]正明",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000524",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000524",
+  "addr": "0x800ca524",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0034f4",
+    "addr": "0x800cd4f4"
+   }
+  ],
+  "jp": "シナリオサポ[81][5B]ト",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000538",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000538",
+  "addr": "0x800ca538",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0034e8",
+    "addr": "0x800cd4e8"
+   }
+  ],
+  "jp": "芝村[81][40]裕吏",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000544",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000544",
+  "addr": "0x800ca544",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0034e4",
+    "addr": "0x800cd4e4"
+   }
+  ],
+  "jp": "進行サポ[81][5B]ト",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000554",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000554",
+  "addr": "0x800ca554",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0034d8",
+    "addr": "0x800cd4d8"
+   }
+  ],
+  "jp": "長[81][40][81][40]亨[81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000560",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000560",
+  "addr": "0x800ca560",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0034d4",
+    "addr": "0x800cd4d4"
+   }
+  ],
+  "jp": "吉良[81][40]勝弥",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_00056C",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x00056c",
+  "addr": "0x800ca56c",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0034d0",
+    "addr": "0x800cd4d0"
+   }
+  ],
+  "jp": "ゲ[81][5B]ム仕様サポ[81][5B]ト",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000580",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000580",
+  "addr": "0x800ca580",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0034c4",
+    "addr": "0x800cd4c4"
+   }
+  ],
+  "jp": "岡田[81][40]一宏",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_00058C",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x00058c",
+  "addr": "0x800ca58c",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0034c0",
+    "addr": "0x800cd4c0"
+   }
+  ],
+  "jp": "山本[81][40]耕司",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000598",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000598",
+  "addr": "0x800ca598",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0034bc",
+    "addr": "0x800cd4bc"
+   }
+  ],
+  "jp": "戦闘プログラム",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0005A8",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0005a8",
+  "addr": "0x800ca5a8",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0034b0",
+    "addr": "0x800cd4b0"
+   }
+  ],
+  "jp": "岩田[81][40]裕司",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0005B4",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0005b4",
+  "addr": "0x800ca5b4",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0034ac",
+    "addr": "0x800cd4ac"
+   }
+  ],
+  "jp": "イベントプログラムサポ[81][5B]ト",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0005D0",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0005d0",
+  "addr": "0x800ca5d0",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0034a0",
+    "addr": "0x800cd4a0"
+   }
+  ],
+  "jp": "長谷川[81][40]浩",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0005DC",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0005dc",
+  "addr": "0x800ca5dc",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00349c",
+    "addr": "0x800cd49c"
+   }
+  ],
+  "jp": "赤沢[81][40]正雪",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0005E8",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0005e8",
+  "addr": "0x800ca5e8",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003498",
+    "addr": "0x800cd498"
+   }
+  ],
+  "jp": "イベントプログラム",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0005FC",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0005fc",
+  "addr": "0x800ca5fc",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00348c",
+    "addr": "0x800cd48c"
+   }
+  ],
+  "jp": "坂上[81][40]久尚",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000608",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000608",
+  "addr": "0x800ca608",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003488",
+    "addr": "0x800cd488"
+   }
+  ],
+  "jp": "高木[81][40]大輔",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000614",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000614",
+  "addr": "0x800ca614",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003484",
+    "addr": "0x800cd484"
+   }
+  ],
+  "jp": "システムプログラム",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000628",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000628",
+  "addr": "0x800ca628",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003478",
+    "addr": "0x800cd478"
+   }
+  ],
+  "jp": "嶋[81][40][81][40]丈晴",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000634",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000634",
+  "addr": "0x800ca634",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003474",
+    "addr": "0x800cd474"
+   }
+  ],
+  "jp": "可徳[81][40]和隆",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000640",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000640",
+  "addr": "0x800ca640",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003470",
+    "addr": "0x800cd470"
+   }
+  ],
+  "jp": "国分[81][40]政昭",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_00064C",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x00064c",
+  "addr": "0x800ca64c",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00346c",
+    "addr": "0x800cd46c"
+   }
+  ],
+  "jp": "グラフィックサポ[81][5B]ト",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000664",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000664",
+  "addr": "0x800ca664",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003460",
+    "addr": "0x800cd460"
+   }
+  ],
+  "jp": "大原[81][40]知也",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000670",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000670",
+  "addr": "0x800ca670",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00345c",
+    "addr": "0x800cd45c"
+   }
+  ],
+  "jp": "アイテムグラフィック",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000688",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000688",
+  "addr": "0x800ca688",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003450",
+    "addr": "0x800cd450"
+   }
+  ],
+  "jp": "尾上[81][40]恭輔",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000694",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000694",
+  "addr": "0x800ca694",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003448",
+    "addr": "0x800cd448"
+   }
+  ],
+  "jp": "藤川[81][40]万美",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0006A0",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0006a0",
+  "addr": "0x800ca6a0",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003440",
+    "addr": "0x800cd440"
+   }
+  ],
+  "jp": "古賀[81][40]健一",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0006AC",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0006ac",
+  "addr": "0x800ca6ac",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00343c",
+    "addr": "0x800cd43c"
+   }
+  ],
+  "jp": "園田[81][40]未来",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0006B8",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0006b8",
+  "addr": "0x800ca6b8",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003438",
+    "addr": "0x800cd438"
+   }
+  ],
+  "jp": "有吉[81][40]陽平",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0006C4",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0006c4",
+  "addr": "0x800ca6c4",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003434",
+    "addr": "0x800cd434"
+   }
+  ],
+  "jp": "永田[81][40]竜也",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0006D0",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0006d0",
+  "addr": "0x800ca6d0",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00342c",
+    "addr": "0x800cd42c"
+   }
+  ],
+  "jp": "山田[81][40]直也",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0006DC",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0006dc",
+  "addr": "0x800ca6dc",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003428",
+    "addr": "0x800cd428"
+   }
+  ],
+  "jp": "月野[81][40]真琴",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0006E8",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0006e8",
+  "addr": "0x800ca6e8",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003424",
+    "addr": "0x800cd424"
+   }
+  ],
+  "jp": "キャラクタ[81][5B]グラフィック",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000704",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000704",
+  "addr": "0x800ca704",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003418",
+    "addr": "0x800cd418"
+   }
+  ],
+  "jp": "川元[81][40]利華",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_00071C",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x00071c",
+  "addr": "0x800ca71c",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003410",
+    "addr": "0x800cd410"
+   }
+  ],
+  "jp": "宮内[81][40]敏成",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000728",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000728",
+  "addr": "0x800ca728",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00340c",
+    "addr": "0x800cd40c"
+   }
+  ],
+  "jp": "前田[81][40]武士",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000734",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000734",
+  "addr": "0x800ca734",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003408",
+    "addr": "0x800cd408"
+   }
+  ],
+  "jp": "マップグラフィック",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000748",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000748",
+  "addr": "0x800ca748",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0033fc",
+    "addr": "0x800cd3fc"
+   }
+  ],
+  "jp": "久富[81][40]公志",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000754",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000754",
+  "addr": "0x800ca754",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0033f8",
+    "addr": "0x800cd3f8"
+   }
+  ],
+  "jp": "グラフィックチ[81][5B]フ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000768",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000768",
+  "addr": "0x800ca768",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0033ec",
+    "addr": "0x800cd3ec"
+   }
+  ],
+  "jp": "安田[81][40]拓也",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000774",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000774",
+  "addr": "0x800ca774",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0033e8",
+    "addr": "0x800cd3e8"
+   }
+  ],
+  "jp": "サウンドエンジニア",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000788",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000788",
+  "addr": "0x800ca788",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0033dc",
+    "addr": "0x800cd3dc"
+   }
+  ],
+  "jp": "山根[81][40]朝朗",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000794",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000794",
+  "addr": "0x800ca794",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0033d8",
+    "addr": "0x800cd3d8"
+   }
+  ],
+  "jp": "キャラクタ[81][5B]デザイン[81][45]美術原案",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0007B4",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0007b4",
+  "addr": "0x800ca7b4",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0033cc",
+    "addr": "0x800cd3cc"
+   }
+  ],
+  "jp": "神尾[81][40]憲一",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0007C0",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0007c0",
+  "addr": "0x800ca7c0",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0033c8",
+    "addr": "0x800cd3c8"
+   }
+  ],
+  "jp": "音楽",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0007C8",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0007c8",
+  "addr": "0x800ca7c8",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0033b8",
+    "addr": "0x800cd3b8"
+   }
+  ],
+  "jp": "協力[81][40]青二プロ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0007D8",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0007d8",
+  "addr": "0x800ca7d8",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0033ac",
+    "addr": "0x800cd3ac"
+   }
+  ],
+  "jp": "ヘンリ[81][5B]王[81][40][81][46]内海[81][40]賢二[81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0007F4",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0007f4",
+  "addr": "0x800ca7f4",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0033a8",
+    "addr": "0x800cd3a8"
+   }
+  ],
+  "jp": "ニゲラ[81][40][81][40][81][40][81][46]矢尾[81][40]一樹[81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000810",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000810",
+  "addr": "0x800ca810",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0033a4",
+    "addr": "0x800cd3a4"
+   }
+  ],
+  "jp": "タラゴン船長[81][46]掛川[81][40]裕彦[81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_00082C",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x00082c",
+  "addr": "0x800ca82c",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0033a0",
+    "addr": "0x800cd3a0"
+   }
+  ],
+  "jp": "セルリアック[81][46]銀河[81][40]万丈[81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000848",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000848",
+  "addr": "0x800ca848",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00339c",
+    "addr": "0x800cd39c"
+   }
+  ],
+  "jp": "ベトニ[81][5B][81][40][81][40][81][46]曽我部[81][40]和恭",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000864",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000864",
+  "addr": "0x800ca864",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003398",
+    "addr": "0x800cd398"
+   }
+  ],
+  "jp": "チャ[81][5B]ビル[81][40][81][46]龍田[81][40]直樹[81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000880",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000880",
+  "addr": "0x800ca880",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003394",
+    "addr": "0x800cd394"
+   }
+  ],
+  "jp": "ディル[81][40][81][40][81][40][81][46]篠原[81][40]恵美[81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_00089C",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x00089c",
+  "addr": "0x800ca89c",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003390",
+    "addr": "0x800cd390"
+   }
+  ],
+  "jp": "ジンジャ[81][5B][81][40][81][46]荒木[81][40]香恵[81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0008B8",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0008b8",
+  "addr": "0x800ca8b8",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00338c",
+    "addr": "0x800cd38c"
+   }
+  ],
+  "jp": "ロ[81][5B]ズマリ[81][5B][81][46]鶴[81][40][81][40][82][D0][82][EB][82][DD]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0008D4",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0008d4",
+  "addr": "0x800ca8d4",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003388",
+    "addr": "0x800cd388"
+   }
+  ],
+  "jp": "チコリ[81][40][81][40][81][40][81][46]高山[81][40][82][DD][82][C8][82][DD]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0008F0",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0008f0",
+  "addr": "0x800ca8f0",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003384",
+    "addr": "0x800cd384"
+   }
+  ],
+  "jp": "サフラン[81][40][81][40][81][46]丹下[81][40]桜[81][40][81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_00090C",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x00090c",
+  "addr": "0x800ca90c",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003380",
+    "addr": "0x800cd380"
+   }
+  ],
+  "jp": "マレイン[81][40][81][40][81][46]◆[81][40][81][40]恵子[81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000928",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000928",
+  "addr": "0x800ca928",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00337c",
+    "addr": "0x800cd37c"
+   }
+  ],
+  "jp": "フェンネル[81][40][81][46]笠原[81][40]弘子[81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000944",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000944",
+  "addr": "0x800ca944",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003378",
+    "addr": "0x800cd378"
+   }
+  ],
+  "jp": "アニス[81][40][81][40][81][40][81][46]天野[81][40]由梨[81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000960",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000960",
+  "addr": "0x800ca960",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003374",
+    "addr": "0x800cd374"
+   }
+  ],
+  "jp": "クミン[81][40][81][40][81][40][81][46]皆口[81][40]裕子[81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_00097C",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x00097c",
+  "addr": "0x800ca97c",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003370",
+    "addr": "0x800cd370"
+   }
+  ],
+  "jp": "コリアンダ[81][5B][81][46]井上[81][40]喜久子",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000998",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000998",
+  "addr": "0x800ca998",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00336c",
+    "addr": "0x800cd36c"
+   }
+  ],
+  "jp": "キャラウェイ[81][46]勝生[81][40]真沙子",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0009B4",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0009b4",
+  "addr": "0x800ca9b4",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003368",
+    "addr": "0x800cd368"
+   }
+  ],
+  "jp": "カモミ[81][5B]ル[81][40][81][46]冬馬[81][40]由美[81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0009D0",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0009d0",
+  "addr": "0x800ca9d0",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003364",
+    "addr": "0x800cd364"
+   }
+  ],
+  "jp": "キャスト",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0009DC",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0009dc",
+  "addr": "0x800ca9dc",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003358",
+    "addr": "0x800cd358"
+   }
+  ],
+  "jp": "佐々木[81][40]哲哉",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0009EC",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0009ec",
+  "addr": "0x800ca9ec",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003354",
+    "addr": "0x800cd354"
+   }
+  ],
+  "jp": "ス[81][5B]パ[81][5B]バイザ[81][5B]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000A00",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000a00",
+  "addr": "0x800caa00",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003348",
+    "addr": "0x800cd348"
+   }
+  ],
+  "jp": "桝田[81][40]省治",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000A0C",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000a0c",
+  "addr": "0x800caa0c",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003344",
+    "addr": "0x800cd344"
+   }
+  ],
+  "jp": "総監督[81][5E]ゲ[81][5B]ムデザイン[81][5E]シナリオ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000A30",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000a30",
+  "addr": "0x800caa30",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003338",
+    "addr": "0x800cd338"
+   }
+  ],
+  "jp": "大久保[81][40]悌伸",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000A40",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000a40",
+  "addr": "0x800caa40",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003334",
+    "addr": "0x800cd334"
+   }
+  ],
+  "jp": "プロデュ[81][5B]サ[81][5B]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000A54",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000a54",
+  "addr": "0x800caa54",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000c74",
+    "lo_off": "0x000c78",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ぜＬがべぼＳぼがざざ：％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: iLastStaff:%d\n"
+ },
+ {
+  "id": "WEDD_000A6C",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000a6c",
+  "addr": "0x800caa6c",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000fe8",
+    "lo_off": "0x000fec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＤＡＴＡＣＨＡ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\DATACHA.BIN"
+ },
+ {
+  "id": "WEDD_000A80",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000a80",
+  "addr": "0x800caa80",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001000",
+    "lo_off": "0x001004",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x001040",
+    "lo_off": "0x001044",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x001080",
+    "lo_off": "0x001084",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0010c0",
+    "lo_off": "0x0010c4",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x001100",
+    "lo_off": "0x001104",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x001140",
+    "lo_off": "0x001144",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x001180",
+    "lo_off": "0x001184",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0011c0",
+    "lo_off": "0x0011c4",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x001200",
+    "lo_off": "0x001204",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x001240",
+    "lo_off": "0x001244",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x001280",
+    "lo_off": "0x001284",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0012c0",
+    "lo_off": "0x0012c4",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x001300",
+    "lo_off": "0x001304",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ１２Ａ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M12A.BIN"
+ },
+ {
+  "id": "WEDD_000A90",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000a90",
+  "addr": "0x800caa90",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001028",
+    "lo_off": "0x00102c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＤＡＴＡＣＡＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\DATACAR.BIN"
+ },
+ {
+  "id": "WEDD_000AA4",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000aa4",
+  "addr": "0x800caaa4",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001068",
+    "lo_off": "0x00106c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＤＡＴＡＣＯＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\DATACOR.BIN"
+ },
+ {
+  "id": "WEDD_000AB8",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000ab8",
+  "addr": "0x800caab8",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0010a8",
+    "lo_off": "0x0010ac",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＤＡＴＡＡＮＩ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\DATAANI.BIN"
+ },
+ {
+  "id": "WEDD_000ACC",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000acc",
+  "addr": "0x800caacc",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0010e8",
+    "lo_off": "0x0010ec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＤＡＴＡＤＩＬ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\DATADIL.BIN"
+ },
+ {
+  "id": "WEDD_000AE0",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000ae0",
+  "addr": "0x800caae0",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001128",
+    "lo_off": "0x00112c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＤＡＴＡＦＥＮ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\DATAFEN.BIN"
+ },
+ {
+  "id": "WEDD_000AF4",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000af4",
+  "addr": "0x800caaf4",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001168",
+    "lo_off": "0x00116c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＤＡＴＡＭＡＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\DATAMAR.BIN"
+ },
+ {
+  "id": "WEDD_000B08",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000b08",
+  "addr": "0x800cab08",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0011a8",
+    "lo_off": "0x0011ac",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＤＡＴＡＳＵＦ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\DATASUF.BIN"
+ },
+ {
+  "id": "WEDD_000B1C",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000b1c",
+  "addr": "0x800cab1c",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0011e8",
+    "lo_off": "0x0011ec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＤＡＴＡＫＵＭ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\DATAKUM.BIN"
+ },
+ {
+  "id": "WEDD_000B30",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000b30",
+  "addr": "0x800cab30",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001228",
+    "lo_off": "0x00122c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＤＡＴＡＲＯＳ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\DATAROS.BIN"
+ },
+ {
+  "id": "WEDD_000B44",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000b44",
+  "addr": "0x800cab44",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001268",
+    "lo_off": "0x00126c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＤＡＴＡＧＩＮ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\DATAGIN.BIN"
+ },
+ {
+  "id": "WEDD_000B58",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000b58",
+  "addr": "0x800cab58",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0012a8",
+    "lo_off": "0x0012ac",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＤＡＴＡＣＨＩ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\DATACHI.BIN"
+ },
+ {
+  "id": "WEDD_000B6C",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000b6c",
+  "addr": "0x800cab6c",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0012e8",
+    "lo_off": "0x0012ec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＤＡＴＡＡＮＧ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\DATAANG.BIN"
+ },
+ {
+  "id": "WEDD_000B80",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000b80",
+  "addr": "0x800cab80",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001440",
+    "lo_off": "0x001444",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:00}いついつまでも{hsp}このよき日が{nl}ふたりの心の{kata}ページ{hira}に{nl}残ると{hsp}いいですね？",
+  "en": "",
+  "status": "todo"
+ }
+]

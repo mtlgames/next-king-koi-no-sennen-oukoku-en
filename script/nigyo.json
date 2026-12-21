@@ -1,0 +1,3058 @@
+[
+ {
+  "id": "NIGYO_000000",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000000",
+  "addr": "0x800e7000",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001940",
+    "lo_off": "0x001944",
+    "op": "addiu"
+   }
+  ],
+  "jp": "まあ、{kata}ステキ{hira}な『{str}』を{nl}どうもありがとう！{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_00001C",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x00001c",
+  "addr": "0x800e701c",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001950",
+    "lo_off": "0x001954",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ヘンリー王{hira}に{hsp}よろしく{nl}お伝えくださいね■{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000038",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000038",
+  "addr": "0x800e7038",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001968",
+    "lo_off": "0x00196c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "となりの{hsp}うるさい人は{nl}お気になさらないで{hsp}くださいね{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000058",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000058",
+  "addr": "0x800e7058",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001980",
+    "lo_off": "0x001984",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あらっうれしいわ∥{nl}どうも{hsp}ありがとう∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000070",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000070",
+  "addr": "0x800e7070",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001998",
+    "lo_off": "0x00199c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:00}の{hsp}お国に{nl}幸あらんことを{hsp}お祈りしますわ{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000090",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000090",
+  "addr": "0x800e7090",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0019b8",
+    "lo_off": "0x0019bc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "『{str}』ね∥{nl}{prince}{macro:00}は、女心を{nl}よーく{hsp}ご存じのようですね{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0000CC",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0000cc",
+  "addr": "0x800e70cc",
+  "raw_len": 40,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001a40",
+    "lo_off": "0x001a44",
+    "op": "addiu"
+   }
+  ],
+  "jp": "なあ[7E]{half}、{full}ななななななななんとお！{nl}そんな安物が{hsp}友好の印ですかあ？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0000F8",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0000f8",
+  "addr": "0x800e70f8",
+  "raw_len": 55,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001a54",
+    "lo_off": "0x001a58",
+    "op": "addiu"
+   }
+  ],
+  "jp": "人間界は{half}、聞{full}きしに勝る{nl}{kata}ベリー・プア・ワールド！{nl}想像{hira}するだに{hsp}恐ろしい所ですな{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000130",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000130",
+  "addr": "0x800e7130",
+  "raw_len": 36,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001a68",
+    "lo_off": "0x001a6c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "うわあ！{hsp}うわ！{hsp}うわ！{hsp}うわあああ{half}!{nl}女王様、{full}ご注意を！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000158",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000158",
+  "addr": "0x800e7158",
+  "raw_len": 42,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001a7c",
+    "lo_off": "0x001a80",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そのような不潔な物に{nl}触っては{hsp}なりません！{nl}お手が{hsp}臭くなりますですよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000184",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000184",
+  "addr": "0x800e7184",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001a90",
+    "lo_off": "0x001a94",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あ[7E]りゃ{half}、{full}りゃりゃりゃ[7E]！{nl}これは{half}、{full}ひどい！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0001A0",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0001a0",
+  "addr": "0x800e71a0",
+  "raw_len": 53,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001aa4",
+    "lo_off": "0x001aa8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そんなまがい物を{hsp}知らぬ顔で{nl}献上してくるとは{half}、人間{full}は{nl}信用が{hsp}おけませんですねえ？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0001D8",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0001d8",
+  "addr": "0x800e71d8",
+  "raw_len": 56,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001ab4",
+    "lo_off": "0x001ab8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ま{half}、{full}ま{half}、{full}ま{half}、{full}ま{half}、{full}まさか！{nl}それが{hsp}女王様への貢ぎ物？{nl}{kata}バカ{hira}にするにも{hsp}ほどがある！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000214",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000214",
+  "addr": "0x800e7214",
+  "raw_len": 60,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001ac8",
+    "lo_off": "0x001acc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "こやつら{half}、生{full}きて帰しては{nl}{kata}アルカネット様{hira}の{hsp}忠実なる僕{half}、{nl}{full}この{kata}ニゲラ{hira}の{hsp}恥でございますです",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000254",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000254",
+  "addr": "0x800e7254",
+  "raw_len": 65,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001adc",
+    "lo_off": "0x001ae0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ギャ[7E]！{hsp}ギュウ[7E]！{hsp}ギョオオオ[7E]！{nl}{hira}ここは{half}、{kata}{full}キサマ{hira}たちの{kata}ゴミ捨{hira}て場か！{nl}許さん！{hsp}許さん！{hsp}許さーん！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000298",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000298",
+  "addr": "0x800e7298",
+  "raw_len": 54,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001af4",
+    "lo_off": "0x001af8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "これ以上の屈辱{half}、堪{full}えられませんです{nl}{kata}アルカネット様{half}、{nl}今{hira}{full}すぐ{hsp}戦のご準備を！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0002D0",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0002d0",
+  "addr": "0x800e72d0",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001c08",
+    "lo_off": "0x001c0c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:01}は{nl}{kata}アルカネット女王{hira}に{nl}『{str}』を贈った∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0002F4",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0002f4",
+  "addr": "0x800e72f4",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001ed0",
+    "lo_off": "0x001ed4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｏ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06O.BIN"
+ },
+ {
+  "id": "NIGYO_000304",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000304",
+  "addr": "0x800e7304",
+  "raw_len": 39,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001f18",
+    "lo_off": "0x001f1c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ご覧になりましたね{half}、女王様!{nl}{full}あの四人の{hsp}人間の{macro:01}たちを",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_00032C",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x00032c",
+  "addr": "0x800e732c",
+  "raw_len": 64,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001f2c",
+    "lo_off": "0x001f30",
+    "op": "addiu"
+   }
+  ],
+  "jp": "どれをとっても{hsp}この{kata}ニゲラ{macro:01}{hira}に{nl}比べれば{half}、{kata}{full}クズ同然{hira}の{kata}カス{macro:01}{half}!{nl}気高{hira}{full}さの{kata}カケラ{hira}も{hsp}なーい{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000370",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000370",
+  "addr": "0x800e7370",
+  "raw_len": 62,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001f40",
+    "lo_off": "0x001f44",
+    "op": "addiu"
+   }
+  ],
+  "jp": "半魚人が人間に{hsp}あらゆる点で{nl}優っているのは{half}、一目瞭然!{nl}火{full}を見るより{hsp}明らかな事実{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0003B0",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0003b0",
+  "addr": "0x800e73b0",
+  "raw_len": 69,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001f54",
+    "lo_off": "0x001f58",
+    "op": "addiu"
+   }
+  ],
+  "jp": "この上は{half}、世間知{full}らずの姫様の{nl}{kata}ワガママ{hira}など無視し{half}、一刻{full}も早く{nl}婚礼を進めるのが{hsp}両国のため{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0003F8",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0003f8",
+  "addr": "0x800e73f8",
+  "raw_len": 43,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001f7c",
+    "lo_off": "0x001f80",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ニゲラ{macro:01}{half}、{nl}私{hira}{full}は姫と約束を{hsp}交わしたと{nl}申し上げたはずですよ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000424",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000424",
+  "addr": "0x800e7424",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001fa4",
+    "lo_off": "0x001fa8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "しかし{ellip}{hsp}しかしですなぁ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000434",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000434",
+  "addr": "0x800e7434",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001fd4",
+    "lo_off": "0x001fd8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "わっかりました{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000440",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000440",
+  "addr": "0x800e7440",
+  "raw_len": 49,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001fe8",
+    "lo_off": "0x001fec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "女王様と姫様の{hsp}お約束が{nl}どれほど{hsp}{kata}ムダ{hira}なことかを{nl}証明してみせましょう{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000474",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000474",
+  "addr": "0x800e7474",
+  "raw_len": 70,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001ffc",
+    "lo_off": "0x002000",
+    "op": "addiu"
+   }
+  ],
+  "jp": "半魚人と人間{half}、私{full}とあの{macro:01}たち{half}、{nl}両者{full}の力の差が{hsp}どれほどの残酷劇を{nl}描き出すか{hsp}お目にかけますです",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0004BC",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0004bc",
+  "addr": "0x800e74bc",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002018",
+    "lo_off": "0x00201c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お楽しみに{half}!{nl}{kata}{full}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000578",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000578",
+  "addr": "0x800e7578",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0024b0",
+    "lo_off": "0x0024b4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "５：{full}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000614",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000614",
+  "addr": "0x800e7614",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0021e4",
+    "lo_off": "0x0021e8",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0026c4",
+    "lo_off": "0x0026c8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｏ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06O.BIN"
+ },
+ {
+  "id": "NIGYO_000624",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000624",
+  "addr": "0x800e7624",
+  "raw_len": 36,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002224",
+    "lo_off": "0x002228",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私が{hsp}半魚人界の若き{kata}プリンス{half}、{nl}{full}ニゲラ{macro:01}{hira}であーる！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_00064C",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x00064c",
+  "addr": "0x800e764c",
+  "raw_len": 64,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002238",
+    "lo_off": "0x00223c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私の聡明な頭脳の{hsp}計算通り{half}、{nl}『太陽{full}のたまご』に{hsp}目がくらんで{half}、{nl}{full}まんまと{hsp}おびき出されたな",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000690",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000690",
+  "addr": "0x800e7690",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002254",
+    "lo_off": "0x002258",
+    "op": "addiu"
+   }
+  ],
+  "jp": "なゎあんと{hsp}人間は意地汚い{ellip}{nl}{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0006B8",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0006b8",
+  "addr": "0x800e76b8",
+  "raw_len": 39,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002268",
+    "lo_off": "0x00226c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "一人二人は{half}、面倒{full}だ！{nl}四人まとめて{half}、{full}かかってきなさい！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0006E0",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0006e0",
+  "addr": "0x800e76e0",
+  "raw_len": 61,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0023c0",
+    "lo_off": "0x0023c4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "女王{kata}アルカネット様{half}、{hira}{full}ご照覧あれ{half}!{nl}私{full}が命がけで{hsp}あばき出した{nl}人間の{hsp}醜い本性を{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000720",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000720",
+  "addr": "0x800e7720",
+  "raw_len": 61,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0023d4",
+    "lo_off": "0x0023d8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "四人がかりで{hsp}私一人をおそうとは{half}、{nl}{full}かくも人間は{hsp}{kata}ヒキョーセンバン{hira}な{nl}生き物で{hsp}ございますですよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000760",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000760",
+  "addr": "0x800e7760",
+  "raw_len": 70,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0023f4",
+    "lo_off": "0x0023f8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "女王{kata}アルカネット様{half}、{hira}{full}ご照覧あれ{half}!{nl}半魚人{macro:01}{full}と{hsp}人間{macro:01}の力には{nl}天と地のごとき{hsp}差があることを{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0007A8",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0007a8",
+  "addr": "0x800e77a8",
+  "raw_len": 64,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00240c",
+    "lo_off": "0x002410",
+    "op": "addiu"
+   }
+  ],
+  "jp": "四人がかりでも{hsp}私一人負かせない{half}、{nl}{full}かくも人間は{half}、{kata}{full}ハナハダ腰{hira}ぬけな{nl}生き物で{hsp}ございますですよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0007EC",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0007ec",
+  "addr": "0x800e77ec",
+  "raw_len": 56,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002428",
+    "lo_off": "0x00242c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ヤツ{hira}らをこれ以上{hsp}われらの世界に{nl}寄生させておいても{half}、{nl}百害{full}あって{hsp}一利なあーし{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000828",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000828",
+  "addr": "0x800e7828",
+  "raw_len": 63,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00243c",
+    "lo_off": "0x002440",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私の偉大な力を{hsp}もってすれば{half}、{nl}今{full}すぐ{hsp}人間の町を海の{kata}モクズ{hira}に{nl}変えるのは{half}、{full}いとたやすきこと{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000868",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000868",
+  "addr": "0x800e7868",
+  "raw_len": 61,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002458",
+    "lo_off": "0x00245c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}{nl}{hira}が{half}、{full}しかし{ellip}{hsp}今日のところは{half}、{nl}姫様{full}に免じて{hsp}許してつかわす{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0008A8",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0008a8",
+  "addr": "0x800e78a8",
+  "raw_len": 55,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0024e4",
+    "lo_off": "0x0024e8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そこにいる{hsp}私のいとしい{nl}{kata}フィアンセ{hira}に{hsp}よく礼を言うんだな{half}!{nl}{kata}{full}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0008E0",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0008e0",
+  "addr": "0x800e78e0",
+  "raw_len": 62,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0024fc",
+    "lo_off": "0x002500",
+    "op": "addiu"
+   }
+  ],
+  "jp": "貴様たちの町にいる{hsp}私のいとしい{nl}{kata}フィアンセ{hira}に{hsp}よく礼を言うんだな{half}!{nl}{kata}{full}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000920",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000920",
+  "addr": "0x800e7920",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002ddc",
+    "lo_off": "0x002de0",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x002f5c",
+    "lo_off": "0x002f60",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{c1a}：{hira}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0009D0",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0009d0",
+  "addr": "0x800e79d0",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002d54",
+    "lo_off": "0x002d58",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ｃ：{hira}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000A1C",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000a1c",
+  "addr": "0x800e7a1c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003660",
+    "lo_off": "0x003664",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ｗ：{choice}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000A38",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000a38",
+  "addr": "0x800e7a38",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002e04",
+    "lo_off": "0x002e08",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x002f84",
+    "lo_off": "0x002f88",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ｏ：{half}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000A44",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000a44",
+  "addr": "0x800e7a44",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002e64",
+    "lo_off": "0x002e68",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x003054",
+    "lo_off": "0x003058",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ｑ：{suppress}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000A5C",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000a5c",
+  "addr": "0x800e7a5c",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0027a0",
+    "lo_off": "0x0027a4",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0029d8",
+    "lo_off": "0x0029dc",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0031e4",
+    "lo_off": "0x0031e8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｏ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06O.BIN"
+ },
+ {
+  "id": "NIGYO_000A6C",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000a6c",
+  "addr": "0x800e7a6c",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0027e8",
+    "lo_off": "0x0027ec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "もう知ってるとは{hsp}思うけど{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000A80",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000a80",
+  "addr": "0x800e7a80",
+  "raw_len": 36,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0027fc",
+    "lo_off": "0x002800",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私が{hsp}半魚人界の若き{kata}プリンス{half}、{nl}{full}ニゲラ{macro:01}{hira}であーる！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000AA8",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000aa8",
+  "addr": "0x800e7aa8",
+  "raw_len": 65,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002818",
+    "lo_off": "0x00281c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "今回は{hsp}私の軽やかな身のこなしと{nl}貴様たち人間の{hsp}愚鈍な動きの違いを{nl}思い知らせて{hsp}やるのであーる！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000AEC",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000aec",
+  "addr": "0x800e7aec",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00282c",
+    "lo_off": "0x002830",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私に{hsp}追いつけた時にだけ{nl}記念に{hsp}戦ってやるのであーる！{nl}断っておくが{hsp}どう見えようと{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000B24",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000b24",
+  "addr": "0x800e7b24",
+  "raw_len": 55,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002840",
+    "lo_off": "0x002844",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私は{hsp}逃げてるのではない{kata}ゾ{hira}お{nl}それに{hsp}今日の私は{half}、昨日{full}までの{nl}私では{hsp}ないないなーい！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000B5C",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000b5c",
+  "addr": "0x800e7b5c",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002854",
+    "lo_off": "0x002858",
+    "op": "addiu"
+   }
+  ],
+  "jp": "今回は{hsp}{kata}メチャンコ本気{hira}なので{nl}あーる！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000B78",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000b78",
+  "addr": "0x800e7b78",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002870",
+    "lo_off": "0x002874",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000B8C",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000b8c",
+  "addr": "0x800e7b8c",
+  "raw_len": 60,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002aac",
+    "lo_off": "0x002ab0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私たち半魚人は{hsp}水に棲む者の中では{nl}一番速く{hsp}歩けるのだよ！{nl}{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000BCC",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000bcc",
+  "addr": "0x800e7bcc",
+  "raw_len": 66,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002b14",
+    "lo_off": "0x002b18",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私の{kata}スピード{hira}はね{half}、{full}こう見えても{nl}世界最速と称えられる{hsp}{kata}マグロ{hira}の{nl}次の次の半分くらい{hsp}速いんだぞ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000C10",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000c10",
+  "addr": "0x800e7c10",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002b28",
+    "lo_off": "0x002b2c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "どうだ{half}、恐{full}れ入っただろ？{nl}{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000C34",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000c34",
+  "addr": "0x800e7c34",
+  "raw_len": 40,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002b90",
+    "lo_off": "0x002b94",
+    "op": "addiu"
+   }
+  ],
+  "jp": "海の{kata}オリンピック{hira}の{hsp}陸上競技では{nl}私は{half}、{full}つねに英雄でねぇ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000C60",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000c60",
+  "addr": "0x800e7c60",
+  "raw_len": 59,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002ba4",
+    "lo_off": "0x002ba8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私の目の黒いうちは{hsp}{kata}カニ{hira}や{kata}カメ{hira}には{nl}金{kata}メダル{hira}は{hsp}渡さないよ！{nl}{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000C9C",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000c9c",
+  "addr": "0x800e7c9c",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002c10",
+    "lo_off": "0x002c14",
+    "op": "addiu"
+   }
+  ],
+  "jp": "今日のところは{nl}これくらいで{hsp}勘弁してやる！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000CB8",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000cb8",
+  "addr": "0x800e7cb8",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002c44",
+    "lo_off": "0x002c48",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x002cb0",
+    "lo_off": "0x002cb4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "では{hsp}さらば！{nl}{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000CD4",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000cd4",
+  "addr": "0x800e7cd4",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002c2c",
+    "lo_off": "0x002c30",
+    "op": "addiu"
+   }
+  ],
+  "jp": "次こそは{hsp}本当の本当に{nl}本気なのであーる！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000CF4",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000cf4",
+  "addr": "0x800e7cf4",
+  "raw_len": 48,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002c9c",
+    "lo_off": "0x002ca0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私の華麗な{kata}ステップ{hira}に{hsp}人間の鈍足で{nl}追いつくことなど{hsp}無理{kata}ムリ{hira}むり！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000D28",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000d28",
+  "addr": "0x800e7d28",
+  "raw_len": 40,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003224",
+    "lo_off": "0x003228",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ニゲラ{macro:01}{half}、{nl}{hira}{full}お父君と{hsp}お母君が{nl}ご心配なさると{hsp}いけないわ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000D54",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000d54",
+  "addr": "0x800e7d54",
+  "raw_len": 40,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003238",
+    "lo_off": "0x00323c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "申しわけないんだけど{half}、{nl}{full}そろそろ{hsp}お帰りになって{nl}いただけない{hsp}かしら？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000D80",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000d80",
+  "addr": "0x800e7d80",
+  "raw_len": 61,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003260",
+    "lo_off": "0x003264",
+    "op": "addiu"
+   }
+  ],
+  "jp": "征服された者が{hsp}なにを{kata}ザレゴト{hira}を！{nl}おまえは{hsp}私の人質なんだ{kata}ゾ{hira}お！{nl}{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000DC0",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000dc0",
+  "addr": "0x800e7dc0",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0032f8",
+    "lo_off": "0x0032fc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ニゲラ{macro:01}{half}、{hira}{full}そろそろ{nl}帰っていただけない{hsp}かしら？{nl}おねがいだから",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000DE8",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000de8",
+  "addr": "0x800e7de8",
+  "raw_len": 67,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003320",
+    "lo_off": "0x003324",
+    "op": "addiu"
+   }
+  ],
+  "jp": "わ{half}、私{full}は{half}、半魚人{macro:01}{full}の名誉にかけて{nl}このような暴力には{hsp}決して屈しない{nl}命尽きるまで{hsp}戦う{kata}ゾ{hira}お！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000E2C",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000e2c",
+  "addr": "0x800e7e2c",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0033a0",
+    "lo_off": "0x0033a4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ニゲラ{macro:01}{half}、今{hira}{full}すぐに{nl}帰っていただけない{hsp}かしらね？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000E50",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000e50",
+  "addr": "0x800e7e50",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0033c0",
+    "lo_off": "0x0033c4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｋ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08K.BIN"
+ },
+ {
+  "id": "NIGYO_000E60",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000e60",
+  "addr": "0x800e7e60",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0033e8",
+    "lo_off": "0x0033ec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{ellip}お{half}、仰{full}せの通りに",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000E70",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000e70",
+  "addr": "0x800e7e70",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003410",
+    "lo_off": "0x003414",
+    "op": "addiu"
+   }
+  ],
+  "jp": "それと{hsp}もうひとつ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000E7C",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000e7c",
+  "addr": "0x800e7e7c",
+  "raw_len": 54,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003424",
+    "lo_off": "0x003428",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}スーパー{half}・{full}スタア{hira}の{hsp}{kata}ニゲラ{macro:01}{hira}に{nl}ぜひ{hsp}お願いしたいことが{nl}あるのですが{half}、{full}よろしいかしら？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000EB4",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000eb4",
+  "addr": "0x800e7eb4",
+  "raw_len": 56,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003438",
+    "lo_off": "0x00343c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}サフラン{hira}の{hsp}結婚式には{nl}友人代表として{hsp}手品か歌でも{nl}ご披露して{hsp}いただきたいですわ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000EF0",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000ef0",
+  "addr": "0x800e7ef0",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003468",
+    "lo_off": "0x00346c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{ellip}はい{hsp}喜んで{half}、{nl}{kata}{full}コガネムシ{hira}の{kata}サンバ{hira}を{hsp}歌いながら{nl}{kata}ウサギ{hira}を口から{hsp}出しますです",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000F28",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000f28",
+  "addr": "0x800e7f28",
+  "raw_len": 21,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00347c",
+    "lo_off": "0x003480",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あの{ellip}{nl}失礼して{hsp}よろしいでしょうか？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000F40",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000f40",
+  "addr": "0x800e7f40",
+  "raw_len": 48,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0034a4",
+    "lo_off": "0x0034a8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "道中{half}、{full}お気をつけて{nl}お父君とお母君に{hsp}くれぐれも{nl}よろしく{hsp}お伝えくださいね",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000F74",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000f74",
+  "addr": "0x800e7f74",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003578",
+    "lo_off": "0x00357c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｇ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06G.BIN"
+ },
+ {
+  "id": "NIGYO_000F84",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000f84",
+  "addr": "0x800e7f84",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0035d0",
+    "lo_off": "0x0035d4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{ellip}ってことは{hsp}私ってば{half}、{nl}自由{full}の身{ellip}{hsp}ですか{ellip}{hsp}女王様？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000FAC",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000fac",
+  "addr": "0x800e7fac",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0035f8",
+    "lo_off": "0x0035fc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "やっぱり{hsp}顔の悪い男は{kata}ダメ{hira}ね",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000FC0",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000fc0",
+  "addr": "0x800e7fc0",
+  "raw_len": 53,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003684",
+    "lo_off": "0x003688",
+    "op": "addiu"
+   }
+  ],
+  "jp": "やった！{hsp}{kata}サフラン{half}、{full}チョー感激！{nl}涙腺{half}、{full}ゼンカイ{hira}で{nl}うれしなみだ{half}、{kata}{full}ブンブン{hira}よ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_000FF8",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x000ff8",
+  "addr": "0x800e7ff8",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00383c",
+    "lo_off": "0x003840",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x004260",
+    "lo_off": "0x004264",
+    "op": "addiu"
+   }
+  ],
+  "jp": "＆％{half}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_00101C",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x00101c",
+  "addr": "0x800e801c",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0037bc",
+    "lo_off": "0x0037c0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ヒソップ{hira}は{nl}『{str}』を{nl}落としていった{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_001038",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001038",
+  "addr": "0x800e8038",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003cf4",
+    "lo_off": "0x003cf8",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x00455c",
+    "lo_off": "0x004560",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｄ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08D.BIN"
+ },
+ {
+  "id": "NIGYO_001048",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001048",
+  "addr": "0x800e8048",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003de4",
+    "lo_off": "0x003de8",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x00409c",
+    "lo_off": "0x0040a0",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x004620",
+    "lo_off": "0x004624",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＦＬＯＧ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\FLOG.BIN"
+ },
+ {
+  "id": "NIGYO_001058",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001058",
+  "addr": "0x800e8058",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003ec4",
+    "lo_off": "0x003ec8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｉ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06I.BIN"
+ },
+ {
+  "id": "NIGYO_001068",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001068",
+  "addr": "0x800e8068",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003ed4",
+    "lo_off": "0x003ed8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｌ１．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06L1.BIN"
+ },
+ {
+  "id": "NIGYO_001078",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001078",
+  "addr": "0x800e8078",
+  "raw_len": 36,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004738",
+    "lo_off": "0x00473c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:01}は{nl}{kata}アルカネット女王{hira}から{nl}優しい言葉を{hsp}たまわった{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0010A0",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0010a0",
+  "addr": "0x800e80a0",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0047a4",
+    "lo_off": "0x0047a8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あら{half}、{prince}{macro:01}{nl}{full}いらっしゃい！{nl}{kata}ヘンリー王{hira}は{half}、{full}お元気かしら？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0010C8",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0010c8",
+  "addr": "0x800e80c8",
+  "raw_len": 50,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0047b8",
+    "lo_off": "0x0047bc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お元気そうね？{half} {prince}{macro:01}{nl}{full}あなたの武勇伝は{half}、人魚{full}の国まで{nl}届いておりましてよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0010FC",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0010fc",
+  "addr": "0x800e80fc",
+  "raw_len": 53,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0047c8",
+    "lo_off": "0x0047cc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "こんにちわ{half}、{prince}{macro:01}{nl}{full}あなたの{hsp}{kata}リリ{hira}しい横顔は{half}、{nl}五代前{full}の{kata}セージ王{hira}に{hsp}そっくりね",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_001134",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001134",
+  "addr": "0x800e8134",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0047d8",
+    "lo_off": "0x0047dc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ごきげんよう{half}、{prince}{macro:01}{nl}{full}たくさんの恋をして{hsp}{kata}ステキ{hira}な{nl}王様に{hsp}なれるといいですね",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_001164",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001164",
+  "addr": "0x800e8164",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004a10",
+    "lo_off": "0x004a14",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｍ＿Ｎ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06M_N.BIN"
+ },
+ {
+  "id": "NIGYO_001178",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001178",
+  "addr": "0x800e8178",
+  "raw_len": 55,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004a4c",
+    "lo_off": "0x004a50",
+    "op": "addiu"
+   }
+  ],
+  "jp": "折り返し地点を{hsp}過ぎたところで{nl}開発{kata}スタッフ一同{hira}から{nl}ささやかな{hsp}{kata}サービス{hira}じゃ∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0011B0",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0011b0",
+  "addr": "0x800e81b0",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004a64",
+    "lo_off": "0x004a68",
+    "op": "addiu"
+   }
+  ],
+  "jp": "○{kata}ボタン{hira}を{hsp}そっと押して{nl}憩いのひと時を{nl}心ゆくまで{hsp}楽しむがよい∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0011E0",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0011e0",
+  "addr": "0x800e81e0",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004a7c",
+    "lo_off": "0x004a80",
+    "op": "addiu"
+   }
+  ],
+  "jp": "その後は、嵐の後半戦に{nl}突入するぞよ∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_001200",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001200",
+  "addr": "0x800e8200",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004ab4",
+    "lo_off": "0x004ab8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０７Ｃ１．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M07C1.BIN"
+ },
+ {
+  "id": "NIGYO_001210",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001210",
+  "addr": "0x800e8210",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x005c04",
+    "addr": "0x800ecc04"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＳＷＩＭ＿ＲＯＳ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\SWIM_ROS.BIN"
+ },
+ {
+  "id": "NIGYO_001224",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001224",
+  "addr": "0x800e8224",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x005bf8",
+    "addr": "0x800ecbf8"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＳＷＩＭ＿ＤＩＬ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\SWIM_DIL.BIN"
+ },
+ {
+  "id": "NIGYO_001238",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001238",
+  "addr": "0x800e8238",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x005bec",
+    "addr": "0x800ecbec"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＳＷＩＭ＿ＦＥＮ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\SWIM_FEN.BIN"
+ },
+ {
+  "id": "NIGYO_00124C",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x00124c",
+  "addr": "0x800e824c",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x005be0",
+    "addr": "0x800ecbe0"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＳＷＩＭ＿ＭＡＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\SWIM_MAR.BIN"
+ },
+ {
+  "id": "NIGYO_001260",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001260",
+  "addr": "0x800e8260",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x005bd4",
+    "addr": "0x800ecbd4"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＳＷＩＭ＿ＧＩＮ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\SWIM_GIN.BIN"
+ },
+ {
+  "id": "NIGYO_001274",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001274",
+  "addr": "0x800e8274",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x005bbc",
+    "addr": "0x800ecbbc"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＳＷＩＭ＿ＣＨＡ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\SWIM_CHA.BIN"
+ },
+ {
+  "id": "NIGYO_001288",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001288",
+  "addr": "0x800e8288",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x005bb0",
+    "addr": "0x800ecbb0"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＳＷＩＭ＿ＣＨＩ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\SWIM_CHI.BIN"
+ },
+ {
+  "id": "NIGYO_00129C",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x00129c",
+  "addr": "0x800e829c",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x005ba4",
+    "addr": "0x800ecba4"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＳＷＩＭ＿ＣＯＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\SWIM_COR.BIN"
+ },
+ {
+  "id": "NIGYO_0012B0",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0012b0",
+  "addr": "0x800e82b0",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x005b98",
+    "addr": "0x800ecb98"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＳＷＩＭ＿ＫＵＭ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\SWIM_KUM.BIN"
+ },
+ {
+  "id": "NIGYO_0012C4",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0012c4",
+  "addr": "0x800e82c4",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x005b8c",
+    "addr": "0x800ecb8c"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＳＷＩＭ＿ＣＡＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\SWIM_CAR.BIN"
+ },
+ {
+  "id": "NIGYO_0012D8",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0012d8",
+  "addr": "0x800e82d8",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x005b80",
+    "addr": "0x800ecb80"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＳＷＩＭ＿ＡＮＩ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\SWIM_ANI.BIN"
+ },
+ {
+  "id": "NIGYO_0012EC",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0012ec",
+  "addr": "0x800e82ec",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004e94",
+    "lo_off": "0x004e98",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ごきげんよう{half}、{kata}{full}アニス{hira}さん{nl}そして{half} {prince}{macro:00}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_001308",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001308",
+  "addr": "0x800e8308",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004ea8",
+    "lo_off": "0x004eac",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さっそくですが『楽園の小枝』を{nl}お渡し願えますかな？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_00132C",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x00132c",
+  "addr": "0x800e832c",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004ee8",
+    "lo_off": "0x004eec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "物わかりが{hsp}よくて{nl}たいへんけっこう！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_001344",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001344",
+  "addr": "0x800e8344",
+  "raw_len": 36,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004f14",
+    "lo_off": "0x004f18",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}アニス{hira}は『楽園の小枝』を{nl}{kata}ヒソップ{hira}に{hsp}手渡した{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_00136C",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x00136c",
+  "addr": "0x800e836c",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004f44",
+    "lo_off": "0x004f48",
+    "op": "addiu"
+   }
+  ],
+  "jp": "たしかに",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_001374",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001374",
+  "addr": "0x800e8374",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004f58",
+    "lo_off": "0x004f5c",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x00519c",
+    "lo_off": "0x0051a0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ではこちらも{hsp}約束どおり{nl}{kata}カエル{hira}さんを{hsp}解放しましょう",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_001398",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001398",
+  "addr": "0x800e8398",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004f6c",
+    "lo_off": "0x004f70",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x005114",
+    "lo_off": "0x005118",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0051f4",
+    "lo_off": "0x0051f8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "では{hsp}さらば！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0013A0",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0013a0",
+  "addr": "0x800e83a0",
+  "raw_len": 39,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004ec8",
+    "lo_off": "0x004ecc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おやおや{ellip}{hsp}いたしかたない{nl}腕ずくで{hsp}ちょうだい{nl}いたさねば{hsp}なりませんかな",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0013C8",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0013c8",
+  "addr": "0x800e83c8",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005088",
+    "lo_off": "0x00508c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ヒソップ{hira}は{nl}『楽園の小枝』を{nl}{kata}アニス{hira}から{hsp}奪った∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0013F0",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0013f0",
+  "addr": "0x800e83f0",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005100",
+    "lo_off": "0x005104",
+    "op": "addiu"
+   }
+  ],
+  "jp": "やりますな{half}、{prince}{macro:00}{nl}{full}この借りは{hsp}いずれ{nl}お返し致しますよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_001414",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001414",
+  "addr": "0x800e8414",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005188",
+    "lo_off": "0x00518c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "確かに「楽園の小枝」は{nl}いただきましたよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_001430",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001430",
+  "addr": "0x800e8430",
+  "raw_len": 36,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0051c4",
+    "lo_off": "0x0051c8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "やりますな{half}、{prince}{macro:00}、{nl}{full}この決着は{hsp}次の機会に{nl}つけましょう",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_001458",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001458",
+  "addr": "0x800e8458",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005240",
+    "lo_off": "0x005244",
+    "op": "addiu"
+   }
+  ],
+  "jp": "今は{hsp}あなたがたに{nl}とくに用事は{hsp}ございませんが{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_001478",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001478",
+  "addr": "0x800e8478",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005254",
+    "lo_off": "0x005258",
+    "op": "addiu"
+   }
+  ],
+  "jp": "もしも腕比べがお望みなら{hsp}男として{nl}受けて立たねば{hsp}なりませんな",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0014A0",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0014a0",
+  "addr": "0x800e84a0",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005294",
+    "lo_off": "0x005298",
+    "op": "addiu"
+   }
+  ],
+  "jp": "いざ！{nl}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0014A8",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0014a8",
+  "addr": "0x800e84a8",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005274",
+    "lo_off": "0x005278",
+    "op": "addiu"
+   }
+  ],
+  "jp": "では{hsp}あちらで{nl}楽しい{kata}デート{hira}の続きを{hsp}どうぞ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0014C4",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0014c4",
+  "addr": "0x800e84c4",
+  "raw_len": 65,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0052e0",
+    "lo_off": "0x0052e4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "結局{hsp}取引には失敗したが{half}、{full}これ以上{nl}関係のない娘さんを{hsp}苦しめるのは{nl}私の{kata}モットー{hira}に{hsp}反する{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_001508",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001508",
+  "addr": "0x800e8508",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0052f4",
+    "lo_off": "0x0052f8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そうそう{ellip}{nl}{kata}キミ{hira}にもお詫びを{hsp}しておこう",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_001520",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001520",
+  "addr": "0x800e8520",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005308",
+    "lo_off": "0x00530c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "長い間{hsp}狭いところへ{nl}閉じ込めて{hsp}悪かったね{ellip}{nl}許せよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_001544",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001544",
+  "addr": "0x800e8544",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00531c",
+    "lo_off": "0x005320",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さあ{hsp}どこへでも行きたまえ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_001554",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001554",
+  "addr": "0x800e8554",
+  "raw_len": 64,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005378",
+    "lo_off": "0x00537c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おや？{hsp}やっと薬の効果が切れたかな？{nl}まったく{half}、{kata}{full}カモミール{hira}の{kata}ヤツ{hira}には{nl}いつも驚かされますよ{half}、{kata}{full}アハハハ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_001598",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001598",
+  "addr": "0x800e8598",
+  "raw_len": 65,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00538c",
+    "lo_off": "0x005390",
+    "op": "addiu"
+   }
+  ],
+  "jp": "いくら{hsp}人体実験がしたいからって{nl}実の父親の食事に{hsp}薬を混ぜますかね{nl}いい根性してますよ{half}、{kata}{full}アハハハ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0015DC",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0015dc",
+  "addr": "0x800e85dc",
+  "raw_len": 48,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0053a0",
+    "lo_off": "0x0053a4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ところで{hsp}私がお返しにかけた呪いは{nl}ちゃんと{hsp}{kata}カモミール{hira}の{kata}ヤツ{hira}に{nl}当りましたか？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_001610",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001610",
+  "addr": "0x800e8610",
+  "raw_len": 69,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0053b4",
+    "lo_off": "0x0053b8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "えっ？{hsp}はずれたの？{hsp}{kata}アニス{hira}って誰？{nl}こりゃ当分{half}、町{full}へは帰れませんな{nl}うーん{half}、困{full}った{half}、困{full}った{half}、{kata}{full}アハハハ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_001658",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001658",
+  "addr": "0x800e8658",
+  "raw_len": 65,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005400",
+    "lo_off": "0x005404",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おや？{hsp}やっと薬の効果が切れたかな？{nl}おっ！{hsp}{kata}カモミール{half}、元気{hira}{full}そうだな？{nl}今回はまいったぞ{half}、{kata}{full}アハハハ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_00169C",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x00169c",
+  "addr": "0x800e869c",
+  "raw_len": 68,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005414",
+    "lo_off": "0x005418",
+    "op": "addiu"
+   }
+  ],
+  "jp": "いくら{hsp}人体実験がしたいからって{nl}父親の食事に{hsp}薬を混ぜるか{half}、普通{full}？{nl}いい根性しやがって{half}、{kata}{full}アハハハ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0016E4",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0016e4",
+  "addr": "0x800e86e4",
+  "raw_len": 57,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005428",
+    "lo_off": "0x00542c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ところで{hsp}私がお返しにかけた呪いは{nl}ちゃんと{hsp}おまえに当たったか？{nl}{kata}ケロケロ{hira}ってきただろ？{hsp}{kata}アハハハ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_001720",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001720",
+  "addr": "0x800e8720",
+  "raw_len": 69,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00543c",
+    "lo_off": "0x005440",
+    "op": "addiu"
+   }
+  ],
+  "jp": "えっ？{hsp}はずれたの？{hsp}{kata}アニス{hira}って誰？{nl}こりゃ当分{half}、町{full}へは帰れないなあ{nl}うーん{half}、困{full}った{half}、困{full}った{half}、{kata}{full}アハハハ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_001768",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001768",
+  "addr": "0x800e8768",
+  "raw_len": 60,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005450",
+    "lo_off": "0x005454",
+    "op": "addiu"
+   }
+  ],
+  "jp": "じゃ{hsp}私は少しの間{half}、旅{full}に出るから{half}、{nl}{kata}{full}ママ{hira}に「愛してるよ」って{nl}言っといて{half}、{kata}{full}アハハハハハハ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0017A8",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0017a8",
+  "addr": "0x800e87a8",
+  "raw_len": 60,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005490",
+    "lo_off": "0x005494",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}チコリ{ellip}{hsp}{hira}また{hsp}おまえか{half}!?{nl}理由{full}は知らんが{half}、秘宝集{full}めに傾ける{nl}情熱だけは{hsp}認めてやろう",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0017E8",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0017e8",
+  "addr": "0x800e87e8",
+  "raw_len": 40,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0054a4",
+    "lo_off": "0x0054a8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "だが{hsp}いい加減{hsp}私の邪魔をするのを{nl}やめてくれないと{hsp}{kata}ケガ{hira}をするよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_001814",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001814",
+  "addr": "0x800e8814",
+  "raw_len": 60,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0054d4",
+    "lo_off": "0x0054d8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "罪のない女の子を{hsp}脅してまで{nl}お宝を集める{hsp}{kata}クソ野郎{hira}が{nl}聞いたふうな{kata}クチ{half}、{hira}{full}たたかないでよ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_001854",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001854",
+  "addr": "0x800e8854",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005504",
+    "lo_off": "0x005508",
+    "op": "addiu"
+   }
+  ],
+  "jp": "確かに{kata}ナ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_00185C",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x00185c",
+  "addr": "0x800e885c",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005518",
+    "lo_off": "0x00551c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "しかし{hsp}こっちも今さら{nl}引き下がるわけには{hsp}いかないのだよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_001880",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001880",
+  "addr": "0x800e8880",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005898",
+    "lo_off": "0x00589c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｄ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06D.BIN"
+ },
+ {
+  "id": "NIGYO_001890",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x001890",
+  "addr": "0x800e8890",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005a00",
+    "lo_off": "0x005a04",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ありがとうございました{nl}{prince}{macro:00}！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0018A4",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0018a4",
+  "addr": "0x800e88a4",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005a14",
+    "lo_off": "0x005a18",
+    "op": "addiu"
+   }
+  ],
+  "jp": "つまらないものですが{nl}せめてもの{hsp}お礼の気持ちです{nl}これを{hsp}お受け取りください",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NIGYO_0018D4",
+  "file": "MOD/NIGYO.BIN",
+  "offset": "0x0018d4",
+  "addr": "0x800e88d4",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005a38",
+    "lo_off": "0x005a3c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}アニス{hira}は「楽園の小枝」を{nl}{prince}{macro:01}に{hsp}手渡した{wait}",
+  "en": "",
+  "status": "todo"
+ }
+]

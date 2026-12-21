@@ -1,0 +1,724 @@
+[
+ {
+  "id": "GOPEN_000000",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x000000",
+  "addr": "0x800b6000",
+  "raw_len": 41,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000850",
+    "lo_off": "0x000854",
+    "op": "addiu"
+   }
+  ],
+  "jp": "王子たちよ{half}、{full}おまえたちの中から{nl}次の王を{half} 選{full}ぶ時が来た{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_00002C",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x00002c",
+  "addr": "0x800b602c",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000864",
+    "lo_off": "0x000868",
+    "op": "addiu"
+   }
+  ],
+  "jp": "その前に{half} {kata}{full}ワシ{hira}の経験から{nl}ひとつ忠告しておこう",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_000050",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x000050",
+  "addr": "0x800b6050",
+  "raw_len": 54,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000880",
+    "lo_off": "0x000884",
+    "op": "addiu"
+   }
+  ],
+  "jp": "「王様に{half} {full}なったって{half}、{nl}{full}　女に{half} {full}もてなきゃ{nl}　{kata}ゼンゼン{half} 意味{hira}{full}がないぞよ{half}!{full}」",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_000088",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x000088",
+  "addr": "0x800b6088",
+  "raw_len": 62,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000894",
+    "lo_off": "0x000898",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そこでじゃ{half}! 王様選挙{full}の{nl}投票者は{half}、{kata}{full}ワシ{hira}の趣味で{nl}全員{half} 若{full}い女の子にしてみたぞよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_0000C8",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x0000c8",
+  "addr": "0x800b60c8",
+  "raw_len": 60,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0008b0",
+    "lo_off": "0x0008b4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "いかに{half} 男{full}の強さと優しさを{nl}{kata}アピール{hira}するかが{half} {kata}{full}ポイント{hira}じゃ{half}!{nl}{full}せいぜい男を{half} 磨{full}くがよい",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_000108",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x000108",
+  "addr": "0x800b6108",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0008dc",
+    "lo_off": "0x0008e0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "では{half}、{kata}{full}ゲームスタート{hira}じゃ{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_0001EC",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x0001ec",
+  "addr": "0x800b61ec",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000adc",
+    "lo_off": "0x000ae0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{c17}　{cy:00}{c18}　{cy:00}{c19}　Ｆ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_0001FC",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x0001fc",
+  "addr": "0x800b61fc",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00091c",
+    "lo_off": "0x000920",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＫＩＮＧＳＥＴ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\KINGSET.BIN"
+ },
+ {
+  "id": "GOPEN_000210",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x000210",
+  "addr": "0x800b6210",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000950",
+    "lo_off": "0x000954",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０３Ｌ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M03L.BIN"
+ },
+ {
+  "id": "GOPEN_000220",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x000220",
+  "addr": "0x800b6220",
+  "raw_len": 55,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000b1c",
+    "lo_off": "0x000b20",
+    "op": "addiu"
+   }
+  ],
+  "jp": "王子たちよ{half}、元気{full}であったかな{half}?{nl}今日{full}は{half}、{full}そちたちに{nl}重大な発表が{half} {full}あるぞよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_000258",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x000258",
+  "addr": "0x800b6258",
+  "raw_len": 59,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000b30",
+    "lo_off": "0x000b34",
+    "op": "addiu"
+   }
+  ],
+  "jp": "実は{half}、次{full}の王様が決まった後に{nl}そちたちの妃も{half} {full}この際じゃ{half}、{nl}決{full}めてしまうことに{half} {full}した",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_000294",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x000294",
+  "addr": "0x800b6294",
+  "raw_len": 71,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000b44",
+    "lo_off": "0x000b48",
+    "op": "addiu"
+   }
+  ],
+  "jp": "考えてみれば{half}、{full}この{kata}ワシ{hira}でも務まる{nl}王様など{half}、誰{full}がなっても{half} 同{full}じじゃ{nl}生涯の伴侶こそが{half} 大切{full}ぞよ{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_0002DC",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x0002dc",
+  "addr": "0x800b62dc",
+  "raw_len": 55,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000b58",
+    "lo_off": "0x000b5c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "想像してみい{half}?{nl}王様{full}に選ばれたは{half}、{full}いいが{nl}{kata}プロポーズ{hira}に失敗する{half} 自分{full}の姿を",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_000314",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x000314",
+  "addr": "0x800b6314",
+  "raw_len": 73,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000b6c",
+    "lo_off": "0x000b70",
+    "op": "addiu"
+   }
+  ],
+  "jp": "こりゃ{half}、{full}す{kata}ン{hira}ごく{kata}カッコ{hira}わりぃぞよ{half}!!{nl}{full}そんな{kata}ミジメ{hira}なことに{half} {full}ならぬよう{nl}残り半年{half}、{kata}{full}バリバリ全開{hira}じゃ{half}!!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_000360",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x000360",
+  "addr": "0x800b6360",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000bac",
+    "lo_off": "0x000bb0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "今日は{half}、{full}おまえたちにひとつ{nl}問いたいことが{half} {full}あるぞよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_000384",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x000384",
+  "addr": "0x800b6384",
+  "raw_len": 66,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000bc0",
+    "lo_off": "0x000bc4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "これから言う{half} 二{full}つの幸福のうち{half}、{nl}{full}どちらが{half} 重要{full}か{half}、難{full}しいか{half}、{nl}誇{full}れるか{half}、考{full}えてみるがよい",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_0003C8",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x0003c8",
+  "addr": "0x800b63c8",
+  "raw_len": 62,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000bd4",
+    "lo_off": "0x000bd8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ひとつは{half}、王様{full}になって{nl}国中の民を{half} 公平{full}に愛し{half}、{nl}彼{full}らに平等の幸福を{half} 与{full}えること",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_000408",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x000408",
+  "addr": "0x800b6408",
+  "raw_len": 68,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000be8",
+    "lo_off": "0x000bec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "もうひとつは{half}、{full}ただひとりの女性を{nl}生涯に渡り深く愛し{half}、彼女{full}にとって{nl}世界一の幸福を{half} 与{full}えること",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_000450",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x000450",
+  "addr": "0x800b6450",
+  "raw_len": 63,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000bfc",
+    "lo_off": "0x000c00",
+    "op": "addiu"
+   }
+  ],
+  "jp": "どうじゃな{half}? 選挙{full}までには{half}、{nl}{full}まだ時間はあるゆえ{half}、{full}ゆっくりと{nl}自分なりの答を{half} 捜{full}すがよかろうぞ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_000490",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x000490",
+  "addr": "0x800b6490",
+  "raw_len": 70,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000c3c",
+    "lo_off": "0x000c40",
+    "op": "addiu"
+   }
+  ],
+  "jp": "今日{half}、{full}おまえたちを{half} 集{full}めたのは{half}、{nl}『男子{full}たる者{half}、{full}かくあるべき{half}!』{nl}{full}という話を{half} 聞{full}かせるためだぞよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_0004D8",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x0004d8",
+  "addr": "0x800b64d8",
+  "raw_len": 54,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000c50",
+    "lo_off": "0x000c54",
+    "op": "addiu"
+   }
+  ],
+  "jp": "わしの十代前の王{half}、{full}つまりおまえたちの{nl}ひーひーひーひーひーひーひーひー{nl}爺さんの{half} 話{full}じゃ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_000510",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x000510",
+  "addr": "0x800b6510",
+  "raw_len": 54,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000c64",
+    "lo_off": "0x000c68",
+    "op": "addiu"
+   }
+  ],
+  "jp": "当時{half}、地底{full}の闇から{half} {full}この国をねらう{nl}四匹の魔物が{half} {full}おったそうじゃ{nl}そこで…",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_000548",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x000548",
+  "addr": "0x800b6548",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000c78",
+    "lo_off": "0x000c7c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ひーひーひーひーひーひーひーひー{nl}爺さんは{half}、{full}その魔物たちを{nl}退治にでかけた{half}、{full}そして…",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_000580",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x000580",
+  "addr": "0x800b6580",
+  "raw_len": 58,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000c8c",
+    "lo_off": "0x000c90",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ひーひーひーひーひーひーひーひー{nl}爺さんは{half}、見事{full}に三匹の魔物を{nl}封じたそうな{half}、{full}だがしかし…",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_0005BC",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x0005bc",
+  "addr": "0x800b65bc",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000ca0",
+    "lo_off": "0x000ca4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ひーひーひーひーひー…{nl}{half}({full}ちょっと{half}、{full}しつこかったかな{half}?)",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_0005E0",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x0005e0",
+  "addr": "0x800b65e0",
+  "raw_len": 53,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000cb4",
+    "lo_off": "0x000cb8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ひー爺さんは{half}、残{full}りの一匹だけは{nl}逃してやったのじゃ{half}!{nl}{full}その理由が{half} {full}わかるかな{half}?",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_000618",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x000618",
+  "addr": "0x800b6618",
+  "raw_len": 45,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000cc8",
+    "lo_off": "0x000ccc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "残りの一匹は{half}、{kata}{full}メス{hira}だったのじゃ{nl}それもとびきりの{half} {kata}{full}カワイコ{hira}ちゃん{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_000648",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x000648",
+  "addr": "0x800b6648",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000cdc",
+    "lo_off": "0x000ce0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "で{half}、{kata}{full}ボイン{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_000654",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x000654",
+  "addr": "0x800b6654",
+  "raw_len": 59,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000cf0",
+    "lo_off": "0x000cf4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "わかるな{half}、王子{full}たちよ{nl}『男子たる者{half}、{full}かくあるべき{half}!』{nl}女性{full}には{half}、{full}いつも優しくだぞよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_000690",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x000690",
+  "addr": "0x800b6690",
+  "raw_len": 76,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000d30",
+    "lo_off": "0x000d34",
+    "op": "addiu"
+   }
+  ],
+  "jp": "王子たちよ{half}! {full}たいへんなことになった{half}!{nl}{kata}{full}マジョラム殿{hira}から{half} 連絡{full}があってな{half}、{nl}{kata}{full}チャービル{hira}が{half} 復活{full}したとのこと…",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_0006E0",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x0006e0",
+  "addr": "0x800b66e0",
+  "raw_len": 69,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000d44",
+    "lo_off": "0x000d48",
+    "op": "addiu"
+   }
+  ],
+  "jp": "何者かの手で{half} 館{full}の地下にあった{nl}{kata}チャービル{hira}の首の入った{half} 壷{full}の封印が{nl}破られていた{half} {full}そうなのじゃ{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_000728",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x000728",
+  "addr": "0x800b6728",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000d58",
+    "lo_off": "0x000d5c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "わしは心底{half}、恐{full}ろしい…",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_00073C",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x00073c",
+  "addr": "0x800b673c",
+  "raw_len": 71,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000d6c",
+    "lo_off": "0x000d70",
+    "op": "addiu"
+   }
+  ],
+  "jp": "生身の身体であった{half} 時{full}でさえ{half}、{nl}{kata}{full}ヤツ{hira}の魔力と{half} 性格{full}の悪さは{half}、{nl}{kata}{full}マジョラム殿{hira}を{half} {full}しのぐほど…",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_000784",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x000784",
+  "addr": "0x800b6784",
+  "raw_len": 70,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000d80",
+    "lo_off": "0x000d84",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そやつが死して{half} 悪霊{full}になったのじゃ{half}!{nl}{full}このままでは{half}、{full}その恨みの{kata}パワー{hira}は{half}、{nl}無限{full}に{half} 増殖{full}するばかり{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_0007CC",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x0007cc",
+  "addr": "0x800b67cc",
+  "raw_len": 72,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000d94",
+    "lo_off": "0x000d98",
+    "op": "addiu"
+   }
+  ],
+  "jp": "王子たちよ{half}、{kata}{full}ヤツ{hira}が力を取り戻す前に{nl}捜し出し{half}、{full}そして討て{half}!{nl}国{full}の災いの元を{half} 断{full}ち切ってみせい{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "GOPEN_000818",
+  "file": "MOD/GOPEN.BIN",
+  "offset": "0x000818",
+  "addr": "0x800b6818",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000da8",
+    "lo_off": "0x000dac",
+    "op": "addiu"
+   }
+  ],
+  "jp": "それが{half} 王{full}を目指す者の使命ぞよ",
+  "en": "",
+  "status": "todo"
+ }
+]

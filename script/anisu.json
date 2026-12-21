@@ -1,0 +1,1173 @@
+[
+ {
+  "id": "ANISU_000000",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x000000",
+  "addr": "0x800e7000",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000ee8",
+    "lo_off": "0x000eec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}コ{full}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_000014",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x000014",
+  "addr": "0x800e7014",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000f74",
+    "lo_off": "0x000f78",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{choice}こ{full}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_000028",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x000028",
+  "addr": "0x800e7028",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001000",
+    "lo_off": "0x001004",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}こ{full}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_000054",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x000054",
+  "addr": "0x800e7054",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000e38",
+    "lo_off": "0x000e3c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｌ１．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06L1.BIN"
+ },
+ {
+  "id": "ANISU_000064",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x000064",
+  "addr": "0x800e7064",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001054",
+    "lo_off": "0x001058",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}グヘヘヘヘヘ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_000070",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x000070",
+  "addr": "0x800e7070",
+  "raw_len": 48,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001068",
+    "lo_off": "0x00106c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "三百年か{ellip}{hsp}少々{hsp}長かった{kata}ゼ{ellip}{nl}人間{hira}どもに{hsp}たっぷりと{nl}礼を{hsp}しないとなあ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_0000A4",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x0000a4",
+  "addr": "0x800e70a4",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00107c",
+    "lo_off": "0x001080",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そうだ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_0000AC",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x0000ac",
+  "addr": "0x800e70ac",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001090",
+    "lo_off": "0x001094",
+    "op": "addiu"
+   }
+  ],
+  "jp": "その前に{hsp}あの子を捜し出して{nl}久しぶりに{hsp}かわいがってやらなきゃ{nl}{kata}グヘヘヘヘヘ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_0000DC",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x0000dc",
+  "addr": "0x800e70dc",
+  "raw_len": 58,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0010a4",
+    "lo_off": "0x0010a8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あの白い脚を{hsp}覚えてるかよ{kata}ォ！{nl}痛{hira}い{half}、痛{full}いって{hsp}あの声をよ{kata}ォ！{nl}{hira}よだれが{hsp}出そうだ{kata}ゼ∥",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_000118",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x000118",
+  "addr": "0x800e7118",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0010b8",
+    "lo_off": "0x0010bc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ピナータ！{hsp}ピナータ！{hsp}ピナータ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_00012C",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x00012c",
+  "addr": "0x800e712c",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0010cc",
+    "lo_off": "0x0010d0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "俺たちの{hsp}かわいこちゃん！{nl}{kata}ピナータ{hira}を{hsp}捜せ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_000148",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x000148",
+  "addr": "0x800e7148",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00120c",
+    "lo_off": "0x001210",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＡＮＩＳＵ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\ANISU.BIN"
+ },
+ {
+  "id": "ANISU_000158",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x000158",
+  "addr": "0x800e7158",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0012b8",
+    "lo_off": "0x0012bc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}アニス上水路{half}(2,3){nl}{full}カエル探{hira}し{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_000174",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x000174",
+  "addr": "0x800e7174",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001520",
+    "lo_off": "0x001524",
+    "op": "addiu"
+   }
+  ],
+  "jp": "＆％{half}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_000198",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x000198",
+  "addr": "0x800e7198",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0014a0",
+    "lo_off": "0x0014a4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ヒソップ{hira}は{nl}『{str}』を{nl}落としていった{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_0001B4",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x0001b4",
+  "addr": "0x800e71b4",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0019d0",
+    "lo_off": "0x0019d4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｄ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08D.BIN"
+ },
+ {
+  "id": "ANISU_0001C4",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x0001c4",
+  "addr": "0x800e71c4",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001aac",
+    "lo_off": "0x001ab0",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x001d5c",
+    "lo_off": "0x001d60",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＦＬＯＧ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\FLOG.BIN"
+ },
+ {
+  "id": "ANISU_0001D4",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x0001d4",
+  "addr": "0x800e71d4",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001b8c",
+    "lo_off": "0x001b90",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｉ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06I.BIN"
+ },
+ {
+  "id": "ANISU_0001E4",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x0001e4",
+  "addr": "0x800e71e4",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001b9c",
+    "lo_off": "0x001ba0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｌ１．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06L1.BIN"
+ },
+ {
+  "id": "ANISU_0001F4",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x0001f4",
+  "addr": "0x800e71f4",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001f00",
+    "lo_off": "0x001f04",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ごきげんよう{half}、{kata}{full}アニス{hira}さん{nl}そして{half} {prince}{macro:00}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_000210",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x000210",
+  "addr": "0x800e7210",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001f14",
+    "lo_off": "0x001f18",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さっそくですが『楽園の小枝』を{nl}お渡し願えますかな？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_000234",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x000234",
+  "addr": "0x800e7234",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001f54",
+    "lo_off": "0x001f58",
+    "op": "addiu"
+   }
+  ],
+  "jp": "物わかりが{hsp}よくて{nl}たいへんけっこう！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_00024C",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x00024c",
+  "addr": "0x800e724c",
+  "raw_len": 36,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001f80",
+    "lo_off": "0x001f84",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}アニス{hira}は『楽園の小枝』を{nl}{kata}ヒソップ{hira}に{hsp}手渡した{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_000274",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x000274",
+  "addr": "0x800e7274",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001fb0",
+    "lo_off": "0x001fb4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "たしかに",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_00027C",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x00027c",
+  "addr": "0x800e727c",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001fc4",
+    "lo_off": "0x001fc8",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x002208",
+    "lo_off": "0x00220c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ではこちらも{hsp}約束どおり{nl}{kata}カエル{hira}さんを{hsp}解放しましょう",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_0002A0",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x0002a0",
+  "addr": "0x800e72a0",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001fd8",
+    "lo_off": "0x001fdc",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x002180",
+    "lo_off": "0x002184",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x002260",
+    "lo_off": "0x002264",
+    "op": "addiu"
+   }
+  ],
+  "jp": "では{hsp}さらば！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_0002A8",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x0002a8",
+  "addr": "0x800e72a8",
+  "raw_len": 39,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001f34",
+    "lo_off": "0x001f38",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おやおや{ellip}{hsp}いたしかたない{nl}腕ずくで{hsp}ちょうだい{nl}いたさねば{hsp}なりませんかな",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_0002D0",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x0002d0",
+  "addr": "0x800e72d0",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0020f4",
+    "lo_off": "0x0020f8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ヒソップ{hira}は{nl}『楽園の小枝』を{nl}{kata}アニス{hira}から{hsp}奪った∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_0002F8",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x0002f8",
+  "addr": "0x800e72f8",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00216c",
+    "lo_off": "0x002170",
+    "op": "addiu"
+   }
+  ],
+  "jp": "やりますな{half}、{prince}{macro:00}{nl}{full}この借りは{hsp}いずれ{nl}お返し致しますよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_00031C",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x00031c",
+  "addr": "0x800e731c",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0021f4",
+    "lo_off": "0x0021f8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "確かに「楽園の小枝」は{nl}いただきましたよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_000338",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x000338",
+  "addr": "0x800e7338",
+  "raw_len": 36,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002230",
+    "lo_off": "0x002234",
+    "op": "addiu"
+   }
+  ],
+  "jp": "やりますな{half}、{prince}{macro:00}、{nl}{full}この決着は{hsp}次の機会に{nl}つけましょう",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_000360",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x000360",
+  "addr": "0x800e7360",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0022ac",
+    "lo_off": "0x0022b0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "今は{hsp}あなたがたに{nl}とくに用事は{hsp}ございませんが{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_000380",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x000380",
+  "addr": "0x800e7380",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0022c0",
+    "lo_off": "0x0022c4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "もしも腕比べがお望みなら{hsp}男として{nl}受けて立たねば{hsp}なりませんな",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_0003A8",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x0003a8",
+  "addr": "0x800e73a8",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002300",
+    "lo_off": "0x002304",
+    "op": "addiu"
+   }
+  ],
+  "jp": "いざ！{nl}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_0003B0",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x0003b0",
+  "addr": "0x800e73b0",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0022e0",
+    "lo_off": "0x0022e4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "では{hsp}あちらで{nl}楽しい{kata}デート{hira}の続きを{hsp}どうぞ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_0003CC",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x0003cc",
+  "addr": "0x800e73cc",
+  "raw_len": 65,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00234c",
+    "lo_off": "0x002350",
+    "op": "addiu"
+   }
+  ],
+  "jp": "結局{hsp}取引には失敗したが{half}、{full}これ以上{nl}関係のない娘さんを{hsp}苦しめるのは{nl}私の{kata}モットー{hira}に{hsp}反する{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_000410",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x000410",
+  "addr": "0x800e7410",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002360",
+    "lo_off": "0x002364",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そうそう{ellip}{nl}{kata}キミ{hira}にもお詫びを{hsp}しておこう",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_000428",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x000428",
+  "addr": "0x800e7428",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002374",
+    "lo_off": "0x002378",
+    "op": "addiu"
+   }
+  ],
+  "jp": "長い間{hsp}狭いところへ{nl}閉じ込めて{hsp}悪かったね{ellip}{nl}許せよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_00044C",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x00044c",
+  "addr": "0x800e744c",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002388",
+    "lo_off": "0x00238c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さあ{hsp}どこへでも行きたまえ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_00045C",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x00045c",
+  "addr": "0x800e745c",
+  "raw_len": 64,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0023e4",
+    "lo_off": "0x0023e8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おや？{hsp}やっと薬の効果が切れたかな？{nl}まったく{half}、{kata}{full}カモミール{hira}の{kata}ヤツ{hira}には{nl}いつも驚かされますよ{half}、{kata}{full}アハハハ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_0004A0",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x0004a0",
+  "addr": "0x800e74a0",
+  "raw_len": 65,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0023f8",
+    "lo_off": "0x0023fc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "いくら{hsp}人体実験がしたいからって{nl}実の父親の食事に{hsp}薬を混ぜますかね{nl}いい根性してますよ{half}、{kata}{full}アハハハ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_0004E4",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x0004e4",
+  "addr": "0x800e74e4",
+  "raw_len": 48,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00240c",
+    "lo_off": "0x002410",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ところで{hsp}私がお返しにかけた呪いは{nl}ちゃんと{hsp}{kata}カモミール{hira}の{kata}ヤツ{hira}に{nl}当りましたか？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_000518",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x000518",
+  "addr": "0x800e7518",
+  "raw_len": 69,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002420",
+    "lo_off": "0x002424",
+    "op": "addiu"
+   }
+  ],
+  "jp": "えっ？{hsp}はずれたの？{hsp}{kata}アニス{hira}って誰？{nl}こりゃ当分{half}、町{full}へは帰れませんな{nl}うーん{half}、困{full}った{half}、困{full}った{half}、{kata}{full}アハハハ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_000560",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x000560",
+  "addr": "0x800e7560",
+  "raw_len": 65,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00246c",
+    "lo_off": "0x002470",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おや？{hsp}やっと薬の効果が切れたかな？{nl}おっ！{hsp}{kata}カモミール{half}、元気{hira}{full}そうだな？{nl}今回はまいったぞ{half}、{kata}{full}アハハハ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_0005A4",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x0005a4",
+  "addr": "0x800e75a4",
+  "raw_len": 68,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002480",
+    "lo_off": "0x002484",
+    "op": "addiu"
+   }
+  ],
+  "jp": "いくら{hsp}人体実験がしたいからって{nl}父親の食事に{hsp}薬を混ぜるか{half}、普通{full}？{nl}いい根性しやがって{half}、{kata}{full}アハハハ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_0005EC",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x0005ec",
+  "addr": "0x800e75ec",
+  "raw_len": 57,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002494",
+    "lo_off": "0x002498",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ところで{hsp}私がお返しにかけた呪いは{nl}ちゃんと{hsp}おまえに当たったか？{nl}{kata}ケロケロ{hira}ってきただろ？{hsp}{kata}アハハハ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_000628",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x000628",
+  "addr": "0x800e7628",
+  "raw_len": 69,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0024a8",
+    "lo_off": "0x0024ac",
+    "op": "addiu"
+   }
+  ],
+  "jp": "えっ？{hsp}はずれたの？{hsp}{kata}アニス{hira}って誰？{nl}こりゃ当分{half}、町{full}へは帰れないなあ{nl}うーん{half}、困{full}った{half}、困{full}った{half}、{kata}{full}アハハハ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_000670",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x000670",
+  "addr": "0x800e7670",
+  "raw_len": 60,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0024bc",
+    "lo_off": "0x0024c0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "じゃ{hsp}私は少しの間{half}、旅{full}に出るから{half}、{nl}{kata}{full}ママ{hira}に「愛してるよ」って{nl}言っといて{half}、{kata}{full}アハハハハハハ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_0006B0",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x0006b0",
+  "addr": "0x800e76b0",
+  "raw_len": 60,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0024fc",
+    "lo_off": "0x002500",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}チコリ{ellip}{hsp}{hira}また{hsp}おまえか{half}!?{nl}理由{full}は知らんが{half}、秘宝集{full}めに傾ける{nl}情熱だけは{hsp}認めてやろう",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_0006F0",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x0006f0",
+  "addr": "0x800e76f0",
+  "raw_len": 40,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002510",
+    "lo_off": "0x002514",
+    "op": "addiu"
+   }
+  ],
+  "jp": "だが{hsp}いい加減{hsp}私の邪魔をするのを{nl}やめてくれないと{hsp}{kata}ケガ{hira}をするよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_00071C",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x00071c",
+  "addr": "0x800e771c",
+  "raw_len": 60,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002540",
+    "lo_off": "0x002544",
+    "op": "addiu"
+   }
+  ],
+  "jp": "罪のない女の子を{hsp}脅してまで{nl}お宝を集める{hsp}{kata}クソ野郎{hira}が{nl}聞いたふうな{kata}クチ{half}、{hira}{full}たたかないでよ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_00075C",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x00075c",
+  "addr": "0x800e775c",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002570",
+    "lo_off": "0x002574",
+    "op": "addiu"
+   }
+  ],
+  "jp": "確かに{kata}ナ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_000764",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x000764",
+  "addr": "0x800e7764",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002584",
+    "lo_off": "0x002588",
+    "op": "addiu"
+   }
+  ],
+  "jp": "しかし{hsp}こっちも今さら{nl}引き下がるわけには{hsp}いかないのだよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_000788",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x000788",
+  "addr": "0x800e7788",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002904",
+    "lo_off": "0x002908",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｄ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06D.BIN"
+ },
+ {
+  "id": "ANISU_000798",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x000798",
+  "addr": "0x800e7798",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002a6c",
+    "lo_off": "0x002a70",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ありがとうございました{nl}{prince}{macro:00}！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_0007AC",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x0007ac",
+  "addr": "0x800e77ac",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002a80",
+    "lo_off": "0x002a84",
+    "op": "addiu"
+   }
+  ],
+  "jp": "つまらないものですが{nl}せめてもの{hsp}お礼の気持ちです{nl}これを{hsp}お受け取りください",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "ANISU_0007DC",
+  "file": "MOD/ANISU.BIN",
+  "offset": "0x0007dc",
+  "addr": "0x800e77dc",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002aa4",
+    "lo_off": "0x002aa8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}アニス{hira}は「楽園の小枝」を{nl}{prince}{macro:01}に{hsp}手渡した{wait}",
+  "en": "",
+  "status": "todo"
+ }
+]

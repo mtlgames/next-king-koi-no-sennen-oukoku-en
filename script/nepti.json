@@ -1,0 +1,2878 @@
+[
+ {
+  "id": "NEPTI_000034",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000034",
+  "addr": "0x800e7034",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0015ec",
+    "lo_off": "0x0015f0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{cy:B6}{delay:00}{wait}か{delay:00}{page}か{delay:00}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_00008C",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x00008c",
+  "addr": "0x800e708c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002de4",
+    "lo_off": "0x002de8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "＝か＠",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0000D0",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0000d0",
+  "addr": "0x800e70d0",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002df8",
+    "lo_off": "0x002dfc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "：か＠",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000124",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000124",
+  "addr": "0x800e7124",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002e0c",
+    "lo_off": "0x002e10",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ｍか＠",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000148",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000148",
+  "addr": "0x800e7148",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002e20",
+    "lo_off": "0x002e24",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ｕか＠",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000190",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000190",
+  "addr": "0x800e7190",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001d9c",
+    "lo_off": "0x001da0",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x002348",
+    "lo_off": "0x00234c",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x00267c",
+    "lo_off": "0x002680",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x002ed8",
+    "lo_off": "0x002edc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ようこそ！{nl}海賊船{kata}ネプチョン号{hira}へ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0001A8",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0001a8",
+  "addr": "0x800e71a8",
+  "raw_len": 49,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001dcc",
+    "lo_off": "0x001dd0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "王様候補の{hsp}{macro:00}全員が{nl}お見えになると{hsp}聞きましてね{half}、{nl}失礼{full}のないように{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0001DC",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0001dc",
+  "addr": "0x800e71dc",
+  "raw_len": 50,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001e0c",
+    "lo_off": "0x001e10",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お世話係を{hsp}いつもの倍にして{nl}お待ちしておりましたよ{nl}さあ{hsp}存分に戦ってくださいまし",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000210",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000210",
+  "addr": "0x800e7210",
+  "raw_len": 53,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001e38",
+    "lo_off": "0x001e3c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "群がる海賊を{hsp}次から次へと{nl}ちぎっては投げる{hsp}正義の{macro:00}！{nl}うーむ{half}、{kata}{full}シビレ{hira}ますなあ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000248",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000248",
+  "addr": "0x800e7248",
+  "raw_len": 61,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001e90",
+    "lo_off": "0x001e94",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あっ{hsp}そうそう『王家の紋章』は{nl}私{half}、{kata}{full}タラゴン{hira}が{hsp}大切に{nl}お預かりしています{half}、{full}ご安心を！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000288",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000288",
+  "addr": "0x800e7288",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001ee0",
+    "lo_off": "0x001ee4",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x002490",
+    "lo_off": "0x002494",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0028e8",
+    "lo_off": "0x0028ec",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x003008",
+    "lo_off": "0x00300c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＮＥＰＴＩ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\NEPTI.BIN"
+ },
+ {
+  "id": "NEPTI_000298",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000298",
+  "addr": "0x800e7298",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001f58",
+    "lo_off": "0x001f5c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{c18}{hira}ー",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0002B8",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0002b8",
+  "addr": "0x800e72b8",
+  "raw_len": 1,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0020e0",
+    "lo_off": "0x0020e4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "た",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0002C8",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0002c8",
+  "addr": "0x800e72c8",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002378",
+    "lo_off": "0x00237c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "親愛なる{macro:00}たちを{hsp}お迎えする{nl}今回の趣向は{ellip}{nl}題して{ellip}∥",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0002F0",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0002f0",
+  "addr": "0x800e72f0",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00238c",
+    "lo_off": "0x002390",
+    "op": "addiu"
+   }
+  ],
+  "jp": "「本物は{hsp}誰だ{half}!?{full}」",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000300",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000300",
+  "addr": "0x800e7300",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0023a0",
+    "lo_off": "0x0023a4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私{half}、{kata}{full}タラゴン{hsp}{hira}そっくりに変装させた{nl}部下を{hsp}あちこちに配置しました",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000330",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000330",
+  "addr": "0x800e7330",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0023f0",
+    "lo_off": "0x0023f4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "もちろん『黄金の{kata}バラ』{hira}を{nl}持っているのは{hsp}本物の私だけ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000358",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000358",
+  "addr": "0x800e7358",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002404",
+    "lo_off": "0x002408",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ではさっそく{nl}{kata}ゲーム{hira}を{hsp}始めましょう！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000370",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000370",
+  "addr": "0x800e7370",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002440",
+    "lo_off": "0x002444",
+    "op": "addiu"
+   }
+  ],
+  "jp": "「本物は{hsp}誰だあああ{half}!?{full}」",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000384",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000384",
+  "addr": "0x800e7384",
+  "raw_len": 1,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002504",
+    "lo_off": "0x002508",
+    "op": "addiu"
+   }
+  ],
+  "jp": "み",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_00039C",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x00039c",
+  "addr": "0x800e739c",
+  "raw_len": 59,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0026d4",
+    "lo_off": "0x0026d8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "たかがお宝ひとつ{hsp}取り戻すために{nl}毎度毎度{half}、{macro:01}{full}みずからのご出陣{nl}まことに{hsp}ご苦労様です！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0003D8",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0003d8",
+  "addr": "0x800e73d8",
+  "raw_len": 66,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002714",
+    "lo_off": "0x002718",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さて今回は{hsp}秘密兵器の登場です！{nl}用心棒界の{hsp}{kata}リーサルウエポン！{nl}泣{hira}く子もだまる{hsp}人間凶器！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_00041C",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x00041c",
+  "addr": "0x800e741c",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002740",
+    "lo_off": "0x002744",
+    "op": "addiu"
+   }
+  ],
+  "jp": "万雷の拍手で{hsp}お迎えください！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000434",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000434",
+  "addr": "0x800e7434",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002754",
+    "lo_off": "0x002758",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}アシタバ先生{half}、{hira}{full}はりきってどーぞ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_00044C",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x00044c",
+  "addr": "0x800e744c",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0027d0",
+    "lo_off": "0x0027d4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｆ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08F.BIN"
+ },
+ {
+  "id": "NEPTI_00045C",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x00045c",
+  "addr": "0x800e745c",
+  "raw_len": 54,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002f10",
+    "lo_off": "0x002f14",
+    "op": "addiu"
+   }
+  ],
+  "jp": "過去三回の戦いで{hsp}{macro:00}たちの{nl}比類なきお力は{hsp}骨身に染みて{nl}思い知ってございます{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000494",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000494",
+  "addr": "0x800e7494",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002f24",
+    "lo_off": "0x002f28",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ですから{hsp}今回は{nl}{kata}ムダ{hira}な抵抗は{hsp}いたしません",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0004B4",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0004b4",
+  "addr": "0x800e74b4",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002f38",
+    "lo_off": "0x002f3c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "降参[82][CC]証[82][B5][82][C9]　[82][D9][82][EA]、[82][B1][82][CC]通[82][E8][81][49]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0004D4",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0004d4",
+  "addr": "0x800e74d4",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002f98",
+    "lo_off": "0x002f9c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "『竜のぬいぐるみ』は{nl}碓かに{hsp}お返ししましたぞ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0004F4",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0004f4",
+  "addr": "0x800e74f4",
+  "raw_len": 61,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002fac",
+    "lo_off": "0x002fb0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さて日曜までは{hsp}四日もありますなあ{nl}最後の最後に「竜のぬいぐるみ」を{nl}持っているのは{hsp}どなたでしょう？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000534",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000534",
+  "addr": "0x800e7534",
+  "raw_len": 66,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002fc0",
+    "lo_off": "0x002fc4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "血で血を洗う{hsp}骨肉の兄弟{kata}バトル！{nl}{hira}いやいや{half}、見世物{full}としては{hsp}これ以上{nl}楽しいものは{hsp}ございません！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000584",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000584",
+  "addr": "0x800e7584",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003a40",
+    "lo_off": "0x003a44",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x003d78",
+    "lo_off": "0x003d7c",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0041ec",
+    "lo_off": "0x0041f0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}カ{cx:00}{suppress}[B6]{cx:00}{kata}[B6]{cx:00}{suppress}[B6]{cx:00}{half}か{delay:00}{full}カ{delay:00}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0005A0",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0005a0",
+  "addr": "0x800e75a0",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0042d4",
+    "lo_off": "0x0042d8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{choice}か{cx:00}{cx:B6}{full}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0005AC",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0005ac",
+  "addr": "0x800e75ac",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003598",
+    "lo_off": "0x00359c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{cy:B6}{delay:00}{wait}か{delay:00}{page}か{delay:00}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000604",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000604",
+  "addr": "0x800e7604",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0036ec",
+    "lo_off": "0x0036f0",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x003c88",
+    "lo_off": "0x003c8c",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0047c0",
+    "lo_off": "0x0047c4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{c17}か{full}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000614",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000614",
+  "addr": "0x800e7614",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004354",
+    "lo_off": "0x004358",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{c1a}か{full}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000620",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000620",
+  "addr": "0x800e7620",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004468",
+    "lo_off": "0x00446c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{c1c}か{full}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000630",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000630",
+  "addr": "0x800e7630",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004114",
+    "lo_off": "0x004118",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{macro:B6}{cx:00}！か{cx:00}　か{cx:00}！か{cx:00}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000644",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000644",
+  "addr": "0x800e7644",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003898",
+    "lo_off": "0x00389c",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x003f5c",
+    "lo_off": "0x003f60",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0049e4",
+    "lo_off": "0x0049e8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "％か{full}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000658",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000658",
+  "addr": "0x800e7658",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004b24",
+    "lo_off": "0x004b28",
+    "op": "addiu"
+   }
+  ],
+  "jp": "（か２",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000698",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000698",
+  "addr": "0x800e7698",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003164",
+    "lo_off": "0x003168",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x00382c",
+    "lo_off": "0x003830",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x003ef0",
+    "lo_off": "0x003ef4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｇ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06G.BIN"
+ },
+ {
+  "id": "NEPTI_0006A8",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0006a8",
+  "addr": "0x800e76a8",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00318c",
+    "lo_off": "0x003190",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:01}{half}、{nl}来{full}てくれて{hsp}ありがとう！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0006C0",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0006c0",
+  "addr": "0x800e76c0",
+  "raw_len": 55,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0031a8",
+    "lo_off": "0x0031ac",
+    "op": "addiu"
+   }
+  ],
+  "jp": "でもまだ{kata}ロープ{hira}を{hsp}ほどいちゃ{kata}ダーメ{nl}{hira}だって{hsp}簡単に{kata}ヒロイン{hira}が{nl}助かっちゃ{hsp}つまんないじゃん！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0006F8",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0006f8",
+  "addr": "0x800e76f8",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0032c8",
+    "lo_off": "0x0032cc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:01}は{nl}{kata}サフラン{hira}に{nl}何ごとか頼まれた{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000714",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000714",
+  "addr": "0x800e7714",
+  "raw_len": 51,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003548",
+    "lo_off": "0x00354c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "これはこれは{half}、{macro:00}{full}たち{nl}わが{kata}ネプチョン号{hira}の{hsp}{kata}パーティ{hira}へ{nl}ようこそおいで{hsp}くださいました！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000748",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000748",
+  "addr": "0x800e7748",
+  "raw_len": 54,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00355c",
+    "lo_off": "0x003560",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さっそくですが{half}、招待状{full}でお約束した{nl}皆さんおなじみの{hsp}あの方を{nl}ご紹介いたしましょう！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000780",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000780",
+  "addr": "0x800e7780",
+  "raw_len": 67,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003570",
+    "lo_off": "0x003574",
+    "op": "addiu"
+   }
+  ],
+  "jp": "盛大なる拍手で{hsp}お迎えください！{nl}超有名{kata}スーパー{half}・{full}スタア{hira}にして{half}、{nl}{full}この{kata}パーティ{hira}の{hsp}真の主催者！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0007C4",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0007c4",
+  "addr": "0x800e77c4",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0035c4",
+    "lo_off": "0x0035c8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "半魚人界の{hsp}若き{kata}プリンス！{nl}{hira}われらが{hsp}{kata}ニゲラ{macro:01}！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0007E8",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0007e8",
+  "addr": "0x800e77e8",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00361c",
+    "lo_off": "0x003620",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x003bf4",
+    "lo_off": "0x003bf8",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0040ac",
+    "lo_off": "0x0040b0",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x004d10",
+    "lo_off": "0x004d14",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｏ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06O.BIN"
+ },
+ {
+  "id": "NEPTI_0007F8",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0007f8",
+  "addr": "0x800e77f8",
+  "raw_len": 59,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00371c",
+    "lo_off": "0x003720",
+    "op": "addiu"
+   }
+  ],
+  "jp": "いやあ{half}、{full}どーも{hsp}ども{hsp}ども{hsp}ども{nl}みんなぁ{half}、元気{full}だったかな？{nl}私が{hsp}半魚人界の若き{kata}プリンス！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000834",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000834",
+  "addr": "0x800e7834",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003730",
+    "lo_off": "0x003734",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ニゲラ{macro:01}{hira}であーる！{nl}{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000854",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000854",
+  "addr": "0x800e7854",
+  "raw_len": 78,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003744",
+    "lo_off": "0x003748",
+    "op": "addiu"
+   }
+  ],
+  "jp": "何を隠そう{half}、{kata}{full}タラゴン船長以下{half}、{nl}海賊全員{hira}{full}が{hsp}私の手下なのであーる！{nl}な{half}、{full}な{half}、{full}な{half}、{full}そうだろ{half}、{kata}{full}タラゴン？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0008A4",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0008a4",
+  "addr": "0x800e78a4",
+  "raw_len": 56,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003790",
+    "lo_off": "0x003794",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さよう{half}、頭{full}がよくて{hsp}お金持ちの{nl}{kata}ニゲラ{macro:00}{hira}に{hsp}お仕えできて{nl}これ以上の幸せは{hsp}ございません",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0008E0",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0008e0",
+  "addr": "0x800e78e0",
+  "raw_len": 60,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003854",
+    "lo_off": "0x003858",
+    "op": "addiu"
+   }
+  ],
+  "jp": "長い前置きは{hsp}客が引いちゃうわよ！{nl}そんなこと{half}、{kata}{full}ゲーム{ellip}{hsp}{hira}じゃなくて{nl}{kata}パーティ{hira}の{hsp}常識でしょ？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000920",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000920",
+  "addr": "0x800e7920",
+  "raw_len": 65,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003870",
+    "lo_off": "0x003874",
+    "op": "addiu"
+   }
+  ],
+  "jp": "せっかく{hsp}捕らわれの{kata}ヒロイン{hira}を{nl}正義の味方が{hsp}救出に来たんだから！{nl}私が{hsp}{kata}フンイキ盛{hira}り上げてあげるわ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000964",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000964",
+  "addr": "0x800e7964",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0038bc",
+    "lo_off": "0x0038c0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "「きゃああああああ！{hsp}あ[7E][7E][7E]れ！{nl}　助けてえええ{half}、{macro:00}∥∥!{full}」",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_00098C",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x00098c",
+  "addr": "0x800e798c",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0038f0",
+    "lo_off": "0x0038f4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{ellip}てな感じかしらね",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000998",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000998",
+  "addr": "0x800e7998",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003998",
+    "lo_off": "0x00399c",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x003bac",
+    "lo_off": "0x003bb0",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x004064",
+    "lo_off": "0x004068",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x004624",
+    "lo_off": "0x004628",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x004cc8",
+    "lo_off": "0x004ccc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＮＥＰＴＩ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\NEPTI.BIN"
+ },
+ {
+  "id": "NEPTI_0009A8",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0009a8",
+  "addr": "0x800e79a8",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003a64",
+    "lo_off": "0x003a68",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{ellip}ところで{half}、{nl}例{full}の誘拐と{hsp}今回分の{nl}報酬の件ですが{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0009D0",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0009d0",
+  "addr": "0x800e79d0",
+  "raw_len": 47,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003a94",
+    "lo_off": "0x003a98",
+    "op": "addiu"
+   }
+  ],
+  "jp": "見積り見たよ{ellip}{nl}{kata}コミコミ{hira}で{hsp}三万{kata}ゴールド{nl}ポッキリ{hira}とは{hsp}破格の安さだな",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000A00",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000a00",
+  "addr": "0x800e7a00",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003ac0",
+    "lo_off": "0x003ac4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "まいど{hsp}あり！{nl}さすがは{hsp}半魚人界の{kata}プリンス{nl}ニゲラ{macro:01}！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000A24",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000a24",
+  "addr": "0x800e7a24",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003ad4",
+    "lo_off": "0x003ad8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "よっ！{hsp}太っ腹！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000A30",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000a30",
+  "addr": "0x800e7a30",
+  "raw_len": 39,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003cb0",
+    "lo_off": "0x003cb4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "人間{macro:01}の諸君！{nl}{kata}パーティ{hira}は{half}、{nl}楽{full}しんで{hsp}もらっているかな？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000A58",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000a58",
+  "addr": "0x800e7a58",
+  "raw_len": 54,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003cc4",
+    "lo_off": "0x003cc8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "海賊のおかわりは{hsp}いくらでもある{nl}遠慮なく{hsp}戦ってくれたまえ！{nl}{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000A90",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000a90",
+  "addr": "0x800e7a90",
+  "raw_len": 39,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003d3c",
+    "lo_off": "0x003d40",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ニゲラ{macro:00}{half}、{hira}{full}その件につきまして{nl}火急の{hsp}ご相談がありまして{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000AB8",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000ab8",
+  "addr": "0x800e7ab8",
+  "raw_len": 60,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003d50",
+    "lo_off": "0x003d54",
+    "op": "addiu"
+   }
+  ],
+  "jp": "予想より{hsp}{macro:01}たちの抵抗が大きく{half}、{nl}{full}こちらに{kata}ケガ人{hira}も{hsp}続出しています{nl}ここで{hsp}何とかしないと{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000AF8",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000af8",
+  "addr": "0x800e7af8",
+  "raw_len": 39,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003d9c",
+    "lo_off": "0x003da0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そこで{hsp}{kata}ニゲラ{macro:00}{hira}の偉大なお力を{nl}少々{hsp}お借りしたいのですが{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000B20",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000b20",
+  "addr": "0x800e7b20",
+  "raw_len": 43,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003db0",
+    "lo_off": "0x003db4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "部下の士気を{hsp}向上するために{nl}追加料金で{hsp}あと十万{kata}ゴールド！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000B4C",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000b4c",
+  "addr": "0x800e7b4c",
+  "raw_len": 60,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003dc4",
+    "lo_off": "0x003dc8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "これ以上の追加料金は{nl}神明に誓って{hsp}一切いただきません！{nl}今回は{hsp}面倒みてやってくださいよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000B8C",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000b8c",
+  "addr": "0x800e7b8c",
+  "raw_len": 42,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003df4",
+    "lo_off": "0x003df8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "商売がうまいな{half}、船長{full}！{nl}いいだろう！{nl}でも{hsp}本当に今回だけだ{kata}ゾ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000BB8",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000bb8",
+  "addr": "0x800e7bb8",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003e1c",
+    "lo_off": "0x003e20",
+    "op": "addiu"
+   }
+  ],
+  "jp": "「商売人は{half}、信用{full}が命！」{nl}この私を{hsp}信じてくださいよ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000BE0",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000be0",
+  "addr": "0x800e7be0",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003e30",
+    "lo_off": "0x003e34",
+    "op": "addiu"
+   }
+  ],
+  "jp": "それにしても{hsp}さすがは{nl}半魚人界の{hsp}若き{kata}プリンス{nl}ニゲラ{macro:00}！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000C08",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000c08",
+  "addr": "0x800e7c08",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003e44",
+    "lo_off": "0x003e48",
+    "op": "addiu"
+   }
+  ],
+  "jp": "よっ！{hsp}大統領！{nl}{kata}ニク{hira}い{half}、{kata}{full}ニク{hira}いね！{hsp}この色男！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000C2C",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000c2c",
+  "addr": "0x800e7c2c",
+  "raw_len": 59,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003f18",
+    "lo_off": "0x003f1c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "まーた{half}、{kata}{full}ゴチャゴチャ{hira}やってる！{nl}むさ苦しい男ふたりの{hsp}漫才なんて{nl}今どき{hsp}笑いとれないんだってば！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000C68",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000c68",
+  "addr": "0x800e7c68",
+  "raw_len": 63,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003f34",
+    "lo_off": "0x003f38",
+    "op": "addiu"
+   }
+  ],
+  "jp": "正義の{macro:00}が{hsp}悪党の手から{nl}お姫様を{hsp}奪い返す{kata}シーン{hira}なんだから{nl}私の{kata}セリフ{hira}は{half}、{full}こうでなくちゃ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000CA8",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000ca8",
+  "addr": "0x800e7ca8",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003f80",
+    "lo_off": "0x003f84",
+    "op": "addiu"
+   }
+  ],
+  "jp": "「きゃああああああ！{hsp}だめよ！{nl}　来ないで！{hsp}{macro:00}あああ！{nl}　これは{hsp}{kata}ワナ{hira}よ∥」",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000CD8",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000cd8",
+  "addr": "0x800e7cd8",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003fb4",
+    "lo_off": "0x003fb8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "なんちゃって",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000CE0",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000ce0",
+  "addr": "0x800e7ce0",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00423c",
+    "lo_off": "0x004240",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ニゲラ{macro:00}{half}、{nl}明日{hira}{full}は{hsp}日曜日でございますね",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000D00",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000d00",
+  "addr": "0x800e7d00",
+  "raw_len": 54,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004250",
+    "lo_off": "0x004254",
+    "op": "addiu"
+   }
+  ],
+  "jp": "申し分けないのですが{half}、{nl}休日出勤{full}の{hsp}特別手当てを{nl}前金で{hsp}いただきたいのですが{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000D38",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000d38",
+  "addr": "0x800e7d38",
+  "raw_len": 47,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004280",
+    "lo_off": "0x004284",
+    "op": "addiu"
+   }
+  ],
+  "jp": "またか？{hsp}わかったよ！{nl}払やあいいんだろ？{hsp}払やあ！{nl}で{half}、{full}いくらだ？{hsp}二十万か？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000D68",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000d68",
+  "addr": "0x800e7d68",
+  "raw_len": 47,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0042ac",
+    "lo_off": "0x0042b0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さすがは{hsp}半魚人界の{kata}プリンス{nl}ニゲラ{macro:00}！{nl}{hira}ご冗談にも{hsp}気品がおありですな",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000D98",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000d98",
+  "addr": "0x800e7d98",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0042f8",
+    "lo_off": "0x0042fc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ワハハハハハハ{ellip}{nl}ワハハハハハハ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000DAC",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000dac",
+  "addr": "0x800e7dac",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004378",
+    "lo_off": "0x00437c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}{nl}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000DD0",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000dd0",
+  "addr": "0x800e7dd0",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0043c4",
+    "lo_off": "0x0043c8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ワハハハハハハ{ellip}{nl}ワハハハハハハ{ellip}{nl}百万ゴールド{hsp}{hira}ちょうだい！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000DF4",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000df4",
+  "addr": "0x800e7df4",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004430",
+    "lo_off": "0x004434",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}{nl}ヒャヒャ{half}、{full}ヒャ{half}、{full}ヒャクマン{half}!?{nl}百万{full}ゴールド{hira}だあ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000E2C",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000e2c",
+  "addr": "0x800e7e2c",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004450",
+    "lo_off": "0x004454",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x00466c",
+    "lo_off": "0x004670",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｋ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08K.BIN"
+ },
+ {
+  "id": "NEPTI_000E3C",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000e3c",
+  "addr": "0x800e7e3c",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00448c",
+    "lo_off": "0x004490",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そ{half}、{full}そんな金{hsp}払えるか！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000E50",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000e50",
+  "addr": "0x800e7e50",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0044b8",
+    "lo_off": "0x0044bc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "それは{hsp}残念ですなあ{nl}じゃ{hsp}契約は終了ということで{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000E74",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000e74",
+  "addr": "0x800e7e74",
+  "raw_len": 62,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0044cc",
+    "lo_off": "0x0044d0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "明日から{hsp}俺たちゃいねぇがよ{nl}船のほうは{hsp}自由に使っていい{kata}ゼ！{nl}使用料{hira}は{hsp}{kata}サービス{hira}しといてやるよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000EB4",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000eb4",
+  "addr": "0x800e7eb4",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0044e0",
+    "lo_off": "0x0044e4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "これにこりずに{hsp}またいつでも{nl}お気軽に{hsp}ご利用ください",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000ED4",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000ed4",
+  "addr": "0x800e7ed4",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0044f4",
+    "lo_off": "0x0044f8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ただし{half}、{full}お金のある時にな！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000EE8",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000ee8",
+  "addr": "0x800e7ee8",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004530",
+    "lo_off": "0x004534",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ちょ{half}、{full}ちょ{half}、{full}ちょっと{hsp}待て！{hsp}こら！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000F00",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000f00",
+  "addr": "0x800e7f00",
+  "raw_len": 65,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004858",
+    "lo_off": "0x00485c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私は{half}、姫様{full}の危機を{hsp}知るやいなや{nl}単身で{hsp}この船に乗り込み{nl}千人の凶悪な海賊どもと{hsp}戦った",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000F44",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000f44",
+  "addr": "0x800e7f44",
+  "raw_len": 62,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00486c",
+    "lo_off": "0x004870",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}キサマ{hira}たちが来たのは{half}、私{full}が{nl}ちょうど{hsp}九百九十人目を倒して{nl}疲労が{hsp}{kata}ピーク{hira}に達した時だ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000F84",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000f84",
+  "addr": "0x800e7f84",
+  "raw_len": 56,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004880",
+    "lo_off": "0x004884",
+    "op": "addiu"
+   }
+  ],
+  "jp": "英雄の疲れに{hsp}つけこむとは{half}、{nl}人間{full}とは{hsp}なーんと卑劣で小ずるい{nl}生き物なのだろうか{half}!?",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_000FC0",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x000fc0",
+  "addr": "0x800e7fc0",
+  "raw_len": 62,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004894",
+    "lo_off": "0x004898",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x00492c",
+    "lo_off": "0x004930",
+    "op": "addiu"
+   }
+  ],
+  "jp": "今回の一件で{hsp}いくら世間知らずの{nl}人魚の姫様も{hsp}人間の正体に{nl}お気づきに{hsp}なられたであろうよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_001000",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x001000",
+  "addr": "0x800e8000",
+  "raw_len": 57,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0048a8",
+    "lo_off": "0x0048ac",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x004940",
+    "lo_off": "0x004944",
+    "op": "addiu"
+   }
+  ],
+  "jp": "絶望された姫様は{hsp}みずからの手で{nl}きっと人間の町を{hsp}海の底へ{nl}沈めてしまうに{hsp}ちがいないわ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_00103C",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x00103c",
+  "addr": "0x800e803c",
+  "raw_len": 60,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0048f0",
+    "lo_off": "0x0048f4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "男らしく正々堂々の{hsp}勝負で{nl}決着をつけようと{half}、{full}わざわざ{nl}手下の海賊を{hsp}引き上げたのに{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_00107C",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x00107c",
+  "addr": "0x800e807c",
+  "raw_len": 49,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004904",
+    "lo_off": "0x004908",
+    "op": "addiu"
+   }
+  ],
+  "jp": "四人掛かりで{hsp}私に{nl}傷ひとつ{half}、{full}つけられぬとはねぇ{nl}{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0010B0",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0010b0",
+  "addr": "0x800e80b0",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004918",
+    "lo_off": "0x00491c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "人間とは{half}、{full}なーんと臆病で弱虫で{nl}{kata}ヘナチョコ{hira}な{hsp}生き物なのだろう{half}!?",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0010E0",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0010e0",
+  "addr": "0x800e80e0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0049c4",
+    "lo_off": "0x0049c8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｍ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06M.BIN"
+ },
+ {
+  "id": "NEPTI_0010F0",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0010f0",
+  "addr": "0x800e80f0",
+  "raw_len": 39,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004a0c",
+    "lo_off": "0x004a10",
+    "op": "addiu"
+   }
+  ],
+  "jp": "いい加減な{kata}コト{half}、{hira}{full}ほざかないでよ！{nl}私{half}、{full}そんなことしないわよ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_001120",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x001120",
+  "addr": "0x800e8120",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004a78",
+    "lo_off": "0x004a7c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｄ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08D.BIN"
+ },
+ {
+  "id": "NEPTI_001130",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x001130",
+  "addr": "0x800e8130",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004a8c",
+    "lo_off": "0x004a90",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あっちゃ{ellip}∥",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_001138",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x001138",
+  "addr": "0x800e8138",
+  "raw_len": 43,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004aa8",
+    "lo_off": "0x004aac",
+    "op": "addiu"
+   }
+  ],
+  "jp": "しないわよ{half}、{full}じゃなくて{kata}サ{nl}{hira}しないんじゃ{hsp}ないかなーって{nl}思ったりなんかして{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_001164",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x001164",
+  "addr": "0x800e8164",
+  "raw_len": 57,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004ac4",
+    "lo_off": "0x004ac8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ほ{half}、{full}ほら{half}、人魚姫{full}って心が優しくって{nl}{kata}チョー無口{hira}な{hsp}女の子って感じ{kata}ィ{ellip}{nl}{hira}しない？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0011A0",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0011a0",
+  "addr": "0x800e81a0",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004ad8",
+    "lo_off": "0x004adc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "今さら{ellip}{hsp}しませんか{nl}やっぱりね{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0011B4",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0011b4",
+  "addr": "0x800e81b4",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004af4",
+    "lo_off": "0x004af8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{ellip}てことで{half}、皆{full}さんごきげんよう！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0011C8",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0011c8",
+  "addr": "0x800e81c8",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004c14",
+    "lo_off": "0x004c18",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お待ちください！{hsp}{kata}サフラン姫様{hira}あ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_001214",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x001214",
+  "addr": "0x800e8214",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00564c",
+    "lo_off": "0x005650",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{cy:B6}{delay:00}{wait}か{delay:00}{page}か{delay:00}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_001238",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x001238",
+  "addr": "0x800e8238",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0057e8",
+    "lo_off": "0x0057ec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{c10:B6}{cy:00}{int:B6}{cy:00}{str}か{cy:00}{idxint:B6}{cy:00}{c14}か{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_001254",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x001254",
+  "addr": "0x800e8254",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005848",
+    "lo_off": "0x00584c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}か{full}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_00126C",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x00126c",
+  "addr": "0x800e826c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0055d0",
+    "lo_off": "0x0055d4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "”か{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_001294",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x001294",
+  "addr": "0x800e8294",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005404",
+    "lo_off": "0x005408",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お父ちゃん！{nl}会いたかったよ！{nl}あたしのこと{half}、{full}わかる？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0012B4",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0012b4",
+  "addr": "0x800e82b4",
+  "raw_len": 40,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00544c",
+    "lo_off": "0x005450",
+    "op": "addiu"
+   }
+  ],
+  "jp": "なにっ{half}!?{nl}{full}も{half}、{full}もしかして{hsp}{kata}ジンジャー{hira}なのか？{nl}大きくなったなあ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0012E0",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0012e0",
+  "addr": "0x800e82e0",
+  "raw_len": 57,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00559c",
+    "lo_off": "0x0055a0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私が{kata}バクチ{hira}に{hsp}手を出したばかりに{nl}お母ちゃんと{hsp}おまえには{nl}本当に苦労をかけるな{half}、{full}すまん！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_00131C",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x00131c",
+  "addr": "0x800e831c",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0055b0",
+    "lo_off": "0x0055b4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "いつか大金を{hsp}つかんだら{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_00132C",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x00132c",
+  "addr": "0x800e832c",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005600",
+    "lo_off": "0x005604",
+    "op": "addiu"
+   }
+  ],
+  "jp": "もういいのよ！{hsp}お父ちゃん！{nl}そのことなら{hsp}もういいの！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_00134C",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x00134c",
+  "addr": "0x800e834c",
+  "raw_len": 42,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005614",
+    "lo_off": "0x005618",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ここに{hsp}いらっしゃる{nl}{macro:00}たちの{hsp}おかげで{nl}借金返済の{kata}メド{hira}は{hsp}ついたのよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_001378",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x001378",
+  "addr": "0x800e8378",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005670",
+    "lo_off": "0x005674",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おおおおお！{hsp}神よ！{nl}優しい娘を{hsp}授けてくださったことを{nl}心から{hsp}感謝します！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0013A8",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0013a8",
+  "addr": "0x800e83a8",
+  "raw_len": 49,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0056b8",
+    "lo_off": "0x0056bc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "これで{hsp}しがない海賊稼業から{nl}やっと{hsp}足を洗える∥{nl}そうだな{half}、{kata}{full}ジンジャー{half}!?",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0013DC",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0013dc",
+  "addr": "0x800e83dc",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005700",
+    "lo_off": "0x005704",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ちがうよ{half}、{full}お父ちゃん！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0013EC",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0013ec",
+  "addr": "0x800e83ec",
+  "raw_len": 43,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005714",
+    "lo_off": "0x005718",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お父ちゃんの{hsp}借金は{nl}あたしに{hsp}移ったの{nl}今日は{hsp}それを伝えに来ただけ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_001418",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x001418",
+  "addr": "0x800e8418",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005740",
+    "lo_off": "0x005744",
+    "op": "addiu"
+   }
+  ],
+  "jp": "親子だから{hsp}利子は安くしとくよ{nl}そうね{half}、年利{idxint:00}{full}％でいいよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_001440",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x001440",
+  "addr": "0x800e8440",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0057a4",
+    "lo_off": "0x0057a8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ１２Ａ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M12A.BIN"
+ },
+ {
+  "id": "NEPTI_001450",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x001450",
+  "addr": "0x800e8450",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00580c",
+    "lo_off": "0x005810",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おおおおお{ellip}{hsp}神よ{ellip}{nl}優しい娘を{hsp}授けてくださったことを{nl}心から感謝します{ellip}{hsp}{kata}トホホホ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_001488",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x001488",
+  "addr": "0x800e8488",
+  "raw_len": 49,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0058dc",
+    "lo_off": "0x0058e0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "これからも{hsp}海賊でも何でもして{nl}一日でも早く{hsp}あたしに{nl}お金を{hsp}返してちょうだい！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0014BC",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0014bc",
+  "addr": "0x800e84bc",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0058f0",
+    "lo_off": "0x0058f4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "がんばってね{half}、{full}お父ちゃん！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0014D0",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0014d0",
+  "addr": "0x800e84d0",
+  "raw_len": 21,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005934",
+    "lo_off": "0x005938",
+    "op": "addiu"
+   }
+  ],
+  "jp": "[82][CD][82][A2]…　[82][AA][82][F1][82][CE][82][E8][82][DC][82][B7]…",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_0014E8",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0014e8",
+  "addr": "0x800e84e8",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0059b4",
+    "lo_off": "0x0059b8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＮＥＰＴＩ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\NEPTI.BIN"
+ },
+ {
+  "id": "NEPTI_0014F8",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x0014f8",
+  "addr": "0x800e84f8",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0059fc",
+    "lo_off": "0x005a00",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｋ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06K.BIN"
+ },
+ {
+  "id": "NEPTI_001508",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x001508",
+  "addr": "0x800e8508",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005bdc",
+    "lo_off": "0x005be0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}コワッパ{hira}め、かかってこい！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_001518",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x001518",
+  "addr": "0x800e8518",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005bec",
+    "lo_off": "0x005bf0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "刀の{kata}サビ{hira}に{hsp}してくれよう！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_00152C",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x00152c",
+  "addr": "0x800e852c",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005bfc",
+    "lo_off": "0x005c00",
+    "op": "addiu"
+   }
+  ],
+  "jp": "いざ{hsp}しょ[7E]ぶ！{hsp}しょ[7E]ぶ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "NEPTI_00153C",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x00153c",
+  "addr": "0x800e853c",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005cd4",
+    "lo_off": "0x005cd8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｋ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08K.BIN"
+ },
+ {
+  "id": "NEPTI_00154C",
+  "file": "MOD/NEPTI.BIN",
+  "offset": "0x00154c",
+  "addr": "0x800e854c",
+  "raw_len": 39,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005d78",
+    "lo_off": "0x005d7c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "降参、降参！{hsp}命ばかりはお助けを！{nl}もちろん{hsp}これはお返しします",
+  "en": "",
+  "status": "todo"
+ }
+]

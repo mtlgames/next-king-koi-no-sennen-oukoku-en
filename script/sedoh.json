@@ -1,0 +1,1865 @@
+[
+ {
+  "id": "SEDOH_000000",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000000",
+  "addr": "0x800e7000",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000fd0",
+    "lo_off": "0x000fd4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{hira}く{choice}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000038",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000038",
+  "addr": "0x800e7038",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000c48",
+    "lo_off": "0x000c4c",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0024c4",
+    "lo_off": "0x0024c8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{nl}く{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000044",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000044",
+  "addr": "0x800e7044",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001660",
+    "lo_off": "0x001664",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{c10:B8}{delay:00}{int:B8}{delay:00}{str}く{delay:00}{idxint:B8}{delay:00}{c14}く{delay:00}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_00005C",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x00005c",
+  "addr": "0x800e705c",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001da0",
+    "lo_off": "0x001da4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}く{delay:00}{c16:B8}{delay:00}{c17}く{delay:00}{c18}く{delay:00}{c19}く{delay:00}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000074",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000074",
+  "addr": "0x800e7074",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000ce4",
+    "lo_off": "0x000ce8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "！く{choice}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000084",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000084",
+  "addr": "0x800e7084",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000ecc",
+    "lo_off": "0x000ed0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｅ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08E.BIN"
+ },
+ {
+  "id": "SEDOH_0000B0",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0000b0",
+  "addr": "0x800e70b0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001738",
+    "lo_off": "0x00173c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｂ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08B.BIN"
+ },
+ {
+  "id": "SEDOH_0000C0",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0000c0",
+  "addr": "0x800e70c0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0017b8",
+    "lo_off": "0x0017bc",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0018cc",
+    "lo_off": "0x0018d0",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0019b8",
+    "lo_off": "0x0019bc",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x001acc",
+    "lo_off": "0x001ad0",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x001ca8",
+    "lo_off": "0x001cac",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｆ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08F.BIN"
+ },
+ {
+  "id": "SEDOH_0000D0",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0000d0",
+  "addr": "0x800e70d0",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0017e0",
+    "lo_off": "0x0017e4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そちらの{hsp}お嬢さんとは{half}、{nl}{full}いずこかで{hsp}お会いしましたかな？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_0000F4",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0000f4",
+  "addr": "0x800e70f4",
+  "raw_len": 59,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0017f4",
+    "lo_off": "0x0017f8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ククク{ellip}{hsp}{hira}さては{hsp}私とお嬢さんは{half}、{nl}前世{full}で心中した{hsp}恋人同士{nl}だったのやも{hsp}しれませんねぇ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000130",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000130",
+  "addr": "0x800e7130",
+  "raw_len": 45,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001808",
+    "lo_off": "0x00180c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "この世は{hsp}因果なことばかり{ellip}{nl}せめて{hsp}私が{kata}ピリオド{hira}を{nl}打ってさしあげましょう",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000160",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000160",
+  "addr": "0x800e7160",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001858",
+    "lo_off": "0x00185c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "待っていたのよ{half}、{kata}{full}コリアンダー{nl}寂{hira}しかったでしょ？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000180",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000180",
+  "addr": "0x800e7180",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00186c",
+    "lo_off": "0x001870",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さあ{hsp}そばにいらっしゃい{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000190",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000190",
+  "addr": "0x800e7190",
+  "raw_len": 39,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0018f4",
+    "lo_off": "0x0018f8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{ellip}ゆっくりと{hsp}あなたの血も{nl}吸ってさしあげましょう！{nl}{kata}アハハハハハハハ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_0001B8",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0001b8",
+  "addr": "0x800e71b8",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001944",
+    "lo_off": "0x001948",
+    "op": "addiu"
+   }
+  ],
+  "jp": "また来たのかい{half}、{kata}{full}コリアンダー？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_0001CC",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0001cc",
+  "addr": "0x800e71cc",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001958",
+    "lo_off": "0x00195c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "どうしても{hsp}私のことが{nl}忘れられないんだね？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_0001E8",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0001e8",
+  "addr": "0x800e71e8",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0019e0",
+    "lo_off": "0x0019e4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そうでしょう{half}、{kata}{full}コリアンダー？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_0001FC",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0001fc",
+  "addr": "0x800e71fc",
+  "raw_len": 50,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0019f4",
+    "lo_off": "0x0019f8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "この{kata}ベトニー男爵{hira}を{nl}ひと目でも見た女性は{hsp}生涯{nl}私を{hsp}忘れられなくなるのです",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000230",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000230",
+  "addr": "0x800e7230",
+  "raw_len": 45,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001a08",
+    "lo_off": "0x001a0c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "自分の気持ちに{hsp}素直に{nl}おなりなさい{half}、{kata}{full}コリアンダー！{nl}アハハハハハハハ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000260",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000260",
+  "addr": "0x800e7260",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001a58",
+    "lo_off": "0x001a5c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "どうして来るの{half}、{kata}{full}コリアンダー？{nl}{hira}そんなに{hsp}私に会いたいのかい？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000288",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000288",
+  "addr": "0x800e7288",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001a6c",
+    "lo_off": "0x001a70",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ああ{ellip}{hsp}そうなんだね",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000294",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000294",
+  "addr": "0x800e7294",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001af4",
+    "lo_off": "0x001af8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私も{hsp}あなたが好きですよ{nl}{kata}コリアンダー",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_0002AC",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0002ac",
+  "addr": "0x800e72ac",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001b08",
+    "lo_off": "0x001b0c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さあ望み通り{hsp}あなたも闇の一族に{nl}加えて{hsp}さしあげましょう{nl}{kata}アハハハハハハハ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_0002DC",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0002dc",
+  "addr": "0x800e72dc",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001bc8",
+    "lo_off": "0x001bcc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "失礼ですが{hsp}あなた方は{nl}{kata}コリアンダー{hira}の{hsp}お友だちですか？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000300",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000300",
+  "addr": "0x800e7300",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001bf8",
+    "lo_off": "0x001bfc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}コリアンダー{hira}に{hsp}お伝えください",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000314",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000314",
+  "addr": "0x800e7314",
+  "raw_len": 56,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001c0c",
+    "lo_off": "0x001c10",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ここには{hsp}{kata}ベトニー男爵{hira}という{nl}恐ろしい吸血鬼が{hsp}いるから{nl}絶対に{hsp}近づかないように{half}、{full}と",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000350",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000350",
+  "addr": "0x800e7350",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001c20",
+    "lo_off": "0x001c24",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お願いしましたよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_00035C",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x00035c",
+  "addr": "0x800e735c",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001c48",
+    "lo_off": "0x001c4c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "では{hsp}遠慮はいりませんね{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_00036C",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x00036c",
+  "addr": "0x800e736c",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001cd0",
+    "lo_off": "0x001cd4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あなた方は{hsp}幸せですよ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_00037C",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x00037c",
+  "addr": "0x800e737c",
+  "raw_len": 41,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001ce4",
+    "lo_off": "0x001ce8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "この{kata}ベトニー男爵{hira}に{nl}血を{hsp}吸ってもらえるなんてね{nl}{kata}アハハハハハハハ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_0003A8",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0003a8",
+  "addr": "0x800e73a8",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001d2c",
+    "lo_off": "0x001d30",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ぐああああ{ellip}{nl}私に従えば{ellip}{hsp}永遠の命が{ellip}{nl}得られたものを{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_0003CC",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0003cc",
+  "addr": "0x800e73cc",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001d70",
+    "lo_off": "0x001d74",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｃ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06C.BIN"
+ },
+ {
+  "id": "SEDOH_0003DC",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0003dc",
+  "addr": "0x800e73dc",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001dc8",
+    "lo_off": "0x001dcc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "大きくなったわね{half}、{kata}{full}コーリー",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_0003F0",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0003f0",
+  "addr": "0x800e73f0",
+  "raw_len": 47,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001ddc",
+    "lo_off": "0x001de0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あ{half}、{full}そうね{hsp}もう十二年も立つんだから{nl}大きくなって{hsp}当たり前よね{nl}{kata}ウフフ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000420",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000420",
+  "addr": "0x800e7420",
+  "raw_len": 36,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001df0",
+    "lo_off": "0x001df4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}コーリー{half}、{nl}{hira}{full}せっかく{hsp}会えたんだから{nl}いいこと教えてあげるわ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000448",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000448",
+  "addr": "0x800e7448",
+  "raw_len": 51,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001e04",
+    "lo_off": "0x001e08",
+    "op": "addiu"
+   }
+  ],
+  "jp": "覚えてる？{hsp}あなたが{nl}私の宝石箱から{hsp}持ち出して{nl}なくした{hsp}青い{kata}ネックレス{hira}のこと？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_00047C",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x00047c",
+  "addr": "0x800e747c",
+  "raw_len": 43,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001e18",
+    "lo_off": "0x001e1c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}パパ{hira}の{kata}ベッド{hira}の下を{hsp}探してごらん{nl}今のあなたなら{nl}きっと{hsp}似合うはず",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_0004A8",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0004a8",
+  "addr": "0x800e74a8",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001e2c",
+    "lo_off": "0x001e30",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{ellip}はずよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_0004B0",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0004b0",
+  "addr": "0x800e74b0",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001e5c",
+    "lo_off": "0x001e60",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}コーリー{half}、愛{hira}{full}してるわ{nl}だから{hsp}泣かないでちょうだい",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_0004D0",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0004d0",
+  "addr": "0x800e74d0",
+  "raw_len": 40,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001e70",
+    "lo_off": "0x001e74",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あなたと過ごした{hsp}八年間で{nl}私は{half}、一生分幸{full}せだったんだから",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_0004FC",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0004fc",
+  "addr": "0x800e74fc",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001ea0",
+    "lo_off": "0x001ea4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{macro:00}{half}、私{full}の{kata}コーリー{hira}も{nl}幸せに{hsp}してやってくださいね",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_00051C",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x00051c",
+  "addr": "0x800e751c",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001ecc",
+    "lo_off": "0x001ed0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "元気でね{half}、{kata}{full}コーリー",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_00052C",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x00052c",
+  "addr": "0x800e752c",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001fd0",
+    "lo_off": "0x001fd4",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0022a0",
+    "lo_off": "0x0022a4",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x002598",
+    "lo_off": "0x00259c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＳＥＤＯＨ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\SEDOH.BIN"
+ },
+ {
+  "id": "SEDOH_00053C",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x00053c",
+  "addr": "0x800e753c",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002054",
+    "lo_off": "0x002058",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0020ac",
+    "lo_off": "0x0020b0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０７Ｄ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M07D.BIN"
+ },
+ {
+  "id": "SEDOH_00054C",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x00054c",
+  "addr": "0x800e754c",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002538",
+    "lo_off": "0x00253c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ベトニー{hira}は{nl}{prince}{macro:01}の{hsp}精気を{nl}吸い取り、体力を回復した{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000574",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000574",
+  "addr": "0x800e7574",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0026f0",
+    "lo_off": "0x0026f4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "＆％{half}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000598",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000598",
+  "addr": "0x800e7598",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002670",
+    "lo_off": "0x002674",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ヒソップ{hira}は{nl}『{str}』を{nl}落としていった{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_0005B4",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0005b4",
+  "addr": "0x800e75b4",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002b74",
+    "lo_off": "0x002b78",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｄ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08D.BIN"
+ },
+ {
+  "id": "SEDOH_0005C4",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0005c4",
+  "addr": "0x800e75c4",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002c50",
+    "lo_off": "0x002c54",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x002f08",
+    "lo_off": "0x002f0c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＦＬＯＧ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\FLOG.BIN"
+ },
+ {
+  "id": "SEDOH_0005D4",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0005d4",
+  "addr": "0x800e75d4",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002d30",
+    "lo_off": "0x002d34",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｉ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06I.BIN"
+ },
+ {
+  "id": "SEDOH_0005E4",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0005e4",
+  "addr": "0x800e75e4",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002d40",
+    "lo_off": "0x002d44",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｌ１．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06L1.BIN"
+ },
+ {
+  "id": "SEDOH_0005F4",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0005f4",
+  "addr": "0x800e75f4",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0030f4",
+    "lo_off": "0x0030f8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ごきげんよう{half}、{kata}{full}アニス{hira}さん{nl}そして{half} {prince}{macro:00}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000610",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000610",
+  "addr": "0x800e7610",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003108",
+    "lo_off": "0x00310c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さっそくですが『楽園の小枝』を{nl}お渡し願えますかな？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000634",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000634",
+  "addr": "0x800e7634",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003148",
+    "lo_off": "0x00314c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "物わかりが{hsp}よくて{nl}たいへんけっこう！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_00064C",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x00064c",
+  "addr": "0x800e764c",
+  "raw_len": 36,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003174",
+    "lo_off": "0x003178",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}アニス{hira}は『楽園の小枝』を{nl}{kata}ヒソップ{hira}に{hsp}手渡した{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000674",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000674",
+  "addr": "0x800e7674",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0031a4",
+    "lo_off": "0x0031a8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "たしかに",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_00067C",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x00067c",
+  "addr": "0x800e767c",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0031b8",
+    "lo_off": "0x0031bc",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0033fc",
+    "lo_off": "0x003400",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ではこちらも{hsp}約束どおり{nl}{kata}カエル{hira}さんを{hsp}解放しましょう",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_0006A0",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0006a0",
+  "addr": "0x800e76a0",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0031cc",
+    "lo_off": "0x0031d0",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x003374",
+    "lo_off": "0x003378",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x003454",
+    "lo_off": "0x003458",
+    "op": "addiu"
+   }
+  ],
+  "jp": "では{hsp}さらば！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_0006A8",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0006a8",
+  "addr": "0x800e76a8",
+  "raw_len": 39,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003128",
+    "lo_off": "0x00312c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おやおや{ellip}{hsp}いたしかたない{nl}腕ずくで{hsp}ちょうだい{nl}いたさねば{hsp}なりませんかな",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_0006D0",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0006d0",
+  "addr": "0x800e76d0",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0032e8",
+    "lo_off": "0x0032ec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ヒソップ{hira}は{nl}『楽園の小枝』を{nl}{kata}アニス{hira}から{hsp}奪った∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_0006F8",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0006f8",
+  "addr": "0x800e76f8",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003360",
+    "lo_off": "0x003364",
+    "op": "addiu"
+   }
+  ],
+  "jp": "やりますな{half}、{prince}{macro:00}{nl}{full}この借りは{hsp}いずれ{nl}お返し致しますよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_00071C",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x00071c",
+  "addr": "0x800e771c",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0033e8",
+    "lo_off": "0x0033ec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "確かに「楽園の小枝」は{nl}いただきましたよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000738",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000738",
+  "addr": "0x800e7738",
+  "raw_len": 36,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003424",
+    "lo_off": "0x003428",
+    "op": "addiu"
+   }
+  ],
+  "jp": "やりますな{half}、{prince}{macro:00}、{nl}{full}この決着は{hsp}次の機会に{nl}つけましょう",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000760",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000760",
+  "addr": "0x800e7760",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0034a0",
+    "lo_off": "0x0034a4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "今は{hsp}あなたがたに{nl}とくに用事は{hsp}ございませんが{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000780",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000780",
+  "addr": "0x800e7780",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0034b4",
+    "lo_off": "0x0034b8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "もしも腕比べがお望みなら{hsp}男として{nl}受けて立たねば{hsp}なりませんな",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_0007A8",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0007a8",
+  "addr": "0x800e77a8",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0034f4",
+    "lo_off": "0x0034f8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "いざ！{nl}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_0007B0",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0007b0",
+  "addr": "0x800e77b0",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0034d4",
+    "lo_off": "0x0034d8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "では{hsp}あちらで{nl}楽しい{kata}デート{hira}の続きを{hsp}どうぞ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_0007CC",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0007cc",
+  "addr": "0x800e77cc",
+  "raw_len": 65,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003540",
+    "lo_off": "0x003544",
+    "op": "addiu"
+   }
+  ],
+  "jp": "結局{hsp}取引には失敗したが{half}、{full}これ以上{nl}関係のない娘さんを{hsp}苦しめるのは{nl}私の{kata}モットー{hira}に{hsp}反する{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000810",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000810",
+  "addr": "0x800e7810",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003554",
+    "lo_off": "0x003558",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そうそう{ellip}{nl}{kata}キミ{hira}にもお詫びを{hsp}しておこう",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000828",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000828",
+  "addr": "0x800e7828",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003568",
+    "lo_off": "0x00356c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "長い間{hsp}狭いところへ{nl}閉じ込めて{hsp}悪かったね{ellip}{nl}許せよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_00084C",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x00084c",
+  "addr": "0x800e784c",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00357c",
+    "lo_off": "0x003580",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さあ{hsp}どこへでも行きたまえ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_00085C",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x00085c",
+  "addr": "0x800e785c",
+  "raw_len": 64,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0035d8",
+    "lo_off": "0x0035dc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おや？{hsp}やっと薬の効果が切れたかな？{nl}まったく{half}、{kata}{full}カモミール{hira}の{kata}ヤツ{hira}には{nl}いつも驚かされますよ{half}、{kata}{full}アハハハ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_0008A0",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0008a0",
+  "addr": "0x800e78a0",
+  "raw_len": 65,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0035ec",
+    "lo_off": "0x0035f0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "いくら{hsp}人体実験がしたいからって{nl}実の父親の食事に{hsp}薬を混ぜますかね{nl}いい根性してますよ{half}、{kata}{full}アハハハ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_0008E4",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0008e4",
+  "addr": "0x800e78e4",
+  "raw_len": 48,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003600",
+    "lo_off": "0x003604",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ところで{hsp}私がお返しにかけた呪いは{nl}ちゃんと{hsp}{kata}カモミール{hira}の{kata}ヤツ{hira}に{nl}当りましたか？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000918",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000918",
+  "addr": "0x800e7918",
+  "raw_len": 69,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003614",
+    "lo_off": "0x003618",
+    "op": "addiu"
+   }
+  ],
+  "jp": "えっ？{hsp}はずれたの？{hsp}{kata}アニス{hira}って誰？{nl}こりゃ当分{half}、町{full}へは帰れませんな{nl}うーん{half}、困{full}った{half}、困{full}った{half}、{kata}{full}アハハハ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000960",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000960",
+  "addr": "0x800e7960",
+  "raw_len": 65,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003660",
+    "lo_off": "0x003664",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おや？{hsp}やっと薬の効果が切れたかな？{nl}おっ！{hsp}{kata}カモミール{half}、元気{hira}{full}そうだな？{nl}今回はまいったぞ{half}、{kata}{full}アハハハ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_0009A4",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0009a4",
+  "addr": "0x800e79a4",
+  "raw_len": 68,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003674",
+    "lo_off": "0x003678",
+    "op": "addiu"
+   }
+  ],
+  "jp": "いくら{hsp}人体実験がしたいからって{nl}父親の食事に{hsp}薬を混ぜるか{half}、普通{full}？{nl}いい根性しやがって{half}、{kata}{full}アハハハ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_0009EC",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x0009ec",
+  "addr": "0x800e79ec",
+  "raw_len": 57,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003688",
+    "lo_off": "0x00368c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ところで{hsp}私がお返しにかけた呪いは{nl}ちゃんと{hsp}おまえに当たったか？{nl}{kata}ケロケロ{hira}ってきただろ？{hsp}{kata}アハハハ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000A28",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000a28",
+  "addr": "0x800e7a28",
+  "raw_len": 69,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00369c",
+    "lo_off": "0x0036a0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "えっ？{hsp}はずれたの？{hsp}{kata}アニス{hira}って誰？{nl}こりゃ当分{half}、町{full}へは帰れないなあ{nl}うーん{half}、困{full}った{half}、困{full}った{half}、{kata}{full}アハハハ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000A70",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000a70",
+  "addr": "0x800e7a70",
+  "raw_len": 60,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0036b0",
+    "lo_off": "0x0036b4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "じゃ{hsp}私は少しの間{half}、旅{full}に出るから{half}、{nl}{kata}{full}ママ{hira}に「愛してるよ」って{nl}言っといて{half}、{kata}{full}アハハハハハハ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000AB0",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000ab0",
+  "addr": "0x800e7ab0",
+  "raw_len": 60,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0036f0",
+    "lo_off": "0x0036f4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}チコリ{ellip}{hsp}{hira}また{hsp}おまえか{half}!?{nl}理由{full}は知らんが{half}、秘宝集{full}めに傾ける{nl}情熱だけは{hsp}認めてやろう",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000AF0",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000af0",
+  "addr": "0x800e7af0",
+  "raw_len": 40,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003704",
+    "lo_off": "0x003708",
+    "op": "addiu"
+   }
+  ],
+  "jp": "だが{hsp}いい加減{hsp}私の邪魔をするのを{nl}やめてくれないと{hsp}{kata}ケガ{hira}をするよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000B1C",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000b1c",
+  "addr": "0x800e7b1c",
+  "raw_len": 60,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003734",
+    "lo_off": "0x003738",
+    "op": "addiu"
+   }
+  ],
+  "jp": "罪のない女の子を{hsp}脅してまで{nl}お宝を集める{hsp}{kata}クソ野郎{hira}が{nl}聞いたふうな{kata}クチ{half}、{hira}{full}たたかないでよ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000B5C",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000b5c",
+  "addr": "0x800e7b5c",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003764",
+    "lo_off": "0x003768",
+    "op": "addiu"
+   }
+  ],
+  "jp": "確かに{kata}ナ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000B64",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000b64",
+  "addr": "0x800e7b64",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003778",
+    "lo_off": "0x00377c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "しかし{hsp}こっちも今さら{nl}引き下がるわけには{hsp}いかないのだよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000B88",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000b88",
+  "addr": "0x800e7b88",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003af8",
+    "lo_off": "0x003afc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｄ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06D.BIN"
+ },
+ {
+  "id": "SEDOH_000B98",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000b98",
+  "addr": "0x800e7b98",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003c60",
+    "lo_off": "0x003c64",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ありがとうございました{nl}{prince}{macro:00}！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000BAC",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000bac",
+  "addr": "0x800e7bac",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003c74",
+    "lo_off": "0x003c78",
+    "op": "addiu"
+   }
+  ],
+  "jp": "つまらないものですが{nl}せめてもの{hsp}お礼の気持ちです{nl}これを{hsp}お受け取りください",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SEDOH_000BDC",
+  "file": "MOD/SEDOH.BIN",
+  "offset": "0x000bdc",
+  "addr": "0x800e7bdc",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003c98",
+    "lo_off": "0x003c9c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}アニス{hira}は「楽園の小枝」を{nl}{prince}{macro:01}に{hsp}手渡した{wait}",
+  "en": "",
+  "status": "todo"
+ }
+]

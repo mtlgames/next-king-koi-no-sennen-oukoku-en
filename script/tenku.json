@@ -1,0 +1,1357 @@
+[
+ {
+  "id": "TENKU_000000",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x000000",
+  "addr": "0x800e7000",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0009b8",
+    "lo_off": "0x0009bc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｅ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06E.BIN"
+ },
+ {
+  "id": "TENKU_000010",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x000010",
+  "addr": "0x800e7010",
+  "raw_len": 59,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0009f8",
+    "lo_off": "0x0009fc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私が拾われたのは{half}、赤{kata}{full}ン坊{hira}の時だから{nl}何も{hsp}覚えてるはずないのに{ellip}{nl}へんね？{hsp}なんだかなつかしいの",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_00004C",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x00004c",
+  "addr": "0x800e704c",
+  "raw_len": 57,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000a14",
+    "lo_off": "0x000a18",
+    "op": "addiu"
+   }
+  ],
+  "jp": "それに塔の中にあった{hsp}天使の像{half}、{nl}{full}どことなく私に{hsp}似てませんでしたか？{nl}もしかすると{hsp}私って{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_000088",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x000088",
+  "addr": "0x800e7088",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000a30",
+    "lo_off": "0x000a34",
+    "op": "addiu"
+   }
+  ],
+  "jp": "生まれる前は{half}、天使{full}だったのかも{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_0000A0",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x0000a0",
+  "addr": "0x800e70a0",
+  "raw_len": 59,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000a4c",
+    "lo_off": "0x000a50",
+    "op": "addiu"
+   }
+  ],
+  "jp": "「{kata}フェンネル{half}、心{hira}{full}が浮ついてるぞ！{nl}　地に足がついてない！」って{half}、{nl}司祭様{full}に{hsp}しかられるのは{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_0000DC",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x0000dc",
+  "addr": "0x800e70dc",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000a68",
+    "lo_off": "0x000a6c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "きっと{hsp}そうよ！{nl}昔々{hsp}私に翼があった時の{nl}{kata}クセ{hira}なんですよ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_000104",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x000104",
+  "addr": "0x800e7104",
+  "raw_len": 40,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000a84",
+    "lo_off": "0x000a88",
+    "op": "addiu"
+   }
+  ],
+  "jp": "「そうか{half}、{full}だったら仕方ないなあ」って{nl}司祭様は{half}、{full}おっしゃって{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_000130",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x000130",
+  "addr": "0x800e7130",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000aa0",
+    "lo_off": "0x000aa4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ウフフ{ellip}{hsp}{hira}くれるわけませんよね？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_000144",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x000144",
+  "addr": "0x800e7144",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0022b8",
+    "lo_off": "0x0022bc",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x002884",
+    "lo_off": "0x002888",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ｑき{delay:00}Ｒき{delay:00}Ｓき{delay:00}Ｒき{delay:00}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_000184",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x000184",
+  "addr": "0x800e7184",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0013e0",
+    "lo_off": "0x0013e4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{c0b}き{choice}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_0001B8",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x0001b8",
+  "addr": "0x800e71b8",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001554",
+    "lo_off": "0x001558",
+    "op": "addiu"
+   }
+  ],
+  "jp": "＝き{full}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_0001D8",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x0001d8",
+  "addr": "0x800e71d8",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003d1c",
+    "addr": "0x800ead1c"
+   }
+  ],
+  "jp": "”き{suppress}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_0001E4",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x0001e4",
+  "addr": "0x800e71e4",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003d2c",
+    "addr": "0x800ead2c"
+   }
+  ],
+  "jp": "{c1d}き{suppress}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_0001F0",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x0001f0",
+  "addr": "0x800e71f0",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003d3c",
+    "addr": "0x800ead3c"
+   }
+  ],
+  "jp": "{c18}き{suppress}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_000208",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x000208",
+  "addr": "0x800e7208",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0018fc",
+    "lo_off": "0x001900",
+    "op": "addiu"
+   }
+  ],
+  "jp": "＄き{suppress}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_00022C",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x00022c",
+  "addr": "0x800e722c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003d18",
+    "addr": "0x800ead18"
+   }
+  ],
+  "jp": "－き２",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_00023C",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x00023c",
+  "addr": "0x800e723c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003d28",
+    "addr": "0x800ead28"
+   }
+  ],
+  "jp": "０き２",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_00024C",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x00024c",
+  "addr": "0x800e724c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003d38",
+    "addr": "0x800ead38"
+   }
+  ],
+  "jp": "３き２",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_00025C",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x00025c",
+  "addr": "0x800e725c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003d48",
+    "addr": "0x800ead48"
+   }
+  ],
+  "jp": "６き２",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_00026C",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x00026c",
+  "addr": "0x800e726c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003d14",
+    "addr": "0x800ead14"
+   }
+  ],
+  "jp": "{macro:B7}２",
+  "en": "",
+  "status": "data",
+  "notes": "fullwidth_number"
+ },
+ {
+  "id": "TENKU_00027C",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x00027c",
+  "addr": "0x800e727c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003d24",
+    "addr": "0x800ead24"
+   }
+  ],
+  "jp": "{c1a}き２",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_00028C",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x00028c",
+  "addr": "0x800e728c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003d34",
+    "addr": "0x800ead34"
+   }
+  ],
+  "jp": "{prince}き２",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_00029C",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x00029c",
+  "addr": "0x800e729c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003d44",
+    "addr": "0x800ead44"
+   }
+  ],
+  "jp": "{c10:B7}２",
+  "en": "",
+  "status": "data",
+  "notes": "fullwidth_number"
+ },
+ {
+  "id": "TENKU_0002AC",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x0002ac",
+  "addr": "0x800e72ac",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001768",
+    "lo_off": "0x00176c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ｍき{choice}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_0002C4",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x0002c4",
+  "addr": "0x800e72c4",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000bec",
+    "lo_off": "0x000bf0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｅ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06E.BIN"
+ },
+ {
+  "id": "TENKU_0002D4",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x0002d4",
+  "addr": "0x800e72d4",
+  "raw_len": 55,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000c2c",
+    "lo_off": "0x000c30",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:00}{half}、{nl}天界{full}からの便りは{half}、{full}いつも白い{kata}ハト{hira}が{nl}運んでくるんですよ{half}、面白{full}いでしょ？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_00030C",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x00030c",
+  "addr": "0x800e730c",
+  "raw_len": 58,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000c48",
+    "lo_off": "0x000c4c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あっ{ellip}？{hsp}{kata}ヤ{hira}だ！{hsp}どうしよう{ellip}！{nl}私{half}、{full}もしかして{kata}ハト{hira}を飼ってる子供に{nl}からかわれてるだけかも{ellip}？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_000348",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x000348",
+  "addr": "0x800e7348",
+  "raw_len": 51,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000c5c",
+    "lo_off": "0x000c60",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あ{ellip}！{hsp}あ{ellip}！{hsp}あ{ellip}！{nl}そういえば{half}、手紙{full}の字{half}、{nl}子供{full}みたいに{hsp}{kata}ヘタ{hira}だったかも{ellip}？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_00037C",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x00037c",
+  "addr": "0x800e737c",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000c78",
+    "lo_off": "0x000c7c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "とにかく{hsp}一番上まで昇れば{half}、{nl}確{full}かめられるはずです",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_0003A0",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x0003a0",
+  "addr": "0x800e73a0",
+  "raw_len": 62,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000c8c",
+    "lo_off": "0x000c90",
+    "op": "addiu"
+   }
+  ],
+  "jp": "最後の手紙には「塔の上に天界へ{nl}昇るための{hsp}『純潔の翼』を{nl}置いておく」って書いてあったから",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_0003EC",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x0003ec",
+  "addr": "0x800e73ec",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000cb8",
+    "lo_off": "0x000cbc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{ellip}{ellip}{kata}ヘタクソ{hira}な字でね",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_0003FC",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x0003fc",
+  "addr": "0x800e73fc",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000d64",
+    "lo_off": "0x000d68",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お待ちしてました{kata}ゼ！{nl}次期女王{hira}の最有力候補{half}、{kata}{full}フェンネル様",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_00042C",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x00042c",
+  "addr": "0x800e742c",
+  "raw_len": 56,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000d78",
+    "lo_off": "0x000d7c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "しかしまあ{half}、地上{full}の虫{kata}ケラ{hira}の中に{nl}お隠れに{hsp}なっているとはねぇ{nl}王家の誇りも{hsp}泥まみれだ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_000468",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x000468",
+  "addr": "0x800e7468",
+  "raw_len": 61,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000d8c",
+    "lo_off": "0x000d90",
+    "op": "addiu"
+   }
+  ],
+  "jp": "俺は{half}、{kata}{full}セルリアック将軍！{nl}{hira}あんたの両親を{hsp}殺した張本人の{nl}名くらい{hsp}覚えておいてもらおうか！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_0004A8",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x0004a8",
+  "addr": "0x800e74a8",
+  "raw_len": 73,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000da0",
+    "lo_off": "0x000da4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ここ数年{half}、俺{full}の軍は{hsp}旗色が悪くてね{nl}今{half}、女王{full}の名の下に{hsp}むこうの力が{nl}集まったら{half}、{kata}{full}マジ{hira}に{kata}ヤバ{hira}いんだ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_0004F4",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x0004f4",
+  "addr": "0x800e74f4",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000db4",
+    "lo_off": "0x000db8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "だから{hsp}{kata}フェンネル{hira}ちゃんよ{kata}ォ{half}、{nl}{hira}{full}あんたを{hsp}天界に戻すわけには{nl}いかねぇんだよお∥{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_00052C",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x00052c",
+  "addr": "0x800e752c",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000e0c",
+    "lo_off": "0x000e10",
+    "op": "addiu"
+   }
+  ],
+  "jp": "また来やがったのか{nl}しつこい女は{half}、{full}もてない{kata}ゼ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_00054C",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x00054c",
+  "addr": "0x800e754c",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001a44",
+    "lo_off": "0x001a48",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ１１Ｇ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M11G.BIN"
+ },
+ {
+  "id": "TENKU_00055C",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x00055c",
+  "addr": "0x800e755c",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001a94",
+    "lo_off": "0x001a98",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ハト好{hira}きの子供の{hsp}いたずらなら{nl}よかったんだけどな{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_00057C",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x00057c",
+  "addr": "0x800e757c",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001aa8",
+    "lo_off": "0x001aac",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ねぇ{half}、{prince}{macro:00}、{nl}私{full}が{hsp}天界の女王候補だって{nl}聞いた時{half}、{kata}{full}ビックリ{hira}したでしょ？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_0005B4",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x0005b4",
+  "addr": "0x800e75b4",
+  "raw_len": 71,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001abc",
+    "lo_off": "0x001ac0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "二十年ほど前{half}、天界{full}に反乱が起きたの{nl}王家の血を引いていると{hsp}いうだけで{nl}女も子供も命を{hsp}ねらわれたそうよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_0005FC",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x0005fc",
+  "addr": "0x800e75fc",
+  "raw_len": 58,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001ad0",
+    "lo_off": "0x001ad4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私も少しだけ{hsp}ゆかりがあるらしいの{nl}だから{hsp}生まれたばかりだったのに{nl}急いで地上に{hsp}逃がされたんだって",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_000638",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x000638",
+  "addr": "0x800e7638",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001aec",
+    "lo_off": "0x001af0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あ[7E]あ{half}、{nl}勝手{full}に{hsp}捨てたくせに{nl}いきなり{hsp}帰って来いだもん{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_000660",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x000660",
+  "addr": "0x800e7660",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001b08",
+    "lo_off": "0x001b0c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "まいっちゃうよね{ellip}{nl}まいっちゃうよ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_000674",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x000674",
+  "addr": "0x800e7674",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001b1c",
+    "lo_off": "0x001b20",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あ[7E]あ{half}、{full}なんか泣けてきちゃった{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_000688",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x000688",
+  "addr": "0x800e7688",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001b38",
+    "lo_off": "0x001b3c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "もう{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_00068C",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x00068c",
+  "addr": "0x800e768c",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001b4c",
+    "lo_off": "0x001b50",
+    "op": "addiu"
+   }
+  ],
+  "jp": "もう{half}、行{full}くね",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_000698",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x000698",
+  "addr": "0x800e7698",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001b80",
+    "lo_off": "0x001b84",
+    "op": "addiu"
+   }
+  ],
+  "jp": "待ちな{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_0006A0",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x0006a0",
+  "addr": "0x800e76a0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001ba0",
+    "lo_off": "0x001ba4",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x002fe4",
+    "lo_off": "0x002fe8",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x00358c",
+    "lo_off": "0x003590",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｆ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08F.BIN"
+ },
+ {
+  "id": "TENKU_0006B0",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x0006b0",
+  "addr": "0x800e76b0",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001c04",
+    "lo_off": "0x001c08",
+    "op": "addiu"
+   }
+  ],
+  "jp": "大好きな{macro:00}と{ellip}{nl}本当は離れたく{hsp}ねぇんだろ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_0006D0",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x0006d0",
+  "addr": "0x800e76d0",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001c18",
+    "lo_off": "0x001c1c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "地上にそんな{ellip}{hsp}未練を残しちゃ{ellip}{nl}立派な女王様には{ellip}{hsp}なれねぇ{kata}ゼ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_000700",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x000700",
+  "addr": "0x800e7700",
+  "raw_len": 43,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001c2c",
+    "lo_off": "0x001c30",
+    "op": "addiu"
+   }
+  ],
+  "jp": "旅立ちの{hsp}{kata}ハナムケ{hira}に{ellip}{nl}{kata}オレ{hira}が{hsp}その未練{ellip}{nl}断ち切って{ellip}{hsp}やるよ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_00072C",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x00072c",
+  "addr": "0x800e772c",
+  "raw_len": 51,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001c40",
+    "lo_off": "0x001c44",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ここから落ちりゃ{ellip}{hsp}男前も台なし{ellip}{nl}百年の恋も{hsp}一秒で冷めらあ{ellip}{nl}{kata}グヘヘヘヘヘ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_000760",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x000760",
+  "addr": "0x800e7760",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001c54",
+    "lo_off": "0x001c58",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あばよ{half}、{macro:00}{full}！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_00076C",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x00076c",
+  "addr": "0x800e776c",
+  "raw_len": 48,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001cbc",
+    "lo_off": "0x001cc0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}グハハハハハハハ{ellip}{nl}オレ{hira}の名は{hsp}{kata}セルリアック！{nl}{hira}もうすぐ{hsp}天界の王となるものだ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_0007A0",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x0007a0",
+  "addr": "0x800e77a0",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001cd0",
+    "lo_off": "0x001cd4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "地上にはいまわる{hsp}虫のごとき人間よ！{nl}よーく{hsp}聞くがいい！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_0007C4",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x0007c4",
+  "addr": "0x800e77c4",
+  "raw_len": 55,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001ce4",
+    "lo_off": "0x001ce8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おまえたちの中に{hsp}天界を裏切り{nl}この地に{hsp}ひとり逃れて来た女が{nl}隠れ住んでいる{hsp}はずだ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_0007FC",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x0007fc",
+  "addr": "0x800e77fc",
+  "raw_len": 36,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001cf8",
+    "lo_off": "0x001cfc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そいつを{hsp}捜しだせ！{nl}そして{hsp}この塔のてっぺんまで{nl}連れて来い！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_000824",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x000824",
+  "addr": "0x800e7824",
+  "raw_len": 42,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001d0c",
+    "lo_off": "0x001d10",
+    "op": "addiu"
+   }
+  ],
+  "jp": "かくまうなら{hsp}その女ともども{nl}この国を{hsp}焼き払うのみ！{nl}{kata}グハハハハハハハ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_000850",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x000850",
+  "addr": "0x800e7850",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001d68",
+    "lo_off": "0x001d6c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "土の上をはう{hsp}虫{kata}ケラ{hira}め！{nl}退屈しのぎに{hsp}遊んでやろう！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_000874",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x000874",
+  "addr": "0x800e7874",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001d7c",
+    "lo_off": "0x001d80",
+    "op": "addiu"
+   }
+  ],
+  "jp": "めざわりな{hsp}虫{kata}ケラ{hira}め！{nl}ひねりつぶして{hsp}くれよう！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_000894",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x000894",
+  "addr": "0x800e7894",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001db0",
+    "lo_off": "0x001db4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｅ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08E.BIN"
+ },
+ {
+  "id": "TENKU_0008A4",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x0008a4",
+  "addr": "0x800e78a4",
+  "raw_len": 43,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001de0",
+    "lo_off": "0x001de4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "いやだ{ellip}{hsp}虫{kata}ケラ{hira}のはいまわる{nl}地面の上でなんか{ellip}{nl}死にたくねえええ{ellip}∥",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TENKU_0008D0",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x0008d0",
+  "addr": "0x800e78d0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002f94",
+    "lo_off": "0x002f98",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x002fc4",
+    "lo_off": "0x002fc8",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x003270",
+    "lo_off": "0x003274",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0034f8",
+    "lo_off": "0x0034fc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＴＥＮＫＵ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\TENKU.BIN"
+ },
+ {
+  "id": "TENKU_0008E0",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x0008e0",
+  "addr": "0x800e78e0",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0036b8",
+    "lo_off": "0x0036bc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＦＥＮ＿Ｃ１＿Ｄ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\FEN_C1_D.BIN"
+ },
+ {
+  "id": "TENKU_0008F4",
+  "file": "MOD/TENKU.BIN",
+  "offset": "0x0008f4",
+  "addr": "0x800e78f4",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00384c",
+    "lo_off": "0x003850",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｅ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06E.BIN"
+ }
+]

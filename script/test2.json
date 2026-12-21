@@ -1,0 +1,1304 @@
+[
+ {
+  "id": "TEST2_000000",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000000",
+  "addr": "0x800ca000",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000b60",
+    "lo_off": "0x000b64",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＳＩＶＡ＿ＳＥＴ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\SIVA_SET.BIN"
+ },
+ {
+  "id": "TEST2_000014",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000014",
+  "addr": "0x800ca014",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001254",
+    "lo_off": "0x001258",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｍ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06M.BIN"
+ },
+ {
+  "id": "TEST2_000024",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000024",
+  "addr": "0x800ca024",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001290",
+    "lo_off": "0x001294",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＤＡＴＡＴＳＴ２．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\DATATST2.BIN"
+ },
+ {
+  "id": "TEST2_000038",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000038",
+  "addr": "0x800ca038",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0012a0",
+    "lo_off": "0x0012a4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＣＨＡＲＡＣ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\CHARAC.BIN"
+ },
+ {
+  "id": "TEST2_000048",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000048",
+  "addr": "0x800ca048",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0012b0",
+    "lo_off": "0x0012b4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＭＭ￥ＭＭＲ０４．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MM\\MMR04.BIN"
+ },
+ {
+  "id": "TEST2_000058",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000058",
+  "addr": "0x800ca058",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0012c0",
+    "lo_off": "0x0012c4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＭＭ￥ＭＭＲ０５．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MM\\MMR05.BIN"
+ },
+ {
+  "id": "TEST2_000068",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000068",
+  "addr": "0x800ca068",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0012d0",
+    "lo_off": "0x0012d4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＭＭ￥ＭＭＲ１０．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MM\\MMR10.BIN"
+ },
+ {
+  "id": "TEST2_000078",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000078",
+  "addr": "0x800ca078",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0012e0",
+    "lo_off": "0x0012e4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＭＭ￥ＭＭＲ１３．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MM\\MMR13.BIN"
+ },
+ {
+  "id": "TEST2_000088",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000088",
+  "addr": "0x800ca088",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0012f0",
+    "lo_off": "0x0012f4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＭＭ￥ＭＭＲ０７．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MM\\MMR07.BIN"
+ },
+ {
+  "id": "TEST2_000098",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000098",
+  "addr": "0x800ca098",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001300",
+    "lo_off": "0x001304",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＦＬＯＧ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\FLOG.BIN"
+ },
+ {
+  "id": "TEST2_0000A8",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x0000a8",
+  "addr": "0x800ca0a8",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001430",
+    "lo_off": "0x001434",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＭＡＰＰＯＳ＝％３げ，％３げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: MAPPOS=%3d,%3d\n"
+ },
+ {
+  "id": "TEST2_0000B8",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x0000b8",
+  "addr": "0x800ca0b8",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00144c",
+    "lo_off": "0x001450",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣＵＲＳＯＲ＝％３げ，％３げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: CURSOR=%3d,%3d\n"
+ },
+ {
+  "id": "TEST2_0000C8",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x0000c8",
+  "addr": "0x800ca0c8",
+  "raw_len": 171,
+  "max": null,
+  "kind": "unreferenced_text",
+  "refs": [],
+  "jp": "{delay:00}{color:01}［行き先設定］{nl}{cx:04}{choice}妖精の森　　　　　　　{choice}{kata}ヤロー族{hira}の村{nl}{cx:04}{choice}天空の塔　　　　　　　{choice}{kata}サボリー鉱山{nl}{cx:04}{choice}マジョラム{hira}の館　　　　{choice}{kata}アニス上水{nl}{cx:04}{choice}灼熱{hira}のほこら　　　　　{choice}人魚の島{nl}{cx:04}{choice}{kata}ステビア{hira}の墓　　　　　{choice}呪いの大聖堂{nl}{cx:04}{choice}海賊船{kata}ネプチョン号",
+  "en": "",
+  "status": "todo",
+  "notes": "no direct word/lui ref found; verify caller before relocating"
+ },
+ {
+  "id": "TEST2_000174",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000174",
+  "addr": "0x800ca174",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00194c",
+    "lo_off": "0x001950",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x001a64",
+    "lo_off": "0x001a68",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{delay:00}{color:01}{kata}ビジュアルテスト",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TEST2_000184",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000184",
+  "addr": "0x800ca184",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0047cc",
+    "addr": "0x800ce7cc"
+   }
+  ],
+  "jp": "{delay:00}{color:01}{cx:04}{choice}Ｂ{kata}パート{nl}{cx:04}{choice}Ｃパート{nl}{cx:04}{choice}Ｅパート",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TEST2_0001A4",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x0001a4",
+  "addr": "0x800ca1a4",
+  "raw_len": 99,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0047d8",
+    "addr": "0x800ce7d8"
+   }
+  ],
+  "jp": "{delay:00}{color:01}{cx:04}{choice}{kata}アニス　　{choice}キャラウェイ{nl}{cx:04}{choice}クミン　　{choice}コリアンダー{nl}{cx:04}{choice}チコリ　　{choice}カモミール{nl}{cx:04}{choice}サフラン　{choice}ジンジャー{nl}{cx:04}{choice}マレイン　{choice}フェンネル{nl}{cx:04}{choice}ディル　　{color:01}{choice}ローズマリー",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TEST2_000208",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000208",
+  "addr": "0x800ca208",
+  "raw_len": 68,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0047e4",
+    "addr": "0x800ce7e4"
+   }
+  ],
+  "jp": "{delay:00}{color:01}{cx:04}{choice}{kata}チコリ{nl}{cx:04}{choice}カモミール[82][50]{nl}{cx:04}{choice}カモミール[82][51]{nl}{cx:04}{choice}アニス[82][50]{nl}{cx:04}{choice}アニス[82][51]{nl}{cx:04}{choice}フェンネル{nl}{cx:04}{choice}マレイン",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TEST2_000250",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000250",
+  "addr": "0x800ca250",
+  "raw_len": 103,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0047f0",
+    "addr": "0x800ce7f0"
+   }
+  ],
+  "jp": "{delay:00}{color:01}{cx:04}{choice}{kata}アニス　　{choice}キャラウェイ{nl}{cx:04}{choice}クミン　　{choice}コリアンダー{nl}{cx:04}{choice}チコリ　　{choice}カモミール{nl}{color:03}{cx:04}{choice}サフラン　{color:01}{choice}ジンジャー{nl}{cx:04}{choice}マレイン　{choice}フェンネル{nl}{cx:04}{choice}ディル　　{color:01}{choice}ローズマリー",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TEST2_0002B8",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x0002b8",
+  "addr": "0x800ca2b8",
+  "raw_len": 63,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0047b0",
+    "addr": "0x800ce7b0"
+   }
+  ],
+  "jp": "{delay:00}{color:01}［{half}{full}ＭＡＩＮ　ＭＥＮＵ{full}］{nl}{cx:04}{choice}{kata}エリア変更{nl}{cx:04}{choice}マップ変更{nl}{cx:04}{choice}移動モード{nl}{cx:04}{choice}汎用テスト",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TEST2_0002F8",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x0002f8",
+  "addr": "0x800ca2f8",
+  "raw_len": 36,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0047bc",
+    "addr": "0x800ce7bc"
+   }
+  ],
+  "jp": "{delay:00}{color:01}［移動{kata}モード］{nl}{cx:04}{choice}ノーマル{nl}{cx:04}{choice}ドット{nl}{cx:04}{choice}キャラ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TEST2_000320",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000320",
+  "addr": "0x800ca320",
+  "raw_len": 272,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0046d8",
+    "addr": "0x800ce6d8"
+   }
+  ],
+  "jp": "{delay:00}　［{kata}マップ選択］　{nl}{cx:04}{choice}城下町（春）　　　　　{choice}城下町（夏）{nl}{cx:04}{choice}城下町（秋）　　　　　{choice}城下町（冬）{nl}{cx:04}{choice}妖精{hira}の森（春）　　　　{choice}妖精の森（夏）{nl}{cx:04}{choice}妖精の森（秋）　　　　{choice}妖精の森（冬）{nl}{cx:04}{choice}天空の塔　　　　　　　{choice}{kata}サボリー鉱山{nl}{cx:04}{choice}マジョラム{hira}の館　　　　{choice}{kata}アニス上水{nl}{cx:04}{choice}灼熱{hira}のほこら　　　　　{choice}人魚の島{nl}{cx:04}{choice}{kata}ステビア{hira}の墓　　　　　{choice}呪いの大聖堂{nl}{cx:04}{choice}海賊船{kata}ネプチョン号　　{choice}王宮{nl}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TEST2_000434",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000434",
+  "addr": "0x800ca434",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0046e4",
+    "addr": "0x800ce6e4"
+   },
+   {
+    "type": "word",
+    "off": "0x0046f0",
+    "addr": "0x800ce6f0"
+   },
+   {
+    "type": "word",
+    "off": "0x0046fc",
+    "addr": "0x800ce6fc"
+   },
+   {
+    "type": "word",
+    "off": "0x004708",
+    "addr": "0x800ce708"
+   },
+   {
+    "type": "word",
+    "off": "0x004768",
+    "addr": "0x800ce768"
+   }
+  ],
+  "jp": "{delay:00}{cx:04}{color:03}{choice}移動可能な{kata}マップ{hira}がありません{c0f}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TEST2_00048C",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x00048c",
+  "addr": "0x800ca48c",
+  "raw_len": 75,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x004744",
+    "addr": "0x800ce744"
+   }
+  ],
+  "jp": "{delay:00}［天空の塔］{nl}{cx:04}{choice}中止{nl}{cx:04}{choice}[82][50]Ｆ{nl}{cx:04}{choice}[82][51]Ｆ{nl}{cx:04}{choice}[82][52]Ｆ{nl}{cx:04}{choice}[82][53]Ｆ{nl}{cx:04}{choice}[82][54]Ｆ{nl}{cx:04}{choice}[82][55]Ｆ{nl}{cx:04}{choice}[82][56]Ｆ{nl}{cx:04}{choice}[82][57]Ｆ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TEST2_0004D8",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x0004d8",
+  "addr": "0x800ca4d8",
+  "raw_len": 47,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x004750",
+    "addr": "0x800ce750"
+   }
+  ],
+  "jp": "{delay:00}［{kata}サボリー鉱山］{nl}{cx:04}{choice}中止{nl}{cx:04}{choice}地上{nl}{cx:04}{choice}地下{nl}{cx:04}{choice}ボス部屋",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TEST2_000508",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000508",
+  "addr": "0x800ca508",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00475c",
+    "addr": "0x800ce75c"
+   }
+  ],
+  "jp": "{delay:00}［{kata}マジョラム{hira}の館］{nl}{cx:04}{choice}中止{nl}{cx:04}{choice}[82][50]Ｆ{nl}{cx:04}{choice}[82][51]Ｆ{nl}{cx:04}{choice}地下",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TEST2_000538",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000538",
+  "addr": "0x800ca538",
+  "raw_len": 42,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x004774",
+    "addr": "0x800ce774"
+   }
+  ],
+  "jp": "{delay:00}［灼熱のほこら］{nl}{cx:04}{choice}中止{nl}{cx:04}{choice}地下[82][50]Ｆ{nl}{cx:04}{choice}地下[82][51]Ｆ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TEST2_000564",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000564",
+  "addr": "0x800ca564",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x004780",
+    "addr": "0x800ce780"
+   }
+  ],
+  "jp": "{delay:00}［人魚の島］{nl}{cx:04}{choice}中止{nl}{cx:04}{choice}海岸{nl}{cx:04}{choice}{kata}エリア[82][50]{nl}{cx:04}{choice}エリア[82][51]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TEST2_000594",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000594",
+  "addr": "0x800ca594",
+  "raw_len": 65,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00478c",
+    "addr": "0x800ce78c"
+   }
+  ],
+  "jp": "{delay:00}［{kata}ステビア{hira}の墓］{nl}{cx:04}{choice}中止{nl}{cx:04}{choice}地上[82][50]Ｆ{nl}{cx:04}{choice}地下[82][50]Ｆ{nl}{cx:04}{choice}地下[82][51]Ｆ{nl}{cx:04}{choice}女王の間",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TEST2_0005D8",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x0005d8",
+  "addr": "0x800ca5d8",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x004798",
+    "addr": "0x800ce798"
+   }
+  ],
+  "jp": "{delay:00}［呪いの大聖堂］{nl}{cx:04}{choice}中止{nl}{cx:04}{choice}[82][50]Ｆ{nl}{cx:04}{choice}[82][51]Ｆ{nl}{cx:04}{choice}地下",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TEST2_000608",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000608",
+  "addr": "0x800ca608",
+  "raw_len": 54,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0047a4",
+    "addr": "0x800ce7a4"
+   }
+  ],
+  "jp": "{delay:00}［海賊船{kata}ネプチョン号］{nl}{cx:04}{choice}中止{nl}{cx:04}{choice}港{nl}{cx:04}{choice}[82][50]Ｆ{nl}{cx:04}{choice}[82][51]Ｆ{nl}{cx:04}{choice}甲板",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TEST2_000640",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000640",
+  "addr": "0x800ca640",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x004714",
+    "addr": "0x800ce714"
+   }
+  ],
+  "jp": "{delay:00}［妖精の森　春］{nl}{cx:04}{choice}中止{nl}{cx:04}{choice}{kata}メインブロック{nl}{cx:04}{choice}ドラゴン部屋",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TEST2_000670",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000670",
+  "addr": "0x800ca670",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x004720",
+    "addr": "0x800ce720"
+   }
+  ],
+  "jp": "{delay:00}［妖精の森　夏］{nl}{cx:04}{choice}中止{nl}{cx:04}{choice}{kata}メインブロック{nl}{cx:04}{choice}ドラゴン部屋",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TEST2_0006A0",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x0006a0",
+  "addr": "0x800ca6a0",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00472c",
+    "addr": "0x800ce72c"
+   }
+  ],
+  "jp": "{delay:00}［妖精の森　秋］{nl}{cx:04}{choice}中止{nl}{cx:04}{choice}{kata}メインブロック{nl}{cx:04}{choice}ドラゴン部屋",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TEST2_0006D0",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x0006d0",
+  "addr": "0x800ca6d0",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x004738",
+    "addr": "0x800ce738"
+   }
+  ],
+  "jp": "{delay:00}［妖精の森　冬］{nl}{cx:04}{choice}中止{nl}{cx:04}{choice}{kata}メインブロック{nl}{cx:04}{choice}ドラゴン部屋",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TEST2_000700",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000700",
+  "addr": "0x800ca700",
+  "raw_len": 43,
+  "max": null,
+  "kind": "unreferenced_text",
+  "refs": [],
+  "jp": "{delay:00}［{macro:01}選択］{nl}{cx:04}{choice}{kata}オレガノ{nl}{cx:04}{choice}リンデン{nl}{cx:04}{choice}バジル{nl}{cx:04}{choice}マグワート",
+  "en": "",
+  "status": "todo",
+  "notes": "no direct word/lui ref found; verify caller before relocating"
+ },
+ {
+  "id": "TEST2_00072C",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x00072c",
+  "addr": "0x800ca72c",
+  "raw_len": 43,
+  "max": null,
+  "kind": "unreferenced_text",
+  "refs": [],
+  "jp": "{delay:00}［{macro:01}選択］{nl}{cx:04}{choice}{kata}オレガノ{nl}{cx:04}{choice}リンデン{nl}{cx:04}{choice}バジル{nl}{cx:04}{choice}マグワート",
+  "en": "",
+  "status": "todo",
+  "notes": "no direct word/lui ref found; verify caller before relocating"
+ },
+ {
+  "id": "TEST2_000758",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000758",
+  "addr": "0x800ca758",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001060",
+    "lo_off": "0x001064",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{delay:00}{cx:04}{choice}簡易{kata}イベント{nl}{cx:04}{choice}マップ閲覧{nl}{cx:04}{choice}ビジュアル{nl}{cx:04}{choice}[82][52][82][57]ｍｍ砲{hira}と私",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TEST2_000790",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000790",
+  "addr": "0x800ca790",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001038",
+    "lo_off": "0x00103c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{delay:00}{kata}ハハッ、芝{hira}であります{wait}{page}{kata}ハッ、{nl}{hira}どれがお好みでしょうか",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "TEST2_0007B4",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x0007b4",
+  "addr": "0x800ca7b4",
+  "raw_len": 10,
+  "max": null,
+  "kind": "unreferenced_text",
+  "refs": [],
+  "jp": "{page}{delay:01}{color:02}名前：",
+  "en": "",
+  "status": "todo",
+  "notes": "no direct word/lui ref found; verify caller before relocating"
+ },
+ {
+  "id": "TEST2_0007C0",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x0007c0",
+  "addr": "0x800ca7c0",
+  "raw_len": 10,
+  "max": null,
+  "kind": "unreferenced_text",
+  "refs": [],
+  "jp": "{page}{delay:01}{color:01}名前：",
+  "en": "",
+  "status": "todo",
+  "notes": "no direct word/lui ref found; verify caller before relocating"
+ },
+ {
+  "id": "TEST2_0007CC",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x0007cc",
+  "addr": "0x800ca7cc",
+  "raw_len": 6,
+  "max": null,
+  "kind": "unreferenced_text",
+  "refs": [],
+  "jp": "{nl}動作：",
+  "en": "",
+  "status": "todo",
+  "notes": "no direct word/lui ref found; verify caller before relocating"
+ },
+ {
+  "id": "TEST2_0007D4",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x0007d4",
+  "addr": "0x800ca7d4",
+  "raw_len": 14,
+  "max": null,
+  "kind": "unreferenced_text",
+  "refs": [],
+  "jp": "{nl}動作：歩行専用",
+  "en": "",
+  "status": "todo",
+  "notes": "no direct word/lui ref found; verify caller before relocating"
+ },
+ {
+  "id": "TEST2_0007E4",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x0007e4",
+  "addr": "0x800ca7e4",
+  "raw_len": 10,
+  "max": null,
+  "kind": "unreferenced_text",
+  "refs": [],
+  "jp": "{page}{delay:01}{color:02}地図：",
+  "en": "",
+  "status": "todo",
+  "notes": "no direct word/lui ref found; verify caller before relocating"
+ },
+ {
+  "id": "TEST2_0007F0",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x0007f0",
+  "addr": "0x800ca7f0",
+  "raw_len": 10,
+  "max": null,
+  "kind": "unreferenced_text",
+  "refs": [],
+  "jp": "{page}{delay:01}{color:01}地図：",
+  "en": "",
+  "status": "todo",
+  "notes": "no direct word/lui ref found; verify caller before relocating"
+ },
+ {
+  "id": "TEST2_0007FC",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x0007fc",
+  "addr": "0x800ca7fc",
+  "raw_len": 20,
+  "max": null,
+  "kind": "unreferenced_text",
+  "refs": [],
+  "jp": "{page}{delay:01}画面は開発中のものです。",
+  "en": "",
+  "status": "todo",
+  "notes": "no direct word/lui ref found; verify caller before relocating"
+ },
+ {
+  "id": "TEST2_000814",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000814",
+  "addr": "0x800ca814",
+  "raw_len": 377,
+  "max": null,
+  "kind": "unreferenced_text",
+  "refs": [],
+  "jp": "{delay:02}操作説明　[82][50]／[82][51]{nl}方向{kata}キー　　：キャラクター{hira}の移動{nl}{kata}スタート　　：コマ送{hira}り{kata}モード{nl}Ｌ[82][50]Ｒ[82][50]　　：動作切{hira}り替え{nl}□＋方向{kata}キー：高速移動{nl}□＋スタート：歩行モード（入／切）{nl}□＋Ｌ[82][50]Ｒ[82][50]：人間切{hira}り替え{nl}×　　　　　：簡易{kata}ポーズ{nl}△　　　　　：コマ{hira}を送る／{kata}ブルブル{wait}{page}操作説明　[82][51]／[82][51]{nl}○＋Ｌ[82][50]Ｒ[82][50]：地図切{hira}り替え{nl}Ｌ[82][51]　　　　：線の（入／切）{nl}□＋Ｌ[82][51]　　：{kata}マップ{hira}の（入／切）{nl}□＋△　　　：背景色つけ（入／切）{nl}□＋○　　　：隠し{kata}メッセージ{nl}□＋×　　　：中央歩行モード{nl}×＋スタート：[82][51]体目スイッチ{nl}×＋Ｌ[82][50]Ｒ[82][50]：[82][51]体目{hira}の動作切り替え{wait}",
+  "en": "",
+  "status": "todo",
+  "notes": "no direct word/lui ref found; verify caller before relocating"
+ },
+ {
+  "id": "TEST2_0009AC",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x0009ac",
+  "addr": "0x800ca9ac",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0048b0",
+    "addr": "0x800ce8b0"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＳＷＩＭ＿ＲＯＳ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\SWIM_ROS.BIN"
+ },
+ {
+  "id": "TEST2_0009C0",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x0009c0",
+  "addr": "0x800ca9c0",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0048a4",
+    "addr": "0x800ce8a4"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＳＷＩＭ＿ＤＩＬ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\SWIM_DIL.BIN"
+ },
+ {
+  "id": "TEST2_0009D4",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x0009d4",
+  "addr": "0x800ca9d4",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x004898",
+    "addr": "0x800ce898"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＳＷＩＭ＿ＦＥＮ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\SWIM_FEN.BIN"
+ },
+ {
+  "id": "TEST2_0009E8",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x0009e8",
+  "addr": "0x800ca9e8",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00488c",
+    "addr": "0x800ce88c"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＳＷＩＭ＿ＭＡＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\SWIM_MAR.BIN"
+ },
+ {
+  "id": "TEST2_0009FC",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x0009fc",
+  "addr": "0x800ca9fc",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x004880",
+    "addr": "0x800ce880"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＳＷＩＭ＿ＧＩＮ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\SWIM_GIN.BIN"
+ },
+ {
+  "id": "TEST2_000A10",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000a10",
+  "addr": "0x800caa10",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x004868",
+    "addr": "0x800ce868"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＳＷＩＭ＿ＣＨＡ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\SWIM_CHA.BIN"
+ },
+ {
+  "id": "TEST2_000A24",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000a24",
+  "addr": "0x800caa24",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00485c",
+    "addr": "0x800ce85c"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＳＷＩＭ＿ＣＨＩ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\SWIM_CHI.BIN"
+ },
+ {
+  "id": "TEST2_000A38",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000a38",
+  "addr": "0x800caa38",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x004850",
+    "addr": "0x800ce850"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＳＷＩＭ＿ＣＯＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\SWIM_COR.BIN"
+ },
+ {
+  "id": "TEST2_000A4C",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000a4c",
+  "addr": "0x800caa4c",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x004844",
+    "addr": "0x800ce844"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＳＷＩＭ＿ＫＵＭ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\SWIM_KUM.BIN"
+ },
+ {
+  "id": "TEST2_000A60",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000a60",
+  "addr": "0x800caa60",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x004838",
+    "addr": "0x800ce838"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＳＷＩＭ＿ＣＡＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\SWIM_CAR.BIN"
+ },
+ {
+  "id": "TEST2_000A74",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000a74",
+  "addr": "0x800caa74",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00482c",
+    "addr": "0x800ce82c"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＳＷＩＭ＿ＡＮＩ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\SWIM_ANI.BIN"
+ },
+ {
+  "id": "TEST2_000A88",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000a88",
+  "addr": "0x800caa88",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001ef4",
+    "lo_off": "0x001ef8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＣＨＩ＿Ｃ１＿Ｄ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\CHI_C1_D.BIN"
+ },
+ {
+  "id": "TEST2_000A9C",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000a9c",
+  "addr": "0x800caa9c",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00239c",
+    "lo_off": "0x0023a0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＣＨＡ＿Ｃ１＿Ｄ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\CHA_C1_D.BIN"
+ },
+ {
+  "id": "TEST2_000AB0",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000ab0",
+  "addr": "0x800caab0",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002880",
+    "lo_off": "0x002884",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＣＨＡ＿Ｃ２＿Ｄ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\CHA_C2_D.BIN"
+ },
+ {
+  "id": "TEST2_000AC4",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000ac4",
+  "addr": "0x800caac4",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002bfc",
+    "lo_off": "0x002c00",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＡＮＩ＿Ｃ１＿Ｄ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\ANI_C1_D.BIN"
+ },
+ {
+  "id": "TEST2_000AD8",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000ad8",
+  "addr": "0x800caad8",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002d34",
+    "lo_off": "0x002d38",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｄ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08D.BIN"
+ },
+ {
+  "id": "TEST2_000AE8",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000ae8",
+  "addr": "0x800caae8",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0032ec",
+    "lo_off": "0x0032f0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＡＮＩ＿Ｃ２＿Ｄ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\ANI_C2_D.BIN"
+ },
+ {
+  "id": "TEST2_000AFC",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000afc",
+  "addr": "0x800caafc",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003428",
+    "lo_off": "0x00342c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｄ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06D.BIN"
+ },
+ {
+  "id": "TEST2_000B0C",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000b0c",
+  "addr": "0x800cab0c",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00398c",
+    "lo_off": "0x003990",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＭＡＲ＿Ｃ１＿Ｄ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\MAR_C1_D.BIN"
+ },
+ {
+  "id": "TEST2_000B20",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000b20",
+  "addr": "0x800cab20",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004078",
+    "lo_off": "0x00407c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＦＥＮ＿Ｃ１＿Ｄ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\FEN_C1_D.BIN"
+ },
+ {
+  "id": "TEST2_000B34",
+  "file": "MOD/TEST2.BIN",
+  "offset": "0x000b34",
+  "addr": "0x800cab34",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00420c",
+    "lo_off": "0x004210",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｅ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06E.BIN"
+ }
+]

@@ -91,39 +91,62 @@ Note: `0x09`–`0x16` handlers for `0x10`, `0x14`, `0x16` exact semantic labels 
   - Each glyph is 18 bytes (`12 rows × 12 bits`).
   - 4 extra inline glyphs in `SLPS_008.58` at `0x800502e0` (`0x81a1`), `0x800502f4` (`0x819f`), `0x80050308` (`0x8161`), `0x8005031c` (`0x9281`).
 
-## 4. Script ranges and pointer format (**verified** for layout; full extractor in Phase 4)
+## 4. Script ranges and pointer format (**verified** by Phase 4 extraction + roundtrip test)
 
-All game script text lives uncompressed in `SLPS_008.58` and `MOD/*.BIN` (heuristic scan of all `DATA/`/`BATTLE/`/`FACE/`/`MAP/`/`MM/`/`ROOM/`/`SOUND/`/`VISUAL/` archives found only sprite/CG data, though Phase 4 must also scan decompressed payloads for safety).
+All game script text lives uncompressed in `SLPS_008.58` and `MOD/*.BIN`. A scan of all 319 `.BIN` archives (8,339
+chunks) across `DATA/`, `BATTLE/`, `FACE/`, `MAP/`, `MM/`, `ROOM/`, `SOUND/`, and `VISUAL/` confirmed zero hidden text
+chunks outside the executable and overlays (the non-image/CLUT/sound chunks are sprite UV tables, font sheets, map
+grids, and face expression rects).
 
-Strings are NUL-terminated and referenced by:
-1. 32-bit absolute RAM pointers in `.data` tables (`0x800xxxxx`).
-2. MIPS `lui` + `addiu`/`ori` pairs inside `.text`.
+Strings are NUL-terminated (walking with control-code `argc` so `0x00` arg bytes in `{macro:00}`, `{delay:00}`,
+`{color:00}`, `{c10:00}`, `{int:00}`, `{idxint:00}`, `{c16:00}` do not truncate) and referenced by:
+1. 32-bit absolute RAM pointers in `.data` AND trailing pointer tables after `.text` (`0x800xxxxx`).
+2. MIPS `lui` + `addiu`/`ori`/load/store pairs inside `.text`.
+3. Fixed-width inline struct fields in `MOD/BTL.BIN`'s trailing tables:
+   - `0x1585e`, `0x158ea`: 2 battle test fighter names (stride `0x8c`, `field_len=32`, `max=31`).
+   - `0x17a88..0x18bc0`: 58 battle character/monster names (stride `0x4c`, `field_len=19`, `max=18`, followed by ASCII
+     `.BIN` filenames like `PRIN_BL.BIN`).
 
-| File | Size | Data end (`.text` start) | Approx strings | Approx text bytes | Contents |
-|---|---|---|---|---|---|
-| `SLPS_008.58` | 358,400 | `0x00be10` (body `0x800..`) | 94 | 1,185 | System/save strings, map names, dungeon banners, debug errors |
-| `MOD/GMAIN.BIN` | 221,888 | `0x18e08` | 1,749 | 69,914 | Main game loop & dialogue |
-| `MOD/WEND.BIN` | 91,268 | `0x08990` | 678 | 29,413 | Weekend / ending events |
-| `MOD/GSUB.BIN` | 118,008 | `0x06c9c` | 422 | 15,244 | Sub-events / camp / items / rest |
-| `MOD/GAME.BIN` | 155,948 | `0x04458` | 487 | 7,422 | Board-game UI, items, stats |
-| `MOD/MAJOR.BIN` | 34,016 | `0x026f4` | 169 | 6,659 | Marjoram's mansion |
-| `MOD/FINAL.BIN` | 45,984 | `0x0292c` | 213 | 6,632 | King election / finale |
-| `MOD/NIGYO.BIN` | 23,660 | `0x018f4` | 108 | 4,730 | Mermaid Island |
-| `MOD/NEPTI.BIN` | 24,408 | `0x01574` | 94 | 3,906 | Pirate Ship |
-| `MOD/YAROH.BIN` | 46,812 | `0x032d8` | 99 | 3,607 | Arena / fighting tournament |
-| `MOD/BTL.BIN` | 108,716 | `0x0398c` | 197 | 3,394 | Battle UI & messages |
-| `MOD/YOSEI.BIN` | 17,464 | `0x00fe8` | 77 | 3,094 | Fairy Forest |
-| `MOD/KOZAN.BIN` | 23,332 | `0x01488` | 66 | 2,557 | Savory Mine |
-| `MOD/TITLE.BIN` | 99,800 | `0x02d50` | 94 | 2,402 | Title, mode select, setup |
-| `MOD/SEDOH.BIN` | 15,916 | `0x00c04` | 62 | 2,389 | Cursed Cathedral |
-| `MOD/WEDD.BIN` | 14,372 | `0x00c10` | 142 | 2,245 | Ending / wedding credits |
-| `MOD/STEBI.BIN` | 11,280 | `0x00a40` | 51 | 2,006 | Stevia's Tomb |
-| `MOD/GOPEN.BIN` | 3,556 | `0x00830` | 31 | 1,731 | Opening speech (verify if used) |
-| `MOD/HOKORA.BIN` | 15,844 | `0x00b5c` | 40 | 1,596 | Scorching Shrine |
-| `MOD/TENKU.BIN` | 16,420 | `0x00904` | 38 | 1,595 | Sky Tower |
-| `MOD/ANISU.BIN` | 11,328 | `0x007fc` | 37 | 1,577 | Anise Waterworks |
-| `MOD/WORLD.BIN` | 9,100 | `0x00c24` | 36 | 1,207 | World map |
-| `MOD/TEST2.BIN` | 20,576 | `0x00b44` | 7 | 67 | Debug room (`ぼす部屋`) |
-| **Total** | | | **~4,961** | **~174 KB** | |
+Extraction (`tools/extract.py`, `tools/codec.py`, `tbl/jp*.tbl`, `tools/make_tbl.py`) produces **7,870** entries across
+23 binaries (**6,868** `todo`, **1,002** `data`, **60** inline, **26** `unreferenced_text`). `tests/test_extract.py`
+verifies `codec.encode(entry["jp"]) == orig_bytes`, every `word`/`lui` ref target, and zero unexplained gaps inside every
+data/sdata range.
 
-Note: `SLPS_008.58` also contains `0x80010b40..0x80010dc0` (jump tables & 1-byte kana → SJIS maps), memory-card strings (`BISLPS-00858NEXT000*` / `BISLPS-00858NEXTSYS` — **do not translate ASCII IDs**, only Shift-JIS save display labels), and `printf` debug strings (mark `data` in Phase 4).
+| File | Size | Data end (`.text` start) | Extracted | `todo` | `data` | `unref` | Contents |
+|---|---|---|---|---|---|---|---|
+| `SLPS_008.58` | 358,400 | `0x00be10` (+ `.sdata` `0x57330..0x575ea`) | 454 | 232 | 222 | 0 | System/save strings, `.sdata` macros/hero names/locations, map names, dungeon banners, debug errors |
+| `MOD/GMAIN.BIN` | 221,888 | `0x18e08` | 2,350 | 2,288 | 62 | 1 | Main game loop & dialogue |
+| `MOD/WEND.BIN` | 91,268 | `0x08990` | 804 | 779 | 25 | 0 | Weekend / ending events |
+| `MOD/GSUB.BIN` | 118,008 | `0x06c9c` | 621 | 559 | 62 | 1 | Sub-events / camp / items / rest |
+| `MOD/GAME.BIN` | 155,948 | `0x04458` | 820 | 703 | 117 | 8 | Board-game UI, items, stats |
+| `MOD/BTL.BIN` | 108,716 | `0x0398c` (+ 60 inline) | 495 | 332 | 163 | 0 | Battle UI, messages, & inline fighter/monster names |
+| `MOD/TITLE.BIN` | 99,800 | `0x02d50` | 392 | 235 | 157 | 5 | Title, mode select, setup |
+| `MOD/FINAL.BIN` | 45,984 | `0x0292c` | 291 | 277 | 14 | 0 | King election / finale |
+| `MOD/YAROH.BIN` | 46,812 | `0x032d8` | 271 | 250 | 21 | 0 | Arena / fighting tournament |
+| `MOD/MAJOR.BIN` | 34,016 | `0x02678` | 231 | 220 | 11 | 0 | Marjoram's mansion |
+| `MOD/NIGYO.BIN` | 23,660 | `0x018f4` | 148 | 125 | 23 | 0 | Mermaid Island |
+| `MOD/NEPTI.BIN` | 24,408 | `0x01574` | 136 | 124 | 12 | 0 | Pirate Ship |
+| `MOD/YOSEI.BIN` | 17,464 | `0x00fe8` | 108 | 99 | 9 | 0 | Fairy Forest |
+| `MOD/KOZAN.BIN` | 23,332 | `0x0145c` | 96 | 85 | 11 | 0 | Savory Mine |
+| `MOD/SEDOH.BIN` | 15,916 | `0x00bfc` | 89 | 78 | 11 | 0 | Cursed Cathedral |
+| `MOD/TEST2.BIN` | 20,576 | `0x00b44` | 67 | 34 | 33 | 11 | Debug room (`ぼす部屋`) |
+| `MOD/TENKU.BIN` | 16,420 | `0x00904` | 66 | 56 | 10 | 0 | Sky Tower |
+| `MOD/WORLD.BIN` | 9,100 | `0x00c24` | 61 | 59 | 2 | 0 | World map |
+| `MOD/STEBI.BIN` | 11,280 | `0x00928` | 61 | 55 | 6 | 0 | Stevia's Tomb |
+| `MOD/ANISU.BIN` | 11,328 | `0x007fc` | 57 | 50 | 7 | 0 | Anise Waterworks |
+| `MOD/HOKORA.BIN` | 15,844 | `0x00b38` | 56 | 49 | 7 | 0 | Scorching Shrine |
+| `MOD/WEDD.BIN` | 14,372 | `0x00be4` | 160 | 145 | 15 | 0 | Ending / wedding credits |
+| `MOD/GOPEN.BIN` | 3,556 | `0x00830` | 36 | 34 | 2 | 0 | Opening speech (verify if used) |
+| **Total** | | | **7,870** | **6,868** | **1,002** | **26** | |
+
+Notes:
+- `SLPS_008.58` `.sdata` (`0x57330..0x575ea`, RAM `0x80066b30..0x80066dea`) holds the `0x1f` macro strings (`冒険`,
+  `王子`, `王子様`), `%s王子`, 1-byte katakana hero names (`チコリ`, `クミン`, `サフラン`, `マレイン`, `ディル`,
+  `アニス`), `海賊船`, `城下町`, and full-width calendar day numbers (`３１`..`　１`).
+- `SLPS_008.58` also contains `0x80010b40..0x80010dc0` (jump tables & 1-byte kana → SJIS maps), memory-card strings
+  (`BISLPS-00858NEXT000*` / `BISLPS-00858NEXTSYS` — **do not translate ASCII IDs**, only Shift-JIS save display labels),
+  and `printf` debug strings (marked `data` in `script/*.json`, with plain ASCII in `notes`).
+- The 6 refined `.text` starts (`HOKORA 0x0b38`, `KOZAN 0x145c`, `MAJOR 0x2678`, `SEDOH 0x0bfc`, `STEBI 0x0928`,
+  `WEDD 0x0be4`) corrected earlier estimates that missed small leading functions/loops.
+- The 26 `unreferenced_text` entries (no `word` pointer or `lui`+`lo` ref found anywhere in their file) are kept in
+  `script/*.json` for completeness; verify before relocating in Phase 7.

@@ -1,0 +1,1228 @@
+[
+ {
+  "id": "STEBI_000000",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000000",
+  "addr": "0x800e7000",
+  "raw_len": 39,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0009d4",
+    "lo_off": "0x0009d8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:00}{half}、{nl}私{full}たちの{hsp}行く先は{nl}地下の奥の{hsp}禁断の部屋よ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000028",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000028",
+  "addr": "0x800e7028",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0009e8",
+    "lo_off": "0x0009ec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "扉の封印なら{hsp}大丈夫！{nl}{macro:00}と私は{hsp}素通りできる{ellip}？{nl}から{ellip}{ellip}{half}???",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000058",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000058",
+  "addr": "0x800e7058",
+  "raw_len": 49,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000a04",
+    "lo_off": "0x000a08",
+    "op": "addiu"
+   }
+  ],
+  "jp": "うそ{ellip}{half}!? {full}なんで私が{nl}そんなこと{half}、知{full}ってるわけ？{nl}{kata}ヒィ{ellip}{hsp}{hira}うす気味悪いわ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_00008C",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x00008c",
+  "addr": "0x800e708c",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000a5c",
+    "lo_off": "0x000a60",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{half}すて[71]あ{full}の墓{half}(2){nl}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_00009C",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x00009c",
+  "addr": "0x800e709c",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x000b44",
+    "lo_off": "0x000b48",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:00}扉には鍵がかかっている∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_0000B0",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x0000b0",
+  "addr": "0x800e70b0",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00137c",
+    "lo_off": "0x001380",
+    "op": "addiu"
+   }
+  ],
+  "jp": "この日を{hsp}待っておったぞ！{nl}{kata}バレリアン公爵{hira}よ！{hsp}いや今は{ellip}{nl}{prince}{macro:01}じゃったのぉ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_0000E0",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x0000e0",
+  "addr": "0x800e70e0",
+  "raw_len": 62,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001390",
+    "lo_off": "0x001394",
+    "op": "addiu"
+   }
+  ],
+  "jp": "思えば{half}、{full}おぬしとこの部屋で{nl}人目を忍んで会うのも{hsp}久しぶりじゃ{nl}初めての時のように{hsp}胸が踊るわ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000120",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000120",
+  "addr": "0x800e7120",
+  "raw_len": 55,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0013ac",
+    "lo_off": "0x0013b0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}オホホホ{ellip}{hsp}忘{hira}れたか{half}、{full}わらわを？{nl}よい{half}、無理{full}もないことじゃ{nl}千年は{hsp}長かったものなぁ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000158",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000158",
+  "addr": "0x800e7158",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0013c8",
+    "lo_off": "0x0013cc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "わらわの名は{hsp}{kata}ステビア",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000168",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000168",
+  "addr": "0x800e7168",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0013e4",
+    "lo_off": "0x0013e8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ロベリア王朝{half}、{nl}最後{hira}{full}の女王{hsp}{kata}ステビア{hira}じゃ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_00018C",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x00018c",
+  "addr": "0x800e718c",
+  "raw_len": 57,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0013f8",
+    "lo_off": "0x0013fc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "わらわは{half}、千年前{full}ここで{nl}いとしい人を道連れに{hsp}死んだ{ellip}{nl}転生の魔法を{hsp}唱えながらのぉ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_0001C8",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x0001c8",
+  "addr": "0x800e71c8",
+  "raw_len": 42,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001414",
+    "lo_off": "0x001418",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そして今{half}、{full}わらわの目の前には{nl}あの頃と{hsp}寸分違わぬ{nl}おぬしがいる！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_0001F4",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x0001f4",
+  "addr": "0x800e71f4",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001428",
+    "lo_off": "0x00142c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "思い出すがよい！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000200",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000200",
+  "addr": "0x800e7200",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001444",
+    "lo_off": "0x001448",
+    "op": "addiu"
+   }
+  ],
+  "jp": "わらわとおぬしの{hsp}最初の夜を！{nl}許されぬ愛に燃えた{hsp}幾百の夜を！{nl}そして{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000230",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000230",
+  "addr": "0x800e7230",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001458",
+    "lo_off": "0x00145c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "婚礼前夜の{hsp}あの最期の夜をな！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000248",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000248",
+  "addr": "0x800e7248",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001474",
+    "lo_off": "0x001478",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あの夜ここで{hsp}わらわは{nl}ひとつの問を発し{half}、{nl}{full}おぬしのあの返事を{hsp}聞いた{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000278",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000278",
+  "addr": "0x800e7278",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00150c",
+    "lo_off": "0x001510",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｐ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06P.BIN"
+ },
+ {
+  "id": "STEBI_000288",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000288",
+  "addr": "0x800e7288",
+  "raw_len": 48,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001614",
+    "lo_off": "0x001618",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さあ{half}、今一度{nl}千年前{full}と同じ質問を{hsp}しよう{nl}こんどは{hsp}間違えるでないぞ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_0002BC",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x0002bc",
+  "addr": "0x800e72bc",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001630",
+    "lo_off": "0x001634",
+    "op": "addiu"
+   }
+  ],
+  "jp": "明日{half}、{full}この国の王となる者に聞く",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_0002D4",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x0002d4",
+  "addr": "0x800e72d4",
+  "raw_len": 47,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001644",
+    "lo_off": "0x001648",
+    "op": "addiu"
+   }
+  ],
+  "jp": "わらわと{hsp}おぬしが{nl}永遠に{hsp}愛し合うためならば{half}、{nl}国{full}を滅ぼすことが{hsp}できるか？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000304",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000304",
+  "addr": "0x800e7304",
+  "raw_len": 56,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001658",
+    "lo_off": "0x00165c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あの時{half}、女{full}としての{hsp}わらわが{nl}待っていた答は{hsp}「はい」であった{nl}しかし{half}、{full}わらわは王でもあった{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000340",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000340",
+  "addr": "0x800e7340",
+  "raw_len": 41,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001674",
+    "lo_off": "0x001678",
+    "op": "addiu"
+   }
+  ],
+  "jp": "返事は一月後{half}、{full}ここで聞こう{nl}ゆっくり{hsp}記憶の糸をたぐるがよい",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_00036C",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x00036c",
+  "addr": "0x800e736c",
+  "raw_len": 49,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001690",
+    "lo_off": "0x001694",
+    "op": "addiu"
+   }
+  ],
+  "jp": "つまらぬ答を出したなら{half}、{full}どうなるか{nl}ゆめゆめ{hsp}忘れぬようにのぉ{nl}{kata}オホホホ{ellip}{hsp}オホホホ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_0003A0",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x0003a0",
+  "addr": "0x800e73a0",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0016d0",
+    "lo_off": "0x0016d4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}オホホホ{ellip}{hira}ほお？{hsp}あれ{kata}ッ？{hsp}{hira}え{kata}ッ？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_0003B8",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x0003b8",
+  "addr": "0x800e73b8",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0016ec",
+    "lo_off": "0x0016f0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私ったら{half}、何{full}をしてたの？{nl}{prince}{macro:00}と{nl}こんな{hsp}人気のない所で{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_0003E0",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x0003e0",
+  "addr": "0x800e73e0",
+  "raw_len": 55,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001708",
+    "lo_off": "0x00170c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "まあ{half}、{full}わざわざ人気のない所で{nl}若い男と女が{hsp}二人ですることなんて{nl}一つしか{hsp}ないわよね？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000418",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000418",
+  "addr": "0x800e7418",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00171c",
+    "lo_off": "0x001720",
+    "op": "addiu"
+   }
+  ],
+  "jp": "で{ellip}{hsp}誘ったのは{half}、{prince}{macro:00}{full}？{nl}それとも{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000430",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000430",
+  "addr": "0x800e7430",
+  "raw_len": 51,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001738",
+    "lo_off": "0x00173c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あっちゃ{ellip}{hsp}私なのね{half}!?{nl}{full}どーして{hsp}覚えてないんだろ{ellip}？{nl}まっいいか{half}、済{full}んじゃったことは",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000484",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000484",
+  "addr": "0x800e7484",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x001a30",
+    "lo_off": "0x001a34",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:00}扉には鍵がかかっている∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000498",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000498",
+  "addr": "0x800e7498",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0021fc",
+    "lo_off": "0x002200",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＤＡＴＡＳＴＥＶ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\DATASTEV.BIN"
+ },
+ {
+  "id": "STEBI_0004AC",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x0004ac",
+  "addr": "0x800e74ac",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002210",
+    "lo_off": "0x002214",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ほお{half}、懐{full}かしい人に{nl}思わぬ所で{hsp}会うものじゃのぉ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_0004CC",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x0004cc",
+  "addr": "0x800e74cc",
+  "raw_len": 56,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002224",
+    "lo_off": "0x002228",
+    "op": "addiu"
+   }
+  ],
+  "jp": "昔のよしみじゃ{half}、無体{full}はせんゆえ{nl}今日のところは{hsp}わらわの顔を立てて{nl}手を{hsp}引いてくれぬか？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000514",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000514",
+  "addr": "0x800e7514",
+  "raw_len": 40,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0022d4",
+    "lo_off": "0x0022d8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:01}の{hsp}お相手{half}、{nl}{full}ごくろうであったのぉ{nl}おまえは{hsp}もう下がってよいぞ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000540",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000540",
+  "addr": "0x800e7540",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00245c",
+    "lo_off": "0x002460",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｐ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06P.BIN"
+ },
+ {
+  "id": "STEBI_000550",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000550",
+  "addr": "0x800e7550",
+  "raw_len": 47,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00247c",
+    "lo_off": "0x002480",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さあ約束通り{half}、{prince}{macro:01}{full}に{nl}あの夜と同じ質問を{hsp}しようかのぉ{nl}覚悟は{hsp}よいな",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000580",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000580",
+  "addr": "0x800e7580",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0024f8",
+    "lo_off": "0x0024fc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "明日{half}、{full}この国の王となる者に聞く",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000598",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000598",
+  "addr": "0x800e7598",
+  "raw_len": 47,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00250c",
+    "lo_off": "0x002510",
+    "op": "addiu"
+   }
+  ],
+  "jp": "わらわと{hsp}おぬしが{nl}永遠に{hsp}愛し合うためならば{half}、{nl}国{full}を滅ぼすことが{hsp}できるか？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_0005C8",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x0005c8",
+  "addr": "0x800e75c8",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002520",
+    "lo_off": "0x002524",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さあ！{hsp}答えるがよい！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_0005D8",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x0005d8",
+  "addr": "0x800e75d8",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002534",
+    "lo_off": "0x002538",
+    "op": "addiu"
+   }
+  ],
+  "jp": "「は　い」「いいえ」のどちらじゃ？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_0005EC",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x0005ec",
+  "addr": "0x800e75ec",
+  "raw_len": 39,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00257c",
+    "lo_off": "0x002580",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}オホホホ{ellip}{hsp}{hira}もう一度{half}、聞{full}くぞ{nl}「は　い」「いいえ」のどちらじゃ？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000614",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000614",
+  "addr": "0x800e7614",
+  "raw_len": 50,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0025c4",
+    "lo_off": "0x0025c8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}オホホホ{ellip}{hsp}本当{hira}に{hsp}よいのじゃな？{nl}後悔せんと{hsp}誓えるかえ？{nl}{kata}オホホホ{ellip}{hsp}オホホホ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000648",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000648",
+  "addr": "0x800e7648",
+  "raw_len": 41,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0025e0",
+    "lo_off": "0x0025e4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "これで最後じゃ{half}、{full}もう一度だけ聞く{nl}「は　い」「いいえ」のどちらじゃ？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000674",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000674",
+  "addr": "0x800e7674",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002620",
+    "lo_off": "0x002624",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おぬしは{hsp}あの夜もそう答えたのぉ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000688",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000688",
+  "addr": "0x800e7688",
+  "raw_len": 54,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00263c",
+    "lo_off": "0x002640",
+    "op": "addiu"
+   }
+  ],
+  "jp": "そして{hsp}わらわの{kata}チカラ{hira}は暴走し{half}、{nl}{full}この国を{hsp}焼き尽くしたのじゃ！{nl}{kata}オホホホ{ellip}{hsp}オホホホ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_0006C0",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x0006c0",
+  "addr": "0x800e76c0",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002658",
+    "lo_off": "0x00265c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ウソ{hira}じゃ{half}、{kata}{full}ウソ{hira}じゃ！{nl}あの時は{hsp}逆じゃった！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_0006E0",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x0006e0",
+  "addr": "0x800e76e0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002678",
+    "lo_off": "0x00267c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０３Ｋ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M03K.BIN"
+ },
+ {
+  "id": "STEBI_0006F0",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x0006f0",
+  "addr": "0x800e76f0",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002694",
+    "lo_off": "0x002698",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あぁ{ellip}{hsp}うれしや{ellip}{nl}おぬしのその答が{hsp}聞きとうて{nl}わらわは{hsp}千年待ったのじゃ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000720",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000720",
+  "addr": "0x800e7720",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0026b0",
+    "lo_off": "0x0026b4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "心から礼を{hsp}言うぞ{half}、{nl}{prince}{macro:01}{full}！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000738",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000738",
+  "addr": "0x800e7738",
+  "raw_len": 56,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0026c4",
+    "lo_off": "0x0026c8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さっ{half}、{full}もう思い残すことはない！{nl}この娘の体を借りて{hsp}おぬしと{nl}楽しみたい気も{hsp}少しはするが{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000774",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000774",
+  "addr": "0x800e7774",
+  "raw_len": 50,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0026e0",
+    "lo_off": "0x0026e4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "男に生まれ変わった{hsp}おぬしでは{nl}そっちのほうは{hsp}興が乗らんでのぉ{nl}{kata}オホホホ{ellip}{hsp}オホホホ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_0007A8",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x0007a8",
+  "addr": "0x800e77a8",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0026f4",
+    "lo_off": "0x0026f8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さらばじゃ{half}、{prince}{macro:01}{full}！{nl}まさか{hsp}握手でお別れなどと{nl}そんな無粋は{hsp}言わせぬぞ！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_0007D8",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x0007d8",
+  "addr": "0x800e77d8",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002770",
+    "lo_off": "0x002774",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｃ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08C.BIN"
+ },
+ {
+  "id": "STEBI_0007E8",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x0007e8",
+  "addr": "0x800e77e8",
+  "raw_len": 40,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002790",
+    "lo_off": "0x002794",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}オホホホ{ellip}{hsp}オホホホ{ellip}{nl}恥{hira}ずかしいのかえ？{nl}ならば{hsp}まぶたは閉じてやろう",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000814",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000814",
+  "addr": "0x800e7814",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0027fc",
+    "lo_off": "0x002800",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｊ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06J.BIN"
+ },
+ {
+  "id": "STEBI_000824",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000824",
+  "addr": "0x800e7824",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002930",
+    "lo_off": "0x002934",
+    "op": "addiu"
+   }
+  ],
+  "jp": "まいったわねぇ{nl}私としたことが{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000838",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000838",
+  "addr": "0x800e7838",
+  "raw_len": 41,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00294c",
+    "lo_off": "0x002950",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}キス{hira}くらい{hsp}{kata}チップ{hira}をくれた客と{nl}毎晩{hsp}何十回としてるんだけどな",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000864",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000864",
+  "addr": "0x800e7864",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002960",
+    "lo_off": "0x002964",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:00}の{hsp}素人くさい{nl}{kata}キス{hira}で{hsp}初めての時みたいに{nl}{kata}ドキドキ{hira}させられるなんて{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_000894",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x000894",
+  "addr": "0x800e7894",
+  "raw_len": 53,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00297c",
+    "lo_off": "0x002980",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あっ！{hsp}でも！{hsp}{kata}カン違{hira}いしないでよ！{nl}一回{kata}キス{hira}したくらいで{nl}つきまとわれちゃ{hsp}かなわないわよ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_0008CC",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x0008cc",
+  "addr": "0x800e78cc",
+  "raw_len": 36,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x002998",
+    "lo_off": "0x00299c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あんな{hsp}{kata}ヘタクソ{hira}な{kata}キス！{nl}次{hira}からは{half}、{full}ちゃんと{kata}チップ{hira}を{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_0008F4",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x0008f4",
+  "addr": "0x800e78f4",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0029b4",
+    "lo_off": "0x0029b8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}チップ{hira}か{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "STEBI_0008FC",
+  "file": "MOD/STEBI.BIN",
+  "offset": "0x0008fc",
+  "addr": "0x800e78fc",
+  "raw_len": 41,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0029d0",
+    "lo_off": "0x0029d4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{ellip}まあ{hsp}百回のうち{nl}四十九回くらいは{half}、{nl}私{full}が{hsp}払ってもいいけど",
+  "en": "",
+  "status": "todo"
+ }
+]

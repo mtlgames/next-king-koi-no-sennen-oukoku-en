@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract, not started. Identity build (phase 3) done 2026-12-22.
+- **Phase:** 5. Engine spike and marker build, not started. Extract (phase 4) done 2026-12-22.
 - **Done:**
   - Phase 0 (2026-12-22): repo wired (hooks, `rom.sha1` for all 3 tracks, `tools/sk.py`), tools fetched, guard blocks
     canary, emulator selfcheck and smoke pass.
@@ -20,6 +20,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Phase 3 (2026-12-22): `tools/build.py` exposes `repack(out_bin, out_cue, layout=LAYOUT)`; `tests/test_identity.py`
     repacks into a temp directory and verifies all 3 track slices byte-for-byte against `rom.sha1` (`613,573,296` B) plus
     exact `.cue` MSF track offsets (runs inside `tools/check.py` in ~2.2s).
+  - Phase 4 (2026-12-22): full script extraction and byte-exact roundtrip verification:
+    - Copied `tools/tbl.py` from skill; added `tools/make_tbl.py` generating `tbl/jp.tbl` (32 ctrl, 155 1B, 6,953
+      SJIS), `tbl/jp_kata.tbl` (88 entries), and `tbl/jp_half.tbl` (127 entries) straight from `SLPS_008.58`.
+    - Added `tools/codec.py` implementing the exact stateful `0x80028a50` decoder/encoder (`bank`, `width_mode`,
+      special intercepts `0x60`/`0x7a`/`0xa0`, non-canonical 2-byte SJIS escaping).
+    - Added `tools/extract.py` extracting **7,870** entries (**6,868** `todo`, **1,002** `data`, **60** inline, **26**
+      `unreferenced_text`) across `SLPS_008.58` (including `.sdata` `0x57330..0x575ea`) and all 22 non-empty
+      `MOD/*.BIN` overlays (including trailing pointer tables and `BTL.BIN`'s 60 inline fighter/monster names).
+    - Added `tests/test_extract.py` verifying byte-exact `encode(decode())`, every `word`/`lui` ref, and zero
+      unexplained gaps in all `.data`/`.sdata` ranges (`tools/check.py`: 6/6 OK in 2.9s).
+    - Swept all 319 `.BIN` archives (8,339 chunks): zero hidden text chunks outside `SLPS_008.58` and `MOD/*.BIN`.
 - **Known so far:**
   - Keep `work/tree/` and `work/layout.xml` as the clean unmodified unpack so `tests/test_identity.py` stays green in
     later phases; stage patched files in a separate directory (e.g. `work/build_tree/`).
@@ -35,8 +46,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Visually verified `gmain`, `battle`, `world`, `wend_intro`, `wend_04`, `wend_12`, `wend_14`, `final_05`, `final_06`,
     `wedd_0`, `yaroh`, `test2`, `d_yosei/tenku/major` proof shots — no new untranslated image-text discovered beyond
     those already in `docs/re/graphics.md` (`秋 / 格闘大会` and `月` HUD confirmed live).
-- **Next:** phase 4 — build the script extractor (`tbl/` + `script/` JSON + `encode(decode())` roundtrip test covering
-  `SLPS_008.58` and all `MOD/*.BIN` text ranges). Also verify no hidden text in decompressed `.BIN` archives.
+  - `BTL.BIN` has 60 inline fixed-width names in its tail (`0x1585e`/`0x158ea` test names, `0x17a88..0x18bc0` 58
+    fighter/monster names with `max=18` bytes). `SLPS_008.58` `.sdata` (`0x57330..0x575ea`) holds the `0x1f` macro
+    strings, `%s王子`, 1-byte katakana hero names, `海賊船`, `城下町`, and calendar digits.
+  - 6 `.text` starts were refined (`HOKORA 0x0b38`, `KOZAN 0x145c`, `MAJOR 0x2678`, `SEDOH 0x0bfc`, `STEBI 0x0928`,
+    `WEDD 0x0be4`).
+  - 26 `unreferenced_text` strings (no `word`/`lui` ref in their file) remain in `script/*.json` for verification
+    before relocating in Phase 7.
+  - `script/game.json` (`0x002558`) has a stray unreferenced `0x39` padding byte at `0x002557` immediately before it.
+- **Next:** phase 5 — engine spike (lowercase ASCII / VWF font patch in `DATAMAIN[2]` + `0x80028a50`, check `0x60`/`0x7a`/`0xa0` intercepts) and marker build + width gate (`docs/boxes.tsv`, `boxes.py` exits 0).
 - **Open bugs:** none.
 - **Waiting on the user:**
   - Windows Defender blocks the qa-2 PCSX-Redux fork (`Trojan:Script/Wacatac.C!ml`) here and in the sibling repos that

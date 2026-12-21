@@ -1,0 +1,10051 @@
+[
+ {
+  "id": "BTL_000000",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x000000",
+  "addr": "0x800e7000",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0039dc",
+    "lo_off": "0x0039e0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＢＡＴＴＬＥ￥",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: BATTLE\\"
+ },
+ {
+  "id": "BTL_000008",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x000008",
+  "addr": "0x800e7008",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003a40",
+    "lo_off": "0x003a44",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＢＡＴＴＬＥ￥ＤＡＴＡＩＴ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: BATTLE\\DATAIT.BIN"
+ },
+ {
+  "id": "BTL_000084",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x000084",
+  "addr": "0x800e7084",
+  "raw_len": 39,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00af7c",
+    "lo_off": "0x00af80",
+    "op": "addiu"
+   }
+  ],
+  "jp": "！！！　ぎぼ＿がでぜづご＿げぶぴ　：　ぜぢぢぜじがぢ　だぜでげ　％げ［％ぺ］{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: !!! bt_anime_drv : illigal kind %d[%x]\n"
+ },
+ {
+  "id": "BTL_000864",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x000864",
+  "addr": "0x800e7864",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x01558c",
+    "addr": "0x800fc58c"
+   }
+  ],
+  "jp": "Ｙ０２",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: Y02"
+ },
+ {
+  "id": "BTL_000868",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x000868",
+  "addr": "0x800e7868",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015588",
+    "addr": "0x800fc588"
+   }
+  ],
+  "jp": "Ｙ０１",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: Y01"
+ },
+ {
+  "id": "BTL_00086C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00086c",
+  "addr": "0x800e786c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015584",
+    "addr": "0x800fc584"
+   }
+  ],
+  "jp": "Ｒ１３",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: R13"
+ },
+ {
+  "id": "BTL_000870",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x000870",
+  "addr": "0x800e7870",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015580",
+    "addr": "0x800fc580"
+   }
+  ],
+  "jp": "Ｒ１２",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: R12"
+ },
+ {
+  "id": "BTL_000874",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x000874",
+  "addr": "0x800e7874",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x01557c",
+    "addr": "0x800fc57c"
+   }
+  ],
+  "jp": "Ｒ１１",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: R11"
+ },
+ {
+  "id": "BTL_000878",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x000878",
+  "addr": "0x800e7878",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015578",
+    "addr": "0x800fc578"
+   }
+  ],
+  "jp": "Ｒ１０",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: R10"
+ },
+ {
+  "id": "BTL_00087C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00087c",
+  "addr": "0x800e787c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015574",
+    "addr": "0x800fc574"
+   }
+  ],
+  "jp": "Ｒ０９",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: R09"
+ },
+ {
+  "id": "BTL_000880",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x000880",
+  "addr": "0x800e7880",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015570",
+    "addr": "0x800fc570"
+   }
+  ],
+  "jp": "Ｒ０７",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: R07"
+ },
+ {
+  "id": "BTL_000884",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x000884",
+  "addr": "0x800e7884",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x01556c",
+    "addr": "0x800fc56c"
+   }
+  ],
+  "jp": "Ｒ０６",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: R06"
+ },
+ {
+  "id": "BTL_000888",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x000888",
+  "addr": "0x800e7888",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015568",
+    "addr": "0x800fc568"
+   }
+  ],
+  "jp": "Ｒ０４",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: R04"
+ },
+ {
+  "id": "BTL_00088C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00088c",
+  "addr": "0x800e788c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015564",
+    "addr": "0x800fc564"
+   }
+  ],
+  "jp": "Ｒ０３",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: R03"
+ },
+ {
+  "id": "BTL_000890",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x000890",
+  "addr": "0x800e7890",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015560",
+    "addr": "0x800fc560"
+   }
+  ],
+  "jp": "Ｒ０２",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: R02"
+ },
+ {
+  "id": "BTL_000894",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x000894",
+  "addr": "0x800e7894",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x01555c",
+    "addr": "0x800fc55c"
+   }
+  ],
+  "jp": "Ｒ０１",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: R01"
+ },
+ {
+  "id": "BTL_000898",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x000898",
+  "addr": "0x800e7898",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015558",
+    "addr": "0x800fc558"
+   }
+  ],
+  "jp": "Ｍ１６",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: M16"
+ },
+ {
+  "id": "BTL_00089C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00089c",
+  "addr": "0x800e789c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015554",
+    "addr": "0x800fc554"
+   }
+  ],
+  "jp": "Ｍ１５",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: M15"
+ },
+ {
+  "id": "BTL_0008A0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0008a0",
+  "addr": "0x800e78a0",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015550",
+    "addr": "0x800fc550"
+   }
+  ],
+  "jp": "Ｍ１４",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: M14"
+ },
+ {
+  "id": "BTL_0008A4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0008a4",
+  "addr": "0x800e78a4",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x01554c",
+    "addr": "0x800fc54c"
+   }
+  ],
+  "jp": "Ｍ１３",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: M13"
+ },
+ {
+  "id": "BTL_0008A8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0008a8",
+  "addr": "0x800e78a8",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015548",
+    "addr": "0x800fc548"
+   }
+  ],
+  "jp": "Ｍ１２",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: M12"
+ },
+ {
+  "id": "BTL_0008AC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0008ac",
+  "addr": "0x800e78ac",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015544",
+    "addr": "0x800fc544"
+   }
+  ],
+  "jp": "Ｍ０９",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: M09"
+ },
+ {
+  "id": "BTL_0008B0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0008b0",
+  "addr": "0x800e78b0",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015540",
+    "addr": "0x800fc540"
+   }
+  ],
+  "jp": "Ｍ０４",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: M04"
+ },
+ {
+  "id": "BTL_0008B4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0008b4",
+  "addr": "0x800e78b4",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x01553c",
+    "addr": "0x800fc53c"
+   }
+  ],
+  "jp": "Ｍ０３",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: M03"
+ },
+ {
+  "id": "BTL_0008B8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0008b8",
+  "addr": "0x800e78b8",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015538",
+    "addr": "0x800fc538"
+   }
+  ],
+  "jp": "Ｍ０１",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: M01"
+ },
+ {
+  "id": "BTL_000E0C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x000e0c",
+  "addr": "0x800e7e0c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0155f8",
+    "addr": "0x800fc5f8"
+   }
+  ],
+  "jp": "{hira}っ{full}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_000EC0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x000ec0",
+  "addr": "0x800e7ec0",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015600",
+    "addr": "0x800fc600"
+   }
+  ],
+  "jp": "{hira}。{full}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_000F40",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x000f40",
+  "addr": "0x800e7f40",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015604",
+    "addr": "0x800fc604"
+   }
+  ],
+  "jp": "{hira}「{full}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_000F98",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x000f98",
+  "addr": "0x800e7f98",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x01560c",
+    "addr": "0x800fc60c"
+   }
+  ],
+  "jp": "{hira}、{full}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_000FE0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x000fe0",
+  "addr": "0x800e7fe0",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015610",
+    "addr": "0x800fc610"
+   }
+  ],
+  "jp": "{hira}・{full}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00103C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00103c",
+  "addr": "0x800e803c",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x01563c",
+    "addr": "0x800fc63c"
+   }
+  ],
+  "jp": "ＳＴＧ＿ＺＺＺ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: STG_ZZZ.BIN"
+ },
+ {
+  "id": "BTL_001048",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001048",
+  "addr": "0x800e8048",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015638",
+    "addr": "0x800fc638"
+   }
+  ],
+  "jp": "ＳＴＧ＿ＹＡＫ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: STG_YAK.BIN"
+ },
+ {
+  "id": "BTL_001054",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001054",
+  "addr": "0x800e8054",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015634",
+    "addr": "0x800fc634"
+   }
+  ],
+  "jp": "ＳＴＧ＿ＴＥＮ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: STG_TEN.BIN"
+ },
+ {
+  "id": "BTL_001060",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001060",
+  "addr": "0x800e8060",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015630",
+    "addr": "0x800fc630"
+   }
+  ],
+  "jp": "ＳＴＧ＿ＳＵＩ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: STG_SUI.BIN"
+ },
+ {
+  "id": "BTL_00106C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00106c",
+  "addr": "0x800e806c",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x01562c",
+    "addr": "0x800fc62c"
+   }
+  ],
+  "jp": "ＳＴＧ＿ＰＩＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: STG_PIR.BIN"
+ },
+ {
+  "id": "BTL_001078",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001078",
+  "addr": "0x800e8078",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015628",
+    "addr": "0x800fc628"
+   }
+  ],
+  "jp": "ＳＴＧ＿ＮＩＮ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: STG_NIN.BIN"
+ },
+ {
+  "id": "BTL_001084",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001084",
+  "addr": "0x800e8084",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015624",
+    "addr": "0x800fc624"
+   }
+  ],
+  "jp": "ＳＴＧ＿ＫＯＺ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: STG_KOZ.BIN"
+ },
+ {
+  "id": "BTL_001090",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001090",
+  "addr": "0x800e8090",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015620",
+    "addr": "0x800fc620"
+   }
+  ],
+  "jp": "ＳＴＧ＿ＫＡＫ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: STG_KAK.BIN"
+ },
+ {
+  "id": "BTL_00109C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00109c",
+  "addr": "0x800e809c",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x01561c",
+    "addr": "0x800fc61c"
+   }
+  ],
+  "jp": "ＳＴＧ＿ＩＳＥ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: STG_ISE.BIN"
+ },
+ {
+  "id": "BTL_0010A8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0010a8",
+  "addr": "0x800e80a8",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015618",
+    "addr": "0x800fc618"
+   }
+  ],
+  "jp": "ＳＴＧ＿ＤＯＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: STG_DOR.BIN"
+ },
+ {
+  "id": "BTL_0010B4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0010b4",
+  "addr": "0x800e80b4",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015614",
+    "addr": "0x800fc614"
+   }
+  ],
+  "jp": "ＳＴＧ＿ＣＵＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: STG_CUR.BIN"
+ },
+ {
+  "id": "BTL_0010C0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0010c0",
+  "addr": "0x800e80c0",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x01564c",
+    "addr": "0x800fc64c"
+   }
+  ],
+  "jp": "ＰＲＩＮ＿ＹＥ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: PRIN_YE.BIN"
+ },
+ {
+  "id": "BTL_0010CC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0010cc",
+  "addr": "0x800e80cc",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015648",
+    "addr": "0x800fc648"
+   }
+  ],
+  "jp": "ＰＲＩＮ＿ＲＥ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: PRIN_RE.BIN"
+ },
+ {
+  "id": "BTL_0010D8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0010d8",
+  "addr": "0x800e80d8",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015644",
+    "addr": "0x800fc644"
+   }
+  ],
+  "jp": "ＰＲＩＮ＿ＧＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: PRIN_GR.BIN"
+ },
+ {
+  "id": "BTL_0010E4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0010e4",
+  "addr": "0x800e80e4",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015640",
+    "addr": "0x800fc640"
+   }
+  ],
+  "jp": "ＰＲＩＮ＿ＢＬ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: PRIN_BL.BIN"
+ },
+ {
+  "id": "BTL_0010F0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0010f0",
+  "addr": "0x800e80f0",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x01567c",
+    "addr": "0x800fc67c"
+   }
+  ],
+  "jp": "ＧＩＲＬ＿１２．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: GIRL_12.BIN"
+ },
+ {
+  "id": "BTL_0010FC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0010fc",
+  "addr": "0x800e80fc",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015678",
+    "addr": "0x800fc678"
+   }
+  ],
+  "jp": "ＧＩＲＬ＿１１．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: GIRL_11.BIN"
+ },
+ {
+  "id": "BTL_001108",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001108",
+  "addr": "0x800e8108",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015674",
+    "addr": "0x800fc674"
+   }
+  ],
+  "jp": "ＧＩＲＬ＿１０．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: GIRL_10.BIN"
+ },
+ {
+  "id": "BTL_001114",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001114",
+  "addr": "0x800e8114",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015670",
+    "addr": "0x800fc670"
+   }
+  ],
+  "jp": "ＧＩＲＬ＿０９．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: GIRL_09.BIN"
+ },
+ {
+  "id": "BTL_001120",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001120",
+  "addr": "0x800e8120",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x01566c",
+    "addr": "0x800fc66c"
+   }
+  ],
+  "jp": "ＧＩＲＬ＿０８．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: GIRL_08.BIN"
+ },
+ {
+  "id": "BTL_00112C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00112c",
+  "addr": "0x800e812c",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015668",
+    "addr": "0x800fc668"
+   }
+  ],
+  "jp": "ＧＩＲＬ＿０７．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: GIRL_07.BIN"
+ },
+ {
+  "id": "BTL_001138",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001138",
+  "addr": "0x800e8138",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015664",
+    "addr": "0x800fc664"
+   }
+  ],
+  "jp": "ＧＩＲＬ＿０６．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: GIRL_06.BIN"
+ },
+ {
+  "id": "BTL_001144",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001144",
+  "addr": "0x800e8144",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015660",
+    "addr": "0x800fc660"
+   }
+  ],
+  "jp": "ＧＩＲＬ＿０５．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: GIRL_05.BIN"
+ },
+ {
+  "id": "BTL_001150",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001150",
+  "addr": "0x800e8150",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x01565c",
+    "addr": "0x800fc65c"
+   }
+  ],
+  "jp": "ＧＩＲＬ＿０４．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: GIRL_04.BIN"
+ },
+ {
+  "id": "BTL_00115C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00115c",
+  "addr": "0x800e815c",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015658",
+    "addr": "0x800fc658"
+   }
+  ],
+  "jp": "ＧＩＲＬ＿０３．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: GIRL_03.BIN"
+ },
+ {
+  "id": "BTL_001168",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001168",
+  "addr": "0x800e8168",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015654",
+    "addr": "0x800fc654"
+   }
+  ],
+  "jp": "ＧＩＲＬ＿０２．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: GIRL_02.BIN"
+ },
+ {
+  "id": "BTL_001174",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001174",
+  "addr": "0x800e8174",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015650",
+    "addr": "0x800fc650"
+   }
+  ],
+  "jp": "ＧＩＲＬ＿０１．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: GIRL_01.BIN"
+ },
+ {
+  "id": "BTL_001180",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001180",
+  "addr": "0x800e8180",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0156d4",
+    "addr": "0x800fc6d4"
+   }
+  ],
+  "jp": "ＭＯＮ＿Ｙ０２．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MON_Y02.BIN"
+ },
+ {
+  "id": "BTL_00118C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00118c",
+  "addr": "0x800e818c",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0156d0",
+    "addr": "0x800fc6d0"
+   }
+  ],
+  "jp": "ＭＯＮ＿Ｙ０１．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MON_Y01.BIN"
+ },
+ {
+  "id": "BTL_001198",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001198",
+  "addr": "0x800e8198",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0156cc",
+    "addr": "0x800fc6cc"
+   }
+  ],
+  "jp": "ＭＯＮ＿Ｒ１３．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MON_R13.BIN"
+ },
+ {
+  "id": "BTL_0011A4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0011a4",
+  "addr": "0x800e81a4",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0156c8",
+    "addr": "0x800fc6c8"
+   }
+  ],
+  "jp": "ＭＯＮ＿Ｒ１２．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MON_R12.BIN"
+ },
+ {
+  "id": "BTL_0011B0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0011b0",
+  "addr": "0x800e81b0",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0156c4",
+    "addr": "0x800fc6c4"
+   }
+  ],
+  "jp": "ＭＯＮ＿Ｒ１１．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MON_R11.BIN"
+ },
+ {
+  "id": "BTL_0011BC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0011bc",
+  "addr": "0x800e81bc",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0156c0",
+    "addr": "0x800fc6c0"
+   }
+  ],
+  "jp": "ＭＯＮ＿Ｒ１０．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MON_R10.BIN"
+ },
+ {
+  "id": "BTL_0011C8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0011c8",
+  "addr": "0x800e81c8",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0156bc",
+    "addr": "0x800fc6bc"
+   }
+  ],
+  "jp": "ＭＯＮ＿Ｒ０９．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MON_R09.BIN"
+ },
+ {
+  "id": "BTL_0011D4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0011d4",
+  "addr": "0x800e81d4",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0156b8",
+    "addr": "0x800fc6b8"
+   }
+  ],
+  "jp": "ＭＯＮ＿Ｒ０７．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MON_R07.BIN"
+ },
+ {
+  "id": "BTL_0011E0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0011e0",
+  "addr": "0x800e81e0",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0156b4",
+    "addr": "0x800fc6b4"
+   }
+  ],
+  "jp": "ＭＯＮ＿Ｒ０６．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MON_R06.BIN"
+ },
+ {
+  "id": "BTL_0011EC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0011ec",
+  "addr": "0x800e81ec",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0156b0",
+    "addr": "0x800fc6b0"
+   }
+  ],
+  "jp": "ＭＯＮ＿Ｒ０４．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MON_R04.BIN"
+ },
+ {
+  "id": "BTL_0011F8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0011f8",
+  "addr": "0x800e81f8",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0156ac",
+    "addr": "0x800fc6ac"
+   }
+  ],
+  "jp": "ＭＯＮ＿Ｒ０３．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MON_R03.BIN"
+ },
+ {
+  "id": "BTL_001204",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001204",
+  "addr": "0x800e8204",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0156a8",
+    "addr": "0x800fc6a8"
+   }
+  ],
+  "jp": "ＭＯＮ＿Ｒ０２．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MON_R02.BIN"
+ },
+ {
+  "id": "BTL_001210",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001210",
+  "addr": "0x800e8210",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0156a4",
+    "addr": "0x800fc6a4"
+   }
+  ],
+  "jp": "ＭＯＮ＿Ｒ０１．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MON_R01.BIN"
+ },
+ {
+  "id": "BTL_00121C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00121c",
+  "addr": "0x800e821c",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0156a0",
+    "addr": "0x800fc6a0"
+   }
+  ],
+  "jp": "ＭＯＮ＿Ｍ１６．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MON_M16.BIN"
+ },
+ {
+  "id": "BTL_001228",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001228",
+  "addr": "0x800e8228",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x01569c",
+    "addr": "0x800fc69c"
+   }
+  ],
+  "jp": "ＭＯＮ＿Ｍ１５．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MON_M15.BIN"
+ },
+ {
+  "id": "BTL_001234",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001234",
+  "addr": "0x800e8234",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015698",
+    "addr": "0x800fc698"
+   }
+  ],
+  "jp": "ＭＯＮ＿Ｍ１４．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MON_M14.BIN"
+ },
+ {
+  "id": "BTL_001240",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001240",
+  "addr": "0x800e8240",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015694",
+    "addr": "0x800fc694"
+   }
+  ],
+  "jp": "ＭＯＮ＿Ｍ１３．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MON_M13.BIN"
+ },
+ {
+  "id": "BTL_00124C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00124c",
+  "addr": "0x800e824c",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015690",
+    "addr": "0x800fc690"
+   }
+  ],
+  "jp": "ＭＯＮ＿Ｍ１２．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MON_M12.BIN"
+ },
+ {
+  "id": "BTL_001258",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001258",
+  "addr": "0x800e8258",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x01568c",
+    "addr": "0x800fc68c"
+   }
+  ],
+  "jp": "ＭＯＮ＿Ｍ０９．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MON_M09.BIN"
+ },
+ {
+  "id": "BTL_001264",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001264",
+  "addr": "0x800e8264",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015688",
+    "addr": "0x800fc688"
+   }
+  ],
+  "jp": "ＭＯＮ＿Ｍ０４．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MON_M04.BIN"
+ },
+ {
+  "id": "BTL_001270",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001270",
+  "addr": "0x800e8270",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015684",
+    "addr": "0x800fc684"
+   }
+  ],
+  "jp": "ＭＯＮ＿Ｍ０３．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MON_M03.BIN"
+ },
+ {
+  "id": "BTL_00127C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00127c",
+  "addr": "0x800e827c",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015680",
+    "addr": "0x800fc680"
+   }
+  ],
+  "jp": "ＭＯＮ＿Ｍ０１．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MON_M01.BIN"
+ },
+ {
+  "id": "BTL_001288",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001288",
+  "addr": "0x800e8288",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00b734",
+    "lo_off": "0x00b738",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{c14}{delay:00}{cx:02}{choice}王子{nl}{cx:02}{choice}女[82][CC]子{nl}{cx:02}{choice}モンスタ[81][5B]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0012AC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0012ac",
+  "addr": "0x800e82ac",
+  "raw_len": 163,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00b7c0",
+    "lo_off": "0x00b7c4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{c14}{delay:00}{cx:02}{choice}　０　{choice}　１　{choice}　２　{choice}　３　{choice}　４　{nl}{cx:02}{choice}　５　{choice}　６　{choice}　７　{choice}　８　{choice}　９　{nl}{cx:02}{choice}１０　{choice}１１　{choice}１２　{choice}１３　{choice}１４　{nl}{cx:02}{choice}１５　{choice}１６　{choice}１７　{choice}１８　{choice}１９　{nl}{cx:02}{choice}２０　{choice}２１　{choice}２２　{choice}２３　{choice}２４　{nl}{cx:02}{choice}２５　{choice}２６　{choice}２７　{choice}２８　{choice}２９　{nl}{cx:02}{choice}３０　{choice}３１　{choice}３２　{choice}３３　{choice}３４　",
+  "en": "",
+  "status": "data",
+  "notes": "fullwidth_number"
+ },
+ {
+  "id": "BTL_001350",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001350",
+  "addr": "0x800e8350",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00bb3c",
+    "lo_off": "0x00bb40",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{c14}{delay:00}{cx:02}{choice}王子　　　　　　{nl}{cx:02}{choice}女[82][CC]子　　　　{nl}{cx:02}{choice}モンスタ[81][5B]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001380",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001380",
+  "addr": "0x800e8380",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00bc60",
+    "lo_off": "0x00bc64",
+    "op": "addiu"
+   }
+  ],
+  "jp": "がでづべざぼ　－ぺ％げ　－ぽ％げ　％べ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: anmsft -x%d -y%d %s\n"
+ },
+ {
+  "id": "BTL_001398",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001398",
+  "addr": "0x800e8398",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00bf38",
+    "lo_off": "0x00bf3c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＢＡＴＴＬＥ￥ＰＲＩＮ＿ＲＥ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: BATTLE\\PRIN_RE.BIN"
+ },
+ {
+  "id": "BTL_0013AC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0013ac",
+  "addr": "0x800e83ac",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00bf58",
+    "lo_off": "0x00bf5c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＢＡＴＴＬＥ￥ＧＩＲＬ＿１２．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: BATTLE\\GIRL_12.BIN"
+ },
+ {
+  "id": "BTL_0013C0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0013c0",
+  "addr": "0x800e83c0",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00bf68",
+    "lo_off": "0x00bf6c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＢＡＴＴＬＥ￥ＭＯＮ＿Ｍ１４．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: BATTLE\\MON_M14.BIN"
+ },
+ {
+  "id": "BTL_0013D4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0013d4",
+  "addr": "0x800e83d4",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00c0d8",
+    "lo_off": "0x00c0dc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{c14}{delay:00}{cx:02}{choice}戦[82][A4]{nl}{cx:02}{choice}アイテム",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0013EC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0013ec",
+  "addr": "0x800e83ec",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00c1b0",
+    "lo_off": "0x00c1b4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＢＡＴＴＬＥ￥",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: BATTLE\\"
+ },
+ {
+  "id": "BTL_0013F4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0013f4",
+  "addr": "0x800e83f4",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00c400",
+    "lo_off": "0x00c404",
+    "op": "addiu"
+   }
+  ],
+  "jp": "　ＮＯＴ　ＦＯＵＮＤ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label:  NOT FOUND"
+ },
+ {
+  "id": "BTL_001400",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001400",
+  "addr": "0x800e8400",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00c92c",
+    "lo_off": "0x00c930",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{c14}モンスタ[81][5B][82][AA]現[82][EA][82][BD][81][49][81][49]／０１１",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00141C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00141c",
+  "addr": "0x800e841c",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00c964",
+    "lo_off": "0x00c968",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{c14}／０１２[82][C7][82][A4][82][B7][82][E9][81][48]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00142C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00142c",
+  "addr": "0x800e842c",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00c98c",
+    "lo_off": "0x00c990",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{c14}{delay:00}{cx:02}{choice}戦闘{nl}{cx:02}{choice}アイテム",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001444",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001444",
+  "addr": "0x800e8444",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00c9dc",
+    "lo_off": "0x00c9e0",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x00ca40",
+    "lo_off": "0x00ca44",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{c14}モンスタ[81][5B][82][C9][82][77][82][77][82][CC]ダメ[81][5B]ジ[81][49]／０１１",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001468",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001468",
+  "addr": "0x800e8468",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00caa4",
+    "lo_off": "0x00caa8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{c14}王子[82][C9][82][77][82][77][82][CC]ダメ[81][5B]ジ[81][49]／０１１",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001484",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001484",
+  "addr": "0x800e8484",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00cb4c",
+    "lo_off": "0x00cb50",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x00cd20",
+    "lo_off": "0x00cd24",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x00d1f8",
+    "lo_off": "0x00d1fc",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x00d3c8",
+    "lo_off": "0x00d3cc",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x00d510",
+    "lo_off": "0x00d514",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x00d72c",
+    "lo_off": "0x00d730",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＢＴＬＥＦＥＣＴ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: BTLEFECT.BIN"
+ },
+ {
+  "id": "BTL_001494",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001494",
+  "addr": "0x800e8494",
+  "raw_len": 41,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00d118",
+    "lo_off": "0x00d11c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "％２げ：　Ａ（％３げ，％３げ）　Ｂ（％３げ，％３げ）　Ｗ（％３げ）　Ｖ（％３げ）{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: %2d: A(%3d,%3d) B(%3d,%3d) W(%3d) V(%3d)\n"
+ },
+ {
+  "id": "BTL_0014C0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0014c0",
+  "addr": "0x800e84c0",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00d15c",
+    "lo_off": "0x00d160",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ａ（％３げ，％３げ）　Ｂ（％３げ，％３げ）　Ｗ（％３げ）　Ｖ（％３げ）",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: A(%3d,%3d) B(%3d,%3d) W(%3d) V(%3d)"
+ },
+ {
+  "id": "BTL_001500",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001500",
+  "addr": "0x800e8500",
+  "raw_len": 47,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00daf8",
+    "lo_off": "0x00dafc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "％２げ：　Ａ（％３げ，％３げ）　Ｂ（％３げ，％３げ）　Ｖ（％３げ）　Ｔ（％３げ）　：　％５げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: %2d: A(%3d,%3d) B(%3d,%3d) V(%3d) T(%3d) : %5d\n"
+ },
+ {
+  "id": "BTL_001530",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001530",
+  "addr": "0x800e8530",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00db80",
+    "lo_off": "0x00db84",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ａ（％３げ，％３げ）　Ｂ（％３げ，％３げ）　Ｖ（％３げ）　Ｔ（％３げ）",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: A(%3d,%3d) B(%3d,%3d) V(%3d) T(%3d)"
+ },
+ {
+  "id": "BTL_001554",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001554",
+  "addr": "0x800e8554",
+  "raw_len": 156,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00dc78",
+    "lo_off": "0x00dc7c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{c14}{delay:00}{cx:02}{choice}エフェクト同期ツ[81][5B]ル{nl}{cx:02}{choice}キャラ単品テスト{nl}{cx:02}{choice}エフェクト座標補正{nl}{cx:02}{choice}戦闘デモ{nl}{cx:02}{choice}エフェクトテスト{nl}{cx:02}{choice}アクションテスト{nl}{cx:02}{choice}王子[82][CC]変身テスト{nl}{cx:02}{choice}ステ[81][5B]ジ選択",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0015F4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0015f4",
+  "addr": "0x800e85f4",
+  "raw_len": 69,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00dda8",
+    "lo_off": "0x00ddac",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{c14}{delay:00}{cx:02}{choice}ＣＵＲ　{choice}ＤＯＲ　{choice}ＩＳＥ　{nl}{cx:02}{choice}ＫＡＫ　{choice}ＫＯＺ　{choice}ＮＩＮ　{nl}{cx:02}{choice}ＰＩＲ　{choice}ＳＵＩ　{choice}ＴＥＮ　{nl}{cx:02}{choice}ＹＡＫ　{choice}ＺＺＺ　",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001660",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001660",
+  "addr": "0x800e8660",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015750",
+    "addr": "0x800fc750"
+   }
+  ],
+  "jp": "ＳＴＧ＿ＫＡＫ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: STG_KAK.BIN"
+ },
+ {
+  "id": "BTL_00166C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00166c",
+  "addr": "0x800e866c",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015748",
+    "addr": "0x800fc748"
+   }
+  ],
+  "jp": "ＳＴＧ＿ＰＩＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: STG_PIR.BIN"
+ },
+ {
+  "id": "BTL_001678",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001678",
+  "addr": "0x800e8678",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015744",
+    "addr": "0x800fc744"
+   }
+  ],
+  "jp": "ＳＴＧ＿ＣＵＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: STG_CUR.BIN"
+ },
+ {
+  "id": "BTL_001684",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001684",
+  "addr": "0x800e8684",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015740",
+    "addr": "0x800fc740"
+   }
+  ],
+  "jp": "ＳＴＧ＿ＩＳＥ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: STG_ISE.BIN"
+ },
+ {
+  "id": "BTL_001690",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001690",
+  "addr": "0x800e8690",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x01573c",
+    "addr": "0x800fc73c"
+   }
+  ],
+  "jp": "ＳＴＧ＿ＮＩＮ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: STG_NIN.BIN"
+ },
+ {
+  "id": "BTL_00169C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00169c",
+  "addr": "0x800e869c",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015738",
+    "addr": "0x800fc738"
+   }
+  ],
+  "jp": "ＳＴＧ＿ＤＯＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: STG_DOR.BIN"
+ },
+ {
+  "id": "BTL_0016A8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0016a8",
+  "addr": "0x800e86a8",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015734",
+    "addr": "0x800fc734"
+   }
+  ],
+  "jp": "ＳＴＧ＿ＳＵＩ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: STG_SUI.BIN"
+ },
+ {
+  "id": "BTL_0016B4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0016b4",
+  "addr": "0x800e86b4",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015730",
+    "addr": "0x800fc730"
+   }
+  ],
+  "jp": "ＳＴＧ＿ＹＡＫ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: STG_YAK.BIN"
+ },
+ {
+  "id": "BTL_0016C0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0016c0",
+  "addr": "0x800e86c0",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x01572c",
+    "addr": "0x800fc72c"
+   }
+  ],
+  "jp": "ＳＴＧ＿ＫＯＺ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: STG_KOZ.BIN"
+ },
+ {
+  "id": "BTL_0016CC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0016cc",
+  "addr": "0x800e86cc",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015728",
+    "addr": "0x800fc728"
+   },
+   {
+    "type": "word",
+    "off": "0x01574c",
+    "addr": "0x800fc74c"
+   },
+   {
+    "type": "word",
+    "off": "0x015754",
+    "addr": "0x800fc754"
+   }
+  ],
+  "jp": "ＳＴＧ＿ＴＥＮ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: STG_TEN.BIN"
+ },
+ {
+  "id": "BTL_0016D8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0016d8",
+  "addr": "0x800e86d8",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015718",
+    "addr": "0x800fc718"
+   },
+   {
+    "type": "word",
+    "off": "0x01571c",
+    "addr": "0x800fc71c"
+   },
+   {
+    "type": "word",
+    "off": "0x015720",
+    "addr": "0x800fc720"
+   },
+   {
+    "type": "word",
+    "off": "0x015724",
+    "addr": "0x800fc724"
+   }
+  ],
+  "jp": "ＳＴＧ＿ＺＺＺ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: STG_ZZZ.BIN"
+ },
+ {
+  "id": "BTL_0016E4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0016e4",
+  "addr": "0x800e86e4",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x01576c",
+    "addr": "0x800fc76c"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｉ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06I.BIN"
+ },
+ {
+  "id": "BTL_0016F4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0016f4",
+  "addr": "0x800e86f4",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015768",
+    "addr": "0x800fc768"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０４Ｄ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M04D.BIN"
+ },
+ {
+  "id": "BTL_001704",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001704",
+  "addr": "0x800e8704",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015764",
+    "addr": "0x800fc764"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０４Ｃ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M04C.BIN"
+ },
+ {
+  "id": "BTL_001714",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001714",
+  "addr": "0x800e8714",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015760",
+    "addr": "0x800fc760"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０４Ｂ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M04B.BIN"
+ },
+ {
+  "id": "BTL_001724",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001724",
+  "addr": "0x800e8724",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x01575c",
+    "addr": "0x800fc75c"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０４Ａ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M04A.BIN"
+ },
+ {
+  "id": "BTL_001734",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001734",
+  "addr": "0x800e8734",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00df54",
+    "lo_off": "0x00df58",
+    "op": "addiu"
+   }
+  ],
+  "jp": "づがだご　づどでべぼごぶ（％げ）{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: make monster(%d)\n"
+ },
+ {
+  "id": "BTL_001748",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001748",
+  "addr": "0x800e8748",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00df80",
+    "lo_off": "0x00df84",
+    "op": "addiu"
+   }
+  ],
+  "jp": "づがだご　ばぢがぽごぶ（％げ）{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: make player(%d)\n"
+ },
+ {
+  "id": "BTL_00175C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00175c",
+  "addr": "0x800e875c",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00e0b4",
+    "lo_off": "0x00e0b8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ぎがぼぼぢご＿じぜぶぢ（べぱぎがぐぼぜどで＝％げ）{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: battle_girl(subaction=%d)\n"
+ },
+ {
+  "id": "BTL_001778",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001778",
+  "addr": "0x800e8778",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00e258",
+    "lo_off": "0x00e25c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "御免[82][E6]．{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001784",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001784",
+  "addr": "0x800e8784",
+  "raw_len": 50,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00e480",
+    "lo_off": "0x00e484",
+    "op": "addiu"
+   }
+  ],
+  "jp": "気合[82][A2][82][CC]サイコロ[82][F0]使[82][C1][82][C4][82][B5][82][DC][82][C1][82][BD][82][9F][82][9F][82][9F]．．．（計％げ個）{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0017B8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0017b8",
+  "addr": "0x800e87b8",
+  "raw_len": 57,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00e4c8",
+    "lo_off": "0x00e4cc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "コンピュ[81][5B]タ側[82][CD]気合[82][A2][82][CC]サイコロ[82][F0]使用[82][B5][82][DC][82][B5][82][BD]（追加％げ個）{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0017F4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0017f4",
+  "addr": "0x800e87f4",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00e514",
+    "lo_off": "0x00e518",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ぜぼごづ＝％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: item=%d\n"
+ },
+ {
+  "id": "BTL_001800",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001800",
+  "addr": "0x800e8800",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00ea80",
+    "lo_off": "0x00ea84",
+    "op": "addiu"
+   }
+  ],
+  "jp": "べごぢ＝％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: sel=%d\n"
+ },
+ {
+  "id": "BTL_001808",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001808",
+  "addr": "0x800e8808",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00eee4",
+    "lo_off": "0x00eee8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ｃぶぜぼぜぐ＝％げ　げぜぐごぴがぢ＝％げ　げぜぐごべ＝％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: Critic=%d diceval=%d dices=%d\n"
+ },
+ {
+  "id": "BTL_001828",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001828",
+  "addr": "0x800e8828",
+  "raw_len": 21,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00f3d8",
+    "lo_off": "0x00f3dc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "★　Ｓぱぎづがば＝％げ　　＝＝＝＝＝＝{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001840",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001840",
+  "addr": "0x800e8840",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00f430",
+    "lo_off": "0x00f434",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＢＡＴＴＬＥ￥ＤＡＴＡＩＴ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: BATTLE\\DATAIT.BIN"
+ },
+ {
+  "id": "BTL_001854",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001854",
+  "addr": "0x800e8854",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00f440",
+    "lo_off": "0x00f444",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＢＡＴＴＬＥ￥ＢＴＬＥＦＥＣＴ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: BATTLE\\BTLEFECT.BIN"
+ },
+ {
+  "id": "BTL_001868",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001868",
+  "addr": "0x800e8868",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00f5e4",
+    "lo_off": "0x00f5e8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "バトルアニメ[82][CC]終了待[82][BF]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001884",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001884",
+  "addr": "0x800e8884",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0157c0",
+    "addr": "0x800fc7c0"
+   }
+  ],
+  "jp": "{kata}{half}こっくる",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00188C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00188c",
+  "addr": "0x800e888c",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0157bc",
+    "addr": "0x800fc7bc"
+   }
+  ],
+  "jp": "{kata}{half}ちこり",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001894",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001894",
+  "addr": "0x800e8894",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0157b8",
+    "addr": "0x800fc7b8"
+   }
+  ],
+  "jp": "{kata}{half}[67]ん[67]ゃー",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00189C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00189c",
+  "addr": "0x800e889c",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0157b4",
+    "addr": "0x800fc7b4"
+   }
+  ],
+  "jp": "{kata}{half}ろー[68]まりー",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0018A8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0018a8",
+  "addr": "0x800e88a8",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0157b0",
+    "addr": "0x800fc7b0"
+   }
+  ],
+  "jp": "{kata}{half}くみん",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0018B0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0018b0",
+  "addr": "0x800e88b0",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0157ac",
+    "addr": "0x800fc7ac"
+   }
+  ],
+  "jp": "{kata}{half}さふらん",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0018B8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0018b8",
+  "addr": "0x800e88b8",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0157a8",
+    "addr": "0x800fc7a8"
+   }
+  ],
+  "jp": "{kata}{half}まれいん",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0018C0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0018c0",
+  "addr": "0x800e88c0",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0157a4",
+    "addr": "0x800fc7a4"
+   }
+  ],
+  "jp": "{kata}{half}ふぇんねる",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0018C8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0018c8",
+  "addr": "0x800e88c8",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0157a0",
+    "addr": "0x800fc7a0"
+   }
+  ],
+  "jp": "{kata}{half}[6E]ぃる",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0018D0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0018d0",
+  "addr": "0x800e88d0",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x01579c",
+    "addr": "0x800fc79c"
+   }
+  ],
+  "jp": "{kata}{half}あにす",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0018D8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0018d8",
+  "addr": "0x800e88d8",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015798",
+    "addr": "0x800fc798"
+   }
+  ],
+  "jp": "{kata}{half}こりあん[6B]ー",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0018E4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0018e4",
+  "addr": "0x800e88e4",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015794",
+    "addr": "0x800fc794"
+   }
+  ],
+  "jp": "{kata}{half}きゃらうぇい",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0018F0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0018f0",
+  "addr": "0x800e88f0",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x015790",
+    "addr": "0x800fc790"
+   }
+  ],
+  "jp": "{kata}{half}かもみーる",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0018F8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0018f8",
+  "addr": "0x800e88f8",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0157f8",
+    "addr": "0x800fc7f8"
+   }
+  ],
+  "jp": "コックル",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001904",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001904",
+  "addr": "0x800e8904",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0157f4",
+    "addr": "0x800fc7f4"
+   }
+  ],
+  "jp": "チコリ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00190C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00190c",
+  "addr": "0x800e890c",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0157f0",
+    "addr": "0x800fc7f0"
+   }
+  ],
+  "jp": "ジンジャ[81][5B]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001918",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001918",
+  "addr": "0x800e8918",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0157ec",
+    "addr": "0x800fc7ec"
+   }
+  ],
+  "jp": "ロ[81][5B]ズマリ[81][5B]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001928",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001928",
+  "addr": "0x800e8928",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0157e8",
+    "addr": "0x800fc7e8"
+   }
+  ],
+  "jp": "クミン",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001930",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001930",
+  "addr": "0x800e8930",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0157e4",
+    "addr": "0x800fc7e4"
+   }
+  ],
+  "jp": "サフラン",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00193C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00193c",
+  "addr": "0x800e893c",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0157e0",
+    "addr": "0x800fc7e0"
+   }
+  ],
+  "jp": "マレイン",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001948",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001948",
+  "addr": "0x800e8948",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0157dc",
+    "addr": "0x800fc7dc"
+   }
+  ],
+  "jp": "フェンネル",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001954",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001954",
+  "addr": "0x800e8954",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0157d8",
+    "addr": "0x800fc7d8"
+   }
+  ],
+  "jp": "ディル",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00195C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00195c",
+  "addr": "0x800e895c",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0157d4",
+    "addr": "0x800fc7d4"
+   }
+  ],
+  "jp": "アニス",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001964",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001964",
+  "addr": "0x800e8964",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0157d0",
+    "addr": "0x800fc7d0"
+   }
+  ],
+  "jp": "コリアンダ[81][5B]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001974",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001974",
+  "addr": "0x800e8974",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0157cc",
+    "addr": "0x800fc7cc"
+   }
+  ],
+  "jp": "キャラウェイ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001984",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001984",
+  "addr": "0x800e8984",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0157c8",
+    "addr": "0x800fc7c8"
+   }
+  ],
+  "jp": "カモミ[81][5B]ル",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001990",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001990",
+  "addr": "0x800e8990",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00f6f8",
+    "lo_off": "0x00f6fc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:00}{choice}{hsp}戦{hsp}う{nl}{choice}{kata}アイテム",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0019A4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0019a4",
+  "addr": "0x800e89a4",
+  "raw_len": 41,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00f780",
+    "lo_off": "0x00f784",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:00}{choice}{hsp}戦{hsp}う{nl}{choice}{kata}アイテム{nl}{choice}{hira}ずる勝ち{nl}{choice}{kata}ズル負{hira}け{nl}{choice}引き分け",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0019D0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0019d0",
+  "addr": "0x800e89d0",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00fd80",
+    "lo_off": "0x00fd84",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ｂご＿べごぼぼばがじご（％げ，％げ，％げ，％げ）　＝　ぼばがじご　％ぺ　ぐぢぱぼ　％ぺ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: Be_settpage(%d,%d,%d,%d) = tpage %x clut %x\n"
+ },
+ {
+  "id": "BTL_001A00",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001a00",
+  "addr": "0x800e8a00",
+  "raw_len": 2,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x010068",
+    "lo_off": "0x01006c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "％げ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: %d"
+ },
+ {
+  "id": "BTL_001A04",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001a04",
+  "addr": "0x800e8a04",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0100bc",
+    "lo_off": "0x0100c0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "％２げ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: %2d"
+ },
+ {
+  "id": "BTL_001A08",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001a08",
+  "addr": "0x800e8a08",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x010240",
+    "lo_off": "0x010244",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{str}が現れた{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001A10",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001a10",
+  "addr": "0x800e8a10",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0102a4",
+    "lo_off": "0x0102a8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{str}の攻撃∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001A1C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001a1c",
+  "addr": "0x800e8a1c",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x010304",
+    "lo_off": "0x010308",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{str}の追撃∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001A28",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001a28",
+  "addr": "0x800e8a28",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x010378",
+    "lo_off": "0x01037c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{str}に{nl}{int:02}{kata}ポイント{hira}の{kata}ダメージ∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001A40",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001a40",
+  "addr": "0x800e8a40",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0103e8",
+    "lo_off": "0x0103ec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{str}{macro:01}は{nl}{int:00}{kata}ポイント{hira}の{kata}ダメージ{hira}を受けた∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001A60",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001a60",
+  "addr": "0x800e8a60",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x010458",
+    "lo_off": "0x01045c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{str}{macro:01}の{nl}体力は{half} {int:00}{kata}{full}ポイント回復{hira}した！{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001A80",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001a80",
+  "addr": "0x800e8a80",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0104c0",
+    "lo_off": "0x0104c4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{str}{macro:01}の{nl}体力は{hsp}全快した！{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001A94",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001a94",
+  "addr": "0x800e8a94",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x010520",
+    "lo_off": "0x010524",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{str}{macro:01}の{nl}闘争心に{hsp}火がついた∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001AAC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001aac",
+  "addr": "0x800e8aac",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x010580",
+    "lo_off": "0x010584",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{str}の勝ち{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001AB4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001ab4",
+  "addr": "0x800e8ab4",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0105e0",
+    "lo_off": "0x0105e4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{str}は、逃げ出した{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001AC0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001ac0",
+  "addr": "0x800e8ac0",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x010640",
+    "lo_off": "0x010644",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{str}のＨＰが回復した{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001AD0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001ad0",
+  "addr": "0x800e8ad0",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01069c",
+    "lo_off": "0x0106a0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "引き分けです{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001ADC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001adc",
+  "addr": "0x800e8adc",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x010acc",
+    "lo_off": "0x010ad0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ぺ：％４げ　ぽ：％４げ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: x:%4d y:%4d"
+ },
+ {
+  "id": "BTL_001AE8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001ae8",
+  "addr": "0x800e8ae8",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x010bd4",
+    "lo_off": "0x010bd8",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x010c1c",
+    "lo_off": "0x010c20",
+    "op": "addiu"
+   }
+  ],
+  "jp": "＜％べ＞{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: <%s>\n"
+ },
+ {
+  "id": "BTL_001AF8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001af8",
+  "addr": "0x800e8af8",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x010f30",
+    "lo_off": "0x010f34",
+    "op": "addiu"
+   }
+  ],
+  "jp": "コ[81][5B]ン",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001B00",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001b00",
+  "addr": "0x800e8b00",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x010f58",
+    "lo_off": "0x010f5c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "コックル",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001B0C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001b0c",
+  "addr": "0x800e8b0c",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x010fd4",
+    "lo_off": "0x010fd8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＢＴＬＣＡＬＬ：ばぜでざど－＞べぼぶ＝％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: BTLCALL:pinfo->str=%d\n"
+ },
+ {
+  "id": "BTL_001B24",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001b24",
+  "addr": "0x800e8b24",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x010fe8",
+    "lo_off": "0x010fec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＢＴＬＣＡＬＬ：ばぜでざど－＞げござ＝％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: BTLCALL:pinfo->def=%d\n"
+ },
+ {
+  "id": "BTL_001B3C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001b3c",
+  "addr": "0x800e8b3c",
+  "raw_len": 61,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011088",
+    "lo_off": "0x01108c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "好意度順位[82][F0]入[82][EA][82][E9]．[82][B1][82][B1][82][C5]止[82][DC][82][C1][82][BD][82][E7]ぐずだＬどぴごＧぶどぱば（）[82][CC]バグ[82][C1][82][B7]．{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001B7C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001b7c",
+  "addr": "0x800e8b7c",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0110a0",
+    "lo_off": "0x0110a4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "好意度順位[82][F0]入[82][EA][82][BD]．どだ[82][BE]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001B98",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001b98",
+  "addr": "0x800e8b98",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0114d0",
+    "lo_off": "0x0114d4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ぎば．ば１．ずば　：　％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: bp.p1.hp : %d\n"
+ },
+ {
+  "id": "BTL_001BA8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001ba8",
+  "addr": "0x800e8ba8",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0114e8",
+    "lo_off": "0x0114ec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ぎば．ば２．ずば　：　％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: bp.p2.hp : %d\n"
+ },
+ {
+  "id": "BTL_001BB8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001bb8",
+  "addr": "0x800e8bb8",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0115ac",
+    "lo_off": "0x0115b0",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0117c8",
+    "lo_off": "0x0117cc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "★　Ｓぼがぶぼ　Ｂがぼぼぢご　＝＝＝＝＝＝{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001BD0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001bd0",
+  "addr": "0x800e8bd0",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011660",
+    "lo_off": "0x011664",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x011874",
+    "lo_off": "0x011878",
+    "op": "addiu"
+   }
+  ],
+  "jp": "★　Ｅでげ　　　Ｂがぼぼぢご　＝＝＝＝＝＝{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001BE8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001be8",
+  "addr": "0x800e8be8",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011698",
+    "lo_off": "0x01169c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ぎござどぶご　ぶごぼぱぶで{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: before return\n"
+ },
+ {
+  "id": "BTL_001BF8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001bf8",
+  "addr": "0x800e8bf8",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0117b4",
+    "lo_off": "0x0117b8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "タスク多[82][A2][82][BC]！ＢＵＧ{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001C0C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001c0c",
+  "addr": "0x800e8c0c",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011910",
+    "lo_off": "0x011914",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ｂぼ＿ざぶごごぐずだ（）　＝　％ぺ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: Bt_freechk() = %x\n"
+ },
+ {
+  "id": "BTL_001C20",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001c20",
+  "addr": "0x800e8c20",
+  "raw_len": 56,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011990",
+    "lo_off": "0x011994",
+    "op": "addiu"
+   }
+  ],
+  "jp": "　　　　　　バトル呼[82][D1]出[82][B5]前警告！！{nl}　プレイヤ[81][5B][81][81]{str}　{nl}　{str}　値[81][81]{int:00}．{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001C5C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001c5c",
+  "addr": "0x800e8c5c",
+  "raw_len": 2,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011a00",
+    "lo_off": "0x011a04",
+    "op": "addiu"
+   }
+  ],
+  "jp": "右",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001C60",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001c60",
+  "addr": "0x800e8c60",
+  "raw_len": 2,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011a1c",
+    "lo_off": "0x011a20",
+    "op": "addiu"
+   }
+  ],
+  "jp": "左",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001C64",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001c64",
+  "addr": "0x800e8c64",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011a58",
+    "lo_off": "0x011a5c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "モンスタ[81][5B][82][CC]ＩＤ[82][AA]異常",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001C7C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001c7c",
+  "addr": "0x800e8c7c",
+  "raw_len": 40,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011a78",
+    "lo_off": "0x011a7c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "モンスタ[81][5B][82][CC]ＩＤ[82][AA]コックル[82][C8][82][F1][82][C5]暴走[82][B5][82][DC][82][B7]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001CA8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001ca8",
+  "addr": "0x800e8ca8",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011aa4",
+    "lo_off": "0x011aa8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "モンスタ[81][5B][82][CC]サイコロ数[82][AA]異常",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001CC8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001cc8",
+  "addr": "0x800e8cc8",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011ad0",
+    "lo_off": "0x011ad4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "モンスタ[81][5B][82][CC]サイコロ期待値[82][AA]異常",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001CEC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001cec",
+  "addr": "0x800e8cec",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011afc",
+    "lo_off": "0x011b00",
+    "op": "addiu"
+   }
+  ],
+  "jp": "モンスタ[81][5B][82][CC]攻撃力[82][AA]異常",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001D08",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001d08",
+  "addr": "0x800e8d08",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011b28",
+    "lo_off": "0x011b2c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "モンスタ[81][5B][82][CC]防御力[82][AA]異常",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001D24",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001d24",
+  "addr": "0x800e8d24",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011b54",
+    "lo_off": "0x011b58",
+    "op": "addiu"
+   }
+  ],
+  "jp": "モンスタ[81][5B][82][CC]ＨＰ[82][AA]異常",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001D3C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001d3c",
+  "addr": "0x800e8d3c",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011b80",
+    "lo_off": "0x011b84",
+    "op": "addiu"
+   }
+  ],
+  "jp": "モンスタ[81][5B][82][CC]ＭＡＸＨＰ[82][AA]異常",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001D54",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001d54",
+  "addr": "0x800e8d54",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011ba8",
+    "lo_off": "0x011bac",
+    "op": "addiu"
+   }
+  ],
+  "jp": "王子[82][CC]ＩＤ[82][AA]異常",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001D64",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001d64",
+  "addr": "0x800e8d64",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011bd4",
+    "lo_off": "0x011bd8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "王子[82][CC]サイコロ数[82][AA]異常",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001D7C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001d7c",
+  "addr": "0x800e8d7c",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011c00",
+    "lo_off": "0x011c04",
+    "op": "addiu"
+   }
+  ],
+  "jp": "王子[82][CC]サイコロ期待値[82][AA]異常",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001D98",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001d98",
+  "addr": "0x800e8d98",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011c2c",
+    "lo_off": "0x011c30",
+    "op": "addiu"
+   }
+  ],
+  "jp": "王子[82][CC]気合サイコロ数[82][AA]異常",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001DB4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001db4",
+  "addr": "0x800e8db4",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011c58",
+    "lo_off": "0x011c5c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "女[82][CC]子[82][CC]ＩＤ[82][AA]異常",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001DC8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001dc8",
+  "addr": "0x800e8dc8",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011c84",
+    "lo_off": "0x011c88",
+    "op": "addiu"
+   }
+  ],
+  "jp": "女[82][CC]子[82][CC]サイコロ数[82][AA]異常",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001DE4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001de4",
+  "addr": "0x800e8de4",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011cb0",
+    "lo_off": "0x011cb4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "女[82][CC]子[82][CC]サイコロ期待値[82][AA]異常",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001E04",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001e04",
+  "addr": "0x800e8e04",
+  "raw_len": 21,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011cdc",
+    "lo_off": "0x011ce0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "王子[82][CC]ＰＲＩＮＣＥ＿ＩＤ[82][AA]異常",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001E1C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001e1c",
+  "addr": "0x800e8e1c",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011d08",
+    "lo_off": "0x011d0c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "王子[82][CC]攻撃力[82][AA]異常",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001E30",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001e30",
+  "addr": "0x800e8e30",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011d34",
+    "lo_off": "0x011d38",
+    "op": "addiu"
+   }
+  ],
+  "jp": "王子[82][CC]防御力[82][AA]異常",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001E44",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001e44",
+  "addr": "0x800e8e44",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011d60",
+    "lo_off": "0x011d64",
+    "op": "addiu"
+   }
+  ],
+  "jp": "王子[82][CC]ＨＰ[82][AA]異常",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001E54",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001e54",
+  "addr": "0x800e8e54",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011d8c",
+    "lo_off": "0x011d90",
+    "op": "addiu"
+   }
+  ],
+  "jp": "王子[82][CC]ＭＡＸＨＰ[82][AA]異常",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001E68",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001e68",
+  "addr": "0x800e8e68",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011dbc",
+    "lo_off": "0x011dc0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "戻[82][E8]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001E70",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001e70",
+  "addr": "0x800e8e70",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011dec",
+    "lo_off": "0x011df0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "戻[82][E8]ＨＰ[82][AA]両方[82][4F]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001E80",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001e80",
+  "addr": "0x800e8e80",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x011ef0",
+    "lo_off": "0x011ef4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ｔがべだ：％げ，Ｆぱでぐ（）：％ぺ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: Task:%d,Func():%x\n"
+ },
+ {
+  "id": "BTL_001EC4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001ec4",
+  "addr": "0x800e8ec4",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x012cc8",
+    "lo_off": "0x012ccc",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x012dc4",
+    "lo_off": "0x012dc8",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x012ec4",
+    "lo_off": "0x012ec8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ダイス振[82][E9][81][81]％げ個{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001ED8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001ed8",
+  "addr": "0x800e8ed8",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x012d68",
+    "lo_off": "0x012d6c",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x012e80",
+    "lo_off": "0x012e84",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x012f64",
+    "lo_off": "0x012f68",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ダイス値[81][81]％げ{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001EE8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001ee8",
+  "addr": "0x800e8ee8",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018d2c",
+    "addr": "0x800ffd2c"
+   }
+  ],
+  "jp": "Ｒ１４",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: R14"
+ },
+ {
+  "id": "BTL_001EEC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001eec",
+  "addr": "0x800e8eec",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018d28",
+    "addr": "0x800ffd28"
+   }
+  ],
+  "jp": "Ｒ１３",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: R13"
+ },
+ {
+  "id": "BTL_001EF0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001ef0",
+  "addr": "0x800e8ef0",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018d24",
+    "addr": "0x800ffd24"
+   }
+  ],
+  "jp": "Ｙ０２",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: Y02"
+ },
+ {
+  "id": "BTL_001EF4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001ef4",
+  "addr": "0x800e8ef4",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018d20",
+    "addr": "0x800ffd20"
+   }
+  ],
+  "jp": "Ｙ０１",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: Y01"
+ },
+ {
+  "id": "BTL_001EF8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001ef8",
+  "addr": "0x800e8ef8",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018d1c",
+    "addr": "0x800ffd1c"
+   }
+  ],
+  "jp": "Ｒ１２",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: R12"
+ },
+ {
+  "id": "BTL_001EFC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001efc",
+  "addr": "0x800e8efc",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018d18",
+    "addr": "0x800ffd18"
+   }
+  ],
+  "jp": "Ｒ１１",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: R11"
+ },
+ {
+  "id": "BTL_001F00",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001f00",
+  "addr": "0x800e8f00",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018d14",
+    "addr": "0x800ffd14"
+   }
+  ],
+  "jp": "Ｒ１０",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: R10"
+ },
+ {
+  "id": "BTL_001F04",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001f04",
+  "addr": "0x800e8f04",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018d10",
+    "addr": "0x800ffd10"
+   }
+  ],
+  "jp": "Ｒ０９",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: R09"
+ },
+ {
+  "id": "BTL_001F08",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001f08",
+  "addr": "0x800e8f08",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018d0c",
+    "addr": "0x800ffd0c"
+   }
+  ],
+  "jp": "Ｒ０７",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: R07"
+ },
+ {
+  "id": "BTL_001F0C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001f0c",
+  "addr": "0x800e8f0c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018d08",
+    "addr": "0x800ffd08"
+   }
+  ],
+  "jp": "Ｒ０６",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: R06"
+ },
+ {
+  "id": "BTL_001F10",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001f10",
+  "addr": "0x800e8f10",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018d04",
+    "addr": "0x800ffd04"
+   }
+  ],
+  "jp": "Ｒ０４",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: R04"
+ },
+ {
+  "id": "BTL_001F14",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001f14",
+  "addr": "0x800e8f14",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018d00",
+    "addr": "0x800ffd00"
+   }
+  ],
+  "jp": "Ｒ０３",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: R03"
+ },
+ {
+  "id": "BTL_001F18",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001f18",
+  "addr": "0x800e8f18",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018cfc",
+    "addr": "0x800ffcfc"
+   }
+  ],
+  "jp": "Ｒ０２",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: R02"
+ },
+ {
+  "id": "BTL_001F1C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001f1c",
+  "addr": "0x800e8f1c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018cf8",
+    "addr": "0x800ffcf8"
+   }
+  ],
+  "jp": "Ｒ０１",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: R01"
+ },
+ {
+  "id": "BTL_001F20",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001f20",
+  "addr": "0x800e8f20",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018cf4",
+    "addr": "0x800ffcf4"
+   }
+  ],
+  "jp": "Ｍ１６",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: M16"
+ },
+ {
+  "id": "BTL_001F24",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001f24",
+  "addr": "0x800e8f24",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018cf0",
+    "addr": "0x800ffcf0"
+   }
+  ],
+  "jp": "Ｍ１５",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: M15"
+ },
+ {
+  "id": "BTL_001F28",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001f28",
+  "addr": "0x800e8f28",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018cec",
+    "addr": "0x800ffcec"
+   }
+  ],
+  "jp": "Ｍ１４",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: M14"
+ },
+ {
+  "id": "BTL_001F2C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001f2c",
+  "addr": "0x800e8f2c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018ce8",
+    "addr": "0x800ffce8"
+   }
+  ],
+  "jp": "Ｍ１３",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: M13"
+ },
+ {
+  "id": "BTL_001F30",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001f30",
+  "addr": "0x800e8f30",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018ce4",
+    "addr": "0x800ffce4"
+   }
+  ],
+  "jp": "Ｍ１２",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: M12"
+ },
+ {
+  "id": "BTL_001F34",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001f34",
+  "addr": "0x800e8f34",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018ce0",
+    "addr": "0x800ffce0"
+   }
+  ],
+  "jp": "Ｍ１１",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: M11"
+ },
+ {
+  "id": "BTL_001F38",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001f38",
+  "addr": "0x800e8f38",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018cdc",
+    "addr": "0x800ffcdc"
+   }
+  ],
+  "jp": "Ｍ１０",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: M10"
+ },
+ {
+  "id": "BTL_001F3C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001f3c",
+  "addr": "0x800e8f3c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018cd8",
+    "addr": "0x800ffcd8"
+   }
+  ],
+  "jp": "Ｍ０９",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: M09"
+ },
+ {
+  "id": "BTL_001F40",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001f40",
+  "addr": "0x800e8f40",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018cd4",
+    "addr": "0x800ffcd4"
+   }
+  ],
+  "jp": "Ｍ０８",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: M08"
+ },
+ {
+  "id": "BTL_001F44",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001f44",
+  "addr": "0x800e8f44",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018cd0",
+    "addr": "0x800ffcd0"
+   }
+  ],
+  "jp": "Ｍ０７",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: M07"
+ },
+ {
+  "id": "BTL_001F48",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001f48",
+  "addr": "0x800e8f48",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018ccc",
+    "addr": "0x800ffccc"
+   }
+  ],
+  "jp": "Ｍ０６",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: M06"
+ },
+ {
+  "id": "BTL_001F4C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001f4c",
+  "addr": "0x800e8f4c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018cc8",
+    "addr": "0x800ffcc8"
+   }
+  ],
+  "jp": "Ｍ０５",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: M05"
+ },
+ {
+  "id": "BTL_001F50",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001f50",
+  "addr": "0x800e8f50",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018cc4",
+    "addr": "0x800ffcc4"
+   }
+  ],
+  "jp": "Ｍ０４",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: M04"
+ },
+ {
+  "id": "BTL_001F54",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001f54",
+  "addr": "0x800e8f54",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018cc0",
+    "addr": "0x800ffcc0"
+   }
+  ],
+  "jp": "Ｍ０３",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: M03"
+ },
+ {
+  "id": "BTL_001F58",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001f58",
+  "addr": "0x800e8f58",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018cbc",
+    "addr": "0x800ffcbc"
+   }
+  ],
+  "jp": "Ｍ０２",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: M02"
+ },
+ {
+  "id": "BTL_001F5C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001f5c",
+  "addr": "0x800e8f5c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x018cb8",
+    "addr": "0x800ffcb8"
+   }
+  ],
+  "jp": "Ｍ０１",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: M01"
+ },
+ {
+  "id": "BTL_001F60",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001f60",
+  "addr": "0x800e8f60",
+  "raw_len": 1,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x019bb4",
+    "addr": "0x80100bb4"
+   },
+   {
+    "type": "word",
+    "off": "0x019bbc",
+    "addr": "0x80100bbc"
+   },
+   {
+    "type": "word",
+    "off": "0x019bc4",
+    "addr": "0x80100bc4"
+   },
+   {
+    "type": "word",
+    "off": "0x019bcc",
+    "addr": "0x80100bcc"
+   }
+  ],
+  "jp": "・",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001F64",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001f64",
+  "addr": "0x800e8f64",
+  "raw_len": 1,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x019bac",
+    "addr": "0x80100bac"
+   }
+  ],
+  "jp": "ぬ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001FA8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001fa8",
+  "addr": "0x800e8fa8",
+  "raw_len": 1,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x019b7c",
+    "addr": "0x80100b7c"
+   }
+  ],
+  "jp": "」",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001FC0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001fc0",
+  "addr": "0x800e8fc0",
+  "raw_len": 1,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x019b6c",
+    "addr": "0x80100b6c"
+   }
+  ],
+  "jp": "ゃ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_001FCC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001fcc",
+  "addr": "0x800e8fcc",
+  "raw_len": 1,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x019b64",
+    "addr": "0x80100b64"
+   }
+  ],
+  "jp": "％",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: %"
+ },
+ {
+  "id": "BTL_001FEC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x001fec",
+  "addr": "0x800e8fec",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x001fe8",
+    "addr": "0x800e8fe8"
+   }
+  ],
+  "jp": "見よ、化学の{kata}チカラ{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002008",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002008",
+  "addr": "0x800e9008",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002004",
+    "addr": "0x800e9004"
+   },
+   {
+    "type": "word",
+    "off": "0x0020c8",
+    "addr": "0x800e90c8"
+   },
+   {
+    "type": "word",
+    "off": "0x002490",
+    "addr": "0x800e9490"
+   }
+  ],
+  "jp": "それ{kata}ッ{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002020",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002020",
+  "addr": "0x800e9020",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00201c",
+    "addr": "0x800e901c"
+   }
+  ],
+  "jp": "吠えよ、希硫酸{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002030",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002030",
+  "addr": "0x800e9030",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002014",
+    "addr": "0x800e9014"
+   }
+  ],
+  "jp": "溶けちゃえ{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002044",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002044",
+  "addr": "0x800e9044",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002040",
+    "addr": "0x800e9040"
+   }
+  ],
+  "jp": "{kata}ゴー　トゥ　ヘル{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00205C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00205c",
+  "addr": "0x800e905c",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002058",
+    "addr": "0x800e9058"
+   }
+  ],
+  "jp": "{kata}ナイト・スラッシュ{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002084",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002084",
+  "addr": "0x800e9084",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002080",
+    "addr": "0x800e9080"
+   }
+  ],
+  "jp": "くらえ{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00208C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00208c",
+  "addr": "0x800e908c",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002078",
+    "addr": "0x800e9078"
+   }
+  ],
+  "jp": "たあ{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002094",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002094",
+  "addr": "0x800e9094",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002070",
+    "addr": "0x800e9070"
+   }
+  ],
+  "jp": "やあ{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0020A4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0020a4",
+  "addr": "0x800e90a4",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0020a0",
+    "addr": "0x800e90a0"
+   }
+  ],
+  "jp": "{kata}エンゼル・アロー{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0020BC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0020bc",
+  "addr": "0x800e90bc",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0020b8",
+    "addr": "0x800e90b8"
+   },
+   {
+    "type": "word",
+    "off": "0x002488",
+    "addr": "0x800e9488"
+   }
+  ],
+  "jp": "いくわよ{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0020C4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0020c4",
+  "addr": "0x800e90c4",
+  "raw_len": 1,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x019c6c",
+    "addr": "0x80100c6c"
+   },
+   {
+    "type": "word",
+    "off": "0x019c74",
+    "addr": "0x80100c74"
+   },
+   {
+    "type": "word",
+    "off": "0x019c8c",
+    "addr": "0x80100c8c"
+   }
+  ],
+  "jp": "％",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: %"
+ },
+ {
+  "id": "BTL_0020CC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0020cc",
+  "addr": "0x800e90cc",
+  "raw_len": 1,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x019ce4",
+    "addr": "0x80100ce4"
+   }
+  ],
+  "jp": "ょ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0020D4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0020d4",
+  "addr": "0x800e90d4",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0020d0",
+    "addr": "0x800e90d0"
+   }
+  ],
+  "jp": "許さないわよ{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0020E0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0020e0",
+  "addr": "0x800e90e0",
+  "raw_len": 1,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x019cdc",
+    "addr": "0x80100cdc"
+   }
+  ],
+  "jp": "ゃ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0020F0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0020f0",
+  "addr": "0x800e90f0",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0020ec",
+    "addr": "0x800e90ec"
+   }
+  ],
+  "jp": "{kata}バカバカバカ{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0020FC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0020fc",
+  "addr": "0x800e90fc",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0020e4",
+    "addr": "0x800e90e4"
+   }
+  ],
+  "jp": "{kata}エイエイエイ{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002108",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002108",
+  "addr": "0x800e9108",
+  "raw_len": 1,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x019cd4",
+    "addr": "0x80100cd4"
+   }
+  ],
+  "jp": "っ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002110",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002110",
+  "addr": "0x800e9110",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00210c",
+    "addr": "0x800e910c"
+   }
+  ],
+  "jp": "めざわりよ{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00211C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00211c",
+  "addr": "0x800e911c",
+  "raw_len": 1,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x019ccc",
+    "addr": "0x80100ccc"
+   },
+   {
+    "type": "word",
+    "off": "0x019cec",
+    "addr": "0x80100cec"
+   }
+  ],
+  "jp": "ー",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002124",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002124",
+  "addr": "0x800e9124",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002120",
+    "addr": "0x800e9120"
+   }
+  ],
+  "jp": "{kata}オーホホホホホ{half}・・・{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002134",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002134",
+  "addr": "0x800e9134",
+  "raw_len": 1,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x019cfc",
+    "addr": "0x80100cfc"
+   },
+   {
+    "type": "word",
+    "off": "0x019d04",
+    "addr": "0x80100d04"
+   },
+   {
+    "type": "word",
+    "off": "0x019d0c",
+    "addr": "0x80100d0c"
+   },
+   {
+    "type": "word",
+    "off": "0x019d14",
+    "addr": "0x80100d14"
+   },
+   {
+    "type": "word",
+    "off": "0x019d1c",
+    "addr": "0x80100d1c"
+   }
+  ],
+  "jp": "・",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00213C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00213c",
+  "addr": "0x800e913c",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002138",
+    "addr": "0x800e9138"
+   }
+  ],
+  "jp": "{kata}ケロケーロ{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002150",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002150",
+  "addr": "0x800e9150",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00214c",
+    "addr": "0x800e914c"
+   }
+  ],
+  "jp": "{kata}アハハハハ・・・{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002170",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002170",
+  "addr": "0x800e9170",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00216c",
+    "addr": "0x800e916c"
+   }
+  ],
+  "jp": "おどき{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002178",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002178",
+  "addr": "0x800e9178",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002164",
+    "addr": "0x800e9164"
+   }
+  ],
+  "jp": "おさがり{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002190",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002190",
+  "addr": "0x800e9190",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00218c",
+    "addr": "0x800e918c"
+   }
+  ],
+  "jp": "女王様とお呼び{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0021A0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0021a0",
+  "addr": "0x800e91a0",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002184",
+    "addr": "0x800e9184"
+   }
+  ],
+  "jp": "{kata}クツ{hira}をおなめ{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0021AC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0021ac",
+  "addr": "0x800e91ac",
+  "raw_len": 1,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x019d74",
+    "addr": "0x80100d74"
+   },
+   {
+    "type": "word",
+    "off": "0x019d7c",
+    "addr": "0x80100d7c"
+   },
+   {
+    "type": "word",
+    "off": "0x019d94",
+    "addr": "0x80100d94"
+   },
+   {
+    "type": "word",
+    "off": "0x019d9c",
+    "addr": "0x80100d9c"
+   }
+  ],
+  "jp": "、",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0021BC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0021bc",
+  "addr": "0x800e91bc",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0021b8",
+    "addr": "0x800e91b8"
+   }
+  ],
+  "jp": "天国へお行き{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0021CC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0021cc",
+  "addr": "0x800e91cc",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0021b0",
+    "addr": "0x800e91b0"
+   }
+  ],
+  "jp": "{kata}アーメン{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0021D8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0021d8",
+  "addr": "0x800e91d8",
+  "raw_len": 1,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x019d6c",
+    "addr": "0x80100d6c"
+   }
+  ],
+  "jp": "」",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0021E0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0021e0",
+  "addr": "0x800e91e0",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0021dc",
+    "addr": "0x800e91dc"
+   }
+  ],
+  "jp": "神様{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0021E8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0021e8",
+  "addr": "0x800e91e8",
+  "raw_len": 1,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x019d5c",
+    "addr": "0x80100d5c"
+   },
+   {
+    "type": "word",
+    "off": "0x019d64",
+    "addr": "0x80100d64"
+   },
+   {
+    "type": "word",
+    "off": "0x019da4",
+    "addr": "0x80100da4"
+   }
+  ],
+  "jp": "ぁ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0021F0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0021f0",
+  "addr": "0x800e91f0",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0021ec",
+    "addr": "0x800e91ec"
+   }
+  ],
+  "jp": "{kata}ソウル・エイド{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0021FC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0021fc",
+  "addr": "0x800e91fc",
+  "raw_len": 1,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x019d8c",
+    "addr": "0x80100d8c"
+   },
+   {
+    "type": "word",
+    "off": "0x019dac",
+    "addr": "0x80100dac"
+   }
+  ],
+  "jp": "を",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002204",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002204",
+  "addr": "0x800e9204",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002200",
+    "addr": "0x800e9200"
+   }
+  ],
+  "jp": "{kata}ハレルヤ・フラッシュ{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00221C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00221c",
+  "addr": "0x800e921c",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002218",
+    "addr": "0x800e9218"
+   }
+  ],
+  "jp": "{kata}スーパー鉄腕パーンチ{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002238",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002238",
+  "addr": "0x800e9238",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002234",
+    "addr": "0x800e9234"
+   }
+  ],
+  "jp": "鉄腕{kata}パーンチ{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002260",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002260",
+  "addr": "0x800e9260",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00225c",
+    "addr": "0x800e925c"
+   }
+  ],
+  "jp": "この野郎{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00226C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00226c",
+  "addr": "0x800e926c",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002254",
+    "addr": "0x800e9254"
+   }
+  ],
+  "jp": "あ{kata}チョー{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002278",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002278",
+  "addr": "0x800e9278",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00224c",
+    "addr": "0x800e924c"
+   }
+  ],
+  "jp": "{kata}チェスト{hira}お{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002294",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002294",
+  "addr": "0x800e9294",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002290",
+    "addr": "0x800e9290"
+   }
+  ],
+  "jp": "えーい{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00229C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00229c",
+  "addr": "0x800e929c",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002288",
+    "addr": "0x800e9288"
+   }
+  ],
+  "jp": "いやん{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0022AC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0022ac",
+  "addr": "0x800e92ac",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0022a8",
+    "addr": "0x800e92a8"
+   }
+  ],
+  "jp": "{kata}マネ{hira}だけ鉄腕{kata}パーンチ{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0022C8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0022c8",
+  "addr": "0x800e92c8",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0022c4",
+    "addr": "0x800e92c4"
+   }
+  ],
+  "jp": "も{kata}ォ{hira}おこった{kata}ゾォ{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0022E0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0022e0",
+  "addr": "0x800e92e0",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0022dc",
+    "addr": "0x800e92dc"
+   }
+  ],
+  "jp": "そーれ{half}! {kata}{full}レインボウ{hira}って感じ{kata}ィ{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00230C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00230c",
+  "addr": "0x800e930c",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002308",
+    "addr": "0x800e9308"
+   }
+  ],
+  "jp": "{kata}ルンルンビーム{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002318",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002318",
+  "addr": "0x800e9318",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002300",
+    "addr": "0x800e9300"
+   }
+  ],
+  "jp": "いきまーす{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002334",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002334",
+  "addr": "0x800e9334",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002330",
+    "addr": "0x800e9330"
+   }
+  ],
+  "jp": "{kata}ニンポウ　{hira}かすみ斬り{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002350",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002350",
+  "addr": "0x800e9350",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00234c",
+    "addr": "0x800e934c"
+   }
+  ],
+  "jp": "お覚悟{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00236C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00236c",
+  "addr": "0x800e936c",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002368",
+    "addr": "0x800e9368"
+   }
+  ],
+  "jp": "いざ勝負{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002378",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002378",
+  "addr": "0x800e9378",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002328",
+    "addr": "0x800e9328"
+   },
+   {
+    "type": "word",
+    "off": "0x002360",
+    "addr": "0x800e9360"
+   }
+  ],
+  "jp": "御免{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002380",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002380",
+  "addr": "0x800e9380",
+  "raw_len": 1,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x019ebc",
+    "addr": "0x80100ebc"
+   }
+  ],
+  "jp": "。",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002388",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002388",
+  "addr": "0x800e9388",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002384",
+    "addr": "0x800e9384"
+   }
+  ],
+  "jp": "{kata}キッス・ハリケーン{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0023A0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0023a0",
+  "addr": "0x800e93a0",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00239c",
+    "addr": "0x800e939c"
+   }
+  ],
+  "jp": "こんばん、お暇{half}?{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0023BC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0023bc",
+  "addr": "0x800e93bc",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0023b8",
+    "addr": "0x800e93b8"
+   }
+  ],
+  "jp": "{kata}アッハン{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0023C8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0023c8",
+  "addr": "0x800e93c8",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0023b0",
+    "addr": "0x800e93b0"
+   }
+  ],
+  "jp": "{kata}ウッフン{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0023DC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0023dc",
+  "addr": "0x800e93dc",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0023d8",
+    "addr": "0x800e93d8"
+   }
+  ],
+  "jp": "いかさま・{kata}ダイス{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0023FC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0023fc",
+  "addr": "0x800e93fc",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0023f8",
+    "addr": "0x800e93f8"
+   }
+  ],
+  "jp": "燃える商魂{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002408",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002408",
+  "addr": "0x800e9408",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0023f0",
+    "addr": "0x800e93f0"
+   }
+  ],
+  "jp": "{kata}ハリセン・チョップ{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002430",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002430",
+  "addr": "0x800e9430",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00242c",
+    "addr": "0x800e942c"
+   }
+  ],
+  "jp": "いいかげんにしなさい{kata}ッ{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002440",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002440",
+  "addr": "0x800e9440",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002424",
+    "addr": "0x800e9424"
+   }
+  ],
+  "jp": "{kata}ホイ{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002448",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002448",
+  "addr": "0x800e9448",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00241c",
+    "addr": "0x800e941c"
+   }
+  ],
+  "jp": "よいしょ{kata}ッ{hira}と{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002454",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002454",
+  "addr": "0x800e9454",
+  "raw_len": 1,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x019f54",
+    "addr": "0x80100f54"
+   }
+  ],
+  "jp": "の",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00245C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00245c",
+  "addr": "0x800e945c",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002458",
+    "addr": "0x800e9458"
+   }
+  ],
+  "jp": "{kata}ハート{hira}に{kata}ストライク{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00246C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00246c",
+  "addr": "0x800e946c",
+  "raw_len": 1,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x019f4c",
+    "addr": "0x80100f4c"
+   },
+   {
+    "type": "word",
+    "off": "0x019f5c",
+    "addr": "0x80100f5c"
+   }
+  ],
+  "jp": "は",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002474",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002474",
+  "addr": "0x800e9474",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002470",
+    "addr": "0x800e9470"
+   }
+  ],
+  "jp": "{kata}ダンシング・ナイフ{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002484",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002484",
+  "addr": "0x800e9484",
+  "raw_len": 1,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x019f3c",
+    "addr": "0x80100f3c"
+   },
+   {
+    "type": "word",
+    "off": "0x019f44",
+    "addr": "0x80100f44"
+   }
+  ],
+  "jp": "ぬ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002494",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002494",
+  "addr": "0x800e9494",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x013568",
+    "lo_off": "0x01356c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "★エラ[81][5B][81][46]女[82][CC]子[82][CC]ＩＤ[82][AA][82][A8][82][A9][82][B5][82][A2]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0024E8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0024e8",
+  "addr": "0x800e94e8",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0137d4",
+    "lo_off": "0x0137d8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "右Ｐ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0024EC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0024ec",
+  "addr": "0x800e94ec",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0137e0",
+    "lo_off": "0x0137e4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "何[82][E0][82][B5][82][C8][82][A2]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0024F8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0024f8",
+  "addr": "0x800e94f8",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0137f4",
+    "lo_off": "0x0137f8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "左Ｐ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0024FC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0024fc",
+  "addr": "0x800e94fc",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01380c",
+    "lo_off": "0x013810",
+    "op": "addiu"
+   }
+  ],
+  "jp": "[82][A2][82][AB][82][C8][82][E8]逃[82][B0][82][E9]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00250C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00250c",
+  "addr": "0x800e950c",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x013824",
+    "lo_off": "0x013828",
+    "op": "addiu"
+   }
+  ],
+  "jp": "通常攻撃[82][B7][82][E9]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00251C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00251c",
+  "addr": "0x800e951c",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01383c",
+    "lo_off": "0x013840",
+    "op": "addiu"
+   }
+  ],
+  "jp": "敵[82][CC]ダイス[82][F0][82][50][82][C9][82][B7][82][E9]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002534",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002534",
+  "addr": "0x800e9534",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x013854",
+    "lo_off": "0x013858",
+    "op": "addiu"
+   }
+  ],
+  "jp": "王子[82][CC][82][67][82][6F]回復[82][B7][82][E9]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002548",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002548",
+  "addr": "0x800e9548",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01386c",
+    "lo_off": "0x013870",
+    "op": "addiu"
+   }
+  ],
+  "jp": "敵[82][CC]アイテム奪[82][A4]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00255C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00255c",
+  "addr": "0x800e955c",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x013884",
+    "lo_off": "0x013888",
+    "op": "addiu"
+   }
+  ],
+  "jp": "怯[82][A6][82][E9]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002564",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002564",
+  "addr": "0x800e9564",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01389c",
+    "lo_off": "0x0138a0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "味方王子[82][CC]攻撃力[82][74][82][6F]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00257C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00257c",
+  "addr": "0x800e957c",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0138b4",
+    "lo_off": "0x0138b8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "敵[82][CC]ダイス[82][F0]減[82][E7][82][B7]（－１）",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002594",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002594",
+  "addr": "0x800e9594",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0138cc",
+    "lo_off": "0x0138d0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "追加攻撃[82][B7][82][E9]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0025A4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0025a4",
+  "addr": "0x800e95a4",
+  "raw_len": 66,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0138d4",
+    "lo_off": "0x0138d8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＢぼぢＧぜぶぢ＿べごぼぶでげ（％べ）：＝％げ（行動ぜでげごぺ）　＜％べ＞　サブアクション＝％０２ぺ　どざべ＝％げ{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0025FC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0025fc",
+  "addr": "0x800e95fc",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x013b4c",
+    "lo_off": "0x013b50",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ぶごぴぜぐご＿ＧぜぶぢＰがぼ（）：じぜでげごぺ＝％げ　じばがぼ＝％げ　じべぱぎばがぼ＝％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "debug_ascii: revice_GirlPat():gindex=%d gpat=%d gsubpat=%d\n"
+ },
+ {
+  "id": "BTL_00262C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00262c",
+  "addr": "0x800e962c",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x013bdc",
+    "lo_off": "0x013be0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "戦闘中[82][CC]自分[82][CC]サイコロ全部[82][50]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00264C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00264c",
+  "addr": "0x800e964c",
+  "raw_len": 39,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x013c24",
+    "lo_off": "0x013c28",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ベトニ[81][5B]男爵[82][CC]攻撃サイコロ[82][CC]数　[81][7C][82][50]個．{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002674",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002674",
+  "addr": "0x800e9674",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x013c68",
+    "lo_off": "0x013c6c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "対ベトニ[81][5B]男爵[82][C5]王子[82][CC]攻撃サイコロ[82][CC]数[81][7B][82][50]個．{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0026A4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0026a4",
+  "addr": "0x800e96a4",
+  "raw_len": 41,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x013d0c",
+    "lo_off": "0x013d10",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ドラゴン[82][C6][82][CC]戦闘時[82][CC]自分[82][CC]サイコロ[81][7B][82][51]個{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0026D0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0026d0",
+  "addr": "0x800e96d0",
+  "raw_len": 56,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x013d58",
+    "lo_off": "0x013d5c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "アンデッド系[82][CC]モンスタ[81][5B][82][C6][82][CC]戦闘時[82][CC]自分[82][CC]サイコロ[81][7B][82][50]．{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00270C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00270c",
+  "addr": "0x800e970c",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x013dac",
+    "lo_off": "0x013db0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ドラゴン[82][CC]攻撃サイコロ[82][CC]数　[81][7C][82][51]個．{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002730",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002730",
+  "addr": "0x800e9730",
+  "raw_len": 48,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x013e4c",
+    "lo_off": "0x013e50",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ベトニ[81][5B][82][B3][82][F1][82][C9]通序[82][CC]ダメ[81][5B]ジ[82][C6][82][B3][82][A2][82][B1][82][EB][82][CC]数[81][7B][82][50]．{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002764",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002764",
+  "addr": "0x800e9764",
+  "raw_len": 42,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x013e74",
+    "lo_off": "0x013e78",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ベトニ[81][5B]男爵[82][CC]攻撃サイコロ[82][CC]目[82][F0][82][50][82][C9][82][B7][82][E9]．{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002790",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002790",
+  "addr": "0x800e9790",
+  "raw_len": 42,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x013e90",
+    "lo_off": "0x013e94",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ベトニ[81][5B]男爵[82][C9]通常[82][CC]ダメ[81][5B]ジ[82][F0]与[82][A6][82][E7][82][EA][82][E9]．{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0027BC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0027bc",
+  "addr": "0x800e97bc",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x013ef0",
+    "lo_off": "0x013ef4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "装備チェック：　　ごびぱ１＝％げ{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0027D4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0027d4",
+  "addr": "0x800e97d4",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x013f04",
+    "lo_off": "0x013f08",
+    "op": "addiu"
+   }
+  ],
+  "jp": "装備チェック：　　ごびぱ２＝％げ{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002800",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002800",
+  "addr": "0x800e9800",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0027fc",
+    "addr": "0x800e97fc"
+   }
+  ],
+  "jp": "{kata}タラゴソ船長{hira}の攻撃∥{nl}手斧を{hsp}投げつけた∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00282C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00282c",
+  "addr": "0x800e982c",
+  "raw_len": 43,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002828",
+    "addr": "0x800e9828"
+   }
+  ],
+  "jp": "{kata}タラゴン船長{hira}の攻撃∥{nl}隠し持っていた{hsp}大砲を{nl}ぶっぱなした∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002878",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002878",
+  "addr": "0x800e9878",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002874",
+    "addr": "0x800e9874"
+   }
+  ],
+  "jp": "{kata}コクル{hira}の攻撃∥{nl}空気を引き裂く{hsp}{kata}トマホーク∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00289C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00289c",
+  "addr": "0x800e989c",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00286c",
+    "addr": "0x800e986c"
+   }
+  ],
+  "jp": "{kata}コクル{hira}の攻撃∥{nl}うなりをあげる{hsp}{kata}トマホーク∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0028BC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0028bc",
+  "addr": "0x800e98bc",
+  "raw_len": 36,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002864",
+    "addr": "0x800e9864"
+   }
+  ],
+  "jp": "{kata}コーン{hira}の攻撃∥{nl}電光石火で{hsp}突き刺さる{kata}ヤリ∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0028E4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0028e4",
+  "addr": "0x800e98e4",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00285c",
+    "addr": "0x800e985c"
+   }
+  ],
+  "jp": "{kata}コーン{hira}の攻撃∥{nl}いけにえを求める{hsp}戦士の{kata}ヤリ∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002910",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002910",
+  "addr": "0x800e9910",
+  "raw_len": 40,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00290c",
+    "addr": "0x800e990c"
+   }
+  ],
+  "jp": "用心棒{kata}アシタバ{hira}の攻撃∥{nl}地をはう{hsp}必殺の衝撃波∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00294C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00294c",
+  "addr": "0x800e994c",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002948",
+    "addr": "0x800e9948"
+   }
+  ],
+  "jp": "悪霊{kata}チャービル{hira}の攻撃∥{nl}臭い舌で{hsp}{kata}ペロ[7E]リ∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002970",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002970",
+  "addr": "0x800e9970",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002940",
+    "addr": "0x800e9940"
+   }
+  ],
+  "jp": "悪霊{kata}チャービル{hira}の攻撃∥{nl}のたくる舌が{hsp}{kata}ペロ[7E]リ∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0029D4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0029d4",
+  "addr": "0x800e99d4",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0029d0",
+    "addr": "0x800e99d0"
+   }
+  ],
+  "jp": "「見よ{half}、{kata}{full}ファイナル{half}・{full}トライデント{half}!{full}」{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0029F0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0029f0",
+  "addr": "0x800e99f0",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0029c8",
+    "addr": "0x800e99c8"
+   }
+  ],
+  "jp": "「見よ{half}、{kata}{full}キング{half}・{full}トライデント{half}!{full}」{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002A0C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002a0c",
+  "addr": "0x800e9a0c",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0029c0",
+    "addr": "0x800e99c0"
+   }
+  ],
+  "jp": "「見よ{half}、{kata}{full}コスモ{half}・{full}トライデント{half}!{full}」{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002A28",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002a28",
+  "addr": "0x800e9a28",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0029b8",
+    "addr": "0x800e99b8"
+   }
+  ],
+  "jp": "「見よ{half}、{kata}{full}ゴッド{half}・{full}トライデント{half}!{full}」{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002A44",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002a44",
+  "addr": "0x800e9a44",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0029b0",
+    "addr": "0x800e99b0"
+   }
+  ],
+  "jp": "「見よ{half}、{kata}{full}ハイパー{half}・{full}トライデント{half}!{full}」{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002A60",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002a60",
+  "addr": "0x800e9a60",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0029a8",
+    "addr": "0x800e99a8"
+   }
+  ],
+  "jp": "「見よ{half}、{kata}{full}ウルトラ{half}・{full}トライデント{half}!{full}」{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002A7C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002a7c",
+  "addr": "0x800e9a7c",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0029a0",
+    "addr": "0x800e99a0"
+   }
+  ],
+  "jp": "「見よ{half}、{kata}{full}ミラクル{half}・{full}トライデント{half}!{full}」{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002A98",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002a98",
+  "addr": "0x800e9a98",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002998",
+    "addr": "0x800e9998"
+   }
+  ],
+  "jp": "「見よ{half}、{kata}{full}スーパー{half}・{full}トライデント{half}!{full}」{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002ABC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002abc",
+  "addr": "0x800e9abc",
+  "raw_len": 40,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002ab8",
+    "addr": "0x800e9ab8"
+   }
+  ],
+  "jp": "{kata}ベトニー男爵{hira}の攻撃∥{nl}吸血{kata}コウモリ{hira}を{hsp}呼び寄せた∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002AF0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002af0",
+  "addr": "0x800e9af0",
+  "raw_len": 41,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002aec",
+    "addr": "0x800e9aec"
+   }
+  ],
+  "jp": "怪盗{kata}ヒソップ{hira}の攻撃∥{nl}旋風一閃∥{hsp}{kata}ナイフ{hira}が飛ぶ∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002B24",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002b24",
+  "addr": "0x800e9b24",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002b20",
+    "addr": "0x800e9b20"
+   }
+  ],
+  "jp": "{kata}セルリアック{hira}の攻撃∥{nl}天をも焦がす{hsp}爆烈{kata}ファイアー∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002B54",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002b54",
+  "addr": "0x800e9b54",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002b50",
+    "addr": "0x800e9b50"
+   }
+  ],
+  "jp": "{kata}マジョラム{hira}は{nl}{kata}サンダー{hira}の魔法を{hsp}使った∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002B7C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002b7c",
+  "addr": "0x800e9b7c",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002b78",
+    "addr": "0x800e9b78"
+   }
+  ],
+  "jp": "黒竜{kata}マンダー{hira}の攻撃∥{nl}暗闇の{kata}ブレス{hira}を{hsp}吐いた∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002BAC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002bac",
+  "addr": "0x800e9bac",
+  "raw_len": 36,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002ba8",
+    "addr": "0x800e9ba8"
+   }
+  ],
+  "jp": "青竜{kata}ウォー{hira}の攻撃∥{nl}青酸の{kata}ブレス{hira}を{hsp}吐いた∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002BDC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002bdc",
+  "addr": "0x800e9bdc",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002bd8",
+    "addr": "0x800e9bd8"
+   }
+  ],
+  "jp": "赤竜{kata}ルダー{hira}の攻撃∥{nl}炎の{kata}ブレス{hira}を{hsp}吐いた∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002C08",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002c08",
+  "addr": "0x800e9c08",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002c04",
+    "addr": "0x800e9c04"
+   }
+  ],
+  "jp": "{kata}コブラ{hira}は{nl}鋭い牙で{hsp}かみついた∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002C28",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002c28",
+  "addr": "0x800e9c28",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002c24",
+    "addr": "0x800e9c24"
+   }
+  ],
+  "jp": "{kata}サイコロ大魔王{hira}は{nl}四角い頭を{hsp}投げつけた∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002C54",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002c54",
+  "addr": "0x800e9c54",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002c50",
+    "addr": "0x800e9c50"
+   }
+  ],
+  "jp": "{kata}ダイスゴーレム{hira}は{nl}四角い頭を{hsp}投げつけた∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002C7C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002c7c",
+  "addr": "0x800e9c7c",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002c78",
+    "addr": "0x800e9c78"
+   }
+  ],
+  "jp": "半魚人の攻撃∥{nl}巨大な水柱を{hsp}吹き上げた∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002CA8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002ca8",
+  "addr": "0x800e9ca8",
+  "raw_len": 39,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002ca4",
+    "addr": "0x800e9ca4"
+   }
+  ],
+  "jp": "{kata}バーサクナイト{hira}の攻撃∥{nl}大地を揺るがす{hsp}狂気のやいば∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002CD8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002cd8",
+  "addr": "0x800e9cd8",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002cd4",
+    "addr": "0x800e9cd4"
+   }
+  ],
+  "jp": "巨人{kata}パラクレス{hira}は{nl}力まかせに{hsp}{kata}パンチ{hira}をだした∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002D04",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002d04",
+  "addr": "0x800e9d04",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002d00",
+    "addr": "0x800e9d00"
+   }
+  ],
+  "jp": "{kata}オーガ{hira}は{nl}力まかせに{hsp}{kata}パンチ{hira}をだした∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002D28",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002d28",
+  "addr": "0x800e9d28",
+  "raw_len": 36,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002d24",
+    "addr": "0x800e9d24"
+   }
+  ],
+  "jp": "{kata}ミイラ男{hira}の攻撃∥{nl}あの世へ伸びる{hsp}呪いの{kata}テープ∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002D58",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002d58",
+  "addr": "0x800e9d58",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002d54",
+    "addr": "0x800e9d54"
+   }
+  ],
+  "jp": "がいこつ騎士は{nl}{kata}サーベル{hira}を{hsp}振りおろした∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002D80",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002d80",
+  "addr": "0x800e9d80",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002d7c",
+    "addr": "0x800e9d7c"
+   }
+  ],
+  "jp": "{kata}スケルトン{hira}は{nl}{kata}サーベル{hira}を{hsp}振りおろした∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002DA4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002da4",
+  "addr": "0x800e9da4",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002da0",
+    "addr": "0x800e9da0"
+   }
+  ],
+  "jp": "魔法使いは{nl}{kata}サンダー{hira}の魔法を{hsp}使った∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002DCC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002dcc",
+  "addr": "0x800e9dcc",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002dc8",
+    "addr": "0x800e9dc8"
+   }
+  ],
+  "jp": "{kata}シーフ{hira}は{nl}{kata}ナイフ{hira}で突いた∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002DEC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002dec",
+  "addr": "0x800e9dec",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002de8",
+    "addr": "0x800e9de8"
+   }
+  ],
+  "jp": "{kata}パイレーツ{hira}は{nl}{kata}ナイフ{hira}で突いた∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002E0C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002e0c",
+  "addr": "0x800e9e0c",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002e08",
+    "addr": "0x800e9e08"
+   }
+  ],
+  "jp": "いたずら妖精は{nl}光の{kata}ダンス{hira}を{hsp}おどった∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002E30",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002e30",
+  "addr": "0x800e9e30",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002e2c",
+    "addr": "0x800e9e2c"
+   }
+  ],
+  "jp": "{kata}ゴブリンキング{hira}は{nl}{kata}メイス{hira}を{hsp}たたきつけた∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002E54",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002e54",
+  "addr": "0x800e9e54",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002e50",
+    "addr": "0x800e9e50"
+   }
+  ],
+  "jp": "{kata}ゴブリン{hira}は{nl}{kata}メイス{hira}を{hsp}たたきつけた∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002E70",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002e70",
+  "addr": "0x800e9e70",
+  "raw_len": 57,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01413c",
+    "lo_off": "0x014140",
+    "op": "addiu"
+   }
+  ],
+  "jp": "コンピュ[81][5B]タ側[82][CD]気合[82][A2][82][CC]サイコロ[82][F0]使用[82][B5][82][DC][82][B5][82][BD]（追加％げ個）{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002ECC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002ecc",
+  "addr": "0x800e9ecc",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002ec8",
+    "addr": "0x800e9ec8"
+   }
+  ],
+  "jp": "{str}は{nl}{str}{macro:01}の{nl}勇姿を{hsp}見つめている{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002EE4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002ee4",
+  "addr": "0x800e9ee4",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002ec0",
+    "addr": "0x800e9ec0"
+   }
+  ],
+  "jp": "{str}は{hsp}身がまえている{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002EF4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002ef4",
+  "addr": "0x800e9ef4",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002eb8",
+    "addr": "0x800e9eb8"
+   }
+  ],
+  "jp": "{str}は{nl}{kata}チャンス{hira}を{hsp}うかがっている{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002F08",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002f08",
+  "addr": "0x800e9f08",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002eb0",
+    "addr": "0x800e9eb0"
+   }
+  ],
+  "jp": "{str}は{nl}戦況を{hsp}見守っている{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002F3C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002f3c",
+  "addr": "0x800e9f3c",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002f38",
+    "addr": "0x800e9f38"
+   }
+  ],
+  "jp": "{str}は{nl}やる気が{hsp}なくなった∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002F50",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002f50",
+  "addr": "0x800e9f50",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002f30",
+    "addr": "0x800e9f30"
+   },
+   {
+    "type": "word",
+    "off": "0x002f9c",
+    "addr": "0x800e9f9c"
+   }
+  ],
+  "jp": "{str}は{nl}{kata}フヌケ{hira}に{hsp}なった∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002F64",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002f64",
+  "addr": "0x800e9f64",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002f28",
+    "addr": "0x800e9f28"
+   },
+   {
+    "type": "word",
+    "off": "0x002f94",
+    "addr": "0x800e9f94"
+   }
+  ],
+  "jp": "{str}は{nl}骨ぬきに{hsp}された∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002F74",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002f74",
+  "addr": "0x800e9f74",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002f20",
+    "addr": "0x800e9f20"
+   },
+   {
+    "type": "word",
+    "off": "0x002f8c",
+    "addr": "0x800e9f8c"
+   }
+  ],
+  "jp": "{str}の{nl}攻撃力が{hsp}弱まった∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002FA8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002fa8",
+  "addr": "0x800e9fa8",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002fa4",
+    "addr": "0x800e9fa4"
+   }
+  ],
+  "jp": "{str}は{nl}やる気を{hsp}失った∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002FC4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002fc4",
+  "addr": "0x800e9fc4",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002fc0",
+    "addr": "0x800e9fc0"
+   }
+  ],
+  "jp": "{str}は{hsp}気おされた∥{nl}攻撃の{kata}サイコロ{hira}が{hsp}[82][50]個減った{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_002FF0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x002ff0",
+  "addr": "0x800e9ff0",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x002fec",
+    "addr": "0x800e9fec"
+   }
+  ],
+  "jp": "{kata}ジンジャー{hira}は{half} {str}{full}に{nl}説教を{hsp}たれた∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_003014",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x003014",
+  "addr": "0x800ea014",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003010",
+    "addr": "0x800ea010"
+   }
+  ],
+  "jp": "{kata}ローズマリー{hira}の{nl}色じかけ■{hsp}さく裂∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_003038",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x003038",
+  "addr": "0x800ea038",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003034",
+    "addr": "0x800ea034"
+   }
+  ],
+  "jp": "{kata}サフラン{hira}の{hsp}水晶玉から{nl}あふれる{hsp}不思議な光∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_003064",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x003064",
+  "addr": "0x800ea064",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003060",
+    "addr": "0x800ea060"
+   }
+  ],
+  "jp": "{kata}ディル{hira}は{hsp}激しく{nl}鞭を{hsp}鳴らした∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_003088",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x003088",
+  "addr": "0x800ea088",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003084",
+    "addr": "0x800ea084"
+   }
+  ],
+  "jp": "{kata}コリアンダー{hira}の{hsp}奏でる{nl}優しき{hsp}{kata}リュート{hira}の調べ∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0030C0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0030c0",
+  "addr": "0x800ea0c0",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0030bc",
+    "addr": "0x800ea0bc"
+   }
+  ],
+  "jp": "{kata}カモミール{hira}は{hsp}怪しい薬を{nl}辺りに{hsp}ふりまいた∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0030E8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0030e8",
+  "addr": "0x800ea0e8",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0030e4",
+    "addr": "0x800ea0e4"
+   }
+  ],
+  "jp": "{kata}カモミール{hira}は{nl}{str}{macro:01}に{nl}薬を{hsp}浴びせた∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00310C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00310c",
+  "addr": "0x800ea10c",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003108",
+    "addr": "0x800ea108"
+   }
+  ],
+  "jp": "{str}は{nl}{str}{macro:01}に{nl}治ゆの魔法を{hsp}かけた∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_003130",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x003130",
+  "addr": "0x800ea130",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00312c",
+    "addr": "0x800ea12c"
+   }
+  ],
+  "jp": "{str}は{nl}いきなり{hsp}逃げ出した∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_003154",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x003154",
+  "addr": "0x800ea154",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003150",
+    "addr": "0x800ea150"
+   }
+  ],
+  "jp": "{str}は{hsp}立ちすくんでいる{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_003164",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x003164",
+  "addr": "0x800ea164",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003148",
+    "addr": "0x800ea148"
+   }
+  ],
+  "jp": "{str}は{hsp}おびえている{ellip}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_003178",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x003178",
+  "addr": "0x800ea178",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003174",
+    "addr": "0x800ea174"
+   }
+  ],
+  "jp": "{str}の応援∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00318C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00318c",
+  "addr": "0x800ea18c",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003188",
+    "addr": "0x800ea188"
+   }
+  ],
+  "jp": "{str}{macro:01}は{hsp}興奮した∥{nl}攻撃の{kata}サイコロ{hira}が{hsp}[82][50]個増えた∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0031BC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0031bc",
+  "addr": "0x800ea1bc",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0031b8",
+    "addr": "0x800ea1b8"
+   }
+  ],
+  "jp": "{str}{macro:01}{nl}{kata}クリティカル{half}・{full}ヒット∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0031F4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0031f4",
+  "addr": "0x800ea1f4",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0031f0",
+    "addr": "0x800ea1f0"
+   }
+  ],
+  "jp": "{str}は{nl}{str}を{nl}撃破した∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_003204",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x003204",
+  "addr": "0x800ea204",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0031e8",
+    "addr": "0x800ea1e8"
+   }
+  ],
+  "jp": "{str}は{nl}{str}を{nl}打ち倒した∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_003218",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x003218",
+  "addr": "0x800ea218",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0031e0",
+    "addr": "0x800ea1e0"
+   }
+  ],
+  "jp": "{str}は{nl}{str}を{nl}やっつけた∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_003228",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x003228",
+  "addr": "0x800ea228",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0031d8",
+    "addr": "0x800ea1d8"
+   }
+  ],
+  "jp": "{str}{macro:01}の{hsp}大勝利∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_003268",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x003268",
+  "addr": "0x800ea268",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003264",
+    "addr": "0x800ea264"
+   }
+  ],
+  "jp": "{str}は{nl}{str}を{nl}鮮やかに{hsp}しりぞけた∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_003280",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x003280",
+  "addr": "0x800ea280",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00325c",
+    "addr": "0x800ea25c"
+   }
+  ],
+  "jp": "{str}は{nl}{str}を{nl}小指の先で{hsp}やっつけた∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_003298",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x003298",
+  "addr": "0x800ea298",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003254",
+    "addr": "0x800ea254"
+   }
+  ],
+  "jp": "{str}は{nl}{str}の{kata}コト{hira}を{nl}百万回{half}、笑{full}った∥",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0032B4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0032b4",
+  "addr": "0x800ea2b4",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00324c",
+    "addr": "0x800ea24c"
+   }
+  ],
+  "jp": "{str}は{nl}{str}を{nl}こらしめた∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0032C4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0032c4",
+  "addr": "0x800ea2c4",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003244",
+    "addr": "0x800ea244"
+   }
+  ],
+  "jp": "{str}は{nl}{str}を{nl}軽ーく{hsp}いなした∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0032D8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0032d8",
+  "addr": "0x800ea2d8",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00323c",
+    "addr": "0x800ea23c"
+   }
+  ],
+  "jp": "{str}は{nl}{str}に{nl}格の違いを{hsp}見せつけた∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_0032F8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0032f8",
+  "addr": "0x800ea2f8",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0032f4",
+    "addr": "0x800ea2f4"
+   }
+  ],
+  "jp": "{str}たちは{nl}敗走した{ellip}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_003310",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x003310",
+  "addr": "0x800ea310",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00330c",
+    "addr": "0x800ea30c"
+   }
+  ],
+  "jp": "{str}と{nl}{str}は{nl}引き分けた{ellip}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_003328",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x003328",
+  "addr": "0x800ea328",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003324",
+    "addr": "0x800ea324"
+   }
+  ],
+  "jp": "{str}は{nl}『気合の{kata}サイコロ』{hira}を{nl}{int:00}個{half}、足{full}した{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_003354",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x003354",
+  "addr": "0x800ea354",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003350",
+    "addr": "0x800ea350"
+   }
+  ],
+  "jp": "{str}の{nl}体力が回復した{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00336C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00336c",
+  "addr": "0x800ea36c",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003368",
+    "addr": "0x800ea368"
+   }
+  ],
+  "jp": "{str}は{nl}『{str}』を使った∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_003388",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x003388",
+  "addr": "0x800ea388",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003384",
+    "addr": "0x800ea384"
+   }
+  ],
+  "jp": "{str}は{nl}やる気を{hsp}なくした∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "BTL_00339C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00339c",
+  "addr": "0x800ea39c",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x014b74",
+    "lo_off": "0x014b78",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ごでごずば　＝　％げ，づぽごぺば＝％げ，ぶごびずば＝％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: enehp = %d,myexp=%d,reqhp=%d\n"
+ },
+ {
+  "id": "BTL_0038DC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0038dc",
+  "addr": "0x800ea8dc",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x014e2c",
+    "lo_off": "0x014e30",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＥ０＿ばぢがぽ（％げ）{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: SE0_play(%d)\n"
+ },
+ {
+  "id": "BTL_0038EC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0038ec",
+  "addr": "0x800ea8ec",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x014e54",
+    "lo_off": "0x014e58",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＥＫごぽ＿ばぢがぽ（％げ）{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: SEKey_play(%d)\n"
+ },
+ {
+  "id": "BTL_0038FC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0038fc",
+  "addr": "0x800ea8fc",
+  "raw_len": 36,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x015168",
+    "lo_off": "0x01516c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ｒごびぱごべぼ［％げ］　ぼぽばご＝％げ　でどぼご＝％げ　ぷがぜぼ＝％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: Request[%d] type=%d note=%d wait=%d\n"
+ },
+ {
+  "id": "BTL_00393C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00393c",
+  "addr": "0x800ea93c",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0151f8",
+    "lo_off": "0x0151fc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ｒびぼ　ぼぽばご＝％げ　でどぼご＝％げ　ぷがぜぼ＝％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: Rqt type=%d note=%d wait=%d\n"
+ },
+ {
+  "id": "BTL_00395C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00395c",
+  "addr": "0x800ea95c",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x015310",
+    "lo_off": "0x015314",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＥ＝ばぶぜでべご［％げ］{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: SE=prinse[%d]\n"
+ },
+ {
+  "id": "BTL_00396C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00396c",
+  "addr": "0x800ea96c",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x015348",
+    "lo_off": "0x01534c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＥ＝づどでべご［％げ］{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: SE=monse[%d]\n"
+ },
+ {
+  "id": "BTL_00397C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x00397c",
+  "addr": "0x800ea97c",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x015408",
+    "lo_off": "0x01540c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＥ＝じぜぶぢべご［％げ］{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: SE=girlse[%d]\n"
+ },
+ {
+  "id": "BTL_01585E",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x01585e",
+  "addr": "0x800fc85e",
+  "raw_len": 12,
+  "max": 31,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 140,
+    "field_len": 32,
+    "index": 0
+   }
+  ],
+  "jp": "アアアアット",
+  "en": "",
+  "status": "todo",
+  "notes": "battle test fighter name"
+ },
+ {
+  "id": "BTL_0158EA",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0158ea",
+  "addr": "0x800fc8ea",
+  "raw_len": 12,
+  "max": 31,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 140,
+    "field_len": 32,
+    "index": 1
+   }
+  ],
+  "jp": "イイイイット",
+  "en": "",
+  "status": "todo",
+  "notes": "battle test fighter name"
+ },
+ {
+  "id": "BTL_017A88",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x017a88",
+  "addr": "0x800fea88",
+  "raw_len": 8,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 0
+   }
+  ],
+  "jp": "オレガノ",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_017AD4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x017ad4",
+  "addr": "0x800fead4",
+  "raw_len": 8,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 1
+   }
+  ],
+  "jp": "リンデン",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_017B20",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x017b20",
+  "addr": "0x800feb20",
+  "raw_len": 6,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 2
+   }
+  ],
+  "jp": "バジル",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_017B6C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x017b6c",
+  "addr": "0x800feb6c",
+  "raw_len": 10,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 3
+   }
+  ],
+  "jp": "マグワ[81][5B]ト",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_017BB8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x017bb8",
+  "addr": "0x800febb8",
+  "raw_len": 10,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 4
+   }
+  ],
+  "jp": "青ドラゴン",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_017C04",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x017c04",
+  "addr": "0x800fec04",
+  "raw_len": 10,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 5
+   }
+  ],
+  "jp": "緑ドラゴン",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_017C50",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x017c50",
+  "addr": "0x800fec50",
+  "raw_len": 10,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 6
+   }
+  ],
+  "jp": "赤ドラゴン",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_017C9C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x017c9c",
+  "addr": "0x800fec9c",
+  "raw_len": 10,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 7
+   }
+  ],
+  "jp": "黄ドラゴン",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_017CE8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x017ce8",
+  "addr": "0x800fece8",
+  "raw_len": 6,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 8
+   }
+  ],
+  "jp": "青ブタ",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_017D34",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x017d34",
+  "addr": "0x800fed34",
+  "raw_len": 6,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 9
+   }
+  ],
+  "jp": "緑ブタ",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_017D80",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x017d80",
+  "addr": "0x800fed80",
+  "raw_len": 6,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 10
+   }
+  ],
+  "jp": "赤ブタ",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_017DCC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x017dcc",
+  "addr": "0x800fedcc",
+  "raw_len": 6,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 11
+   }
+  ],
+  "jp": "黄ブタ",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_017E18",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x017e18",
+  "addr": "0x800fee18",
+  "raw_len": 10,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 12
+   }
+  ],
+  "jp": "カモミ[81][5B]ル",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_017E64",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x017e64",
+  "addr": "0x800fee64",
+  "raw_len": 12,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 13
+   }
+  ],
+  "jp": "キャラウェイ",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_017EB0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x017eb0",
+  "addr": "0x800feeb0",
+  "raw_len": 12,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 14
+   }
+  ],
+  "jp": "コリアンダ[81][5B]",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_017EFC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x017efc",
+  "addr": "0x800feefc",
+  "raw_len": 6,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 15
+   }
+  ],
+  "jp": "アニス",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_017F48",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x017f48",
+  "addr": "0x800fef48",
+  "raw_len": 6,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 16
+   }
+  ],
+  "jp": "ディル",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_017F94",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x017f94",
+  "addr": "0x800fef94",
+  "raw_len": 10,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 17
+   }
+  ],
+  "jp": "フェンネル",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_017FE0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x017fe0",
+  "addr": "0x800fefe0",
+  "raw_len": 8,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 18
+   }
+  ],
+  "jp": "マレイン",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_01802C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x01802c",
+  "addr": "0x800ff02c",
+  "raw_len": 8,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 19
+   }
+  ],
+  "jp": "サフラン",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_018078",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x018078",
+  "addr": "0x800ff078",
+  "raw_len": 6,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 20
+   }
+  ],
+  "jp": "クミン",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_0180C4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0180c4",
+  "addr": "0x800ff0c4",
+  "raw_len": 12,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 21
+   }
+  ],
+  "jp": "ロ[81][5B]ズマリ[81][5B]",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_018110",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x018110",
+  "addr": "0x800ff110",
+  "raw_len": 10,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 22
+   }
+  ],
+  "jp": "ジンジャ[81][5B]",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_01815C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x01815c",
+  "addr": "0x800ff15c",
+  "raw_len": 6,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 23
+   }
+  ],
+  "jp": "チコリ",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_0181A8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0181a8",
+  "addr": "0x800ff1a8",
+  "raw_len": 8,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 24
+   }
+  ],
+  "jp": "ゴブリン",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_0181F4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0181f4",
+  "addr": "0x800ff1f4",
+  "raw_len": 12,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 25
+   }
+  ],
+  "jp": "[82][A2][82][BD][82][B8][82][E7]妖精",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_018240",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x018240",
+  "addr": "0x800ff240",
+  "raw_len": 10,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 26
+   }
+  ],
+  "jp": "パイレ[81][5B]ツ",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_01828C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x01828c",
+  "addr": "0x800ff28c",
+  "raw_len": 8,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 27
+   }
+  ],
+  "jp": "ミイラ男",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_0182D8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0182d8",
+  "addr": "0x800ff2d8",
+  "raw_len": 14,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 28
+   }
+  ],
+  "jp": "バ[81][5B]サクナイト",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_018324",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x018324",
+  "addr": "0x800ff324",
+  "raw_len": 6,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 29
+   }
+  ],
+  "jp": "半魚人",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_018370",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x018370",
+  "addr": "0x800ff370",
+  "raw_len": 14,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 30
+   }
+  ],
+  "jp": "ダイスゴ[81][5B]レム",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_0183BC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0183bc",
+  "addr": "0x800ff3bc",
+  "raw_len": 14,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 31
+   }
+  ],
+  "jp": "サイコロ大魔王",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_018408",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x018408",
+  "addr": "0x800ff408",
+  "raw_len": 6,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 32
+   }
+  ],
+  "jp": "コブラ",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_018454",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x018454",
+  "addr": "0x800ff454",
+  "raw_len": 10,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 33
+   }
+  ],
+  "jp": "赤竜ルダ[81][5B]",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_0184A0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0184a0",
+  "addr": "0x800ff4a0",
+  "raw_len": 10,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 34
+   }
+  ],
+  "jp": "青竜ウォ[81][5B]",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_0184EC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0184ec",
+  "addr": "0x800ff4ec",
+  "raw_len": 12,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 35
+   }
+  ],
+  "jp": "黒竜マンダ[81][5B]",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_018538",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x018538",
+  "addr": "0x800ff538",
+  "raw_len": 10,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 36
+   }
+  ],
+  "jp": "マジョラム",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_018584",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x018584",
+  "addr": "0x800ff584",
+  "raw_len": 12,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 37
+   }
+  ],
+  "jp": "セルリアック",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_0185D0",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0185d0",
+  "addr": "0x800ff5d0",
+  "raw_len": 12,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 38
+   }
+  ],
+  "jp": "怪盗ヒソップ",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_01861C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x01861c",
+  "addr": "0x800ff61c",
+  "raw_len": 12,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 39
+   }
+  ],
+  "jp": "ベトニ[81][5B]男爵",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_018668",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x018668",
+  "addr": "0x800ff668",
+  "raw_len": 10,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 40
+   }
+  ],
+  "jp": "ニゲラ王子",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_0186B4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0186b4",
+  "addr": "0x800ff6b4",
+  "raw_len": 14,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 41
+   }
+  ],
+  "jp": "悪霊チャ[81][5B]ビル",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_018700",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x018700",
+  "addr": "0x800ff700",
+  "raw_len": 14,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 42
+   }
+  ],
+  "jp": "用心棒アシダバ",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_01874C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x01874c",
+  "addr": "0x800ff74c",
+  "raw_len": 6,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 43
+   }
+  ],
+  "jp": "コ[81][5B]ン",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_018798",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x018798",
+  "addr": "0x800ff798",
+  "raw_len": 8,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 44
+   }
+  ],
+  "jp": "コックル",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_0187E4",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0187e4",
+  "addr": "0x800ff7e4",
+  "raw_len": 14,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 45
+   }
+  ],
+  "jp": "ゴブリンキング",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_018830",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x018830",
+  "addr": "0x800ff830",
+  "raw_len": 6,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 46
+   }
+  ],
+  "jp": "シ[81][5B]フ",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_01887C",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x01887c",
+  "addr": "0x800ff87c",
+  "raw_len": 8,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 47
+   }
+  ],
+  "jp": "魔法使[82][A2]",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_0188C8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0188c8",
+  "addr": "0x800ff8c8",
+  "raw_len": 10,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 48
+   }
+  ],
+  "jp": "スケルトン",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_018914",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x018914",
+  "addr": "0x800ff914",
+  "raw_len": 12,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 49
+   }
+  ],
+  "jp": "[82][AA][82][A2][82][B1][82][C2]騎士",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_018960",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x018960",
+  "addr": "0x800ff960",
+  "raw_len": 12,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 50
+   }
+  ],
+  "jp": "タラゴン船長",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_0189AC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0189ac",
+  "addr": "0x800ff9ac",
+  "raw_len": 12,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 51
+   }
+  ],
+  "jp": "タラゴソ船長",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_0189F8",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x0189f8",
+  "addr": "0x800ff9f8",
+  "raw_len": 6,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 52
+   }
+  ],
+  "jp": "オ[81][5B]ガ",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_018A44",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x018a44",
+  "addr": "0x800ffa44",
+  "raw_len": 14,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 53
+   }
+  ],
+  "jp": "巨人パラクレス",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_018A90",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x018a90",
+  "addr": "0x800ffa90",
+  "raw_len": 16,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 54
+   }
+  ],
+  "jp": "ドッペル[82][AD][82][F1][82][61][82][77]",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_018ADC",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x018adc",
+  "addr": "0x800ffadc",
+  "raw_len": 16,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 55
+   }
+  ],
+  "jp": "ドッペル[82][AD][82][F1][82][66][82][77]",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_018B28",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x018b28",
+  "addr": "0x800ffb28",
+  "raw_len": 16,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 56
+   }
+  ],
+  "jp": "ドッペル[82][AD][82][F1][82][71][82][77]",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ },
+ {
+  "id": "BTL_018B74",
+  "file": "MOD/BTL.BIN",
+  "offset": "0x018b74",
+  "addr": "0x800ffb74",
+  "raw_len": 16,
+  "max": 18,
+  "kind": "inline",
+  "refs": [
+   {
+    "type": "inline",
+    "stride": 76,
+    "field_len": 19,
+    "index": 57
+   }
+  ],
+  "jp": "ドッペル[82][AD][82][F1][82][78][82][77]",
+  "en": "",
+  "status": "todo",
+  "notes": "battle character/monster name (followed by ASCII .BIN filename)"
+ }
+]

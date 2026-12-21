@@ -1,0 +1,9409 @@
+[
+ {
+  "id": "SLPS_0010C4",
+  "file": "SLPS_008.58",
+  "offset": "0x0010c4",
+  "addr": "0x800108c4",
+  "raw_len": 42,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x014450",
+    "lo_off": "0x014454",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0144fc",
+    "lo_off": "0x014500",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＷＡＲＮ：転送領域[82][AA]ハミ出[82][C4][82][A2][82][DC][82][B7]．Ｘ（％げ）＜＝（％げ）{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0010F0",
+  "file": "SLPS_008.58",
+  "offset": "0x0010f0",
+  "addr": "0x800108f0",
+  "raw_len": 42,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01447c",
+    "lo_off": "0x014480",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x014528",
+    "lo_off": "0x01452c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＷＡＲＮ：転送領域[82][AA]ハミ出[82][C4][82][A2][82][DC][82][B7]．Ｙ（％げ）＜＝（％げ）{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001168",
+  "file": "SLPS_008.58",
+  "offset": "0x001168",
+  "addr": "0x80010968",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x016bd4",
+    "lo_off": "0x016bd8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "でど　づごづ．　ざどぶ　ＣＨＳ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: no mem. for CHS\n"
+ },
+ {
+  "id": "SLPS_00117C",
+  "file": "SLPS_008.58",
+  "offset": "0x00117c",
+  "addr": "0x8001097c",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x016ff0",
+    "lo_off": "0x016ff4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "選択位置[82][F0]登録[82][C5][82][AB][82][DC][82][B9][82][F1][82][C5][82][B5][82][BD][81][42]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0011A0",
+  "file": "SLPS_008.58",
+  "offset": "0x0011a0",
+  "addr": "0x800109a0",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01793c",
+    "lo_off": "0x017940",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ぐずどどべご：選択番号[82][AA]大[82][AB][82][B7][82][AC][82][DC][82][B7]＜％げ，％げ＞{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001220",
+  "file": "SLPS_008.58",
+  "offset": "0x001220",
+  "addr": "0x80010a20",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x018544",
+    "lo_off": "0x018548",
+    "op": "addiu"
+   }
+  ],
+  "jp": "[7F][7E]ぴぞ［Ｇ０{c18}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001260",
+  "file": "SLPS_008.58",
+  "offset": "0x001260",
+  "addr": "0x80010a60",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x018850",
+    "lo_off": "0x018854",
+    "op": "addiu"
+   }
+  ],
+  "jp": "どぴごぶ　づぞぜでべ＿べぼぶ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "debug_ascii: over mjins_str\n"
+ },
+ {
+  "id": "SLPS_001270",
+  "file": "SLPS_008.58",
+  "offset": "0x001270",
+  "addr": "0x80010a70",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0188ac",
+    "lo_off": "0x0188b0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "どぴごぶ　づぞぜでべ＿でぱづ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "debug_ascii: over mjins_num\n"
+ },
+ {
+  "id": "SLPS_0015EC",
+  "file": "SLPS_008.58",
+  "offset": "0x0015ec",
+  "addr": "0x80010dec",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01a22c",
+    "lo_off": "0x01a230",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ごぶぶ　ぼぶがでべざごぶぼどずごがば{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: err transfertoheap\n"
+ },
+ {
+  "id": "SLPS_001600",
+  "file": "SLPS_008.58",
+  "offset": "0x001600",
+  "addr": "0x80010e00",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01a288",
+    "lo_off": "0x01a28c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥ＳＥ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\SE.BIN"
+ },
+ {
+  "id": "SLPS_001610",
+  "file": "SLPS_008.58",
+  "offset": "0x001610",
+  "addr": "0x80010e10",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01a7a4",
+    "lo_off": "0x01a7a8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳべＶがぎＯばごでＨごがげ失敗！{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001624",
+  "file": "SLPS_008.58",
+  "offset": "0x001624",
+  "addr": "0x80010e24",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01a7dc",
+    "lo_off": "0x01a7e0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳべＶがぎＴぶがでべＢどげぽ失敗！{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_00163C",
+  "file": "SLPS_008.58",
+  "offset": "0x00163c",
+  "addr": "0x80010e3c",
+  "raw_len": 36,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01ac5c",
+    "lo_off": "0x01ac60",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ぜぢぢごじがぢ　げごじぶごご　＜％げ＞　ざどぶ　ＧごぼＴがで０ぼど９０{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: illegal degree <%d> for GetTan0to90\n"
+ },
+ {
+  "id": "SLPS_001664",
+  "file": "SLPS_008.58",
+  "offset": "0x001664",
+  "addr": "0x80010e64",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01adcc",
+    "lo_off": "0x01add0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ぜぢぢごじがぢ　ぼがで　＜％げ，％げ＞　ざどぶ　ＧごぼＡＴがで０ぼど９０{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: illegal tan <%d,%d> for GetATan0to90\n"
+ },
+ {
+  "id": "SLPS_00168C",
+  "file": "SLPS_008.58",
+  "offset": "0x00168c",
+  "addr": "0x80010e8c",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01b67c",
+    "lo_off": "0x01b680",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳぼぶＷぜげぼず＝％げ，ＳぼぶＨごぜじずぼ＝％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: StrWidth=%d,StrHeight=%d\n"
+ },
+ {
+  "id": "SLPS_0016C0",
+  "file": "SLPS_008.58",
+  "offset": "0x0016c0",
+  "addr": "0x80010ec0",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01b948",
+    "lo_off": "0x01b94c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＮＡＰＬＡＹ：％げ，％げ＝（％げ）％げ，％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: NAPLAY:%d,%d=(%d)%d,%d\n"
+ },
+ {
+  "id": "SLPS_0016D8",
+  "file": "SLPS_008.58",
+  "offset": "0x0016d8",
+  "addr": "0x80010ed8",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01b9a4",
+    "lo_off": "0x01b9a8",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01ba54",
+    "lo_off": "0x01ba58",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＸＡ￥ＮＥＸＴ．ＸＡ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: XA\\NEXT.XA"
+ },
+ {
+  "id": "SLPS_0016E4",
+  "file": "SLPS_008.58",
+  "offset": "0x0016e4",
+  "addr": "0x80010ee4",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01b9c4",
+    "lo_off": "0x01b9c8",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01ba74",
+    "lo_off": "0x01ba78",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＸＡ￥ＮＥＸＴ３７．ＸＡ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: XA\\NEXT37.XA"
+ },
+ {
+  "id": "SLPS_0016F4",
+  "file": "SLPS_008.58",
+  "offset": "0x0016f4",
+  "addr": "0x80010ef4",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01bd68",
+    "lo_off": "0x01bd6c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＮＡＴＡＢＬＥ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\NATABLE.BIN"
+ },
+ {
+  "id": "SLPS_001708",
+  "file": "SLPS_008.58",
+  "offset": "0x001708",
+  "addr": "0x80010f08",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01be6c",
+    "lo_off": "0x01be70",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{delay:00}{cx:02}{choice}はい{nl}{cx:02}{choice}いいえ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001730",
+  "file": "SLPS_008.58",
+  "offset": "0x001730",
+  "addr": "0x80010f30",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01f6ec",
+    "lo_off": "0x01f6f0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:00}{choice}{kata}メモリーカード[82][50]{nl}{choice}メモリーカード[82][51]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_00174C",
+  "file": "SLPS_008.58",
+  "offset": "0x00174c",
+  "addr": "0x80010f4c",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01f798",
+    "lo_off": "0x01f79c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{kata}メモリーカード{hira}を{hsp}{kata}チェック中{hira}です{nl}ちょっと待ってね！",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0017F0",
+  "file": "SLPS_008.58",
+  "offset": "0x0017f0",
+  "addr": "0x80010ff0",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01dfb0",
+    "lo_off": "0x01dfb4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{kata}セーブ{hira}する{hsp}{kata}ファイル{hira}は{nl}どれにする？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001884",
+  "file": "SLPS_008.58",
+  "offset": "0x001884",
+  "addr": "0x80011084",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01cd98",
+    "lo_off": "0x01cd9c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＧごぼＣがぶげＳばがぐご{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: GetCardSpace\n"
+ },
+ {
+  "id": "SLPS_001894",
+  "file": "SLPS_008.58",
+  "offset": "0x001894",
+  "addr": "0x80011094",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01d3ec",
+    "lo_off": "0x01d3f0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＢＩＳＬＰＳ－００８５８ＮＥＸＴ０００＊",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: BISLPS-00858NEXT000*"
+ },
+ {
+  "id": "SLPS_0018AC",
+  "file": "SLPS_008.58",
+  "offset": "0x0018ac",
+  "addr": "0x800110ac",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01d870",
+    "lo_off": "0x01d874",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01dbec",
+    "lo_off": "0x01dbf0",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01dc00",
+    "lo_off": "0x01dc04",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＢＩＳＬＰＳ－００８５８ＮＥＸＴＳＹＳ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: BISLPS-00858NEXTSYS"
+ },
+ {
+  "id": "SLPS_001940",
+  "file": "SLPS_008.58",
+  "offset": "0x001940",
+  "addr": "0x80011140",
+  "raw_len": 36,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01d490",
+    "lo_off": "0x01d494",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ネクストキング[81][40]％べ月％べ日[81][40]ファイル％べ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001968",
+  "file": "SLPS_008.58",
+  "offset": "0x001968",
+  "addr": "0x80011168",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01d768",
+    "lo_off": "0x01d76c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣぶごがぼごＳぼがぼぱべ　％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: CreateStatus %d\n"
+ },
+ {
+  "id": "SLPS_00197C",
+  "file": "SLPS_008.58",
+  "offset": "0x00197c",
+  "addr": "0x8001117c",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01d79c",
+    "lo_off": "0x01d7a0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＷぶぜぼごＳぼがぼぱべ　％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: WriteStatus %d\n"
+ },
+ {
+  "id": "SLPS_001998",
+  "file": "SLPS_008.58",
+  "offset": "0x001998",
+  "addr": "0x80011198",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01d8d4",
+    "lo_off": "0x01d8d8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ｓがぴご　でど　べぢどぼ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: Save no slot\n"
+ },
+ {
+  "id": "SLPS_0019A8",
+  "file": "SLPS_008.58",
+  "offset": "0x0019a8",
+  "addr": "0x800111a8",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01d8f0",
+    "lo_off": "0x01d8f4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ネクストキング[81][40]システムデ[81][5B]タ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0019C8",
+  "file": "SLPS_008.58",
+  "offset": "0x0019c8",
+  "addr": "0x800111c8",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01dc20",
+    "lo_off": "0x01dc24",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ｓがぴご　でじ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: Save ng\n"
+ },
+ {
+  "id": "SLPS_0019D4",
+  "file": "SLPS_008.58",
+  "offset": "0x0019d4",
+  "addr": "0x800111d4",
+  "raw_len": 54,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01dc88",
+    "lo_off": "0x01dc8c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}ちょっと待ってて{half}、{nl}{full}すぐ{hsp}{kata}フォーマット{hira}するからね{nl}{kata}メモリーカード{hira}に{hsp}触っちゃ{kata}ダメ{hira}よ{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001A0C",
+  "file": "SLPS_008.58",
+  "offset": "0x001a0c",
+  "addr": "0x8001120c",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01dcb0",
+    "lo_off": "0x01dcb4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}はーい{half}、{nl}{kata}{full}フォーマット{hira}を{hsp}完了しました{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001A2C",
+  "file": "SLPS_008.58",
+  "offset": "0x001a2c",
+  "addr": "0x8001122c",
+  "raw_len": 60,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01dcec",
+    "lo_off": "0x01dcf0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{kata}ファイル{int:00}{hira}に{hsp}{kata}セーブ{hira}すると{nl}前回の{kata}データ{hira}が{hsp}消えちゃうけど{half}、{nl}上書{full}きして{hsp}いいのかなあ{half}?",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001A6C",
+  "file": "SLPS_008.58",
+  "offset": "0x001a6c",
+  "addr": "0x8001126c",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01dd8c",
+    "lo_off": "0x01dd90",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}今日は{kata}セーブ{hira}しなくて{hsp}いいよね{half}?",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001A84",
+  "file": "SLPS_008.58",
+  "offset": "0x001a84",
+  "addr": "0x80011284",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01dd9c",
+    "lo_off": "0x01dda0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{kata}セーブ{hira}は{hsp}来週でいいよね{half}?",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001A98",
+  "file": "SLPS_008.58",
+  "offset": "0x001a98",
+  "addr": "0x80011298",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01ddac",
+    "lo_off": "0x01ddb0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}早く続きを{hsp}やりたいでしょ{nl}{kata}セーブ{hira}しないよね{half}?",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001AB8",
+  "file": "SLPS_008.58",
+  "offset": "0x001ab8",
+  "addr": "0x800112b8",
+  "raw_len": 39,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01ddbc",
+    "lo_off": "0x01ddc0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}これから先{hsp}何が起こるか{nl}わかんないけど{half}、{kata}{full}セーブ{hira}しないよね{half}?",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001AE0",
+  "file": "SLPS_008.58",
+  "offset": "0x001ae0",
+  "addr": "0x800112e0",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01ddd0",
+    "lo_off": "0x01ddd4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{kata}チマチマ{hsp}記録{hira}を残すなんて{nl}面倒くさいから{half}、{kata}{full}セーブ{hira}しないよね{half}?",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001B10",
+  "file": "SLPS_008.58",
+  "offset": "0x001b10",
+  "addr": "0x80011310",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01de20",
+    "lo_off": "0x01de24",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01e138",
+    "lo_off": "0x01e13c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "どぶげごぶ：％げ，ぜげ：％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: order:%d,id:%d\n"
+ },
+ {
+  "id": "SLPS_001B20",
+  "file": "SLPS_008.58",
+  "offset": "0x001b20",
+  "addr": "0x80011320",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01df28",
+    "lo_off": "0x01df2c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{kata}セーブ{hira}する{hsp}{kata}メモリーカード{hira}を{nl}教えてくれる{half}?",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001B40",
+  "file": "SLPS_008.58",
+  "offset": "0x001b40",
+  "addr": "0x80011340",
+  "raw_len": 67,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01e00c",
+    "lo_off": "0x01e010",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:00}今{half}、一所懸命{kata}{full}セーブ{hira}してるから{nl}ちょっと{hsp}待っててくれる{half}?{nl}{kata}{full}メモリーカード{hira}に{hsp}触っちゃ{kata}ダメ{hira}よ{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001B84",
+  "file": "SLPS_008.58",
+  "offset": "0x001b84",
+  "addr": "0x80011384",
+  "raw_len": 55,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01e05c",
+    "lo_off": "0x01e060",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:00}{kata}メモリーカード{hira}が{hsp}いっぱいだよ{nl}{kata}ファイル{hira}を消すか{nl}他の{kata}メモリーカード{hira}を{hsp}使ってね{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001BBC",
+  "file": "SLPS_008.58",
+  "offset": "0x001bbc",
+  "addr": "0x800113bc",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01e0fc",
+    "lo_off": "0x01e100",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:00}はい{half}、{full}お待たせ{half}!{nl}{full}ちゃんと{hsp}{kata}セーブ{hira}したから{nl}安心して{hsp}続きを楽しんでね∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001BF4",
+  "file": "SLPS_008.58",
+  "offset": "0x001bf4",
+  "addr": "0x800113f4",
+  "raw_len": 57,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01e10c",
+    "lo_off": "0x01e110",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:00}{kata}イイ{hira}ことも{hsp}悪いことも{nl}みーんなまとめて{hsp}{kata}セーブ{hira}しました{nl}さ{kata}ッ{half}、続{hira}{full}きを始めましょ∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001C30",
+  "file": "SLPS_008.58",
+  "offset": "0x001c30",
+  "addr": "0x80011430",
+  "raw_len": 69,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01e11c",
+    "lo_off": "0x01e120",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:00}はい{half}、{full}お待たせ{half}! {kata}{full}セーブ完了{half}!{nl}{hira}{full}この{kata}ゲーム{hira}は{hsp}ここから先が{nl}{kata}スゴイ{hira}のよ{half}、楽{full}しみにしててね{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001C78",
+  "file": "SLPS_008.58",
+  "offset": "0x001c78",
+  "addr": "0x80011478",
+  "raw_len": 48,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01e214",
+    "lo_off": "0x01e218",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}とっても嬉しい{hsp}記録専用の{nl}{kata}ファイル{hira}を{hsp}作成しますか？{nl}すぐ済みますよ∥",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001CAC",
+  "file": "SLPS_008.58",
+  "offset": "0x001cac",
+  "addr": "0x800114ac",
+  "raw_len": 67,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01e24c",
+    "lo_off": "0x01e250",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}また次に{hsp}みんなで遊ぶときのために{nl}今{half}、設定{full}した{hsp}{kata}コントローラ{hira}の{nl}割り当てを{hsp}保存しておくと便利よ∥",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001CF0",
+  "file": "SLPS_008.58",
+  "offset": "0x001cf0",
+  "addr": "0x800114f0",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01e354",
+    "lo_off": "0x01e358",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}どの{kata}メモリーカード{hira}に{nl}記録しますか？{hsp}選んでください",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001D14",
+  "file": "SLPS_008.58",
+  "offset": "0x001d14",
+  "addr": "0x80011514",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01e37c",
+    "lo_off": "0x01e380",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{kata}メモリーカード{hira}を{hsp}{kata}チェック中{hira}です",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001D2C",
+  "file": "SLPS_008.58",
+  "offset": "0x001d2c",
+  "addr": "0x8001152c",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01e400",
+    "lo_off": "0x01e404",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ｌどがげ　ＩＤ：％ぺ，ＩＤ：％ぺ，ＩＤ：％ぺ，ＩＤ：％ぺ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: Load ID:%x,ID:%x,ID:%x,ID:%x\n"
+ },
+ {
+  "id": "SLPS_001D4C",
+  "file": "SLPS_008.58",
+  "offset": "0x001d4c",
+  "addr": "0x8001154c",
+  "raw_len": 96,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01e450",
+    "lo_off": "0x01e454",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}あの{kata}ォ{half}、{full}メモリーカード{hira}は{nl}ちゃんと{hsp}差し込まれてますか{ellip}？{wait}{page}{kata}ナン{hira}か{hsp}調子が悪いみたいです{nl}記録専用の{hsp}{kata}ファイル{hira}が{nl}作れませんでした{half}、{ellip}{kata}{full}ゴメン∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001DB0",
+  "file": "SLPS_008.58",
+  "offset": "0x001db0",
+  "addr": "0x800115b0",
+  "raw_len": 50,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01e460",
+    "lo_off": "0x01e464",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}この{kata}メモリーカード{hira}は{nl}{kata}フォーマット{hira}されていません{nl}{kata}フォーマット{hira}して{half}、{full}いいですよね？",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001DE4",
+  "file": "SLPS_008.58",
+  "offset": "0x001de4",
+  "addr": "0x800115e4",
+  "raw_len": 50,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01e490",
+    "lo_off": "0x01e494",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}ただいま{half}、{kata}{full}フォーマット中{hira}です{nl}{kata}メモリーカード{hira}には{nl}{kata}ゼッタイ{hsp}{hira}さわらないでください",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001E18",
+  "file": "SLPS_008.58",
+  "offset": "0x001e18",
+  "addr": "0x80011618",
+  "raw_len": 59,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01e5d8",
+    "lo_off": "0x01e5dc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{kata}ナン{hira}か{hsp}調子が悪いみたいです{nl}記録専用の{hsp}{kata}ファイル{hira}が{nl}作れませんでした{half}、{ellip}{kata}{full}ゴメン∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001E54",
+  "file": "SLPS_008.58",
+  "offset": "0x001e54",
+  "addr": "0x80011654",
+  "raw_len": 59,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01e4e4",
+    "lo_off": "0x01e4e8",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01e4f4",
+    "lo_off": "0x01e4f8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}ただいま{half}、記録専用{kata}{full}ファイル{hira}を作成中{nl}{kata}メモリーカード{hira}には{nl}{kata}ゼッタイ{hsp}{hira}さわらないでください",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001E90",
+  "file": "SLPS_008.58",
+  "offset": "0x001e90",
+  "addr": "0x80011690",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01e510",
+    "lo_off": "0x01e514",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}ただいま{half}、{kata}{full}データ{hira}を保存中です{nl}{kata}メモリーカード{hira}には{nl}{kata}ゼッタイ{hsp}{hira}さわらないでください",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001EC8",
+  "file": "SLPS_008.58",
+  "offset": "0x001ec8",
+  "addr": "0x800116c8",
+  "raw_len": 56,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01e538",
+    "lo_off": "0x01e53c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:00}ただいま{half}、{full}ふたりの幸せの一瞬を{nl}永遠に変えています{nl}{kata}メモリーカード{hira}には{hsp}触れぬように",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001F04",
+  "file": "SLPS_008.58",
+  "offset": "0x001f04",
+  "addr": "0x80011704",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01e55c",
+    "lo_off": "0x01e560",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＩＤ：％ぺ，ＩＤ：％ぺ，ＩＤ：％ぺ，ＩＤ：％ぺ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: ID:%x,ID:%x,ID:%x,ID:%x\n"
+ },
+ {
+  "id": "SLPS_001F20",
+  "file": "SLPS_008.58",
+  "offset": "0x001f20",
+  "addr": "0x80011720",
+  "raw_len": 40,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01e5b4",
+    "lo_off": "0x01e5b8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}この{kata}メモリーカード{hira}には{nl}もう{hsp}空きがないようです{ellip}{nl}困りましたねえ{ellip}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001F4C",
+  "file": "SLPS_008.58",
+  "offset": "0x001f4c",
+  "addr": "0x8001174c",
+  "raw_len": 43,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01e604",
+    "lo_off": "0x01e608",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}はい{half}、{full}お待たせしました∥{nl}ちゃんと{hsp}記録しましたから{nl}もう安心です{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001FAC",
+  "file": "SLPS_008.58",
+  "offset": "0x001fac",
+  "addr": "0x800117ac",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x04114c",
+    "addr": "0x8005094c"
+   }
+  ],
+  "jp": "対戦モ[81][5B]ド[81][40][81][40]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001FBC",
+  "file": "SLPS_008.58",
+  "offset": "0x001fbc",
+  "addr": "0x800117bc",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041148",
+    "addr": "0x80050948"
+   }
+  ],
+  "jp": "シナリオモ[81][5B]ド",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001FCC",
+  "file": "SLPS_008.58",
+  "offset": "0x001fcc",
+  "addr": "0x800117cc",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01e8b4",
+    "lo_off": "0x01e8b8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＢＩＳＬＰＳ－００８５８ＮＥＸＴ０００＊",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: BISLPS-00858NEXT000*"
+ },
+ {
+  "id": "SLPS_001FE4",
+  "file": "SLPS_008.58",
+  "offset": "0x001fe4",
+  "addr": "0x800117e4",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01e908",
+    "lo_off": "0x01e90c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "空[82][AB]ファイル[82][C5][82][B7]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_001FF8",
+  "file": "SLPS_008.58",
+  "offset": "0x001ff8",
+  "addr": "0x800117f8",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01ea8c",
+    "lo_off": "0x01ea90",
+    "op": "addiu"
+   }
+  ],
+  "jp": "％げ　／　％げ{wait}ＰＲＩＮＣＥＮＡＭＥ：",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: %d / %d\tPRINCENAME:"
+ },
+ {
+  "id": "SLPS_00200C",
+  "file": "SLPS_008.58",
+  "offset": "0x00200c",
+  "addr": "0x8001180c",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01eb74",
+    "lo_off": "0x01eb78",
+    "op": "addiu"
+   }
+  ],
+  "jp": "[81][69]％べ月％べ日[81][6A]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_00201C",
+  "file": "SLPS_008.58",
+  "offset": "0x00201c",
+  "addr": "0x8001181c",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01ed64",
+    "lo_off": "0x01ed68",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01f078",
+    "lo_off": "0x01f07c",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01f2c8",
+    "lo_off": "0x01f2cc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ファイル％べ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002028",
+  "file": "SLPS_008.58",
+  "offset": "0x002028",
+  "addr": "0x80011828",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01f618",
+    "lo_off": "0x01f61c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ｓぢどぼ：％ぺ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: Slot:%x\n"
+ },
+ {
+  "id": "SLPS_002034",
+  "file": "SLPS_008.58",
+  "offset": "0x002034",
+  "addr": "0x80011834",
+  "raw_len": 43,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01f804",
+    "lo_off": "0x01f808",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{kata}ウフフ{ellip}{hsp}{hira}やーねぇ{ellip}{nl}{kata}メモリーカード{hira}を{hsp}差し込むのを{nl}忘れてるよ∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002060",
+  "file": "SLPS_008.58",
+  "offset": "0x002060",
+  "addr": "0x80011860",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01f824",
+    "lo_off": "0x01f828",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{kata}メモリーカード{hira}が{hsp}壊れてるみたい{ellip}{nl}他の{kata}カード{hira}を{hsp}試してみてくれる{half}?{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002090",
+  "file": "SLPS_008.58",
+  "offset": "0x002090",
+  "addr": "0x80011890",
+  "raw_len": 49,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01f854",
+    "lo_off": "0x01f858",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}この{kata}メモリーカード{hira}は{nl}{kata}フォーマット{hira}できてないわ{nl}私が{hsp}準備しちゃっていいかなあ{half}?",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0020F0",
+  "file": "SLPS_008.58",
+  "offset": "0x0020f0",
+  "addr": "0x800118f0",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01fd24",
+    "lo_off": "0x01fd28",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＢＩＳＬＰＳ－００８５８ＮＥＸＴ０００＊",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: BISLPS-00858NEXT000*"
+ },
+ {
+  "id": "SLPS_002108",
+  "file": "SLPS_008.58",
+  "offset": "0x002108",
+  "addr": "0x80011908",
+  "raw_len": 21,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01fcac",
+    "lo_off": "0x01fcb0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳぽべＬどがげＳぱづ：％げ　Ｓぱづ：％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: SysLoadSum:%d Sum:%d\n"
+ },
+ {
+  "id": "SLPS_002120",
+  "file": "SLPS_008.58",
+  "offset": "0x002120",
+  "addr": "0x80011920",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01fd90",
+    "lo_off": "0x01fd94",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＲごがげＳぼがぼぱべ　％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: ReadStatus %d\n"
+ },
+ {
+  "id": "SLPS_00213C",
+  "file": "SLPS_008.58",
+  "offset": "0x00213c",
+  "addr": "0x8001193c",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01fe84",
+    "lo_off": "0x01fe88",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＢＩＳＬＰＳ－００８５８ＮＥＸＴＳＹＳ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: BISLPS-00858NEXTSYS"
+ },
+ {
+  "id": "SLPS_002150",
+  "file": "SLPS_008.58",
+  "offset": "0x002150",
+  "addr": "0x80011950",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01ff94",
+    "lo_off": "0x01ff98",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ｌどがげ　Ｓぼべ　％げ　％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: Load Sts %d %d\n"
+ },
+ {
+  "id": "SLPS_002160",
+  "file": "SLPS_008.58",
+  "offset": "0x002160",
+  "addr": "0x80011960",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01ffe8",
+    "lo_off": "0x01ffec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{kata}ファイル{int:00}{hira}の続きから{nl}{kata}スタート{hira}で{hsp}いいのね{half}?",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002180",
+  "file": "SLPS_008.58",
+  "offset": "0x002180",
+  "addr": "0x80011980",
+  "raw_len": 60,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02001c",
+    "lo_off": "0x020020",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}ただいま{hsp}{kata}ロード{hira}してまーす{nl}{kata}ワクワク{hira}しながら{hsp}お待ちください{nl}{kata}メモリーカード{hira}に{hsp}触っちゃ{kata}ダメ{hira}よ{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0021E0",
+  "file": "SLPS_008.58",
+  "offset": "0x0021e0",
+  "addr": "0x800119e0",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0201d0",
+    "lo_off": "0x0201d4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{kata}ロード{hira}する{hsp}{kata}メモリーカード{hira}を{nl}教えてくれる{half}?",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002200",
+  "file": "SLPS_008.58",
+  "offset": "0x002200",
+  "addr": "0x80011a00",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x020258",
+    "lo_off": "0x02025c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{kata}セーブデータ{hira}がありません{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002214",
+  "file": "SLPS_008.58",
+  "offset": "0x002214",
+  "addr": "0x80011a14",
+  "raw_len": 67,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x020274",
+    "lo_off": "0x020278",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{kata}セーブ{hira}した{kata}ファイル{hira}は{hsp}全部で{int:00}個よ{nl}どれの続きを{hsp}遊びましょうか{half}?{nl}方向{kata}{full}キー{hira}の左右で{hsp}選んでね",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002258",
+  "file": "SLPS_008.58",
+  "offset": "0x002258",
+  "addr": "0x80011a58",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041204",
+    "addr": "0x80050a04"
+   }
+  ],
+  "jp": "{cx:01}{kata}タラゴン船長",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002264",
+  "file": "SLPS_008.58",
+  "offset": "0x002264",
+  "addr": "0x80011a64",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041200",
+    "addr": "0x80050a00"
+   }
+  ],
+  "jp": "{cx:01}{kata}{half}やろー{hira}{full}の村酋長",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002278",
+  "file": "SLPS_008.58",
+  "offset": "0x002278",
+  "addr": "0x80011a78",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0411fc",
+    "addr": "0x800509fc"
+   }
+  ],
+  "jp": "{cx:01}{kata}セルリアック",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002284",
+  "file": "SLPS_008.58",
+  "offset": "0x002284",
+  "addr": "0x80011a84",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0411f8",
+    "addr": "0x800509f8"
+   }
+  ],
+  "jp": "{cx:02}{kata}ニゲラ{macro:01}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002290",
+  "file": "SLPS_008.58",
+  "offset": "0x002290",
+  "addr": "0x80011a90",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0411f0",
+    "addr": "0x800509f0"
+   },
+   {
+    "type": "word",
+    "off": "0x0411f4",
+    "addr": "0x800509f4"
+   }
+  ],
+  "jp": "{cx:01}{kata}マジョラム",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_00229C",
+  "file": "SLPS_008.58",
+  "offset": "0x00229c",
+  "addr": "0x80011a9c",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0411ec",
+    "addr": "0x800509ec"
+   }
+  ],
+  "jp": "{kata}{half}きん[63]へんりー王",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0022A8",
+  "file": "SLPS_008.58",
+  "offset": "0x0022a8",
+  "addr": "0x80011aa8",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0411e8",
+    "addr": "0x800509e8"
+   }
+  ],
+  "jp": "{cx:01}怪盗{kata}ヒソップ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0022B4",
+  "file": "SLPS_008.58",
+  "offset": "0x0022b4",
+  "addr": "0x80011ab4",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0411e4",
+    "addr": "0x800509e4"
+   }
+  ],
+  "jp": "{cx:02}青竜{kata}ウォー",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0022C0",
+  "file": "SLPS_008.58",
+  "offset": "0x0022c0",
+  "addr": "0x80011ac0",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0411e0",
+    "addr": "0x800509e0"
+   }
+  ],
+  "jp": "{cx:02}赤竜{kata}ルダー",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0022CC",
+  "file": "SLPS_008.58",
+  "offset": "0x0022cc",
+  "addr": "0x80011acc",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0411dc",
+    "addr": "0x800509dc"
+   }
+  ],
+  "jp": "{cx:01}黒竜{kata}マンダー",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0022D8",
+  "file": "SLPS_008.58",
+  "offset": "0x0022d8",
+  "addr": "0x80011ad8",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0411d8",
+    "addr": "0x800509d8"
+   }
+  ],
+  "jp": "{cx:01}{kata}{half}こりあん[6B]ー{hira}{full}の母",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0022E8",
+  "file": "SLPS_008.58",
+  "offset": "0x0022e8",
+  "addr": "0x80011ae8",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0411d4",
+    "addr": "0x800509d4"
+   }
+  ],
+  "jp": "{cx:04}{kata}{half}ちこり{hira}{full}の母",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0022F8",
+  "file": "SLPS_008.58",
+  "offset": "0x0022f8",
+  "addr": "0x80011af8",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0411d0",
+    "addr": "0x800509d0"
+   }
+  ],
+  "jp": "{cx:02}{kata}チャービル",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002304",
+  "file": "SLPS_008.58",
+  "offset": "0x002304",
+  "addr": "0x80011b04",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0411cc",
+    "addr": "0x800509cc"
+   }
+  ],
+  "jp": "{cx:02}{kata}{half}かもみーる{hira}{full}の父",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002314",
+  "file": "SLPS_008.58",
+  "offset": "0x002314",
+  "addr": "0x80011b14",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0411c8",
+    "addr": "0x800509c8"
+   }
+  ],
+  "jp": "{cx:01}{kata}ベトニー男爵",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002320",
+  "file": "SLPS_008.58",
+  "offset": "0x002320",
+  "addr": "0x80011b20",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0411c4",
+    "addr": "0x800509c4"
+   }
+  ],
+  "jp": "{kata}{half}あるかねっと女王",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002330",
+  "file": "SLPS_008.58",
+  "offset": "0x002330",
+  "addr": "0x80011b30",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0411c0",
+    "addr": "0x800509c0"
+   }
+  ],
+  "jp": "{cx:01}{kata}{half}ちこり{hira}{full}の祖母",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002340",
+  "file": "SLPS_008.58",
+  "offset": "0x002340",
+  "addr": "0x80011b40",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0411bc",
+    "addr": "0x800509bc"
+   }
+  ],
+  "jp": "{cx:01}{kata}{half}[67]ん[67]ゃー{hira}{full}の母",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002350",
+  "file": "SLPS_008.58",
+  "offset": "0x002350",
+  "addr": "0x80011b50",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0411b8",
+    "addr": "0x800509b8"
+   }
+  ],
+  "jp": "{cx:00}{kata}{half}ろー[68]まりー{hira}{full}の父",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002360",
+  "file": "SLPS_008.58",
+  "offset": "0x002360",
+  "addr": "0x80011b60",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0411b4",
+    "addr": "0x800509b4"
+   }
+  ],
+  "jp": "{cx:01}{kata}{half}くみん{hira}{full}の養父",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002370",
+  "file": "SLPS_008.58",
+  "offset": "0x002370",
+  "addr": "0x80011b70",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0411b0",
+    "addr": "0x800509b0"
+   }
+  ],
+  "jp": "{cx:00}{kata}{half}さふらん{hira}{full}の養母",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002380",
+  "file": "SLPS_008.58",
+  "offset": "0x002380",
+  "addr": "0x80011b80",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0411ac",
+    "addr": "0x800509ac"
+   }
+  ],
+  "jp": "{cx:02}{kata}{half}まれいん{hira}{full}の父",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002390",
+  "file": "SLPS_008.58",
+  "offset": "0x002390",
+  "addr": "0x80011b90",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0411a8",
+    "addr": "0x800509a8"
+   }
+  ],
+  "jp": "{kata}{half}ふぇんねる{hira}{full}の養父",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0023A0",
+  "file": "SLPS_008.58",
+  "offset": "0x0023a0",
+  "addr": "0x80011ba0",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0411a4",
+    "addr": "0x800509a4"
+   }
+  ],
+  "jp": "{cx:03}{kata}{half}[6E]ぃる{hira}{full}の父",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0023B0",
+  "file": "SLPS_008.58",
+  "offset": "0x0023b0",
+  "addr": "0x80011bb0",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0411a0",
+    "addr": "0x800509a0"
+   }
+  ],
+  "jp": "{cx:03}{kata}{half}あにす{hira}{full}の父",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0023C0",
+  "file": "SLPS_008.58",
+  "offset": "0x0023c0",
+  "addr": "0x80011bc0",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x04119c",
+    "addr": "0x8005099c"
+   }
+  ],
+  "jp": "{cx:00}{kata}{half}こりあん[6B]ー{hira}{full}の父",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0023D0",
+  "file": "SLPS_008.58",
+  "offset": "0x0023d0",
+  "addr": "0x80011bd0",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041198",
+    "addr": "0x80050998"
+   }
+  ],
+  "jp": "{cx:00}{kata}{half}きゃらうぇい{hira}{full}の父",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0023E0",
+  "file": "SLPS_008.58",
+  "offset": "0x0023e0",
+  "addr": "0x80011be0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041194",
+    "addr": "0x80050994"
+   }
+  ],
+  "jp": "{cx:01}{kata}{half}かもみーる{hira}{full}の母",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0023F0",
+  "file": "SLPS_008.58",
+  "offset": "0x0023f0",
+  "addr": "0x80011bf0",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041190",
+    "addr": "0x80050990"
+   }
+  ],
+  "jp": "{cx:02}{kata}ミノネット",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0023FC",
+  "file": "SLPS_008.58",
+  "offset": "0x0023fc",
+  "addr": "0x80011bfc",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x04118c",
+    "addr": "0x8005098c"
+   }
+  ],
+  "jp": "{cx:01}{kata}ステビア女王",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002408",
+  "file": "SLPS_008.58",
+  "offset": "0x002408",
+  "addr": "0x80011c08",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041180",
+    "addr": "0x80050980"
+   }
+  ],
+  "jp": "{cx:02}{kata}アンゼリカ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002414",
+  "file": "SLPS_008.58",
+  "offset": "0x002414",
+  "addr": "0x80011c14",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041178",
+    "addr": "0x80050978"
+   }
+  ],
+  "jp": "{cx:02}{kata}ジンジャー",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002420",
+  "file": "SLPS_008.58",
+  "offset": "0x002420",
+  "addr": "0x80011c20",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041174",
+    "addr": "0x80050974"
+   }
+  ],
+  "jp": "{cx:01}{kata}ローズマリー",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_00242C",
+  "file": "SLPS_008.58",
+  "offset": "0x00242c",
+  "addr": "0x80011c2c",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041164",
+    "addr": "0x80050964"
+   }
+  ],
+  "jp": "{cx:02}{kata}フェンネル",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002438",
+  "file": "SLPS_008.58",
+  "offset": "0x002438",
+  "addr": "0x80011c38",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041158",
+    "addr": "0x80050958"
+   },
+   {
+    "type": "word",
+    "off": "0x041184",
+    "addr": "0x80050984"
+   }
+  ],
+  "jp": "{cx:01}{kata}コリアンダー",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002444",
+  "file": "SLPS_008.58",
+  "offset": "0x002444",
+  "addr": "0x80011c44",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041154",
+    "addr": "0x80050954"
+   }
+  ],
+  "jp": "{cx:01}{kata}キャラウェイ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002450",
+  "file": "SLPS_008.58",
+  "offset": "0x002450",
+  "addr": "0x80011c50",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041150",
+    "addr": "0x80050950"
+   }
+  ],
+  "jp": "{cx:02}{kata}カモミール",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_00245C",
+  "file": "SLPS_008.58",
+  "offset": "0x00245c",
+  "addr": "0x80011c5c",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0215cc",
+    "lo_off": "0x0215d0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "現在[81][41]’ＣＥＬＬ＿Ａ’[82][CD][81][41]使用[82][C5][82][AB][82][DC][82][B9][82][F1][81][42]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002480",
+  "file": "SLPS_008.58",
+  "offset": "0x002480",
+  "addr": "0x80011c80",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0215ec",
+    "lo_off": "0x0215f0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "現在[81][41]’ＣＥＬＬ＿Ｂ’[82][CD][81][41]使用[82][C5][82][AB][82][DC][82][B9][82][F1][81][42]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0024A4",
+  "file": "SLPS_008.58",
+  "offset": "0x0024a4",
+  "addr": "0x80011ca4",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02160c",
+    "lo_off": "0x021610",
+    "op": "addiu"
+   }
+  ],
+  "jp": "現在[81][41]’ＣＥＬＬ＿Ｃ’[82][CD][81][41]使用[82][C5][82][AB][82][DC][82][B9][82][F1][81][42]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0024C8",
+  "file": "SLPS_008.58",
+  "offset": "0x0024c8",
+  "addr": "0x80011cc8",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02162c",
+    "lo_off": "0x021630",
+    "op": "addiu"
+   }
+  ],
+  "jp": "現在[81][41]’ＣＥＬＬ＿Ｄ’[82][CD][81][41]使用[82][C5][82][AB][82][DC][82][B9][82][F1][81][42]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0024EC",
+  "file": "SLPS_008.58",
+  "offset": "0x0024ec",
+  "addr": "0x80011cec",
+  "raw_len": 53,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x021660",
+    "lo_off": "0x021664",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ビジュアルシ[81][5B]ケンスデ[81][5B]タ[82][C9]何等[82][A9][82][CC]異常[82][AA][82][A0][82][E8][82][DC][82][B7][81][42]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_002524",
+  "file": "SLPS_008.58",
+  "offset": "0x002524",
+  "addr": "0x80011d24",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x021670",
+    "lo_off": "0x021674",
+    "op": "addiu"
+   }
+  ],
+  "jp": "シ[81][5B]ケンスデ[81][5B]タ[82][F0]確認[82][B5][82][C4][82][AD][82][BE][82][B3][82][A2][81][42]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0025DC",
+  "file": "SLPS_008.58",
+  "offset": "0x0025dc",
+  "addr": "0x80011ddc",
+  "raw_len": 47,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x021ea0",
+    "lo_off": "0x021ea4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "＞＞＞＞＞ＥＲＲＯＲ　ずがべ　どぐぐぱぶごげ．{page}＞＞＞＞＞　　　　ＣＯＤＥ　＝　＜％０４ぺ＞{page}",
+  "en": "",
+  "status": "data",
+  "notes": "debug_ascii: >>>>>ERROR has occured.\n>>>>>    CODE = <%04x>\n"
+ },
+ {
+  "id": "SLPS_00260C",
+  "file": "SLPS_008.58",
+  "offset": "0x00260c",
+  "addr": "0x80011e0c",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0220e8",
+    "lo_off": "0x0220ec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "べぜ{ellip}ご＝＜％げ＞{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: size=<%d>\n"
+ },
+ {
+  "id": "SLPS_002FB8",
+  "file": "SLPS_008.58",
+  "offset": "0x002fb8",
+  "addr": "0x800127b8",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041bfc",
+    "addr": "0x800513fc"
+   },
+   {
+    "type": "word",
+    "off": "0x041c1c",
+    "addr": "0x8005141c"
+   },
+   {
+    "type": "word",
+    "off": "0x041c3c",
+    "addr": "0x8005143c"
+   },
+   {
+    "type": "word",
+    "off": "0x041c5c",
+    "addr": "0x8005145c"
+   },
+   {
+    "type": "word",
+    "off": "0x041c78",
+    "addr": "0x80051478"
+   }
+  ],
+  "jp": "{a0}{hira}Ｐ{kata}{hira}[7F][7F][7F]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_003B50",
+  "file": "SLPS_008.58",
+  "offset": "0x003b50",
+  "addr": "0x80013350",
+  "raw_len": 2,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041c7c",
+    "addr": "0x8005147c"
+   }
+  ],
+  "jp": "{hira}Ｎ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0041F4",
+  "file": "SLPS_008.58",
+  "offset": "0x0041f4",
+  "addr": "0x800139f4",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041c9c",
+    "addr": "0x8005149c"
+   }
+  ],
+  "jp": "{hira}８{hira}{hira}Ｙ{hira}{hira}７{hira}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_004720",
+  "file": "SLPS_008.58",
+  "offset": "0x004720",
+  "addr": "0x80013f20",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041cb8",
+    "addr": "0x800514b8"
+   },
+   {
+    "type": "word",
+    "off": "0x041cdc",
+    "addr": "0x800514dc"
+   }
+  ],
+  "jp": "{hsp}{hira}た{kata}{hira}[7F][7F][7F]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_005124",
+  "file": "SLPS_008.58",
+  "offset": "0x005124",
+  "addr": "0x80014924",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041cbc",
+    "addr": "0x800514bc"
+   }
+  ],
+  "jp": "{kata}ア{hira}{kata}、{hira}{hira}Ｍ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_00581C",
+  "file": "SLPS_008.58",
+  "offset": "0x00581c",
+  "addr": "0x8001501c",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041cfc",
+    "addr": "0x800514fc"
+   }
+  ],
+  "jp": "{hira}[7B]{hira}{hira}ぽ{hira}{hira}{ellip}{hira}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_005830",
+  "file": "SLPS_008.58",
+  "offset": "0x005830",
+  "addr": "0x80015030",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041d18",
+    "addr": "0x80051518"
+   }
+  ],
+  "jp": "Ｐ{hira}み",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_005E60",
+  "file": "SLPS_008.58",
+  "offset": "0x005e60",
+  "addr": "0x80015660",
+  "raw_len": 2,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041d1c",
+    "addr": "0x8005151c"
+   }
+  ],
+  "jp": "{hira}Ｌ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_005E8C",
+  "file": "SLPS_008.58",
+  "offset": "0x005e8c",
+  "addr": "0x8001568c",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041d78",
+    "addr": "0x80051578"
+   }
+  ],
+  "jp": "　{hira}　{hira}{hira}[7F][7F][7F]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0063F8",
+  "file": "SLPS_008.58",
+  "offset": "0x0063f8",
+  "addr": "0x80015bf8",
+  "raw_len": 2,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041d7c",
+    "addr": "0x8005157c"
+   }
+  ],
+  "jp": "{hira}％",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_006410",
+  "file": "SLPS_008.58",
+  "offset": "0x006410",
+  "addr": "0x80015c10",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041d38",
+    "addr": "0x80051538"
+   }
+  ],
+  "jp": "０{hira}ー{hira}{hira}[7F][7F][7F]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_006960",
+  "file": "SLPS_008.58",
+  "offset": "0x006960",
+  "addr": "0x80016160",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041d3c",
+    "addr": "0x8005153c"
+   }
+  ],
+  "jp": "{hira}．{hira}{hira}－{hira}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_006978",
+  "file": "SLPS_008.58",
+  "offset": "0x006978",
+  "addr": "0x80016178",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041d58",
+    "addr": "0x80051558"
+   }
+  ],
+  "jp": "　{kata}　{suppress}{hira}[7F][7F][7F]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_006F00",
+  "file": "SLPS_008.58",
+  "offset": "0x006f00",
+  "addr": "0x80016700",
+  "raw_len": 2,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041d5c",
+    "addr": "0x8005155c"
+   }
+  ],
+  "jp": "{hira}Ｐ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_006F14",
+  "file": "SLPS_008.58",
+  "offset": "0x006f14",
+  "addr": "0x80016714",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041da4",
+    "addr": "0x800515a4"
+   }
+  ],
+  "jp": "王座[82][CC]間",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_006F20",
+  "file": "SLPS_008.58",
+  "offset": "0x006f20",
+  "addr": "0x80016720",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041da0",
+    "addr": "0x800515a0"
+   }
+  ],
+  "jp": "ＭＡＰ￥ＣＡＳＴＬＥ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MAP\\CASTLE.BIN"
+ },
+ {
+  "id": "SLPS_006F30",
+  "file": "SLPS_008.58",
+  "offset": "0x006f30",
+  "addr": "0x80016730",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041d80",
+    "addr": "0x80051580"
+   }
+  ],
+  "jp": "ＭＡＰ￥ＰＩＲＡＴＥ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MAP\\PIRATE.BIN"
+ },
+ {
+  "id": "SLPS_006F40",
+  "file": "SLPS_008.58",
+  "offset": "0x006f40",
+  "addr": "0x80016740",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041d64",
+    "addr": "0x80051564"
+   }
+  ],
+  "jp": "呪[82][A2][82][CC]大聖堂",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_006F50",
+  "file": "SLPS_008.58",
+  "offset": "0x006f50",
+  "addr": "0x80016750",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041d60",
+    "addr": "0x80051560"
+   }
+  ],
+  "jp": "ＭＡＰ￥ＣＵＲＳＥ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MAP\\CURSE.BIN"
+ },
+ {
+  "id": "SLPS_006F60",
+  "file": "SLPS_008.58",
+  "offset": "0x006f60",
+  "addr": "0x80016760",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041d44",
+    "addr": "0x80051544"
+   }
+  ],
+  "jp": "ステビア[82][CC]墓",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_006F70",
+  "file": "SLPS_008.58",
+  "offset": "0x006f70",
+  "addr": "0x80016770",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041d40",
+    "addr": "0x80051540"
+   }
+  ],
+  "jp": "ＭＡＰ￥ＧＲＡＶＥ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MAP\\GRAVE.BIN"
+ },
+ {
+  "id": "SLPS_006F80",
+  "file": "SLPS_008.58",
+  "offset": "0x006f80",
+  "addr": "0x80016780",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041d24",
+    "addr": "0x80051524"
+   }
+  ],
+  "jp": "人魚[82][CC]島",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_006F8C",
+  "file": "SLPS_008.58",
+  "offset": "0x006f8c",
+  "addr": "0x8001678c",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041d20",
+    "addr": "0x80051520"
+   }
+  ],
+  "jp": "ＭＡＰ￥ＮＩＮＧＹＯ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MAP\\NINGYO.BIN"
+ },
+ {
+  "id": "SLPS_006F9C",
+  "file": "SLPS_008.58",
+  "offset": "0x006f9c",
+  "addr": "0x8001679c",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041d04",
+    "addr": "0x80051504"
+   }
+  ],
+  "jp": "灼熱[82][CC][82][D9][82][B1][82][E7]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_006FAC",
+  "file": "SLPS_008.58",
+  "offset": "0x006fac",
+  "addr": "0x800167ac",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041d00",
+    "addr": "0x80051500"
+   }
+  ],
+  "jp": "ＭＡＰ￥ＨＯＫＯＲＡ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MAP\\HOKORA.BIN"
+ },
+ {
+  "id": "SLPS_006FBC",
+  "file": "SLPS_008.58",
+  "offset": "0x006fbc",
+  "addr": "0x800167bc",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041ce4",
+    "addr": "0x800514e4"
+   }
+  ],
+  "jp": "アニス上水",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_006FC8",
+  "file": "SLPS_008.58",
+  "offset": "0x006fc8",
+  "addr": "0x800167c8",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041ce0",
+    "addr": "0x800514e0"
+   }
+  ],
+  "jp": "ＭＡＰ￥ＡＮＩＣＥ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MAP\\ANICE.BIN"
+ },
+ {
+  "id": "SLPS_006FD8",
+  "file": "SLPS_008.58",
+  "offset": "0x006fd8",
+  "addr": "0x800167d8",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041cc4",
+    "addr": "0x800514c4"
+   }
+  ],
+  "jp": "マジョラム[82][CC]館",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_006FE8",
+  "file": "SLPS_008.58",
+  "offset": "0x006fe8",
+  "addr": "0x800167e8",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041cc0",
+    "addr": "0x800514c0"
+   }
+  ],
+  "jp": "ＭＡＰ￥ＭＡＪＹＯ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MAP\\MAJYO.BIN"
+ },
+ {
+  "id": "SLPS_006FF8",
+  "file": "SLPS_008.58",
+  "offset": "0x006ff8",
+  "addr": "0x800167f8",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041ca4",
+    "addr": "0x800514a4"
+   }
+  ],
+  "jp": "サボリ[81][5B]鉱山",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007008",
+  "file": "SLPS_008.58",
+  "offset": "0x007008",
+  "addr": "0x80016808",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041ca0",
+    "addr": "0x800514a0"
+   }
+  ],
+  "jp": "ＭＡＰ￥Ｓ＿ＭＩＮＥ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MAP\\S_MINE.BIN"
+ },
+ {
+  "id": "SLPS_007018",
+  "file": "SLPS_008.58",
+  "offset": "0x007018",
+  "addr": "0x80016818",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041c84",
+    "addr": "0x80051484"
+   }
+  ],
+  "jp": "天空[82][CC]塔",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007024",
+  "file": "SLPS_008.58",
+  "offset": "0x007024",
+  "addr": "0x80016824",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041c80",
+    "addr": "0x80051480"
+   }
+  ],
+  "jp": "ＭＡＰ￥ＨＥＡＶＥＮ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MAP\\HEAVEN.BIN"
+ },
+ {
+  "id": "SLPS_007034",
+  "file": "SLPS_008.58",
+  "offset": "0x007034",
+  "addr": "0x80016834",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041c60",
+    "addr": "0x80051460"
+   }
+  ],
+  "jp": "ＭＡＰ￥ＭＯＲＩ＿ＷＴ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MAP\\MORI_WT.BIN"
+ },
+ {
+  "id": "SLPS_007044",
+  "file": "SLPS_008.58",
+  "offset": "0x007044",
+  "addr": "0x80016844",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041c40",
+    "addr": "0x80051440"
+   }
+  ],
+  "jp": "ＭＡＰ￥ＭＯＲＩ＿ＡＴ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MAP\\MORI_AT.BIN"
+ },
+ {
+  "id": "SLPS_007054",
+  "file": "SLPS_008.58",
+  "offset": "0x007054",
+  "addr": "0x80016854",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041c20",
+    "addr": "0x80051420"
+   }
+  ],
+  "jp": "ＭＡＰ￥ＭＯＲＩ＿ＳＭ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MAP\\MORI_SM.BIN"
+ },
+ {
+  "id": "SLPS_007064",
+  "file": "SLPS_008.58",
+  "offset": "0x007064",
+  "addr": "0x80016864",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041c04",
+    "addr": "0x80051404"
+   },
+   {
+    "type": "word",
+    "off": "0x041c24",
+    "addr": "0x80051424"
+   },
+   {
+    "type": "word",
+    "off": "0x041c44",
+    "addr": "0x80051444"
+   },
+   {
+    "type": "word",
+    "off": "0x041c64",
+    "addr": "0x80051464"
+   }
+  ],
+  "jp": "妖精[82][CC]森",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007070",
+  "file": "SLPS_008.58",
+  "offset": "0x007070",
+  "addr": "0x80016870",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041c00",
+    "addr": "0x80051400"
+   }
+  ],
+  "jp": "ＭＡＰ￥ＭＯＲＩ＿ＳＰ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MAP\\MORI_SP.BIN"
+ },
+ {
+  "id": "SLPS_007080",
+  "file": "SLPS_008.58",
+  "offset": "0x007080",
+  "addr": "0x80016880",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041be0",
+    "addr": "0x800513e0"
+   }
+  ],
+  "jp": "ＭＡＰ￥ＭＡＩＮ＿ＷＴ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MAP\\MAIN_WT.BIN"
+ },
+ {
+  "id": "SLPS_007090",
+  "file": "SLPS_008.58",
+  "offset": "0x007090",
+  "addr": "0x80016890",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041bc0",
+    "addr": "0x800513c0"
+   }
+  ],
+  "jp": "ＭＡＰ￥ＭＡＩＮ＿ＡＴ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MAP\\MAIN_AT.BIN"
+ },
+ {
+  "id": "SLPS_0070A0",
+  "file": "SLPS_008.58",
+  "offset": "0x0070a0",
+  "addr": "0x800168a0",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041ba0",
+    "addr": "0x800513a0"
+   }
+  ],
+  "jp": "ＭＡＰ￥ＭＡＩＮ＿ＳＭ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MAP\\MAIN_SM.BIN"
+ },
+ {
+  "id": "SLPS_0070B0",
+  "file": "SLPS_008.58",
+  "offset": "0x0070b0",
+  "addr": "0x800168b0",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041b80",
+    "addr": "0x80051380"
+   }
+  ],
+  "jp": "ＭＡＰ￥ＭＡＩＮ＿ＳＰ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: MAP\\MAIN_SP.BIN"
+ },
+ {
+  "id": "SLPS_0070C0",
+  "file": "SLPS_008.58",
+  "offset": "0x0070c0",
+  "addr": "0x800168c0",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x022384",
+    "lo_off": "0x022388",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ばぶどぐ＿づがばでどでご{page}",
+  "en": "",
+  "status": "data",
+  "notes": "debug_ascii: proc_mapnone\n"
+ },
+ {
+  "id": "SLPS_0070D0",
+  "file": "SLPS_008.58",
+  "offset": "0x0070d0",
+  "addr": "0x800168d0",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0223a0",
+    "lo_off": "0x0223a4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＧＭ＿ＦＬＯＯＲ＝％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: GM_FLOOR=%d\n"
+ },
+ {
+  "id": "SLPS_0070E0",
+  "file": "SLPS_008.58",
+  "offset": "0x0070e0",
+  "addr": "0x800168e0",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0223c8",
+    "lo_off": "0x0223cc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "げごべぼ＿づがばでどでご{page}",
+  "en": "",
+  "status": "data",
+  "notes": "debug_ascii: dest_mapnone\n"
+ },
+ {
+  "id": "SLPS_0070F0",
+  "file": "SLPS_008.58",
+  "offset": "0x0070f0",
+  "addr": "0x800168f0",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041e34",
+    "addr": "0x80051634"
+   }
+  ],
+  "jp": "{c0b}（{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007128",
+  "file": "SLPS_008.58",
+  "offset": "0x007128",
+  "addr": "0x80016928",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041e0c",
+    "addr": "0x8005160c"
+   },
+   {
+    "type": "word",
+    "off": "0x041e20",
+    "addr": "0x80051620"
+   }
+  ],
+  "jp": "{c16:28}{cy:00}{c17}（{cy:00}{c18}（{cy:00}{c19}（{cy:00}{c1a}（{cy:00}{c1b}（{cy:00}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007144",
+  "file": "SLPS_008.58",
+  "offset": "0x007144",
+  "addr": "0x80016944",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041e48",
+    "addr": "0x80051648"
+   },
+   {
+    "type": "word",
+    "off": "0x041e5c",
+    "addr": "0x8005165c"
+   }
+  ],
+  "jp": "{c1d}（{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007158",
+  "file": "SLPS_008.58",
+  "offset": "0x007158",
+  "addr": "0x80016958",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x022468",
+    "lo_off": "0x02246c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "城下町[81][69]春[81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_00716C",
+  "file": "SLPS_008.58",
+  "offset": "0x00716c",
+  "addr": "0x8001696c",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x022498",
+    "lo_off": "0x02249c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "城下町[81][69]春[81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007180",
+  "file": "SLPS_008.58",
+  "offset": "0x007180",
+  "addr": "0x80016980",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041ee8",
+    "addr": "0x800516e8"
+   }
+  ],
+  "jp": "{c0b}）{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0071B8",
+  "file": "SLPS_008.58",
+  "offset": "0x0071b8",
+  "addr": "0x800169b8",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041ec0",
+    "addr": "0x800516c0"
+   },
+   {
+    "type": "word",
+    "off": "0x041ed4",
+    "addr": "0x800516d4"
+   }
+  ],
+  "jp": "{c16:29}{cy:00}{c17}）{cy:00}{c18}）{cy:00}{c19}）{cy:00}{c1a}）{cy:00}{c1b}）{cy:00}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0071D4",
+  "file": "SLPS_008.58",
+  "offset": "0x0071d4",
+  "addr": "0x800169d4",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041efc",
+    "addr": "0x800516fc"
+   },
+   {
+    "type": "word",
+    "off": "0x041f10",
+    "addr": "0x80051710"
+   }
+  ],
+  "jp": "{c1d}）{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0071E8",
+  "file": "SLPS_008.58",
+  "offset": "0x0071e8",
+  "addr": "0x800169e8",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x022540",
+    "lo_off": "0x022544",
+    "op": "addiu"
+   }
+  ],
+  "jp": "城下町[81][69]夏[81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0071FC",
+  "file": "SLPS_008.58",
+  "offset": "0x0071fc",
+  "addr": "0x800169fc",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x022570",
+    "lo_off": "0x022574",
+    "op": "addiu"
+   }
+  ],
+  "jp": "城下町[81][69]夏[81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007210",
+  "file": "SLPS_008.58",
+  "offset": "0x007210",
+  "addr": "0x80016a10",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041f9c",
+    "addr": "0x8005179c"
+   }
+  ],
+  "jp": "{c0b}＊{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007248",
+  "file": "SLPS_008.58",
+  "offset": "0x007248",
+  "addr": "0x80016a48",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041f74",
+    "addr": "0x80051774"
+   },
+   {
+    "type": "word",
+    "off": "0x041f88",
+    "addr": "0x80051788"
+   }
+  ],
+  "jp": "{c16:2A}{cy:00}{c17}＊{cy:00}{c18}＊{cy:00}{c19}＊{cy:00}{c1a}＊{cy:00}{c1b}＊{cy:00}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007264",
+  "file": "SLPS_008.58",
+  "offset": "0x007264",
+  "addr": "0x80016a64",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041fb0",
+    "addr": "0x800517b0"
+   },
+   {
+    "type": "word",
+    "off": "0x041fc4",
+    "addr": "0x800517c4"
+   }
+  ],
+  "jp": "{c1d}＊{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007278",
+  "file": "SLPS_008.58",
+  "offset": "0x007278",
+  "addr": "0x80016a78",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x022618",
+    "lo_off": "0x02261c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "城下町[81][69]秋[81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_00728C",
+  "file": "SLPS_008.58",
+  "offset": "0x00728c",
+  "addr": "0x80016a8c",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x022648",
+    "lo_off": "0x02264c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "城下町[81][69]秋[81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0072A0",
+  "file": "SLPS_008.58",
+  "offset": "0x0072a0",
+  "addr": "0x80016aa0",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x042050",
+    "addr": "0x80051850"
+   }
+  ],
+  "jp": "{c0b}＋{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0072D8",
+  "file": "SLPS_008.58",
+  "offset": "0x0072d8",
+  "addr": "0x80016ad8",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x042028",
+    "addr": "0x80051828"
+   },
+   {
+    "type": "word",
+    "off": "0x04203c",
+    "addr": "0x8005183c"
+   }
+  ],
+  "jp": "{c16:2B}{cy:00}{c17}＋{cy:00}{c18}＋{cy:00}{c19}＋{cy:00}{c1a}＋{cy:00}{c1b}＋{cy:00}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0072F4",
+  "file": "SLPS_008.58",
+  "offset": "0x0072f4",
+  "addr": "0x80016af4",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x042064",
+    "addr": "0x80051864"
+   },
+   {
+    "type": "word",
+    "off": "0x042078",
+    "addr": "0x80051878"
+   }
+  ],
+  "jp": "{c1d}＋{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007308",
+  "file": "SLPS_008.58",
+  "offset": "0x007308",
+  "addr": "0x80016b08",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0229d0",
+    "lo_off": "0x0229d4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "城下町[81][69]冬[81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_00731C",
+  "file": "SLPS_008.58",
+  "offset": "0x00731c",
+  "addr": "0x80016b1c",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x022a00",
+    "lo_off": "0x022a04",
+    "op": "addiu"
+   }
+  ],
+  "jp": "城下町[81][69]冬[81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007330",
+  "file": "SLPS_008.58",
+  "offset": "0x007330",
+  "addr": "0x80016b30",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x022ef0",
+    "lo_off": "0x022ef4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "妖精[82][CC]森[81][69]春[81][45]メインブロック[81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007358",
+  "file": "SLPS_008.58",
+  "offset": "0x007358",
+  "addr": "0x80016b58",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x022f10",
+    "lo_off": "0x022f14",
+    "op": "addiu"
+   }
+  ],
+  "jp": "妖精[82][CC]森[81][69]春[81][45]ドラゴン部屋[81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_00737C",
+  "file": "SLPS_008.58",
+  "offset": "0x00737c",
+  "addr": "0x80016b7c",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x022f60",
+    "lo_off": "0x022f64",
+    "op": "addiu"
+   }
+  ],
+  "jp": "妖精[82][CC]森[81][69]春[81][45]メインブロック[81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0073A4",
+  "file": "SLPS_008.58",
+  "offset": "0x0073a4",
+  "addr": "0x80016ba4",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x022f80",
+    "lo_off": "0x022f84",
+    "op": "addiu"
+   }
+  ],
+  "jp": "妖精[82][CC]森[81][69]春[81][45]ドラゴン部屋[81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0073C8",
+  "file": "SLPS_008.58",
+  "offset": "0x0073c8",
+  "addr": "0x80016bc8",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x023424",
+    "lo_off": "0x023428",
+    "op": "addiu"
+   }
+  ],
+  "jp": "妖精[82][CC]森[81][69]夏[81][45]メインブロック[81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0073F0",
+  "file": "SLPS_008.58",
+  "offset": "0x0073f0",
+  "addr": "0x80016bf0",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x023444",
+    "lo_off": "0x023448",
+    "op": "addiu"
+   }
+  ],
+  "jp": "妖精[82][CC]森[81][69]夏[81][45]ドラゴン部屋[81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007414",
+  "file": "SLPS_008.58",
+  "offset": "0x007414",
+  "addr": "0x80016c14",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x023494",
+    "lo_off": "0x023498",
+    "op": "addiu"
+   }
+  ],
+  "jp": "妖精[82][CC]森[81][69]夏[81][45]メインブロック[81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_00743C",
+  "file": "SLPS_008.58",
+  "offset": "0x00743c",
+  "addr": "0x80016c3c",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0234b4",
+    "lo_off": "0x0234b8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "妖精[82][CC]森[81][69]夏[81][45]ドラゴン部屋[81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007460",
+  "file": "SLPS_008.58",
+  "offset": "0x007460",
+  "addr": "0x80016c60",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x023958",
+    "lo_off": "0x02395c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "妖精[82][CC]森[81][69]秋[81][45]メインブロック[81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007488",
+  "file": "SLPS_008.58",
+  "offset": "0x007488",
+  "addr": "0x80016c88",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x023978",
+    "lo_off": "0x02397c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "妖精[82][CC]森[81][69]秋[81][45]ドラゴン部屋[81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0074AC",
+  "file": "SLPS_008.58",
+  "offset": "0x0074ac",
+  "addr": "0x80016cac",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0239c8",
+    "lo_off": "0x0239cc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "妖精[82][CC]森[81][69]秋[81][45]メインブロック[81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0074D4",
+  "file": "SLPS_008.58",
+  "offset": "0x0074d4",
+  "addr": "0x80016cd4",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0239e8",
+    "lo_off": "0x0239ec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "妖精[82][CC]森[81][69]秋[81][45]ドラゴン部屋[81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0074F8",
+  "file": "SLPS_008.58",
+  "offset": "0x0074f8",
+  "addr": "0x80016cf8",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x023e8c",
+    "lo_off": "0x023e90",
+    "op": "addiu"
+   }
+  ],
+  "jp": "妖精[82][CC]森[81][69]冬[81][45]メインブロック[81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007520",
+  "file": "SLPS_008.58",
+  "offset": "0x007520",
+  "addr": "0x80016d20",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x023eac",
+    "lo_off": "0x023eb0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "妖精[82][CC]森[81][69]冬[81][45]ドラゴン部屋[81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007544",
+  "file": "SLPS_008.58",
+  "offset": "0x007544",
+  "addr": "0x80016d44",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x023efc",
+    "lo_off": "0x023f00",
+    "op": "addiu"
+   }
+  ],
+  "jp": "妖精[82][CC]森[81][69]冬[81][45]メインブロック[81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_00756C",
+  "file": "SLPS_008.58",
+  "offset": "0x00756c",
+  "addr": "0x80016d6c",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x023f1c",
+    "lo_off": "0x023f20",
+    "op": "addiu"
+   }
+  ],
+  "jp": "妖精[82][CC]森[81][69]冬[81][45]ドラゴン部屋[81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007590",
+  "file": "SLPS_008.58",
+  "offset": "0x007590",
+  "addr": "0x80016d90",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02410c",
+    "lo_off": "0x024110",
+    "op": "addiu"
+   }
+  ],
+  "jp": "天空[82][CC]塔[81][69][82][50][82][65][81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0075A8",
+  "file": "SLPS_008.58",
+  "offset": "0x0075a8",
+  "addr": "0x80016da8",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02414c",
+    "lo_off": "0x024150",
+    "op": "addiu"
+   }
+  ],
+  "jp": "天空[82][CC]塔[81][69][82][51][82][65][81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0075C0",
+  "file": "SLPS_008.58",
+  "offset": "0x0075c0",
+  "addr": "0x80016dc0",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x024174",
+    "lo_off": "0x024178",
+    "op": "addiu"
+   }
+  ],
+  "jp": "天空[82][CC]塔[81][69][82][52][82][65][81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0075D8",
+  "file": "SLPS_008.58",
+  "offset": "0x0075d8",
+  "addr": "0x80016dd8",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02419c",
+    "lo_off": "0x0241a0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "天空[82][CC]塔[81][69][82][53][82][65][81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0075F0",
+  "file": "SLPS_008.58",
+  "offset": "0x0075f0",
+  "addr": "0x80016df0",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0241cc",
+    "lo_off": "0x0241d0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "天空[82][CC]塔[81][69][82][54][82][65][81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007608",
+  "file": "SLPS_008.58",
+  "offset": "0x007608",
+  "addr": "0x80016e08",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0241f4",
+    "lo_off": "0x0241f8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "天空[82][CC]塔[81][69][82][55][82][65][81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007620",
+  "file": "SLPS_008.58",
+  "offset": "0x007620",
+  "addr": "0x80016e20",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02421c",
+    "lo_off": "0x024220",
+    "op": "addiu"
+   }
+  ],
+  "jp": "天空[82][CC]塔[81][69][82][56][82][65][81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007638",
+  "file": "SLPS_008.58",
+  "offset": "0x007638",
+  "addr": "0x80016e38",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x024244",
+    "lo_off": "0x024248",
+    "op": "addiu"
+   }
+  ],
+  "jp": "天空[82][CC]塔[81][69][82][57][82][65][81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007650",
+  "file": "SLPS_008.58",
+  "offset": "0x007650",
+  "addr": "0x80016e50",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0242d0",
+    "lo_off": "0x0242d4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "天空[82][CC]塔[81][69][82][50][82][65][81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007668",
+  "file": "SLPS_008.58",
+  "offset": "0x007668",
+  "addr": "0x80016e68",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0242e8",
+    "lo_off": "0x0242ec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "天空[82][CC]塔[81][69][82][51][82][65][81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007680",
+  "file": "SLPS_008.58",
+  "offset": "0x007680",
+  "addr": "0x80016e80",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x024300",
+    "lo_off": "0x024304",
+    "op": "addiu"
+   }
+  ],
+  "jp": "天空[82][CC]塔[81][69][82][52][82][65][81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007698",
+  "file": "SLPS_008.58",
+  "offset": "0x007698",
+  "addr": "0x80016e98",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x024318",
+    "lo_off": "0x02431c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "天空[82][CC]塔[81][69][82][53][82][65][81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0076B0",
+  "file": "SLPS_008.58",
+  "offset": "0x0076b0",
+  "addr": "0x80016eb0",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x024338",
+    "lo_off": "0x02433c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "天空[82][CC]塔[81][69][82][54][82][65][81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0076C8",
+  "file": "SLPS_008.58",
+  "offset": "0x0076c8",
+  "addr": "0x80016ec8",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x024350",
+    "lo_off": "0x024354",
+    "op": "addiu"
+   }
+  ],
+  "jp": "天空[82][CC]塔[81][69][82][55][82][65][81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0076E0",
+  "file": "SLPS_008.58",
+  "offset": "0x0076e0",
+  "addr": "0x80016ee0",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x024368",
+    "lo_off": "0x02436c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "天空[82][CC]塔[81][69][82][56][82][65][81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0076F8",
+  "file": "SLPS_008.58",
+  "offset": "0x0076f8",
+  "addr": "0x80016ef8",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x024380",
+    "lo_off": "0x024384",
+    "op": "addiu"
+   }
+  ],
+  "jp": "天空[82][CC]塔[81][69][82][57][82][65][81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007774",
+  "file": "SLPS_008.58",
+  "offset": "0x007774",
+  "addr": "0x80016f74",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x024850",
+    "lo_off": "0x024854",
+    "op": "addiu"
+   }
+  ],
+  "jp": "サボリ[81][5B]鉱山[81][69]地上[81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007790",
+  "file": "SLPS_008.58",
+  "offset": "0x007790",
+  "addr": "0x80016f90",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x024868",
+    "lo_off": "0x02486c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "サボリ[81][5B]鉱山[81][69]地下[81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0077AC",
+  "file": "SLPS_008.58",
+  "offset": "0x0077ac",
+  "addr": "0x80016fac",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x024880",
+    "lo_off": "0x024884",
+    "op": "addiu"
+   }
+  ],
+  "jp": "サボリ[81][5B]鉱山[81][69]ボス[81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0077C8",
+  "file": "SLPS_008.58",
+  "offset": "0x0077c8",
+  "addr": "0x80016fc8",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0248fc",
+    "lo_off": "0x024900",
+    "op": "addiu"
+   }
+  ],
+  "jp": "サボリ[81][5B]鉱山[81][69]地上[81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0077E4",
+  "file": "SLPS_008.58",
+  "offset": "0x0077e4",
+  "addr": "0x80016fe4",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x024914",
+    "lo_off": "0x024918",
+    "op": "addiu"
+   }
+  ],
+  "jp": "サボリ[81][5B]鉱山[81][69]地下[81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007800",
+  "file": "SLPS_008.58",
+  "offset": "0x007800",
+  "addr": "0x80017000",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02492c",
+    "lo_off": "0x024930",
+    "op": "addiu"
+   }
+  ],
+  "jp": "サボリ[81][5B]鉱山[81][69]ボス[81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_00781C",
+  "file": "SLPS_008.58",
+  "offset": "0x00781c",
+  "addr": "0x8001701c",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x024c30",
+    "lo_off": "0x024c34",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{nl}６{delay:00}{color:36}{c0b}",
+  "en": "",
+  "status": "data",
+  "notes": "fullwidth_number"
+ },
+ {
+  "id": "SLPS_007840",
+  "file": "SLPS_008.58",
+  "offset": "0x007840",
+  "addr": "0x80017040",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x024d90",
+    "lo_off": "0x024d94",
+    "op": "addiu"
+   }
+  ],
+  "jp": "マジョラム[82][CC]館[81][69][82][50][82][65][81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007860",
+  "file": "SLPS_008.58",
+  "offset": "0x007860",
+  "addr": "0x80017060",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x024dc0",
+    "lo_off": "0x024dc4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "マジョラム[82][CC]館[81][69][82][51][82][65][81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007880",
+  "file": "SLPS_008.58",
+  "offset": "0x007880",
+  "addr": "0x80017080",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x024df0",
+    "lo_off": "0x024df4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "マジョラム[82][CC]館[81][69]地下[81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0078A0",
+  "file": "SLPS_008.58",
+  "offset": "0x0078a0",
+  "addr": "0x800170a0",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x024e70",
+    "lo_off": "0x024e74",
+    "op": "addiu"
+   }
+  ],
+  "jp": "マジョラム[82][CC]館[81][69][82][50][82][65][81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0078C0",
+  "file": "SLPS_008.58",
+  "offset": "0x0078c0",
+  "addr": "0x800170c0",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x024e98",
+    "lo_off": "0x024e9c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "マジョラム[82][CC]館[81][69][82][51][82][65][81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0078E0",
+  "file": "SLPS_008.58",
+  "offset": "0x0078e0",
+  "addr": "0x800170e0",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x024eb8",
+    "lo_off": "0x024ebc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "マジョラム[82][CC]館[81][69]地下[81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007954",
+  "file": "SLPS_008.58",
+  "offset": "0x007954",
+  "addr": "0x80017154",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x024fc4",
+    "lo_off": "0x024fc8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "アニス上水開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007968",
+  "file": "SLPS_008.58",
+  "offset": "0x007968",
+  "addr": "0x80017168",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x024ff4",
+    "lo_off": "0x024ff8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "アニス上水開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_00797C",
+  "file": "SLPS_008.58",
+  "offset": "0x00797c",
+  "addr": "0x8001717c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0253c4",
+    "lo_off": "0x0253c8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{c1a}７{page}",
+  "en": "",
+  "status": "data",
+  "notes": "fullwidth_number"
+ },
+ {
+  "id": "SLPS_0079A0",
+  "file": "SLPS_008.58",
+  "offset": "0x0079a0",
+  "addr": "0x800171a0",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02552c",
+    "lo_off": "0x025530",
+    "op": "addiu"
+   }
+  ],
+  "jp": "灼熱[82][CC][82][D9][82][B1][82][E7][81][69]地下[82][50][82][65][81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0079C0",
+  "file": "SLPS_008.58",
+  "offset": "0x0079c0",
+  "addr": "0x800171c0",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x025560",
+    "lo_off": "0x025564",
+    "op": "addiu"
+   }
+  ],
+  "jp": "灼熱[82][CC][82][D9][82][B1][82][E7][81][69]地下[82][51][82][65][81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0079E0",
+  "file": "SLPS_008.58",
+  "offset": "0x0079e0",
+  "addr": "0x800171e0",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0255cc",
+    "lo_off": "0x0255d0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "灼熱[82][CC][82][D9][82][B1][82][E7][81][69]地下[82][50][82][65][81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007A00",
+  "file": "SLPS_008.58",
+  "offset": "0x007a00",
+  "addr": "0x80017200",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0255f0",
+    "lo_off": "0x0255f4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "灼熱[82][CC][82][D9][82][B1][82][E7][81][69]地下[82][51][82][65][81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007A2C",
+  "file": "SLPS_008.58",
+  "offset": "0x007a2c",
+  "addr": "0x8001722c",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x025e7c",
+    "lo_off": "0x025e80",
+    "op": "addiu"
+   }
+  ],
+  "jp": "人魚[82][CC]島[81][69]海岸[81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007A44",
+  "file": "SLPS_008.58",
+  "offset": "0x007a44",
+  "addr": "0x80017244",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x025e9c",
+    "lo_off": "0x025ea0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "人魚[82][CC]島[81][69]エリア[82][50][81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007A60",
+  "file": "SLPS_008.58",
+  "offset": "0x007a60",
+  "addr": "0x80017260",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x025ed0",
+    "lo_off": "0x025ed4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "人魚[82][CC]島[81][69]エリア[82][51][81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007A7C",
+  "file": "SLPS_008.58",
+  "offset": "0x007a7c",
+  "addr": "0x8001727c",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x025f5c",
+    "lo_off": "0x025f60",
+    "op": "addiu"
+   }
+  ],
+  "jp": "人魚[82][CC]島[81][69]海岸[81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007A94",
+  "file": "SLPS_008.58",
+  "offset": "0x007a94",
+  "addr": "0x80017294",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x025f6c",
+    "lo_off": "0x025f70",
+    "op": "addiu"
+   }
+  ],
+  "jp": "人魚[82][CC]島[81][69]エリア[82][50][81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007AB0",
+  "file": "SLPS_008.58",
+  "offset": "0x007ab0",
+  "addr": "0x800172b0",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x025f90",
+    "lo_off": "0x025f94",
+    "op": "addiu"
+   }
+  ],
+  "jp": "人魚[82][CC]島[81][69]エリア[82][51][81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007AD4",
+  "file": "SLPS_008.58",
+  "offset": "0x007ad4",
+  "addr": "0x800172d4",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x026014",
+    "lo_off": "0x026018",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ステビア[82][CC]墓[81][69][82][50][82][65][81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007AF0",
+  "file": "SLPS_008.58",
+  "offset": "0x007af0",
+  "addr": "0x800172f0",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x026044",
+    "lo_off": "0x026048",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ステビア[82][CC]墓[81][69][82][61][82][50][82][65][81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007B10",
+  "file": "SLPS_008.58",
+  "offset": "0x007b10",
+  "addr": "0x80017310",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x026054",
+    "lo_off": "0x026058",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ステビア[82][CC]墓[81][69][82][61][82][51][82][65][81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007B30",
+  "file": "SLPS_008.58",
+  "offset": "0x007b30",
+  "addr": "0x80017330",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x026084",
+    "lo_off": "0x026088",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ステビア[82][CC]墓[81][69]女王[82][CC]間[81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007B50",
+  "file": "SLPS_008.58",
+  "offset": "0x007b50",
+  "addr": "0x80017350",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0260f4",
+    "lo_off": "0x0260f8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ステビア[82][CC]墓[81][69][82][50][82][65][81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007B6C",
+  "file": "SLPS_008.58",
+  "offset": "0x007b6c",
+  "addr": "0x8001736c",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x026118",
+    "lo_off": "0x02611c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ステビア[82][CC]墓[81][69][82][61][82][50][82][65][81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007B8C",
+  "file": "SLPS_008.58",
+  "offset": "0x007b8c",
+  "addr": "0x8001738c",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x026128",
+    "lo_off": "0x02612c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ステビア[82][CC]墓[81][69][82][61][82][51][82][65][81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007BAC",
+  "file": "SLPS_008.58",
+  "offset": "0x007bac",
+  "addr": "0x800173ac",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x026148",
+    "lo_off": "0x02614c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ステビア[82][CC]墓[81][69]女王[82][CC]間[81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007BCC",
+  "file": "SLPS_008.58",
+  "offset": "0x007bcc",
+  "addr": "0x800173cc",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02633c",
+    "lo_off": "0x026340",
+    "op": "addiu"
+   }
+  ],
+  "jp": "呪[82][A2][82][CC]大聖堂[81][69][82][50][82][65][81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007BE8",
+  "file": "SLPS_008.58",
+  "offset": "0x007be8",
+  "addr": "0x800173e8",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02634c",
+    "lo_off": "0x026350",
+    "op": "addiu"
+   }
+  ],
+  "jp": "呪[82][A2][82][CC]大聖堂[81][69][82][51][82][65][81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007C04",
+  "file": "SLPS_008.58",
+  "offset": "0x007c04",
+  "addr": "0x80017404",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02636c",
+    "lo_off": "0x026370",
+    "op": "addiu"
+   }
+  ],
+  "jp": "呪[82][A2][82][CC]大聖堂[81][69]地下[81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007C20",
+  "file": "SLPS_008.58",
+  "offset": "0x007c20",
+  "addr": "0x80017420",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0263d4",
+    "lo_off": "0x0263d8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "呪[82][A2][82][CC]大聖堂[81][69][82][50][82][65][81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007C3C",
+  "file": "SLPS_008.58",
+  "offset": "0x007c3c",
+  "addr": "0x8001743c",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0263e4",
+    "lo_off": "0x0263e8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "呪[82][A2][82][CC]大聖堂[81][69][82][51][82][65][81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007C58",
+  "file": "SLPS_008.58",
+  "offset": "0x007c58",
+  "addr": "0x80017458",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x026404",
+    "lo_off": "0x026408",
+    "op": "addiu"
+   }
+  ],
+  "jp": "呪[82][A2][82][CC]大聖堂[81][69]地下[81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007C74",
+  "file": "SLPS_008.58",
+  "offset": "0x007c74",
+  "addr": "0x80017474",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x026c0c",
+    "lo_off": "0x026c10",
+    "op": "addiu"
+   }
+  ],
+  "jp": "海賊船[81][69]港[81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007C88",
+  "file": "SLPS_008.58",
+  "offset": "0x007c88",
+  "addr": "0x80017488",
+  "raw_len": 21,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x026c24",
+    "lo_off": "0x026c28",
+    "op": "addiu"
+   }
+  ],
+  "jp": "海賊船[81][69][82][50][82][65][81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007CA0",
+  "file": "SLPS_008.58",
+  "offset": "0x007ca0",
+  "addr": "0x800174a0",
+  "raw_len": 21,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x026c3c",
+    "lo_off": "0x026c40",
+    "op": "addiu"
+   }
+  ],
+  "jp": "海賊船[81][69][82][51][82][65][81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007CB8",
+  "file": "SLPS_008.58",
+  "offset": "0x007cb8",
+  "addr": "0x800174b8",
+  "raw_len": 21,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x026c5c",
+    "lo_off": "0x026c60",
+    "op": "addiu"
+   }
+  ],
+  "jp": "海賊船[81][69]甲板[81][6A]開始[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007CD0",
+  "file": "SLPS_008.58",
+  "offset": "0x007cd0",
+  "addr": "0x800174d0",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x026cd4",
+    "lo_off": "0x026cd8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "海賊船[81][69]港[81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007CE4",
+  "file": "SLPS_008.58",
+  "offset": "0x007ce4",
+  "addr": "0x800174e4",
+  "raw_len": 21,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x026cec",
+    "lo_off": "0x026cf0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "海賊船[81][69][82][50][82][65][81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007CFC",
+  "file": "SLPS_008.58",
+  "offset": "0x007cfc",
+  "addr": "0x800174fc",
+  "raw_len": 21,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x026d04",
+    "lo_off": "0x026d08",
+    "op": "addiu"
+   }
+  ],
+  "jp": "海賊船[81][69][82][51][82][65][81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007D14",
+  "file": "SLPS_008.58",
+  "offset": "0x007d14",
+  "addr": "0x80017514",
+  "raw_len": 21,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x026d24",
+    "lo_off": "0x026d28",
+    "op": "addiu"
+   }
+  ],
+  "jp": "海賊船[81][69]甲板[81][6A]開放[81][49]{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_007D58",
+  "file": "SLPS_008.58",
+  "offset": "0x007d58",
+  "addr": "0x80017558",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x026d60",
+    "lo_off": "0x026d64",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＣＨＡＲＡＣ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\CHARAC.BIN"
+ },
+ {
+  "id": "SLPS_009EE0",
+  "file": "SLPS_008.58",
+  "offset": "0x009ee0",
+  "addr": "0x800196e0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0423dc",
+    "addr": "0x80051bdc"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＴＡＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_TAR.BIN"
+ },
+ {
+  "id": "SLPS_009EF0",
+  "file": "SLPS_008.58",
+  "offset": "0x009ef0",
+  "addr": "0x800196f0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0423d4",
+    "addr": "0x80051bd4"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＳＨＵ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_SHU.BIN"
+ },
+ {
+  "id": "SLPS_009F00",
+  "file": "SLPS_008.58",
+  "offset": "0x009f00",
+  "addr": "0x80019700",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0423cc",
+    "addr": "0x80051bcc"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＳＥＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_SER.BIN"
+ },
+ {
+  "id": "SLPS_009F10",
+  "file": "SLPS_008.58",
+  "offset": "0x009f10",
+  "addr": "0x80019710",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0423c4",
+    "addr": "0x80051bc4"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＮＩＧ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_NIG.BIN"
+ },
+ {
+  "id": "SLPS_009F20",
+  "file": "SLPS_008.58",
+  "offset": "0x009f20",
+  "addr": "0x80019720",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0423bc",
+    "addr": "0x80051bbc"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＭＪＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_MJR.BIN"
+ },
+ {
+  "id": "SLPS_009F30",
+  "file": "SLPS_008.58",
+  "offset": "0x009f30",
+  "addr": "0x80019730",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0423b4",
+    "addr": "0x80051bb4"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＭＪＮ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_MJN.BIN"
+ },
+ {
+  "id": "SLPS_009F40",
+  "file": "SLPS_008.58",
+  "offset": "0x009f40",
+  "addr": "0x80019740",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0423ac",
+    "addr": "0x80051bac"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＫＮＧ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_KNG.BIN"
+ },
+ {
+  "id": "SLPS_009F50",
+  "file": "SLPS_008.58",
+  "offset": "0x009f50",
+  "addr": "0x80019750",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0423a4",
+    "addr": "0x80051ba4"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＨＩＳ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_HIS.BIN"
+ },
+ {
+  "id": "SLPS_009F60",
+  "file": "SLPS_008.58",
+  "offset": "0x009f60",
+  "addr": "0x80019760",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x04239c",
+    "addr": "0x80051b9c"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＤＲＷ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_DRW.BIN"
+ },
+ {
+  "id": "SLPS_009F70",
+  "file": "SLPS_008.58",
+  "offset": "0x009f70",
+  "addr": "0x80019770",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x042394",
+    "addr": "0x80051b94"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＤＲＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_DRR.BIN"
+ },
+ {
+  "id": "SLPS_009F80",
+  "file": "SLPS_008.58",
+  "offset": "0x009f80",
+  "addr": "0x80019780",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x04238c",
+    "addr": "0x80051b8c"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＤＲＭ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_DRM.BIN"
+ },
+ {
+  "id": "SLPS_009F90",
+  "file": "SLPS_008.58",
+  "offset": "0x009f90",
+  "addr": "0x80019790",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x042384",
+    "addr": "0x80051b84"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＣＯＭ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_COM.BIN"
+ },
+ {
+  "id": "SLPS_009FA0",
+  "file": "SLPS_008.58",
+  "offset": "0x009fa0",
+  "addr": "0x800197a0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x04237c",
+    "addr": "0x80051b7c"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＣＨＭ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_CHM.BIN"
+ },
+ {
+  "id": "SLPS_009FB0",
+  "file": "SLPS_008.58",
+  "offset": "0x009fb0",
+  "addr": "0x800197b0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x042374",
+    "addr": "0x80051b74"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＣＨＢ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_CHB.BIN"
+ },
+ {
+  "id": "SLPS_009FC0",
+  "file": "SLPS_008.58",
+  "offset": "0x009fc0",
+  "addr": "0x800197c0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x04236c",
+    "addr": "0x80051b6c"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＣＡＦ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_CAF.BIN"
+ },
+ {
+  "id": "SLPS_009FD0",
+  "file": "SLPS_008.58",
+  "offset": "0x009fd0",
+  "addr": "0x800197d0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x042364",
+    "addr": "0x80051b64"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＢＥＴ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_BET.BIN"
+ },
+ {
+  "id": "SLPS_009FE0",
+  "file": "SLPS_008.58",
+  "offset": "0x009fe0",
+  "addr": "0x800197e0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x04235c",
+    "addr": "0x80051b5c"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＡＬＫ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_ALK.BIN"
+ },
+ {
+  "id": "SLPS_009FF0",
+  "file": "SLPS_008.58",
+  "offset": "0x009ff0",
+  "addr": "0x800197f0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x042354",
+    "addr": "0x80051b54"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＣＨＧ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_CHG.BIN"
+ },
+ {
+  "id": "SLPS_00A000",
+  "file": "SLPS_008.58",
+  "offset": "0x00a000",
+  "addr": "0x80019800",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x04234c",
+    "addr": "0x80051b4c"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＧＩＭ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_GIM.BIN"
+ },
+ {
+  "id": "SLPS_00A010",
+  "file": "SLPS_008.58",
+  "offset": "0x00a010",
+  "addr": "0x80019810",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x042344",
+    "addr": "0x80051b44"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＲＯＦ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_ROF.BIN"
+ },
+ {
+  "id": "SLPS_00A020",
+  "file": "SLPS_008.58",
+  "offset": "0x00a020",
+  "addr": "0x80019820",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x04233c",
+    "addr": "0x80051b3c"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＫＵＦ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_KUF.BIN"
+ },
+ {
+  "id": "SLPS_00A030",
+  "file": "SLPS_008.58",
+  "offset": "0x00a030",
+  "addr": "0x80019830",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x042334",
+    "addr": "0x80051b34"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＳＵＭ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_SUM.BIN"
+ },
+ {
+  "id": "SLPS_00A040",
+  "file": "SLPS_008.58",
+  "offset": "0x00a040",
+  "addr": "0x80019840",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x04232c",
+    "addr": "0x80051b2c"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＭＡＦ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_MAF.BIN"
+ },
+ {
+  "id": "SLPS_00A050",
+  "file": "SLPS_008.58",
+  "offset": "0x00a050",
+  "addr": "0x80019850",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x042324",
+    "addr": "0x80051b24"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＦＥＦ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_FEF.BIN"
+ },
+ {
+  "id": "SLPS_00A060",
+  "file": "SLPS_008.58",
+  "offset": "0x00a060",
+  "addr": "0x80019860",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x04231c",
+    "addr": "0x80051b1c"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＤＩＦ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_DIF.BIN"
+ },
+ {
+  "id": "SLPS_00A070",
+  "file": "SLPS_008.58",
+  "offset": "0x00a070",
+  "addr": "0x80019870",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x042314",
+    "addr": "0x80051b14"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＡＮＦ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_ANF.BIN"
+ },
+ {
+  "id": "SLPS_00A080",
+  "file": "SLPS_008.58",
+  "offset": "0x00a080",
+  "addr": "0x80019880",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x04230c",
+    "addr": "0x80051b0c"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＣＯＦ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_COF.BIN"
+ },
+ {
+  "id": "SLPS_00A090",
+  "file": "SLPS_008.58",
+  "offset": "0x00a090",
+  "addr": "0x80019890",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x042304",
+    "addr": "0x80051b04"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＣＲＦ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_CRF.BIN"
+ },
+ {
+  "id": "SLPS_00A0A0",
+  "file": "SLPS_008.58",
+  "offset": "0x00a0a0",
+  "addr": "0x800198a0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0422fc",
+    "addr": "0x80051afc"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＣＡＭ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_CAM.BIN"
+ },
+ {
+  "id": "SLPS_00A0B0",
+  "file": "SLPS_008.58",
+  "offset": "0x00a0b0",
+  "addr": "0x800198b0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0422f4",
+    "addr": "0x80051af4"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＭＡＭ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_MAM.BIN"
+ },
+ {
+  "id": "SLPS_00A0C0",
+  "file": "SLPS_008.58",
+  "offset": "0x00a0c0",
+  "addr": "0x800198c0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0422ec",
+    "addr": "0x80051aec"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＳＴＢ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_STB.BIN"
+ },
+ {
+  "id": "SLPS_00A0D0",
+  "file": "SLPS_008.58",
+  "offset": "0x00a0d0",
+  "addr": "0x800198d0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0422e4",
+    "addr": "0x80051ae4"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＡＮＫ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_ANK.BIN"
+ },
+ {
+  "id": "SLPS_00A0E0",
+  "file": "SLPS_008.58",
+  "offset": "0x00a0e0",
+  "addr": "0x800198e0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0422dc",
+    "addr": "0x80051adc"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＣＯＶ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_COV.BIN"
+ },
+ {
+  "id": "SLPS_00A0F0",
+  "file": "SLPS_008.58",
+  "offset": "0x00a0f0",
+  "addr": "0x800198f0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0422d4",
+    "addr": "0x80051ad4"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＡＮＧ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_ANG.BIN"
+ },
+ {
+  "id": "SLPS_00A100",
+  "file": "SLPS_008.58",
+  "offset": "0x00a100",
+  "addr": "0x80019900",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0422cc",
+    "addr": "0x80051acc"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＣＨＩ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_CHI.BIN"
+ },
+ {
+  "id": "SLPS_00A110",
+  "file": "SLPS_008.58",
+  "offset": "0x00a110",
+  "addr": "0x80019910",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0422c4",
+    "addr": "0x80051ac4"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＧＩＮ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_GIN.BIN"
+ },
+ {
+  "id": "SLPS_00A120",
+  "file": "SLPS_008.58",
+  "offset": "0x00a120",
+  "addr": "0x80019920",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0422bc",
+    "addr": "0x80051abc"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＲＯＳ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_ROS.BIN"
+ },
+ {
+  "id": "SLPS_00A130",
+  "file": "SLPS_008.58",
+  "offset": "0x00a130",
+  "addr": "0x80019930",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0422b4",
+    "addr": "0x80051ab4"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＫＵＭ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_KUM.BIN"
+ },
+ {
+  "id": "SLPS_00A140",
+  "file": "SLPS_008.58",
+  "offset": "0x00a140",
+  "addr": "0x80019940",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0422ac",
+    "addr": "0x80051aac"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＳＵＦ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_SUF.BIN"
+ },
+ {
+  "id": "SLPS_00A150",
+  "file": "SLPS_008.58",
+  "offset": "0x00a150",
+  "addr": "0x80019950",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0422a4",
+    "addr": "0x80051aa4"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＭＡＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_MAR.BIN"
+ },
+ {
+  "id": "SLPS_00A160",
+  "file": "SLPS_008.58",
+  "offset": "0x00a160",
+  "addr": "0x80019960",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x04229c",
+    "addr": "0x80051a9c"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＦＥＮ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_FEN.BIN"
+ },
+ {
+  "id": "SLPS_00A170",
+  "file": "SLPS_008.58",
+  "offset": "0x00a170",
+  "addr": "0x80019970",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x042294",
+    "addr": "0x80051a94"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＤＩＬ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_DIL.BIN"
+ },
+ {
+  "id": "SLPS_00A180",
+  "file": "SLPS_008.58",
+  "offset": "0x00a180",
+  "addr": "0x80019980",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x04228c",
+    "addr": "0x80051a8c"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＡＮＩ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_ANI.BIN"
+ },
+ {
+  "id": "SLPS_00A190",
+  "file": "SLPS_008.58",
+  "offset": "0x00a190",
+  "addr": "0x80019990",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x042284",
+    "addr": "0x80051a84"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＣＯＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_COR.BIN"
+ },
+ {
+  "id": "SLPS_00A1A0",
+  "file": "SLPS_008.58",
+  "offset": "0x00a1a0",
+  "addr": "0x800199a0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x04227c",
+    "addr": "0x80051a7c"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＣＡＲ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_CAR.BIN"
+ },
+ {
+  "id": "SLPS_00A1B0",
+  "file": "SLPS_008.58",
+  "offset": "0x00a1b0",
+  "addr": "0x800199b0",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x042274",
+    "addr": "0x80051a74"
+   }
+  ],
+  "jp": "ＦＡＣＥ￥Ｆ＿ＣＨＡ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: FACE\\F_CHA.BIN"
+ },
+ {
+  "id": "SLPS_00AA5C",
+  "file": "SLPS_008.58",
+  "offset": "0x00aa5c",
+  "addr": "0x8001a25c",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x026a94",
+    "lo_off": "0x026a98",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{nl}ゆ２",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_00AB98",
+  "file": "SLPS_008.58",
+  "offset": "0x00ab98",
+  "addr": "0x8001a398",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x026a10",
+    "lo_off": "0x026a14",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x026a7c",
+    "lo_off": "0x026a80",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{nl}り{delay:00}{color:D8}{delay:00}{c0f}り{delay:00}{color:D8}{delay:00}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_00ABE8",
+  "file": "SLPS_008.58",
+  "offset": "0x00abe8",
+  "addr": "0x8001a3e8",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x027c1c",
+    "lo_off": "0x027c20",
+    "op": "addiu"
+   }
+  ],
+  "jp": "０１２３４５６７８９ＡＢＣＤＥＦ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: 0123456789ABCDEF"
+ },
+ {
+  "id": "SLPS_00ABFC",
+  "file": "SLPS_008.58",
+  "offset": "0x00abfc",
+  "addr": "0x8001a3fc",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x027c2c",
+    "lo_off": "0x027c30",
+    "op": "addiu"
+   }
+  ],
+  "jp": "０１２３４５６７８９がぎぐげござ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: 0123456789abcdef"
+ },
+ {
+  "id": "SLPS_00ACF8",
+  "file": "SLPS_008.58",
+  "offset": "0x00acf8",
+  "addr": "0x8001a4f8",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x028114",
+    "lo_off": "0x028118",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＲごべごぼＧぶがばず：ぞぼぎ＝％０８ぺ，ごでぴ＝％０８ぺ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: ResetGraph:jtb=%08x,env=%08x\n"
+ },
+ {
+  "id": "SLPS_00AD18",
+  "file": "SLPS_008.58",
+  "offset": "0x00ad18",
+  "addr": "0x8001a518",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x028204",
+    "lo_off": "0x028208",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＲごべごぼＧぶがばず（％げ）．．．{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: ResetGraph(%d)...\n"
+ },
+ {
+  "id": "SLPS_00AD2C",
+  "file": "SLPS_008.58",
+  "offset": "0x00ad2c",
+  "addr": "0x8001a52c",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x028288",
+    "lo_off": "0x02828c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳごぼＧぶがばずＲごぴごぶべご（％げ）．．．{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: SetGraphReverse(%d)...\n"
+ },
+ {
+  "id": "SLPS_00AD44",
+  "file": "SLPS_008.58",
+  "offset": "0x00ad44",
+  "addr": "0x8001a544",
+  "raw_len": 42,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0283ac",
+    "lo_off": "0x0283b0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳごぼＧぶがばずＤごぎぱじ：ぢごぴごぢ：％げ，ぼぽばご：％げ　ぶごぴごぶべご：％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: SetGraphDebug:level:%d,type:%d reverse:%d\n"
+ },
+ {
+  "id": "SLPS_00AD70",
+  "file": "SLPS_008.58",
+  "offset": "0x00ad70",
+  "addr": "0x8001a570",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x028408",
+    "lo_off": "0x02840c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳごぼＧぶがばＱぱご（％げ）．．．{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: SetGrapQue(%d)...\n"
+ },
+ {
+  "id": "SLPS_00AD84",
+  "file": "SLPS_008.58",
+  "offset": "0x00ad84",
+  "addr": "0x8001a584",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0284c8",
+    "lo_off": "0x0284cc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤぶがぷＳぽでぐＣがぢぢぎがぐだ（％０８ぺ）．．．{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: DrawSyncCallback(%08x)...\n"
+ },
+ {
+  "id": "SLPS_00ADA0",
+  "file": "SLPS_008.58",
+  "offset": "0x00ada0",
+  "addr": "0x8001a5a0",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x028528",
+    "lo_off": "0x02852c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳごぼＤぜべばＭがべだ（％げ）．．．{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: SetDispMask(%d)...\n"
+ },
+ {
+  "id": "SLPS_00ADB4",
+  "file": "SLPS_008.58",
+  "offset": "0x00adb4",
+  "addr": "0x8001a5b4",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0285b8",
+    "lo_off": "0x0285bc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤぶがぷＳぽでぐ（％げ）．．．{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: DrawSync(%d)...\n"
+ },
+ {
+  "id": "SLPS_00ADC8",
+  "file": "SLPS_008.58",
+  "offset": "0x00adc8",
+  "addr": "0x8001a5c8",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0286c4",
+    "lo_off": "0x0286c8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "％べ：ぎがげ　ＲＥＣＴ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: %s:bad RECT"
+ },
+ {
+  "id": "SLPS_00ADD4",
+  "file": "SLPS_008.58",
+  "offset": "0x00add4",
+  "addr": "0x8001a5d4",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x028708",
+    "lo_off": "0x02870c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "（％げ，％げ）－（％げ，％げ）{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: (%d,%d)-(%d,%d)\n"
+ },
+ {
+  "id": "SLPS_00ADE8",
+  "file": "SLPS_008.58",
+  "offset": "0x00ade8",
+  "addr": "0x8001a5e8",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0286d4",
+    "lo_off": "0x0286d8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "％べ：",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: %s:"
+ },
+ {
+  "id": "SLPS_00ADEC",
+  "file": "SLPS_008.58",
+  "offset": "0x00adec",
+  "addr": "0x8001a5ec",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x028738",
+    "lo_off": "0x02873c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣぢごがぶＩづがじご",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: ClearImage"
+ },
+ {
+  "id": "SLPS_00ADF8",
+  "file": "SLPS_008.58",
+  "offset": "0x00adf8",
+  "addr": "0x8001a5f8",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0287d4",
+    "lo_off": "0x0287d8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＬどがげＩづがじご",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: LoadImage"
+ },
+ {
+  "id": "SLPS_00AE04",
+  "file": "SLPS_008.58",
+  "offset": "0x00ae04",
+  "addr": "0x8001a604",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x028838",
+    "lo_off": "0x02883c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳぼどぶごＩづがじご",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: StoreImage"
+ },
+ {
+  "id": "SLPS_00AE10",
+  "file": "SLPS_008.58",
+  "offset": "0x00ae10",
+  "addr": "0x8001a610",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0288a4",
+    "lo_off": "0x0288a8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＭどぴごＩづがじご",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: MoveImage"
+ },
+ {
+  "id": "SLPS_00AE1C",
+  "file": "SLPS_008.58",
+  "offset": "0x00ae1c",
+  "addr": "0x8001a61c",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02897c",
+    "lo_off": "0x028980",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣぢごがぶＯＴがじ（％０８ぺ，％げ）．．．{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: ClearOTag(%08x,%d)...\n"
+ },
+ {
+  "id": "SLPS_00AE34",
+  "file": "SLPS_008.58",
+  "offset": "0x00ae34",
+  "addr": "0x8001a634",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x028a2c",
+    "lo_off": "0x028a30",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣぢごがぶＯＴがじＲ（％０８ぺ，％げ）．．．{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: ClearOTagR(%08x,%d)...\n"
+ },
+ {
+  "id": "SLPS_00AE4C",
+  "file": "SLPS_008.58",
+  "offset": "0x00ae4c",
+  "addr": "0x8001a64c",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x028b1c",
+    "lo_off": "0x028b20",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤぶがぷＯＴがじ（％０８ぺ）．．．{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: DrawOTag(%08x)...\n"
+ },
+ {
+  "id": "SLPS_00AE60",
+  "file": "SLPS_008.58",
+  "offset": "0x00ae60",
+  "addr": "0x8001a660",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x028ba0",
+    "lo_off": "0x028ba4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＰぱぼＤぶがぷＥでぴ（％０８ぺ）．．．{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: PutDrawEnv(%08x)...\n"
+ },
+ {
+  "id": "SLPS_00AE78",
+  "file": "SLPS_008.58",
+  "offset": "0x00ae78",
+  "addr": "0x8001a678",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x028ca4",
+    "lo_off": "0x028ca8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＰぱぼＤぜべばＥでぴ（％０８ぺ）．．．{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: PutDispEnv(%08x)...\n"
+ },
+ {
+  "id": "SLPS_00AE90",
+  "file": "SLPS_008.58",
+  "offset": "0x00ae90",
+  "addr": "0x8001a690",
+  "raw_len": 49,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02aafc",
+    "lo_off": "0x02ab00",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＧＰＵ　ぼぜづごどぱぼ：びぱご＝％げ，べぼがぼ＝％０８ぺ，ぐずぐぶ＝％０８ぺ，づがげぶ＝％０８ぺ，",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: GPU timeout:que=%d,stat=%08x,chcr=%08x,madr=%08x,"
+ },
+ {
+  "id": "SLPS_00AEC4",
+  "file": "SLPS_008.58",
+  "offset": "0x00aec4",
+  "addr": "0x8001a6c4",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02ab60",
+    "lo_off": "0x02ab64",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ざぱでぐ＝（％０８ぺ）（％０８ぺ，％０８ぺ）{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: func=(%08x)(%08x,%08x)\n"
+ },
+ {
+  "id": "SLPS_00AEDC",
+  "file": "SLPS_008.58",
+  "offset": "0x00aedc",
+  "addr": "0x8001a6dc",
+  "raw_len": 21,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02ae40",
+    "lo_off": "0x02ae44",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x02ae84",
+    "lo_off": "0x02ae88",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x02b374",
+    "lo_off": "0x02b378",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x02b3b8",
+    "lo_off": "0x02b3bc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ぼばがじご：　（％げ，％げ，％げ，％げ）{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: tpage: (%d,%d,%d,%d)\n"
+ },
+ {
+  "id": "SLPS_00AEF4",
+  "file": "SLPS_008.58",
+  "offset": "0x00aef4",
+  "addr": "0x8001a6f4",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02aeec",
+    "lo_off": "0x02aef0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ぐぢぱぼ：　（％げ，％げ）{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: clut: (%d,%d)\n"
+ },
+ {
+  "id": "SLPS_00AF04",
+  "file": "SLPS_008.58",
+  "offset": "0x00af04",
+  "addr": "0x8001a704",
+  "raw_len": 23,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02b2bc",
+    "lo_off": "0x02b2c0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ぐぢぜば　（％３げ，％３げ）－（％げ，％げ）{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: clip (%3d,%3d)-(%d,%d)\n"
+ },
+ {
+  "id": "SLPS_00AF1C",
+  "file": "SLPS_008.58",
+  "offset": "0x00af1c",
+  "addr": "0x8001a71c",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02b2dc",
+    "lo_off": "0x02b2e0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "どざべ　　（％３げ，％３げ）{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: ofs  (%3d,%3d)\n"
+ },
+ {
+  "id": "SLPS_00AF2C",
+  "file": "SLPS_008.58",
+  "offset": "0x00af2c",
+  "addr": "0x8001a72c",
+  "raw_len": 21,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02b304",
+    "lo_off": "0x02b308",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ぼぷ　　　（％げ，％げ）－（％げ，％げ）{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: tw   (%d,%d)-(%d,%d)\n"
+ },
+ {
+  "id": "SLPS_00AF44",
+  "file": "SLPS_008.58",
+  "offset": "0x00af44",
+  "addr": "0x8001a744",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02b320",
+    "lo_off": "0x02b324",
+    "op": "addiu"
+   }
+  ],
+  "jp": "げぼげ　　　％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: dtd   %d\n"
+ },
+ {
+  "id": "SLPS_00AF50",
+  "file": "SLPS_008.58",
+  "offset": "0x00af50",
+  "addr": "0x8001a750",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02b33c",
+    "lo_off": "0x02b340",
+    "op": "addiu"
+   }
+  ],
+  "jp": "げざご　　　％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: dfe   %d\n"
+ },
+ {
+  "id": "SLPS_00AF5C",
+  "file": "SLPS_008.58",
+  "offset": "0x00af5c",
+  "addr": "0x8001a75c",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02b43c",
+    "lo_off": "0x02b440",
+    "op": "addiu"
+   }
+  ],
+  "jp": "げぜべば　　　（％３げ，％３げ）－（％げ，％げ）{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: disp   (%3d,%3d)-(%d,%d)\n"
+ },
+ {
+  "id": "SLPS_00AF78",
+  "file": "SLPS_008.58",
+  "offset": "0x00af78",
+  "addr": "0x8001a778",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02b464",
+    "lo_off": "0x02b468",
+    "op": "addiu"
+   }
+  ],
+  "jp": "べぐぶごごで　（％３げ，％３げ）－（％げ，％げ）{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: screen (%3d,%3d)-(%d,%d)\n"
+ },
+ {
+  "id": "SLPS_00AF94",
+  "file": "SLPS_008.58",
+  "offset": "0x00af94",
+  "addr": "0x8001a794",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02b480",
+    "lo_off": "0x02b484",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ぜべぜでぼごぶ　％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: isinter %d\n"
+ },
+ {
+  "id": "SLPS_00AFA0",
+  "file": "SLPS_008.58",
+  "offset": "0x00afa0",
+  "addr": "0x8001a7a0",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02b49c",
+    "lo_off": "0x02b4a0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ぜべぶじぎ２４　％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: isrgb24 %d\n"
+ },
+ {
+  "id": "SLPS_00AFAC",
+  "file": "SLPS_008.58",
+  "offset": "0x00afac",
+  "addr": "0x8001a7ac",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0430f8",
+    "addr": "0x800528f8"
+   }
+  ],
+  "jp": "０１２３４５６７８９ＡＢＣＤＥＦ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: 0123456789ABCDEF"
+ },
+ {
+  "id": "SLPS_00B048",
+  "file": "SLPS_008.58",
+  "offset": "0x00b048",
+  "addr": "0x8001a848",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02c2c4",
+    "lo_off": "0x02c2c8",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x02c2fc",
+    "lo_off": "0x02c300",
+    "op": "addiu"
+   }
+  ],
+  "jp": "でどでご",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: none"
+ },
+ {
+  "id": "SLPS_00B050",
+  "file": "SLPS_008.58",
+  "offset": "0x00b050",
+  "addr": "0x8001a850",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x04320c",
+    "addr": "0x80052a0c"
+   }
+  ],
+  "jp": "ＣげぢＲごがげＳ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CdlReadS"
+ },
+ {
+  "id": "SLPS_00B05C",
+  "file": "SLPS_008.58",
+  "offset": "0x00b05c",
+  "addr": "0x8001a85c",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0431f8",
+    "addr": "0x800529f8"
+   }
+  ],
+  "jp": "ＣげぢＳごごだＰ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CdlSeekP"
+ },
+ {
+  "id": "SLPS_00B068",
+  "file": "SLPS_008.58",
+  "offset": "0x00b068",
+  "addr": "0x8001a868",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0431f4",
+    "addr": "0x800529f4"
+   }
+  ],
+  "jp": "ＣげぢＳごごだＬ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CdlSeekL"
+ },
+ {
+  "id": "SLPS_00B074",
+  "file": "SLPS_008.58",
+  "offset": "0x00b074",
+  "addr": "0x8001a874",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0431f0",
+    "addr": "0x800529f0"
+   }
+  ],
+  "jp": "ＣげぢＧごぼＴＤ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CdlGetTD"
+ },
+ {
+  "id": "SLPS_00B080",
+  "file": "SLPS_008.58",
+  "offset": "0x00b080",
+  "addr": "0x8001a880",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0431ec",
+    "addr": "0x800529ec"
+   }
+  ],
+  "jp": "ＣげぢＧごぼＴＮ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CdlGetTN"
+ },
+ {
+  "id": "SLPS_00B08C",
+  "file": "SLPS_008.58",
+  "offset": "0x00b08c",
+  "addr": "0x8001a88c",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0431e4",
+    "addr": "0x800529e4"
+   }
+  ],
+  "jp": "ＣげぢＧごぼぢどぐＰ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CdlGetlocP"
+ },
+ {
+  "id": "SLPS_00B098",
+  "file": "SLPS_008.58",
+  "offset": "0x00b098",
+  "addr": "0x8001a898",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0431e0",
+    "addr": "0x800529e0"
+   }
+  ],
+  "jp": "ＣげぢＧごぼぢどぐＬ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CdlGetlocL"
+ },
+ {
+  "id": "SLPS_00B0A8",
+  "file": "SLPS_008.58",
+  "offset": "0x00b0a8",
+  "addr": "0x8001a8a8",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0431d8",
+    "addr": "0x800529d8"
+   }
+  ],
+  "jp": "ＣげぢＳごぼづどげご",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CdlSetmode"
+ },
+ {
+  "id": "SLPS_00B0B4",
+  "file": "SLPS_008.58",
+  "offset": "0x00b0b4",
+  "addr": "0x8001a8b4",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0431d4",
+    "addr": "0x800529d4"
+   }
+  ],
+  "jp": "ＣげぢＳごぼざぜぢぼごぶ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CdlSetfilter"
+ },
+ {
+  "id": "SLPS_00B0C4",
+  "file": "SLPS_008.58",
+  "offset": "0x00b0c4",
+  "addr": "0x8001a8c4",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0431d0",
+    "addr": "0x800529d0"
+   }
+  ],
+  "jp": "ＣげぢＤごづぱぼご",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CdlDemute"
+ },
+ {
+  "id": "SLPS_00B0D0",
+  "file": "SLPS_008.58",
+  "offset": "0x00b0d0",
+  "addr": "0x8001a8d0",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0431cc",
+    "addr": "0x800529cc"
+   }
+  ],
+  "jp": "ＣげぢＭぱぼご",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CdlMute"
+ },
+ {
+  "id": "SLPS_00B0D8",
+  "file": "SLPS_008.58",
+  "offset": "0x00b0d8",
+  "addr": "0x8001a8d8",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0431c8",
+    "addr": "0x800529c8"
+   }
+  ],
+  "jp": "ＣげぢＲごべごぼ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CdlReset"
+ },
+ {
+  "id": "SLPS_00B0E4",
+  "file": "SLPS_008.58",
+  "offset": "0x00b0e4",
+  "addr": "0x8001a8e4",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0431c4",
+    "addr": "0x800529c4"
+   }
+  ],
+  "jp": "ＣげぢＰがぱべご",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CdlPause"
+ },
+ {
+  "id": "SLPS_00B0F0",
+  "file": "SLPS_008.58",
+  "offset": "0x00b0f0",
+  "addr": "0x8001a8f0",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0431c0",
+    "addr": "0x800529c0"
+   }
+  ],
+  "jp": "ＣげぢＳぼどば",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CdlStop"
+ },
+ {
+  "id": "SLPS_00B0F8",
+  "file": "SLPS_008.58",
+  "offset": "0x00b0f8",
+  "addr": "0x8001a8f8",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0431bc",
+    "addr": "0x800529bc"
+   }
+  ],
+  "jp": "ＣげぢＳぼがでげぎぽ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CdlStandby"
+ },
+ {
+  "id": "SLPS_00B104",
+  "file": "SLPS_008.58",
+  "offset": "0x00b104",
+  "addr": "0x8001a904",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0431b8",
+    "addr": "0x800529b8"
+   }
+  ],
+  "jp": "ＣげぢＲごがげＮ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CdlReadN"
+ },
+ {
+  "id": "SLPS_00B110",
+  "file": "SLPS_008.58",
+  "offset": "0x00b110",
+  "addr": "0x8001a910",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0431b4",
+    "addr": "0x800529b4"
+   }
+  ],
+  "jp": "ＣげぢＢがぐだぷどぶげ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CdlBackword"
+ },
+ {
+  "id": "SLPS_00B11C",
+  "file": "SLPS_008.58",
+  "offset": "0x00b11c",
+  "addr": "0x8001a91c",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0431b0",
+    "addr": "0x800529b0"
+   }
+  ],
+  "jp": "ＣげぢＦどぶぷがぶげ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CdlForward"
+ },
+ {
+  "id": "SLPS_00B128",
+  "file": "SLPS_008.58",
+  "offset": "0x00b128",
+  "addr": "0x8001a928",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0431ac",
+    "addr": "0x800529ac"
+   }
+  ],
+  "jp": "ＣげぢＰぢがぽ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CdlPlay"
+ },
+ {
+  "id": "SLPS_00B130",
+  "file": "SLPS_008.58",
+  "offset": "0x00b130",
+  "addr": "0x8001a930",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0431a8",
+    "addr": "0x800529a8"
+   }
+  ],
+  "jp": "ＣげぢＳごぼぢどぐ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CdlSetloc"
+ },
+ {
+  "id": "SLPS_00B13C",
+  "file": "SLPS_008.58",
+  "offset": "0x00b13c",
+  "addr": "0x8001a93c",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0431a4",
+    "addr": "0x800529a4"
+   }
+  ],
+  "jp": "ＣげぢＮどば",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CdlNop"
+ },
+ {
+  "id": "SLPS_00B144",
+  "file": "SLPS_008.58",
+  "offset": "0x00b144",
+  "addr": "0x8001a944",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0431a0",
+    "addr": "0x800529a0"
+   }
+  ],
+  "jp": "ＣげぢＳぽでぐ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CdlSync"
+ },
+ {
+  "id": "SLPS_00B14C",
+  "file": "SLPS_008.58",
+  "offset": "0x00b14c",
+  "addr": "0x8001a94c",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x043234",
+    "addr": "0x80052a34"
+   }
+  ],
+  "jp": "ＤぜべだＥぶぶどぶ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: DiskError"
+ },
+ {
+  "id": "SLPS_00B158",
+  "file": "SLPS_008.58",
+  "offset": "0x00b158",
+  "addr": "0x8001a958",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x043230",
+    "addr": "0x80052a30"
+   }
+  ],
+  "jp": "ＤがぼがＥでげ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: DataEnd"
+ },
+ {
+  "id": "SLPS_00B160",
+  "file": "SLPS_008.58",
+  "offset": "0x00b160",
+  "addr": "0x8001a960",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x04322c",
+    "addr": "0x80052a2c"
+   }
+  ],
+  "jp": "Ａぐだでどぷぢごげじご",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: Acknowledge"
+ },
+ {
+  "id": "SLPS_00B16C",
+  "file": "SLPS_008.58",
+  "offset": "0x00b16c",
+  "addr": "0x8001a96c",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x043228",
+    "addr": "0x80052a28"
+   }
+  ],
+  "jp": "Ｃどづばぢごぼご",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: Complete"
+ },
+ {
+  "id": "SLPS_00B178",
+  "file": "SLPS_008.58",
+  "offset": "0x00b178",
+  "addr": "0x8001a978",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x043224",
+    "addr": "0x80052a24"
+   }
+  ],
+  "jp": "ＤがぼがＲごがげぽ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: DataReady"
+ },
+ {
+  "id": "SLPS_00B184",
+  "file": "SLPS_008.58",
+  "offset": "0x00b184",
+  "addr": "0x8001a984",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x043220",
+    "addr": "0x80052a20"
+   }
+  ],
+  "jp": "ＮどＩでぼぶ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: NoIntr"
+ },
+ {
+  "id": "SLPS_00B18C",
+  "file": "SLPS_008.58",
+  "offset": "0x00b18c",
+  "addr": "0x8001a98c",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02d014",
+    "lo_off": "0x02d018",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x02d2a0",
+    "lo_off": "0x02d2a4",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x02d718",
+    "lo_off": "0x02d71c",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x02e544",
+    "lo_off": "0x02e548",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x02e7e4",
+    "lo_off": "0x02e7e8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣＤ　ぼぜづごどぱぼ：　",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CD timeout: "
+ },
+ {
+  "id": "SLPS_00B19C",
+  "file": "SLPS_008.58",
+  "offset": "0x00b19c",
+  "addr": "0x8001a99c",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02d06c",
+    "lo_off": "0x02d070",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x02d2f8",
+    "lo_off": "0x02d2fc",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x02d770",
+    "lo_off": "0x02d774",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x02e59c",
+    "lo_off": "0x02e5a0",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x02e834",
+    "lo_off": "0x02e838",
+    "op": "addiu"
+   }
+  ],
+  "jp": "％べ：（％べ）　Ｓぽでぐ＝％べ，　Ｒごがげぽ＝％べ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: %s:(%s) Sync=%s, Ready=%s\n"
+ },
+ {
+  "id": "SLPS_00B1B8",
+  "file": "SLPS_008.58",
+  "offset": "0x00b1b8",
+  "addr": "0x8001a9b8",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02cbe4",
+    "lo_off": "0x02cbe8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤぜべだＥぶぶどぶ：　",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: DiskError: "
+ },
+ {
+  "id": "SLPS_00B1C4",
+  "file": "SLPS_008.58",
+  "offset": "0x00b1c4",
+  "addr": "0x8001a9c4",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02cc34",
+    "lo_off": "0x02cc38",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ぐどづ＝％べ，ぐどげご＝（％０２ぺ：％０２ぺ）{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: com=%s,code=(%02x:%02x)\n"
+ },
+ {
+  "id": "SLPS_00B1E0",
+  "file": "SLPS_008.58",
+  "offset": "0x00b1e0",
+  "addr": "0x8001a9e0",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02cf24",
+    "lo_off": "0x02cf28",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣＤＲＯＭ：　ぱでだでどぷで　ぜでぼぶ",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CDROM: unknown intr"
+ },
+ {
+  "id": "SLPS_00B1F4",
+  "file": "SLPS_008.58",
+  "offset": "0x00b1f4",
+  "addr": "0x8001a9f4",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02cf38",
+    "lo_off": "0x02cf3c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "（％げ）{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: (%d)\n"
+ },
+ {
+  "id": "SLPS_00B214",
+  "file": "SLPS_008.58",
+  "offset": "0x00b214",
+  "addr": "0x8001aa14",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02cfb4",
+    "lo_off": "0x02cfb8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣＤ＿べぽでぐ",
+  "en": "",
+  "status": "data",
+  "notes": "debug_ascii: CD_sync"
+ },
+ {
+  "id": "SLPS_00B21C",
+  "file": "SLPS_008.58",
+  "offset": "0x00b21c",
+  "addr": "0x8001aa1c",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02d240",
+    "lo_off": "0x02d244",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣＤ＿ぶごがげぽ",
+  "en": "",
+  "status": "data",
+  "notes": "debug_ascii: CD_ready"
+ },
+ {
+  "id": "SLPS_00B228",
+  "file": "SLPS_008.58",
+  "offset": "0x00b228",
+  "addr": "0x8001aa28",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02d514",
+    "lo_off": "0x02d518",
+    "op": "addiu"
+   }
+  ],
+  "jp": "％べ．．．{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: %s...\n"
+ },
+ {
+  "id": "SLPS_00B230",
+  "file": "SLPS_008.58",
+  "offset": "0x00b230",
+  "addr": "0x8001aa30",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02d574",
+    "lo_off": "0x02d578",
+    "op": "addiu"
+   }
+  ],
+  "jp": "％べ：　でど　ばがぶがづ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: %s: no param\n"
+ },
+ {
+  "id": "SLPS_00B240",
+  "file": "SLPS_008.58",
+  "offset": "0x00b240",
+  "addr": "0x8001aa40",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02d6a8",
+    "lo_off": "0x02d6ac",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣＤ＿ぐぷ",
+  "en": "",
+  "status": "data",
+  "notes": "debug_ascii: CD_cw"
+ },
+ {
+  "id": "SLPS_00B248",
+  "file": "SLPS_008.58",
+  "offset": "0x00b248",
+  "addr": "0x8001aa48",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02da00",
+    "lo_off": "0x02da04",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x02df0c",
+    "lo_off": "0x02df10",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x02e10c",
+    "lo_off": "0x02e110",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣＤ　どばごでぜでじ．．．{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CD opening...\n"
+ },
+ {
+  "id": "SLPS_00B258",
+  "file": "SLPS_008.58",
+  "offset": "0x00b258",
+  "addr": "0x8001aa58",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02da6c",
+    "lo_off": "0x02da70",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x02df78",
+    "lo_off": "0x02df7c",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x02e178",
+    "lo_off": "0x02e17c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣＤ　ぐぢどべぜでじ．．．{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CD closing...\n"
+ },
+ {
+  "id": "SLPS_00B29C",
+  "file": "SLPS_008.58",
+  "offset": "0x00b29c",
+  "addr": "0x8001aa9c",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02dd04",
+    "lo_off": "0x02dd08",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣＤ＿ぜでぜぼ：",
+  "en": "",
+  "status": "data",
+  "notes": "debug_ascii: CD_init:"
+ },
+ {
+  "id": "SLPS_00B2A8",
+  "file": "SLPS_008.58",
+  "offset": "0x00b2a8",
+  "addr": "0x8001aaa8",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02dd1c",
+    "lo_off": "0x02dd20",
+    "op": "addiu"
+   }
+  ],
+  "jp": "がげげぶ＝％０８ぺ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: addr=%08x\n"
+ },
+ {
+  "id": "SLPS_00B2B4",
+  "file": "SLPS_008.58",
+  "offset": "0x00b2b4",
+  "addr": "0x8001aab4",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02e080",
+    "lo_off": "0x02e084",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣＤ　ぶごがげ　ぶごぼぶぽ：",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CD read retry:"
+ },
+ {
+  "id": "SLPS_00B2C4",
+  "file": "SLPS_008.58",
+  "offset": "0x00b2c4",
+  "addr": "0x8001aac4",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02e0ac",
+    "lo_off": "0x02e0b0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "％げ，ばどべ＝（％０２ぺ：％０２ぺ：％０２ぺ）{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: %d,pos=(%02x:%02x:%02x)\n"
+ },
+ {
+  "id": "SLPS_00B2E0",
+  "file": "SLPS_008.58",
+  "offset": "0x00b2e0",
+  "addr": "0x8001aae0",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02e4e4",
+    "lo_off": "0x02e4e8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣＤ＿ぶごがげ",
+  "en": "",
+  "status": "data",
+  "notes": "debug_ascii: CD_read"
+ },
+ {
+  "id": "SLPS_00B2E8",
+  "file": "SLPS_008.58",
+  "offset": "0x00b2e8",
+  "addr": "0x8001aae8",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02e784",
+    "lo_off": "0x02e788",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣＤ＿げがぼがべぽでぐ",
+  "en": "",
+  "status": "data",
+  "notes": "debug_ascii: CD_datasync"
+ },
+ {
+  "id": "SLPS_00B2F4",
+  "file": "SLPS_008.58",
+  "offset": "0x00b2f4",
+  "addr": "0x8001aaf4",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02edac",
+    "lo_off": "0x02edb0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣげＩでぜぼ：　Ｉでぜぼ　ざがぜぢごげ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CdInit: Init failed\n"
+ },
+ {
+  "id": "SLPS_00B30C",
+  "file": "SLPS_008.58",
+  "offset": "0x00b30c",
+  "addr": "0x8001ab0c",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02f100",
+    "lo_off": "0x02f104",
+    "op": "addiu"
+   }
+  ],
+  "jp": "％べ：　ばがぼず　ぢごぴごぢ　（％げ）　ごぶぶどぶ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "debug_ascii: %s: path level (%d) error\n"
+ },
+ {
+  "id": "SLPS_00B328",
+  "file": "SLPS_008.58",
+  "offset": "0x00b328",
+  "addr": "0x8001ab28",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02f13c",
+    "lo_off": "0x02f140",
+    "op": "addiu"
+   }
+  ],
+  "jp": "％べ：　げぜぶ　ぷがべ　でどぼ　ざどぱでげ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: %s: dir was not found\n"
+ },
+ {
+  "id": "SLPS_00B35C",
+  "file": "SLPS_008.58",
+  "offset": "0x00b35c",
+  "addr": "0x8001ab5c",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02f1a0",
+    "lo_off": "0x02f1a4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣげＳごがぶぐずＦぜぢご：　べごがぶぐずぜでじ　％べ．．．{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: CdSearchFile: searching %s...\n"
+ },
+ {
+  "id": "SLPS_00B37C",
+  "file": "SLPS_008.58",
+  "offset": "0x00b37c",
+  "addr": "0x8001ab7c",
+  "raw_len": 11,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02f208",
+    "lo_off": "0x02f20c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "％べ：　　ざどぱでげ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: %s:  found\n"
+ },
+ {
+  "id": "SLPS_00B388",
+  "file": "SLPS_008.58",
+  "offset": "0x00b388",
+  "addr": "0x8001ab88",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02f27c",
+    "lo_off": "0x02f280",
+    "op": "addiu"
+   }
+  ],
+  "jp": "％べ：　でどぼ　ざどぱでげ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: %s: not found\n"
+ },
+ {
+  "id": "SLPS_00B3C4",
+  "file": "SLPS_008.58",
+  "offset": "0x00b3c4",
+  "addr": "0x8001abc4",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02f350",
+    "lo_off": "0x02f354",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣＤ００１",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CD001"
+ },
+ {
+  "id": "SLPS_00B3FC",
+  "file": "SLPS_008.58",
+  "offset": "0x00b3fc",
+  "addr": "0x8001abfc",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02f3e0",
+    "lo_off": "0x02f3e4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣＤ＿でごぷづごげぜが：　Ｒごがげ　ごぶぶどぶ　（ＰＴ：％０８ぺ）{page}",
+  "en": "",
+  "status": "data",
+  "notes": "debug_ascii: CD_newmedia: Read error (PT:%08x)\n"
+ },
+ {
+  "id": "SLPS_00B420",
+  "file": "SLPS_008.58",
+  "offset": "0x00b420",
+  "addr": "0x8001ac20",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02f410",
+    "lo_off": "0x02f414",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣＤ＿でごぷづごげぜが：　べがぶぐずぜでじ　げぜぶ．．{page}",
+  "en": "",
+  "status": "data",
+  "notes": "debug_ascii: CD_newmedia: sarching dir..\n"
+ },
+ {
+  "id": "SLPS_00B440",
+  "file": "SLPS_008.58",
+  "offset": "0x00b440",
+  "addr": "0x8001ac40",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02f518",
+    "lo_off": "0x02f51c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{wait}％０８ぺ，％０４ぺ，％０４ぺ，％べ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: \t%08x,%04x,%04x,%s\n"
+ },
+ {
+  "id": "SLPS_00B454",
+  "file": "SLPS_008.58",
+  "offset": "0x00b454",
+  "addr": "0x8001ac54",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02f594",
+    "lo_off": "0x02f598",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣＤ＿でごぷづごげぜが：　％げ　げぜぶ　ごでぼぶぜごべ　ざどぱでげ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: CD_newmedia: %d dir entries found\n"
+ },
+ {
+  "id": "SLPS_00B478",
+  "file": "SLPS_008.58",
+  "offset": "0x00b478",
+  "addr": "0x8001ac78",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02f708",
+    "lo_off": "0x02f70c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣＤ＿ぐがぐずござぜぢご：　げぜぶ　でどぼ　ざどぱでげ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "debug_ascii: CD_cachefile: dir not found\n"
+ },
+ {
+  "id": "SLPS_00B498",
+  "file": "SLPS_008.58",
+  "offset": "0x00b498",
+  "addr": "0x8001ac98",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02f738",
+    "lo_off": "0x02f73c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣＤ＿ぐがぐずござぜぢご：　べごがぶぐずぜでじ．．．{page}",
+  "en": "",
+  "status": "data",
+  "notes": "debug_ascii: CD_cachefile: searching...\n"
+ },
+ {
+  "id": "SLPS_00B4B8",
+  "file": "SLPS_008.58",
+  "offset": "0x00b4b8",
+  "addr": "0x8001acb8",
+  "raw_len": 2,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02f7dc",
+    "lo_off": "0x02f7e0",
+    "op": "lh"
+   }
+  ],
+  "jp": "．．",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: .."
+ },
+ {
+  "id": "SLPS_00B4BC",
+  "file": "SLPS_008.58",
+  "offset": "0x00b4bc",
+  "addr": "0x8001acbc",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02f870",
+    "lo_off": "0x02f874",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{wait}（％０２ぺ：％０２ぺ：％０２ぺ）　％８げ　％べ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: \t(%02x:%02x:%02x) %8d %s\n"
+ },
+ {
+  "id": "SLPS_00B4D8",
+  "file": "SLPS_008.58",
+  "offset": "0x00b4d8",
+  "addr": "0x8001acd8",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02f8f8",
+    "lo_off": "0x02f8fc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣＤ＿ぐがぐずござぜぢご：　％げ　ざぜぢごべ　ざどぱでげ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: CD_cachefile: %d files found\n"
+ },
+ {
+  "id": "SLPS_00B4F8",
+  "file": "SLPS_008.58",
+  "offset": "0x00b4f8",
+  "addr": "0x8001acf8",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02fb10",
+    "lo_off": "0x02fb14",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ぼぶがぐだ＝％げ，％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: track=%d,%d\n"
+ },
+ {
+  "id": "SLPS_00B508",
+  "file": "SLPS_008.58",
+  "offset": "0x00b508",
+  "addr": "0x8001ad08",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02fc04",
+    "lo_off": "0x02fc08",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣげＧごぼＴどぐ２：　％０２ぺ：％０２ぺ：００{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: CdGetToc2: %02x:%02x:00\n"
+ },
+ {
+  "id": "SLPS_00B524",
+  "file": "SLPS_008.58",
+  "offset": "0x00b524",
+  "addr": "0x8001ad24",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02fc50",
+    "lo_off": "0x02fc54",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＣげＧごぼＴどぐ２：　ごぶぶどぶ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: CdGetToc2: error\n"
+ },
+ {
+  "id": "SLPS_00B538",
+  "file": "SLPS_008.58",
+  "offset": "0x00b538",
+  "addr": "0x8001ad38",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0306fc",
+    "lo_off": "0x030700",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＭＡ　ＳＴＡＴＵＳ　ＥＲＲＯＲ　％ぺ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "debug_ascii: DMA STATUS ERROR %x\n"
+ },
+ {
+  "id": "SLPS_00B584",
+  "file": "SLPS_008.58",
+  "offset": "0x00b584",
+  "addr": "0x8001ad84",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x030d5c",
+    "lo_off": "0x030d60",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ぱでごぺばごぐぼごげ　ぜでぼごぶぶぱばぼ（％０４ぺ）{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: unexpected interrupt(%04x)\n"
+ },
+ {
+  "id": "SLPS_00B5A0",
+  "file": "SLPS_008.58",
+  "offset": "0x00b5a0",
+  "addr": "0x8001ada0",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x030e90",
+    "lo_off": "0x030e94",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ぜでぼぶ　ぼぜづごどぱぼ（％０４ぺ：％０４ぺ）{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: intr timeout(%04x:%04x)\n"
+ },
+ {
+  "id": "SLPS_00B5BC",
+  "file": "SLPS_008.58",
+  "offset": "0x00b5bc",
+  "addr": "0x8001adbc",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x031394",
+    "lo_off": "0x031398",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＭＡ　ぎぱべ　ごぶぶどぶ：　ぐどげご＝％０８ぺ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "debug_ascii: DMA bus error: code=%08x\n"
+ },
+ {
+  "id": "SLPS_00B5D8",
+  "file": "SLPS_008.58",
+  "offset": "0x00b5d8",
+  "addr": "0x8001add8",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0313a8",
+    "lo_off": "0x0313ac",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＭＡＤＲ［％げ］＝％０８ぺ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: MADR[%d]=%08x\n"
+ },
+ {
+  "id": "SLPS_00B5E8",
+  "file": "SLPS_008.58",
+  "offset": "0x00b5e8",
+  "addr": "0x8001ade8",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x031794",
+    "lo_off": "0x031798",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＶＳぽでぐ：　ぼぜづごどぱぼ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_label: VSync: timeout\n"
+ },
+ {
+  "id": "SLPS_00B960",
+  "file": "SLPS_008.58",
+  "offset": "0x00b960",
+  "addr": "0x8001b160",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x03caac",
+    "lo_off": "0x03cab0",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x03d058",
+    "lo_off": "0x03d05c",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x03d198",
+    "lo_off": "0x03d19c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＰＵ：Ｔ／Ｏ　［％べ］{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: SPU:T/O [%s]\n"
+ },
+ {
+  "id": "SLPS_00B9A8",
+  "file": "SLPS_008.58",
+  "offset": "0x00b9a8",
+  "addr": "0x8001b1a8",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x03eaf4",
+    "lo_off": "0x03eaf8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＭＤＥＣ＿ぶごべぼ：ぎがげ　どばぼぜどで（％げ）{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: MDEC_rest:bad option(%d)\n"
+ },
+ {
+  "id": "SLPS_00B9C4",
+  "file": "SLPS_008.58",
+  "offset": "0x00b9c4",
+  "addr": "0x8001b1c4",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x03ec90",
+    "lo_off": "0x03ec94",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＭＤＥＣ＿ぜで＿べぽでぐ",
+  "en": "",
+  "status": "data",
+  "notes": "debug_ascii: MDEC_in_sync"
+ },
+ {
+  "id": "SLPS_00B9D4",
+  "file": "SLPS_008.58",
+  "offset": "0x00b9d4",
+  "addr": "0x8001b1d4",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x03ed28",
+    "lo_off": "0x03ed2c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＭＤＥＣ＿どぱぼ＿べぽでぐ",
+  "en": "",
+  "status": "data",
+  "notes": "debug_ascii: MDEC_out_sync"
+ },
+ {
+  "id": "SLPS_00B9E4",
+  "file": "SLPS_008.58",
+  "offset": "0x00b9e4",
+  "addr": "0x8001b1e4",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x03ed8c",
+    "lo_off": "0x03ed90",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{wait}　ＤＭＡ＝（％げ，％げ），　ＡＤＤＲ＝（０ぺ％０８ぺ－＞０ぺ％０８ぺ）{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: \t DMA=(%d,%d), ADDR=(0x%08x->0x%08x)\n"
+ },
+ {
+  "id": "SLPS_00BA0C",
+  "file": "SLPS_008.58",
+  "offset": "0x00ba0c",
+  "addr": "0x8001b20c",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x03ede8",
+    "lo_off": "0x03edec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{wait}　ＦＩＦＯ＝（％げ，％げ），ＢＵＳＹ＝％げ，ＤＲＥＱ＝（％げ，％げ），ＲＧＢ２４＝％げ，ＳＴＰ＝％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: \t FIFO=(%d,%d),BUSY=%d,DREQ=(%d,%d),RGB24=%d,STP=%d\n"
+ },
+ {
+  "id": "SLPS_00BA44",
+  "file": "SLPS_008.58",
+  "offset": "0x00ba44",
+  "addr": "0x8001b244",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x03ed78",
+    "lo_off": "0x03ed7c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "％べ　ぼぜづごどぱぼ：{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: %s timeout:\n"
+ },
+ {
+  "id": "SLPS_00BA54",
+  "file": "SLPS_008.58",
+  "offset": "0x00ba54",
+  "addr": "0x8001b254",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x03f2e4",
+    "lo_off": "0x03f2e8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＭＤＥＣ＿ぴぢごぐ：　ぜでぴがぢぜげ　ＶＬＣ　ＩＤ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "debug_ascii: MDEC_vlec: invalid VLC ID\n"
+ },
+ {
+  "id": "SLPS_057338",
+  "file": "SLPS_008.58",
+  "offset": "0x057338",
+  "addr": "0x80066b38",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x040b38",
+    "addr": "0x80050338"
+   }
+  ],
+  "jp": "冒険",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_057340",
+  "file": "SLPS_008.58",
+  "offset": "0x057340",
+  "addr": "0x80066b40",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x040b34",
+    "addr": "0x80050334"
+   }
+  ],
+  "jp": "王子",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_057348",
+  "file": "SLPS_008.58",
+  "offset": "0x057348",
+  "addr": "0x80066b48",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x040b30",
+    "addr": "0x80050330"
+   }
+  ],
+  "jp": "王子様",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_057474",
+  "file": "SLPS_008.58",
+  "offset": "0x057474",
+  "addr": "0x80066c74",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01d4a0",
+    "lo_off": "0x01d4a4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "％べ：{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: %s:\n"
+ },
+ {
+  "id": "SLPS_057574",
+  "file": "SLPS_008.58",
+  "offset": "0x057574",
+  "addr": "0x80066d74",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01e6c0",
+    "lo_off": "0x01e6c4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "％ぐ％ぐ　",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: %c%c "
+ },
+ {
+  "id": "SLPS_057580",
+  "file": "SLPS_008.58",
+  "offset": "0x057580",
+  "addr": "0x80066d80",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01e730",
+    "lo_off": "0x01e734",
+    "op": "addiu"
+   }
+  ],
+  "jp": "％べ　",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: %s "
+ },
+ {
+  "id": "SLPS_057584",
+  "file": "SLPS_008.58",
+  "offset": "0x057584",
+  "addr": "0x80066d84",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01ead4",
+    "lo_off": "0x01ead8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "％べ王子",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_057598",
+  "file": "SLPS_008.58",
+  "offset": "0x057598",
+  "addr": "0x80066d98",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x04117c",
+    "addr": "0x8005097c"
+   }
+  ],
+  "jp": "{cx:05}{kata}チコリ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0575A0",
+  "file": "SLPS_008.58",
+  "offset": "0x0575a0",
+  "addr": "0x80066da0",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041170",
+    "addr": "0x80050970"
+   }
+  ],
+  "jp": "{cx:05}{kata}クミン",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0575A8",
+  "file": "SLPS_008.58",
+  "offset": "0x0575a8",
+  "addr": "0x80066da8",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x04116c",
+    "addr": "0x8005096c"
+   }
+  ],
+  "jp": "{cx:04}{kata}サフラン",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0575B0",
+  "file": "SLPS_008.58",
+  "offset": "0x0575b0",
+  "addr": "0x80066db0",
+  "raw_len": 7,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041168",
+    "addr": "0x80050968"
+   }
+  ],
+  "jp": "{cx:04}{kata}マレイン",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0575B8",
+  "file": "SLPS_008.58",
+  "offset": "0x0575b8",
+  "addr": "0x80066db8",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041160",
+    "addr": "0x80050960"
+   }
+  ],
+  "jp": "{cx:05}{kata}ディル",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0575C0",
+  "file": "SLPS_008.58",
+  "offset": "0x0575c0",
+  "addr": "0x80066dc0",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x04115c",
+    "addr": "0x8005095c"
+   },
+   {
+    "type": "word",
+    "off": "0x041188",
+    "addr": "0x80050988"
+   }
+  ],
+  "jp": "{cx:05}{kata}アニス",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0575D4",
+  "file": "SLPS_008.58",
+  "offset": "0x0575d4",
+  "addr": "0x80066dd4",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041d84",
+    "addr": "0x80051584"
+   }
+  ],
+  "jp": "海賊船",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "SLPS_0575DC",
+  "file": "SLPS_008.58",
+  "offset": "0x0575dc",
+  "addr": "0x80066ddc",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x041b84",
+    "addr": "0x80051384"
+   },
+   {
+    "type": "word",
+    "off": "0x041ba4",
+    "addr": "0x800513a4"
+   },
+   {
+    "type": "word",
+    "off": "0x041bc4",
+    "addr": "0x800513c4"
+   },
+   {
+    "type": "word",
+    "off": "0x041be4",
+    "addr": "0x800513e4"
+   }
+  ],
+  "jp": "城下町",
+  "en": "",
+  "status": "todo"
+ }
+]

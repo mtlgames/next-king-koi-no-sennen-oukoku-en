@@ -1,0 +1,5348 @@
+[
+ {
+  "id": "YAROH_000020",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000020",
+  "addr": "0x800ca020",
+  "raw_len": 79,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004684",
+    "lo_off": "0x004688",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x004804",
+    "lo_off": "0x004808",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x005e68",
+    "lo_off": "0x005e6c",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x005f64",
+    "lo_off": "0x005f68",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{idxint:24}５ＡＲ{c14}％１ＢＳ{str}４Ｑ＃Ｅ！Ｃ{prince}２Ｔ{page}{delay:1E}誇り高き{hsp}戦士諸君∥{nl}悔いの残らぬよう{hsp}持てる力の{nl}すべてを{hsp}出し尽くしてくれい∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000034",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000034",
+  "addr": "0x800ca034",
+  "raw_len": 59,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b114",
+    "addr": "0x800d5114"
+   }
+  ],
+  "jp": "{page}{delay:1E}誇り高き{hsp}戦士諸君∥{nl}悔いの残らぬよう{hsp}持てる力の{nl}すべてを{hsp}出し尽くしてくれい∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000070",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000070",
+  "addr": "0x800ca070",
+  "raw_len": 58,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b118",
+    "addr": "0x800d5118"
+   }
+  ],
+  "jp": "{page}{delay:1E}誇り高き{hsp}戦士諸君∥{nl}正々堂々の勇姿を{hsp}見せてくれい∥{nl}健闘を{hsp}祈る∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0000AC",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0000ac",
+  "addr": "0x800ca0ac",
+  "raw_len": 56,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b11c",
+    "addr": "0x800d511c"
+   }
+  ],
+  "jp": "{page}{delay:1E}誇り高き{hsp}戦士諸君∥{nl}日ごろ{half}、鍛{full}えし腕前を{nl}思う存分に{hsp}競うがいい∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0000E8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0000e8",
+  "addr": "0x800ca0e8",
+  "raw_len": 53,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b120",
+    "addr": "0x800d5120"
+   }
+  ],
+  "jp": "{page}{delay:1E}誇り高き{hsp}戦士諸君∥{nl}一度しかない{hsp}青春に{nl}恥ない{hsp}戦いをしてくれい∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000120",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000120",
+  "addr": "0x800ca120",
+  "raw_len": 51,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x004508",
+    "lo_off": "0x00450c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:1E}では{hsp}これより{nl}{kata}ヤロー族{half}、{str}{hira}{full}の格闘大会{nl}{int:00}月決戦の{hsp}開催じゃ∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000154",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000154",
+  "addr": "0x800ca154",
+  "raw_len": 40,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b124",
+    "addr": "0x800d5124"
+   }
+  ],
+  "jp": "{page}{delay:1E}一本{half}、{full}それまで{kata}ェ∥{wait}{nl}{str}{macro:01}＆{str}{nl}チーム{hira}の{hsp}勝ちじゃ∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000180",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000180",
+  "addr": "0x800ca180",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b128",
+    "addr": "0x800d5128"
+   }
+  ],
+  "jp": "{page}{delay:1E}技あり{kata}ィ∥{nl}{str}{macro:01}＆{str}{nl}チーム{hira}の{hsp}勝ちじゃ∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0001A4",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0001a4",
+  "addr": "0x800ca1a4",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b12c",
+    "addr": "0x800d512c"
+   }
+  ],
+  "jp": "{page}{delay:1E}効果{kata}ァ∥{nl}{str}{macro:01}＆{str}{nl}チーム{hira}の{hsp}勝ちじゃ∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0001C8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0001c8",
+  "addr": "0x800ca1c8",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b130",
+    "addr": "0x800d5130"
+   }
+  ],
+  "jp": "{page}{delay:1E}一本{half}、{full}それまで{kata}ェ∥{wait}{nl}コーン＆コックルチーム{hira}の{nl}圧倒的{hsp}大勝利じゃ∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000200",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000200",
+  "addr": "0x800ca200",
+  "raw_len": 63,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b134",
+    "addr": "0x800d5134"
+   }
+  ],
+  "jp": "{page}{delay:1E}技あり{kata}ィ∥{hsp}技{hira}あり{kata}ィ∥{hsp}技{hira}あり{kata}ィ∥{nl}コーン＆コックルチーム{half}、{nl}余裕{hira}{full}の{hsp}楽勝じゃ∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000240",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000240",
+  "addr": "0x800ca240",
+  "raw_len": 59,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b138",
+    "addr": "0x800d5138"
+   }
+  ],
+  "jp": "{page}{delay:1E}効果{kata}ァ∥{hsp}効果ァ∥{hsp}効果ァ∥{nl}コーン＆コックルチーム{half}、{nl}見事{hira}{full}に{hsp}快勝じゃ∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_00027C",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x00027c",
+  "addr": "0x800ca27c",
+  "raw_len": 76,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b13c",
+    "addr": "0x800d513c"
+   }
+  ],
+  "jp": "{page}{delay:1E}では{hsp}総合優勝{kata}チーム{hira}を発表する∥{nl}この世で{hsp}最強の{kata}チーム{hira}の登場じゃ∥{nl}盛大な拍手で{hsp}迎えてくれい∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0002CC",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0002cc",
+  "addr": "0x800ca2cc",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b140",
+    "addr": "0x800d5140"
+   }
+  ],
+  "jp": "{page}{delay:1E}続いて{half}、総合２位{full}は{nl}もちろん{hsp}あの{kata}チーム{hira}じゃ∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0002F4",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0002f4",
+  "addr": "0x800ca2f4",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b144",
+    "addr": "0x800d5144"
+   }
+  ],
+  "jp": "{page}{delay:1E}最後に{hsp}総合[82][52]位の発表じゃ∥{nl}第[82][52]位は{half}、{full}この{kata}チーム∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000324",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000324",
+  "addr": "0x800ca324",
+  "raw_len": 60,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b148",
+    "addr": "0x800d5148"
+   }
+  ],
+  "jp": "{page}{delay:1E}勝者は{hsp}おごらず{half}、敗者{full}は{hsp}いじけず{half}、{nl}{full}これからも{hsp}互いに切差琢磨し{nl}がんばるように∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000364",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000364",
+  "addr": "0x800ca364",
+  "raw_len": 2,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b158",
+    "addr": "0x800d5158"
+   }
+  ],
+  "jp": "冬",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000368",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000368",
+  "addr": "0x800ca368",
+  "raw_len": 2,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b154",
+    "addr": "0x800d5154"
+   }
+  ],
+  "jp": "秋",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_00036C",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x00036c",
+  "addr": "0x800ca36c",
+  "raw_len": 2,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b150",
+    "addr": "0x800d5150"
+   }
+  ],
+  "jp": "夏",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000370",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000370",
+  "addr": "0x800ca370",
+  "raw_len": 2,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b14c",
+    "addr": "0x800d514c"
+   }
+  ],
+  "jp": "春",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000374",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000374",
+  "addr": "0x800ca374",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b188",
+    "addr": "0x800d5188"
+   }
+  ],
+  "jp": "チコリ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_00037C",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x00037c",
+  "addr": "0x800ca37c",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b184",
+    "addr": "0x800d5184"
+   }
+  ],
+  "jp": "ジンジャ[81][5B]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000388",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000388",
+  "addr": "0x800ca388",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b180",
+    "addr": "0x800d5180"
+   }
+  ],
+  "jp": "ロ[81][5B]ズマリ[81][5B]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000398",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000398",
+  "addr": "0x800ca398",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b17c",
+    "addr": "0x800d517c"
+   }
+  ],
+  "jp": "クミン",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0003A0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0003a0",
+  "addr": "0x800ca3a0",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b178",
+    "addr": "0x800d5178"
+   }
+  ],
+  "jp": "サフラン",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0003AC",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0003ac",
+  "addr": "0x800ca3ac",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b174",
+    "addr": "0x800d5174"
+   }
+  ],
+  "jp": "マレイン",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0003B8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0003b8",
+  "addr": "0x800ca3b8",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b170",
+    "addr": "0x800d5170"
+   }
+  ],
+  "jp": "フェンネル",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0003C4",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0003c4",
+  "addr": "0x800ca3c4",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b16c",
+    "addr": "0x800d516c"
+   }
+  ],
+  "jp": "ディル",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0003CC",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0003cc",
+  "addr": "0x800ca3cc",
+  "raw_len": 6,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b168",
+    "addr": "0x800d5168"
+   }
+  ],
+  "jp": "アニス",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0003D4",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0003d4",
+  "addr": "0x800ca3d4",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b164",
+    "addr": "0x800d5164"
+   }
+  ],
+  "jp": "コリアンダ[81][5B]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0003E4",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0003e4",
+  "addr": "0x800ca3e4",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b160",
+    "addr": "0x800d5160"
+   }
+  ],
+  "jp": "キャラウェイ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0003F4",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0003f4",
+  "addr": "0x800ca3f4",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b15c",
+    "addr": "0x800d515c"
+   }
+  ],
+  "jp": "カモミ[81][5B]ル",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000720",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000720",
+  "addr": "0x800ca720",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b318",
+    "addr": "0x800d5318"
+   }
+  ],
+  "jp": "　[82][58][82][58]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000728",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000728",
+  "addr": "0x800ca728",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b314",
+    "addr": "0x800d5314"
+   }
+  ],
+  "jp": "　[82][58][82][57]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000730",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000730",
+  "addr": "0x800ca730",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b310",
+    "addr": "0x800d5310"
+   }
+  ],
+  "jp": "　[82][58][82][56]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000738",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000738",
+  "addr": "0x800ca738",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b30c",
+    "addr": "0x800d530c"
+   }
+  ],
+  "jp": "　[82][58][82][55]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000740",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000740",
+  "addr": "0x800ca740",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b308",
+    "addr": "0x800d5308"
+   }
+  ],
+  "jp": "　[82][58][82][54]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000748",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000748",
+  "addr": "0x800ca748",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b304",
+    "addr": "0x800d5304"
+   }
+  ],
+  "jp": "　[82][58][82][53]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000750",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000750",
+  "addr": "0x800ca750",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b300",
+    "addr": "0x800d5300"
+   }
+  ],
+  "jp": "　[82][58][82][52]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000758",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000758",
+  "addr": "0x800ca758",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b2fc",
+    "addr": "0x800d52fc"
+   }
+  ],
+  "jp": "　[82][58][82][51]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000760",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000760",
+  "addr": "0x800ca760",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b2f8",
+    "addr": "0x800d52f8"
+   }
+  ],
+  "jp": "　[82][58][82][50]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000768",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000768",
+  "addr": "0x800ca768",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b2f4",
+    "addr": "0x800d52f4"
+   }
+  ],
+  "jp": "　[82][58][82][4F]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000770",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000770",
+  "addr": "0x800ca770",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b2f0",
+    "addr": "0x800d52f0"
+   }
+  ],
+  "jp": "　[82][57][82][58]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000778",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000778",
+  "addr": "0x800ca778",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b2ec",
+    "addr": "0x800d52ec"
+   }
+  ],
+  "jp": "　[82][57][82][57]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000780",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000780",
+  "addr": "0x800ca780",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b2e8",
+    "addr": "0x800d52e8"
+   }
+  ],
+  "jp": "　[82][57][82][56]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000788",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000788",
+  "addr": "0x800ca788",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b2e4",
+    "addr": "0x800d52e4"
+   }
+  ],
+  "jp": "　[82][57][82][55]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000790",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000790",
+  "addr": "0x800ca790",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b2e0",
+    "addr": "0x800d52e0"
+   }
+  ],
+  "jp": "　[82][57][82][54]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000798",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000798",
+  "addr": "0x800ca798",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b2dc",
+    "addr": "0x800d52dc"
+   }
+  ],
+  "jp": "　[82][57][82][53]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0007A0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0007a0",
+  "addr": "0x800ca7a0",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b2d8",
+    "addr": "0x800d52d8"
+   }
+  ],
+  "jp": "　[82][57][82][52]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0007A8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0007a8",
+  "addr": "0x800ca7a8",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b2d4",
+    "addr": "0x800d52d4"
+   }
+  ],
+  "jp": "　[82][57][82][51]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0007B0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0007b0",
+  "addr": "0x800ca7b0",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b2d0",
+    "addr": "0x800d52d0"
+   }
+  ],
+  "jp": "　[82][57][82][50]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0007B8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0007b8",
+  "addr": "0x800ca7b8",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b2cc",
+    "addr": "0x800d52cc"
+   }
+  ],
+  "jp": "　[82][57][82][4F]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0007C0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0007c0",
+  "addr": "0x800ca7c0",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b2c8",
+    "addr": "0x800d52c8"
+   }
+  ],
+  "jp": "　[82][56][82][58]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0007C8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0007c8",
+  "addr": "0x800ca7c8",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b2c4",
+    "addr": "0x800d52c4"
+   }
+  ],
+  "jp": "　[82][56][82][57]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0007D0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0007d0",
+  "addr": "0x800ca7d0",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b2c0",
+    "addr": "0x800d52c0"
+   }
+  ],
+  "jp": "　[82][56][82][56]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0007D8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0007d8",
+  "addr": "0x800ca7d8",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b2bc",
+    "addr": "0x800d52bc"
+   }
+  ],
+  "jp": "　[82][56][82][55]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0007E0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0007e0",
+  "addr": "0x800ca7e0",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b2b8",
+    "addr": "0x800d52b8"
+   }
+  ],
+  "jp": "　[82][56][82][54]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0007E8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0007e8",
+  "addr": "0x800ca7e8",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b2b4",
+    "addr": "0x800d52b4"
+   }
+  ],
+  "jp": "　[82][56][82][53]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0007F0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0007f0",
+  "addr": "0x800ca7f0",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b2b0",
+    "addr": "0x800d52b0"
+   }
+  ],
+  "jp": "　[82][56][82][52]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0007F8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0007f8",
+  "addr": "0x800ca7f8",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b2ac",
+    "addr": "0x800d52ac"
+   }
+  ],
+  "jp": "　[82][56][82][51]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000800",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000800",
+  "addr": "0x800ca800",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b2a8",
+    "addr": "0x800d52a8"
+   }
+  ],
+  "jp": "　[82][56][82][50]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000808",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000808",
+  "addr": "0x800ca808",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b2a4",
+    "addr": "0x800d52a4"
+   }
+  ],
+  "jp": "　[82][56][82][4F]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000810",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000810",
+  "addr": "0x800ca810",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b2a0",
+    "addr": "0x800d52a0"
+   }
+  ],
+  "jp": "　[82][55][82][58]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000818",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000818",
+  "addr": "0x800ca818",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b29c",
+    "addr": "0x800d529c"
+   }
+  ],
+  "jp": "　[82][55][82][57]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000820",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000820",
+  "addr": "0x800ca820",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b298",
+    "addr": "0x800d5298"
+   }
+  ],
+  "jp": "　[82][55][82][56]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000828",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000828",
+  "addr": "0x800ca828",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b294",
+    "addr": "0x800d5294"
+   }
+  ],
+  "jp": "　[82][55][82][55]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000830",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000830",
+  "addr": "0x800ca830",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b290",
+    "addr": "0x800d5290"
+   }
+  ],
+  "jp": "　[82][55][82][54]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000838",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000838",
+  "addr": "0x800ca838",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b28c",
+    "addr": "0x800d528c"
+   }
+  ],
+  "jp": "　[82][55][82][53]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000840",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000840",
+  "addr": "0x800ca840",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b288",
+    "addr": "0x800d5288"
+   }
+  ],
+  "jp": "　[82][55][82][52]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000848",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000848",
+  "addr": "0x800ca848",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b284",
+    "addr": "0x800d5284"
+   }
+  ],
+  "jp": "　[82][55][82][51]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000850",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000850",
+  "addr": "0x800ca850",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b280",
+    "addr": "0x800d5280"
+   }
+  ],
+  "jp": "　[82][55][82][50]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000858",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000858",
+  "addr": "0x800ca858",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b27c",
+    "addr": "0x800d527c"
+   }
+  ],
+  "jp": "　[82][55][82][4F]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000860",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000860",
+  "addr": "0x800ca860",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b278",
+    "addr": "0x800d5278"
+   }
+  ],
+  "jp": "　[82][54][82][58]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000868",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000868",
+  "addr": "0x800ca868",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b274",
+    "addr": "0x800d5274"
+   }
+  ],
+  "jp": "　[82][54][82][57]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000870",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000870",
+  "addr": "0x800ca870",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b270",
+    "addr": "0x800d5270"
+   }
+  ],
+  "jp": "　[82][54][82][56]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000878",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000878",
+  "addr": "0x800ca878",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b26c",
+    "addr": "0x800d526c"
+   }
+  ],
+  "jp": "　[82][54][82][55]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000880",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000880",
+  "addr": "0x800ca880",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b268",
+    "addr": "0x800d5268"
+   }
+  ],
+  "jp": "　[82][54][82][54]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000888",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000888",
+  "addr": "0x800ca888",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b264",
+    "addr": "0x800d5264"
+   }
+  ],
+  "jp": "　[82][54][82][53]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000890",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000890",
+  "addr": "0x800ca890",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b260",
+    "addr": "0x800d5260"
+   }
+  ],
+  "jp": "　[82][54][82][52]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000898",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000898",
+  "addr": "0x800ca898",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b25c",
+    "addr": "0x800d525c"
+   }
+  ],
+  "jp": "　[82][54][82][51]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0008A0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0008a0",
+  "addr": "0x800ca8a0",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b258",
+    "addr": "0x800d5258"
+   }
+  ],
+  "jp": "　[82][54][82][50]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0008A8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0008a8",
+  "addr": "0x800ca8a8",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b254",
+    "addr": "0x800d5254"
+   }
+  ],
+  "jp": "　[82][54][82][4F]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0008B0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0008b0",
+  "addr": "0x800ca8b0",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b250",
+    "addr": "0x800d5250"
+   }
+  ],
+  "jp": "　[82][53][82][58]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0008B8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0008b8",
+  "addr": "0x800ca8b8",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b24c",
+    "addr": "0x800d524c"
+   }
+  ],
+  "jp": "　[82][53][82][57]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0008C0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0008c0",
+  "addr": "0x800ca8c0",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b248",
+    "addr": "0x800d5248"
+   }
+  ],
+  "jp": "　[82][53][82][56]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0008C8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0008c8",
+  "addr": "0x800ca8c8",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b244",
+    "addr": "0x800d5244"
+   }
+  ],
+  "jp": "　[82][53][82][55]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0008D0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0008d0",
+  "addr": "0x800ca8d0",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b240",
+    "addr": "0x800d5240"
+   }
+  ],
+  "jp": "　[82][53][82][54]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0008D8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0008d8",
+  "addr": "0x800ca8d8",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b23c",
+    "addr": "0x800d523c"
+   }
+  ],
+  "jp": "　[82][53][82][53]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0008E0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0008e0",
+  "addr": "0x800ca8e0",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b238",
+    "addr": "0x800d5238"
+   }
+  ],
+  "jp": "　[82][53][82][52]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0008E8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0008e8",
+  "addr": "0x800ca8e8",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b234",
+    "addr": "0x800d5234"
+   }
+  ],
+  "jp": "　[82][53][82][51]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0008F0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0008f0",
+  "addr": "0x800ca8f0",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b230",
+    "addr": "0x800d5230"
+   }
+  ],
+  "jp": "　[82][53][82][50]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0008F8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0008f8",
+  "addr": "0x800ca8f8",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b22c",
+    "addr": "0x800d522c"
+   }
+  ],
+  "jp": "　[82][53][82][4F]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000900",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000900",
+  "addr": "0x800ca900",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b228",
+    "addr": "0x800d5228"
+   }
+  ],
+  "jp": "　[82][52][82][58]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000908",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000908",
+  "addr": "0x800ca908",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b224",
+    "addr": "0x800d5224"
+   }
+  ],
+  "jp": "　[82][52][82][57]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000910",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000910",
+  "addr": "0x800ca910",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b220",
+    "addr": "0x800d5220"
+   }
+  ],
+  "jp": "　[82][52][82][56]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000918",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000918",
+  "addr": "0x800ca918",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b21c",
+    "addr": "0x800d521c"
+   }
+  ],
+  "jp": "　[82][52][82][55]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000920",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000920",
+  "addr": "0x800ca920",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b218",
+    "addr": "0x800d5218"
+   }
+  ],
+  "jp": "　[82][52][82][54]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000928",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000928",
+  "addr": "0x800ca928",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b214",
+    "addr": "0x800d5214"
+   }
+  ],
+  "jp": "　[82][52][82][53]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000930",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000930",
+  "addr": "0x800ca930",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b210",
+    "addr": "0x800d5210"
+   }
+  ],
+  "jp": "　[82][52][82][52]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000938",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000938",
+  "addr": "0x800ca938",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b20c",
+    "addr": "0x800d520c"
+   }
+  ],
+  "jp": "　[82][52][82][51]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000940",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000940",
+  "addr": "0x800ca940",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b208",
+    "addr": "0x800d5208"
+   }
+  ],
+  "jp": "　[82][52][82][50]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000948",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000948",
+  "addr": "0x800ca948",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b204",
+    "addr": "0x800d5204"
+   }
+  ],
+  "jp": "　[82][52][82][4F]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000950",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000950",
+  "addr": "0x800ca950",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b200",
+    "addr": "0x800d5200"
+   }
+  ],
+  "jp": "　[82][51][82][58]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000958",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000958",
+  "addr": "0x800ca958",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b1fc",
+    "addr": "0x800d51fc"
+   }
+  ],
+  "jp": "　[82][51][82][57]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000960",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000960",
+  "addr": "0x800ca960",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b1f8",
+    "addr": "0x800d51f8"
+   }
+  ],
+  "jp": "　[82][51][82][56]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000968",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000968",
+  "addr": "0x800ca968",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b1f4",
+    "addr": "0x800d51f4"
+   }
+  ],
+  "jp": "　[82][51][82][55]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000970",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000970",
+  "addr": "0x800ca970",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b1f0",
+    "addr": "0x800d51f0"
+   }
+  ],
+  "jp": "　[82][51][82][54]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000978",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000978",
+  "addr": "0x800ca978",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b1ec",
+    "addr": "0x800d51ec"
+   }
+  ],
+  "jp": "　[82][51][82][53]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000980",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000980",
+  "addr": "0x800ca980",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b1e8",
+    "addr": "0x800d51e8"
+   }
+  ],
+  "jp": "　[82][51][82][52]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000988",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000988",
+  "addr": "0x800ca988",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b1e4",
+    "addr": "0x800d51e4"
+   }
+  ],
+  "jp": "　[82][51][82][51]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000990",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000990",
+  "addr": "0x800ca990",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b1e0",
+    "addr": "0x800d51e0"
+   }
+  ],
+  "jp": "　[82][51][82][50]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000998",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000998",
+  "addr": "0x800ca998",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b1dc",
+    "addr": "0x800d51dc"
+   }
+  ],
+  "jp": "　[82][51][82][4F]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0009A0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0009a0",
+  "addr": "0x800ca9a0",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b1d8",
+    "addr": "0x800d51d8"
+   }
+  ],
+  "jp": "　[82][50][82][58]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0009A8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0009a8",
+  "addr": "0x800ca9a8",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b1d4",
+    "addr": "0x800d51d4"
+   }
+  ],
+  "jp": "　[82][50][82][57]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0009B0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0009b0",
+  "addr": "0x800ca9b0",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b1d0",
+    "addr": "0x800d51d0"
+   }
+  ],
+  "jp": "　[82][50][82][56]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0009B8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0009b8",
+  "addr": "0x800ca9b8",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b1cc",
+    "addr": "0x800d51cc"
+   }
+  ],
+  "jp": "　[82][50][82][55]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0009C0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0009c0",
+  "addr": "0x800ca9c0",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b1c8",
+    "addr": "0x800d51c8"
+   }
+  ],
+  "jp": "　[82][50][82][54]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0009C8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0009c8",
+  "addr": "0x800ca9c8",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b1c4",
+    "addr": "0x800d51c4"
+   }
+  ],
+  "jp": "　[82][50][82][53]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0009D0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0009d0",
+  "addr": "0x800ca9d0",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b1c0",
+    "addr": "0x800d51c0"
+   }
+  ],
+  "jp": "　[82][50][82][52]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0009D8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0009d8",
+  "addr": "0x800ca9d8",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b1bc",
+    "addr": "0x800d51bc"
+   }
+  ],
+  "jp": "　[82][50][82][51]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0009E0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0009e0",
+  "addr": "0x800ca9e0",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b1b8",
+    "addr": "0x800d51b8"
+   }
+  ],
+  "jp": "　[82][50][82][50]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0009E8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0009e8",
+  "addr": "0x800ca9e8",
+  "raw_len": 5,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b1b4",
+    "addr": "0x800d51b4"
+   }
+  ],
+  "jp": "　[82][50][82][4F]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0009F0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0009f0",
+  "addr": "0x800ca9f0",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b1b0",
+    "addr": "0x800d51b0"
+   }
+  ],
+  "jp": "　　[82][58]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0009F8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0009f8",
+  "addr": "0x800ca9f8",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b1ac",
+    "addr": "0x800d51ac"
+   }
+  ],
+  "jp": "　　[82][57]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000A00",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000a00",
+  "addr": "0x800caa00",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b1a8",
+    "addr": "0x800d51a8"
+   }
+  ],
+  "jp": "　　[82][56]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000A08",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000a08",
+  "addr": "0x800caa08",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b1a4",
+    "addr": "0x800d51a4"
+   }
+  ],
+  "jp": "　　[82][55]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000A10",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000a10",
+  "addr": "0x800caa10",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b1a0",
+    "addr": "0x800d51a0"
+   }
+  ],
+  "jp": "　　[82][54]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000A18",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000a18",
+  "addr": "0x800caa18",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b19c",
+    "addr": "0x800d519c"
+   }
+  ],
+  "jp": "　　[82][53]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000A20",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000a20",
+  "addr": "0x800caa20",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b198",
+    "addr": "0x800d5198"
+   }
+  ],
+  "jp": "　　[82][52]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000A28",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000a28",
+  "addr": "0x800caa28",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b194",
+    "addr": "0x800d5194"
+   }
+  ],
+  "jp": "　　[82][51]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000A30",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000a30",
+  "addr": "0x800caa30",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b190",
+    "addr": "0x800d5190"
+   }
+  ],
+  "jp": "　　[82][50]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000A38",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000a38",
+  "addr": "0x800caa38",
+  "raw_len": 4,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00b18c",
+    "addr": "0x800d518c"
+   }
+  ],
+  "jp": "　　[82][4F]",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000C1C",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000c1c",
+  "addr": "0x800cac1c",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0039d0",
+    "lo_off": "0x0039d4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "順位－０　ぜげ：％げ，％げ，ぐぜげ　％げ，は゜ーとな：％げ　{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000C40",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000c40",
+  "addr": "0x800cac40",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003a30",
+    "lo_off": "0x003a34",
+    "op": "addiu"
+   }
+  ],
+  "jp": "順位－１　ぜげ：％げ，％げ，ぐぜげ　％げ，は゜ーとな：％げ　{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000C64",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000c64",
+  "addr": "0x800cac64",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003a90",
+    "lo_off": "0x003a94",
+    "op": "addiu"
+   }
+  ],
+  "jp": "順位－２　ぜげ：％げ，％げ，ぐぜげ　％げ，は゜ーとな：％げ　{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000C88",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000c88",
+  "addr": "0x800cac88",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x003af0",
+    "lo_off": "0x003af4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "順位－３　ぜげ：％げ，％げ，ぐぜげ　％げ，は゜ーとな：％げ　{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000CBC",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000cbc",
+  "addr": "0x800cacbc",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005b40",
+    "lo_off": "0x005b44",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ｂ順位－０　ぜげ：％げ，％げ，ぐぜげ　％げ，は゜ーとな：％げ　{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000CE0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000ce0",
+  "addr": "0x800cace0",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005ba0",
+    "lo_off": "0x005ba4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ｂ順位－１　ぜげ：％げ，％げ，ぐぜげ　％げ，は゜ーとな：％げ　{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000D04",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000d04",
+  "addr": "0x800cad04",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005c00",
+    "lo_off": "0x005c04",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ｂ順位－２　ぜげ：％げ，％げ，ぐぜげ　％げ，は゜ーとな：％げ　{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000D28",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000d28",
+  "addr": "0x800cad28",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005c60",
+    "lo_off": "0x005c64",
+    "op": "addiu"
+   }
+  ],
+  "jp": "Ｂ順位－３　ぜげ：％げ，％げ，ぐぜげ　％げ，は゜ーとな：％げ　{page}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000D4C",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000d4c",
+  "addr": "0x800cad4c",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005d04",
+    "lo_off": "0x005d08",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x006c8c",
+    "lo_off": "0x006c90",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:00}第{str}試合",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000D58",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000d58",
+  "addr": "0x800cad58",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005d50",
+    "lo_off": "0x005d54",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:1E}第{str}試合は{half}、{full}この組み合わせじゃ∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000D78",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000d78",
+  "addr": "0x800cad78",
+  "raw_len": 40,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005e8c",
+    "lo_off": "0x005e90",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:00}先攻　{kata}ヤロー族代表{half}、{full}コーン＆コックル{nl}　　　　　　　ＶＳ{nl}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000DA8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000da8",
+  "addr": "0x800cada8",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005ecc",
+    "lo_off": "0x005ed0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:00}先攻　{str}{macro:01}＆{str}{nl}　　　　　　　ＶＳ{nl}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000DC4",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000dc4",
+  "addr": "0x800cadc4",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005f88",
+    "lo_off": "0x005f8c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{delay:00}後攻　{kata}ヤロー族代表{half}、{full}コーン＆コックル",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000DE4",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000de4",
+  "addr": "0x800cade4",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x005fd0",
+    "lo_off": "0x005fd4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{delay:00}後攻　{str}{macro:01}＆{str}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000DF4",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000df4",
+  "addr": "0x800cadf4",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00633c",
+    "lo_off": "0x006340",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x00852c",
+    "lo_off": "0x008530",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＹＡＲＯＤＡＴＡ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\YARODATA.BIN"
+ },
+ {
+  "id": "YAROH_000E08",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000e08",
+  "addr": "0x800cae08",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00634c",
+    "lo_off": "0x006350",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x00853c",
+    "lo_off": "0x008540",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＹＡＲＯＢＴＬ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\YAROBTL.BIN"
+ },
+ {
+  "id": "YAROH_000E1C",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000e1c",
+  "addr": "0x800cae1c",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006cb4",
+    "lo_off": "0x006cb8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:00}　勝利　　完勝　　完敗　　得点　　失点",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000E40",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000e40",
+  "addr": "0x800cae40",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x006ce4",
+    "lo_off": "0x006ce8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:00}　{str}　{str}　{str}　{str}　{str}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000E80",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000e80",
+  "addr": "0x800cae80",
+  "raw_len": 97,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008160",
+    "lo_off": "0x008164",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:1E}以上の試合を{hsp}もって{nl}{kata}ヤロー族{half}、{str}{hira}{full}の格闘大会{nl}{int:00}月決戦を{hsp}終了する∥{wait}{page}最終成績の発表に{hsp}続き{nl}表彰式を{hsp}執り行う{kata}ゾ∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000EE4",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000ee4",
+  "addr": "0x800caee4",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0081e4",
+    "lo_off": "0x0081e8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:1E}{str}{macro:01}＆{str}{half}、{nl}{full}おめでとう∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000EFC",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000efc",
+  "addr": "0x800caefc",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00822c",
+    "lo_off": "0x008230",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:1E}{kata}コーン＆コックルチーム{half}、{nl}{hira}{full}おめでとう∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_000F1C",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000f1c",
+  "addr": "0x800caf1c",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00854c",
+    "lo_off": "0x008550",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＤＡＴＡ￥ＹＡＲＯＴＴＬ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: DATA\\YAROTTL.BIN"
+ },
+ {
+  "id": "YAROH_000F30",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x000f30",
+  "addr": "0x800caf30",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00855c",
+    "lo_off": "0x008560",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０７Ｂ１．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M07B1.BIN"
+ },
+ {
+  "id": "YAROH_001304",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x001304",
+  "addr": "0x800cb304",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x001a5c",
+    "addr": "0x800cba5c"
+   }
+  ],
+  "jp": "鐘２",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_001348",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x001348",
+  "addr": "0x800cb348",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x001a60",
+    "addr": "0x800cba60"
+   }
+  ],
+  "jp": "謂げ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0013AC",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0013ac",
+  "addr": "0x800cb3ac",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x001a78",
+    "addr": "0x800cba78"
+   }
+  ],
+  "jp": "倨２",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0016A8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0016a8",
+  "addr": "0x800cb6a8",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x001adc",
+    "addr": "0x800cbadc"
+   }
+  ],
+  "jp": "{c10:E1}２",
+  "en": "",
+  "status": "data",
+  "notes": "fullwidth_number"
+ },
+ {
+  "id": "YAROH_001798",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x001798",
+  "addr": "0x800cb798",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x001b04",
+    "addr": "0x800cbb04"
+   }
+  ],
+  "jp": "矜＃",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0017C8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0017c8",
+  "addr": "0x800cb7c8",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x001b08",
+    "addr": "0x800cbb08"
+   }
+  ],
+  "jp": "萵＃",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0017F8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0017f8",
+  "addr": "0x800cb7f8",
+  "raw_len": 3,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x001b1c",
+    "addr": "0x800cbb1c"
+   }
+  ],
+  "jp": "鰲２",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_001C10",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x001c10",
+  "addr": "0x800cbc10",
+  "raw_len": 54,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00870c",
+    "lo_off": "0x008710",
+    "op": "addiu"
+   }
+  ],
+  "jp": "やはり{hsp}人の上に立つのが{nl}似つかわしい{hsp}器というものが{nl}人にはありますわね{half}、{kata}{full}オーホホホ{ellip}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_001C48",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x001c48",
+  "addr": "0x800cbc48",
+  "raw_len": 41,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0087b4",
+    "lo_off": "0x0087b8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ダンデライオン家{hira}では{hsp}一番以外は{nl}何の意味も{hsp}ありませんわ{ellip}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_001C74",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x001c74",
+  "addr": "0x800cbc74",
+  "raw_len": 69,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0087d0",
+    "lo_off": "0x0087d4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ダンデライオン家{hira}では{hsp}一番以外は{nl}何の意味も{hsp}ありません{ellip}{wait}{page}私は{hsp}[82][51]位でも{nl}本当は{hsp}嬉しいのですけどね{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_001CBC",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x001cbc",
+  "addr": "0x800cbcbc",
+  "raw_len": 98,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0087e8",
+    "lo_off": "0x0087ec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私という{hsp}決定的な{nl}{kata}ハンデ{hira}があっての{hsp}[82][51]位ですから{nl}誇りに{hsp}思ってくださいまし■{wait}{page}でも次は{hsp}王家と{kata}ダンデライオン家{hira}の{nl}名に懸けて{hsp}優勝をねらいましょう{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_001D20",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x001d20",
+  "addr": "0x800cbd20",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008824",
+    "lo_off": "0x008828",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:00}{ellip}{nl}今は{hsp}何も申し上げることは{nl}ございませんわ{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_001D40",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x001d40",
+  "addr": "0x800cbd40",
+  "raw_len": 96,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0088b4",
+    "lo_off": "0x0088b8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "敗者の{hsp}心のありようとは{nl}こんなものでしたのね{nl}外の世界は{hsp}知らないことばかり{ellip}{wait}{page}{prince}{macro:00}{half}、{nl}本日{full}は貴重な経験を{hsp}させていただき{nl}誠に{hsp}ありがとうございました{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_001DA4",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x001da4",
+  "addr": "0x800cbda4",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0088cc",
+    "lo_off": "0x0088d0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私のために{hsp}{kata}ビリ{hira}になってしまって{nl}申し訳ありませんわ{nl}{kata}オーホホホホホホホ{ellip}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_001DD4",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x001dd4",
+  "addr": "0x800cbdd4",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008900",
+    "lo_off": "0x008904",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＹがＡでぜぐごＬどぱでぐず！　％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: YaAniceLounch! %d\n"
+ },
+ {
+  "id": "YAROH_001DFC",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x001dfc",
+  "addr": "0x800cbdfc",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00899c",
+    "lo_off": "0x0089a0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "優勝ですよ{half}、{prince}{macro:00}!{nl}優勝{full}って{hsp}凄いことなんですよ{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_001E20",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x001e20",
+  "addr": "0x800cbe20",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0089b4",
+    "lo_off": "0x0089b8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私{half}、一生{full}の思い出ができました{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_001E38",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x001e38",
+  "addr": "0x800cbe38",
+  "raw_len": 41,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0089f0",
+    "lo_off": "0x0089f4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:00}{half}、{nl}毎日 {full}いっぱい努力すれば{nl}いつか{hsp}優勝できますから{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_001E64",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x001e64",
+  "addr": "0x800cbe64",
+  "raw_len": 48,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008a2c",
+    "lo_off": "0x008a30",
+    "op": "addiu"
+   }
+  ],
+  "jp": "三等賞なんですから{nl}もっと胸を{hsp}張ってください{nl}ほら{half}、{full}みんなに手を振って{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_001E98",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x001e98",
+  "addr": "0x800cbe98",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008a68",
+    "lo_off": "0x008a6c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私のために{hsp}こんな成績に{nl}なってしまって{nl}申し訳ありませんでした{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_001EC0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x001ec0",
+  "addr": "0x800cbec0",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008a9c",
+    "lo_off": "0x008aa0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＹがＦごででＬどぱでぐず！　％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: YaFennLounch! %d\n"
+ },
+ {
+  "id": "YAROH_001F28",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x001f28",
+  "addr": "0x800cbf28",
+  "raw_len": 58,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008b8c",
+    "lo_off": "0x008b90",
+    "op": "addiu"
+   }
+  ],
+  "jp": "素晴らしいわ{half}、{prince}{macro:01}■{nl}私{full}が{hsp}捜し求めていたのは{nl}あなたのような{ellip}{wait}{page}健康な実験体よ∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_001F64",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x001f64",
+  "addr": "0x800cbf64",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008ba4",
+    "lo_off": "0x008ba8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "この競技会には{hsp}薬物検査がなくて{nl}{kata}ホント{hsp}良{hira}かったわね{half}、{nl}{prince}{macro:01}、{kata}{full}ムフフフ{ellip}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_001F9C",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x001f9c",
+  "addr": "0x800cbf9c",
+  "raw_len": 53,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008be0",
+    "lo_off": "0x008be4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私の{kata}ミス{hira}ね{ellip}{wait}{page}この結果が{hsp}わかっていたら{nl}優勝{kata}チーム{hira}に{nl}一服{hsp}盛っておいたのに{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_001FD4",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x001fd4",
+  "addr": "0x800cbfd4",
+  "raw_len": 48,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008c1c",
+    "lo_off": "0x008c20",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:01}{half}、{nl}次{full}の大会までに{hsp}{kata}イイ{hira}お薬を{nl}用意しておきますわ{half}、{kata}{full}ムフフフ{ellip}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002008",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002008",
+  "addr": "0x800cc008",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008c58",
+    "lo_off": "0x008c5c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "名誉挽回のために{nl}私の実験台に{hsp}なるのは{nl}いかがかしら{half}?{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002030",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002030",
+  "addr": "0x800cc030",
+  "raw_len": 18,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008c8c",
+    "lo_off": "0x008c90",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＹがＣずがづどＬどぱでぐず！　％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: YaChamoLounch! %d\n"
+ },
+ {
+  "id": "YAROH_0020DC",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0020dc",
+  "addr": "0x800cc0dc",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008d7c",
+    "lo_off": "0x008d80",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}パンパカパ[7E][7E]ン{half}!{nl}{prince}{macro:01}、{full}サフランペア{nl}優勝{hira}おめでとう∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002104",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002104",
+  "addr": "0x800cc104",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008d94",
+    "lo_off": "0x008d98",
+    "op": "addiu"
+   }
+  ],
+  "jp": "も{kata}ッ{hsp}サイコォ[7E]∥{nl}{prince}{macro:01}{half}、{full}エラ[7E]イ■{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002120",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002120",
+  "addr": "0x800cc120",
+  "raw_len": 50,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008e24",
+    "lo_off": "0x008e28",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}エイ{half}! {full}エイ{half}! {full}オウ{half}!{nl}{prince}{macro:01}、{nl}次{hira}{full}は{kata}ドーン{hira}と優勝を{hsp}ねらお{kata}ッ{hira}ね{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002154",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002154",
+  "addr": "0x800cc154",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008e3c",
+    "lo_off": "0x008e40",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:01}{half}、{nl}{full}お願いが{hsp}あるんだけど{nl}もしも王様に{hsp}なったら{kata}サ{ellip}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_00217C",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x00217c",
+  "addr": "0x800cc17c",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008e54",
+    "lo_off": "0x008e58",
+    "op": "addiu"
+   }
+  ],
+  "jp": "二等賞の人が{hsp}表彰台の{nl}一番上に{hsp}立つように{nl}{kata}ルール{hsp}変更{hira}しようよね{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0021B4",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0021b4",
+  "addr": "0x800cc1b4",
+  "raw_len": 50,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008e90",
+    "lo_off": "0x008e94",
+    "op": "addiu"
+   }
+  ],
+  "jp": "三等賞か{ellip}{hsp}なんだかなあ{ellip}{nl}{kata}イマイチ{hira}ぃみたいな{ellip}{nl}私の錯覚だったら{hsp}いいんだけどね{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0021E8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0021e8",
+  "addr": "0x800cc1e8",
+  "raw_len": 45,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008f20",
+    "lo_off": "0x008f24",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私たちってば{hsp}超{kata}ダサダサ{hira}だよね{nl}穴を掘ってでも{hsp}入りたい{nl}{ellip}って感じ{kata}ィ{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002218",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002218",
+  "addr": "0x800cc218",
+  "raw_len": 28,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008f38",
+    "lo_off": "0x008f3c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:01}{half}、折{full}り入って{nl}お願いが{hsp}あるのですが{ellip}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002238",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002238",
+  "addr": "0x800cc238",
+  "raw_len": 61,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008f50",
+    "lo_off": "0x008f54",
+    "op": "addiu"
+   }
+  ],
+  "jp": "この大会のほとぼりが{hsp}さめるまでは{nl}私を誘いに{hsp}来ないでくださいね{nl}関係あると思われるの{hsp}{kata}イヤ{hira}だから{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002278",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002278",
+  "addr": "0x800cc278",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x008f84",
+    "lo_off": "0x008f88",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＹがＳぱざざＬどぱでぐず！　％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: YaSuffLounch! %d\n"
+ },
+ {
+  "id": "YAROH_0022A0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0022a0",
+  "addr": "0x800cc2a0",
+  "raw_len": 54,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009020",
+    "lo_off": "0x009024",
+    "op": "addiu"
+   }
+  ],
+  "jp": "おめでとうございます{half}!{wait}{page}{prince}{macro:00}{full}の優勝を{nl}微力ながら{hsp}お手伝いできて{nl}光栄でございます{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0022D8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0022d8",
+  "addr": "0x800cc2d8",
+  "raw_len": 99,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00905c",
+    "lo_off": "0x009060",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:00}{half}、{nl}私{full}の力が{hsp}足りないばかりに{nl}優勝を逃し{half}、{full}お恥ずかしい限りです{wait}{page}もう一度{hsp}機会が与えられましたら{nl}この命{half}、打{full}ち捨てて{nl}お役に立ってみせます{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_00233C",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x00233c",
+  "addr": "0x800cc33c",
+  "raw_len": 71,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009098",
+    "lo_off": "0x00909c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "[82][52]位くらいが{hsp}ちょうどいいのです{wait}{page}ここなら人様に{hsp}さげすまれることも{nl}うらやましがられることも{nl}恨まれることも{hsp}ありませんから{ellip}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002384",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002384",
+  "addr": "0x800cc384",
+  "raw_len": 60,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0090d4",
+    "lo_off": "0x0090d8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私がついていながら{hsp}最下位とは{nl}騎士{kata}ゴールデンロッド家{hira}の名折れ{ellip}{nl}死んでしまいとう{hsp}ございます{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0023C4",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0023c4",
+  "addr": "0x800cc3c4",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009108",
+    "lo_off": "0x00910c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＹがＣがぶがＬどぱでぐず！　％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: YaCaraLounch! %d\n"
+ },
+ {
+  "id": "YAROH_0024C0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0024c0",
+  "addr": "0x800cc4c0",
+  "raw_len": 102,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009210",
+    "lo_off": "0x009214",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ねぇねぇ{hsp}{kata}ジョン君{half}、{nl}私{hira}{full}たちの{kata}チーム{hira}が{hsp}優勝したのよ{half}!{nl}{prince}{macro:00}{full}も{hsp}やるわね{wait}{page}でも{hsp}何と言っても{nl}{kata}ジョン君{hira}の{hsp}活躍のおかげよ{half}!{nl}{full}ありがとう{half}、{kata}{full}ジョン君{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002538",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002538",
+  "addr": "0x800cc538",
+  "raw_len": 103,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0092b8",
+    "lo_off": "0x0092bc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あの{kata}ォ{ellip}{hsp}準優勝{nl}{hira}おめ{half}、{full}おめでとう{hsp}ございます{half}、{nl}{prince}{macro:00}{wait}{nl}{page}{full}ねぇねぇ{hsp}{kata}ジョン君{ellip}{wait}{nl}{page}{prince}{macro:00}{hira}が{nl}私たちの足を{hsp}引っ張らなきゃ{nl}{kata}ゼッタイ優勝{hira}できてたのに{hsp}残念ね{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0025A0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0025a0",
+  "addr": "0x800cc5a0",
+  "raw_len": 80,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00939c",
+    "lo_off": "0x0093a0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}∥{wait}{page}「うすのろの{hsp}{kata}フタケ野郎{half}!{wait}{page}{full}　後{hira}で{hsp}たっぷりお仕置きを{nl}　してあげるから{nl}　楽しみに{hsp}しておきな∥」{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0025F4",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0025f4",
+  "addr": "0x800cc5f4",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0093d0",
+    "lo_off": "0x0093d4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＹがＤぜぢＬどぱでぐず！　％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: YaDilLounch! %d\n"
+ },
+ {
+  "id": "YAROH_0026E0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0026e0",
+  "addr": "0x800cc6e0",
+  "raw_len": 67,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009478",
+    "lo_off": "0x00947c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "まさか{hsp}優勝しちゃうなんて∥{wait}{page}{prince}{macro:00}{half}、{nl}私{full}を{kata}パートナー{hira}に{hsp}選んでくださって{nl}本当に{hsp}ありがとうございます■{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002724",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002724",
+  "addr": "0x800cc724",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009500",
+    "lo_off": "0x009504",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{nl}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}■　{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002744",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002744",
+  "addr": "0x800cc744",
+  "raw_len": 74,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00951c",
+    "lo_off": "0x009520",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x00961c",
+    "lo_off": "0x009620",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}美しい字で{hsp}こう書かれていた{wait}{page}お察しくださいませ{half}。{nl}今{full}の気持ちは{hsp}こんな感じです{half}。{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002790",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002790",
+  "addr": "0x800cc790",
+  "raw_len": 59,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00954c",
+    "lo_off": "0x009550",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}美しい字で{hsp}こう書かれていた{wait}{page}{prince}{macro:00}{half}、{nl}{full}おめでとうございます{half}。{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0027CC",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0027cc",
+  "addr": "0x800cc7cc",
+  "raw_len": 42,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009594",
+    "lo_off": "0x009598",
+    "op": "addiu"
+   }
+  ],
+  "jp": "惜しかったですね{nl}でも{half} {prince}{macro:00}{full}なら{nl}次はきっと{hsp}優勝できると思います{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0027F8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0027f8",
+  "addr": "0x800cc7f8",
+  "raw_len": 66,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009650",
+    "lo_off": "0x009654",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}美しい字で{hsp}こう書かれていた{wait}{page}{prince}{macro:00}{half}、{nl}準優勝 {full}おめでとうございます{half}。{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_00283C",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x00283c",
+  "addr": "0x800cc83c",
+  "raw_len": 66,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009668",
+    "lo_off": "0x00966c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}美しい字で{hsp}こう書かれていた{wait}{page}{prince}{macro:00}{half}、{nl}次{full}は優勝を{hsp}ねらいましょうね{half}。{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002880",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002880",
+  "addr": "0x800cc880",
+  "raw_len": 42,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0096b0",
+    "lo_off": "0x0096b4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:00}{half}、{nl}{full}とりあえず{hsp}入賞できたのですから{nl}よし{half}! {full}としときましょうね{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0028AC",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0028ac",
+  "addr": "0x800cc8ac",
+  "raw_len": 88,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0096cc",
+    "lo_off": "0x0096d0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}美しい字で{hsp}こう書かれていた{wait}{page}{prince}{macro:00}{half}、{nl}３位入賞 {full}おめでとうございます{half}。{nl}次{full}は{hsp}もっと頑張りましょう{half}。{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002908",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002908",
+  "addr": "0x800cc908",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009714",
+    "lo_off": "0x009718",
+    "op": "addiu"
+   }
+  ],
+  "jp": "今の{hsp}この気持ち{half}、{nl}{full}とても言葉で{hsp}表せませんから{ellip}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_00292C",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x00292c",
+  "addr": "0x800cc92c",
+  "raw_len": 73,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00978c",
+    "lo_off": "0x009790",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}美しい字で{hsp}こう書かれていた{wait}{page}お察しくださいませ{half}。今{full}の気持ちは{hsp}こんな感じです{half}。{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002978",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002978",
+  "addr": "0x800cc978",
+  "raw_len": 65,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0097dc",
+    "lo_off": "0x0097e0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}ていねいに{hsp}こう書かれていた{wait}{page}お役に{hsp}立てなくて{nl}申し訳ありませんでした{half}。{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0029BC",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0029bc",
+  "addr": "0x800cc9bc",
+  "raw_len": 17,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009810",
+    "lo_off": "0x009814",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＹがＣどぶぜＬどぱでぐず！　％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: YaCoriLounch! %d\n"
+ },
+ {
+  "id": "YAROH_0029E4",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0029e4",
+  "addr": "0x800cc9e4",
+  "raw_len": 29,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0098d0",
+    "lo_off": "0x0098d4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "一部の隙もない{hsp}たたずまい{ellip}{nl}さすが{half} {prince}{macro:00}■{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002A04",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002a04",
+  "addr": "0x800cca04",
+  "raw_len": 39,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0098e8",
+    "lo_off": "0x0098ec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "生まれて初めて{nl}自分を{hsp}ほめてあげたい{half}、{nl}{full}そんな気分です{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002A2C",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002a2c",
+  "addr": "0x800cca2c",
+  "raw_len": 47,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009924",
+    "lo_off": "0x009928",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私が{hsp}ついていながら{nl}最後の詰めを{hsp}見誤るとは{nl}一生の不覚に{hsp}ございます{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002A5C",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002a5c",
+  "addr": "0x800cca5c",
+  "raw_len": 69,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009960",
+    "lo_off": "0x009964",
+    "op": "addiu"
+   }
+  ],
+  "jp": "無念で{hsp}ございます{ellip}{wait}{page}次回は必ず{half} {prince}{macro:00}{full}を{nl}この{kata}クミン{half}、表彰台{hira}{full}のてっぺんまで{nl}昇らせて{hsp}ご覧にいれます{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002AA4",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002aa4",
+  "addr": "0x800ccaa4",
+  "raw_len": 64,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00999c",
+    "lo_off": "0x0099a0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私がついていながらの{hsp}ていたらく{nl}無念に{hsp}ございます{ellip}{wait}{page}このうえは{hsp}腹{half}、{full}かっさばいて{nl}お詫びいたします{kata}ッ∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002AE8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002ae8",
+  "addr": "0x800ccae8",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0099b4",
+    "lo_off": "0x0099b8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{ellip}なんちゃって{half}、{kata}{full}ウソ∥{nl}{hira}で{hsp}ございます{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002B04",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002b04",
+  "addr": "0x800ccb04",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0099e8",
+    "lo_off": "0x0099ec",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＹがＫぱづＬどぱでぐず！　％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: YaKumLounch! %d\n"
+ },
+ {
+  "id": "YAROH_002B30",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002b30",
+  "addr": "0x800ccb30",
+  "raw_len": 73,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009a84",
+    "lo_off": "0x009a88",
+    "op": "addiu"
+   }
+  ],
+  "jp": "優勝って{hsp}いいわね{wait}{page}人の上になるのも{hsp}気持ちいいし{nl}後ろから{hsp}{kata}プレッシャー{hira}をかけられる格好になるのも{hsp}興奮するわ■{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002B7C",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002b7c",
+  "addr": "0x800ccb7c",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009ae4",
+    "lo_off": "0x009ae8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "もうちょっとで{nl}絶頂まで{hsp}{kata}イケ{hira}たのに{ellip}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002B98",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002b98",
+  "addr": "0x800ccb98",
+  "raw_len": 25,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009afc",
+    "lo_off": "0x009b00",
+    "op": "addiu"
+   }
+  ],
+  "jp": "こんどは最後まで{hsp}連れてってね{nl}{prince}{macro:00}■{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002BB4",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002bb4",
+  "addr": "0x800ccbb4",
+  "raw_len": 39,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009b14",
+    "lo_off": "0x009b18",
+    "op": "addiu"
+   }
+  ],
+  "jp": "もう少しだけ{hsp}頑張れば{nl}素敵な男の子に{hsp}なれるわよ{nl}{prince}{macro:00}■{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002BDC",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002bdc",
+  "addr": "0x800ccbdc",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009b50",
+    "lo_off": "0x009b54",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ま{kata}ッ{hsp}三位{hira}あたりが{nl}奥ゆかしくて{hsp}美しい{kata}ポジション{hira}ね{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002C00",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002c00",
+  "addr": "0x800ccc00",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009b8c",
+    "lo_off": "0x009b90",
+    "op": "addiu"
+   }
+  ],
+  "jp": "汗をかいて{hsp}歯を食いしばって{nl}大きな声を上げて{ellip}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002C20",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002c20",
+  "addr": "0x800ccc20",
+  "raw_len": 41,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009b9c",
+    "lo_off": "0x009ba0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "みっともない{kata}コト{hira}を{nl}いっぱいした{hsp}ふたりだけが{nl}上まで{hsp}昇っていけるのよ{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002C4C",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002c4c",
+  "addr": "0x800ccc4c",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009bd0",
+    "lo_off": "0x009bd4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＹがＲどべＬどぱでぐず！　％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: YaRosLounch! %d\n"
+ },
+ {
+  "id": "YAROH_002C74",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002c74",
+  "addr": "0x800ccc74",
+  "raw_len": 64,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009c6c",
+    "lo_off": "0x009c70",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ありがとう{half}、{prince}{macro:00}∥{nl}{full}これで明日から{hsp}優勝記念{kata}セール∥{nl}店{hira}の売上{kata}アップ{hira}は{hsp}間違いなし∥{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002CB8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002cb8",
+  "addr": "0x800cccb8",
+  "raw_len": 42,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009c84",
+    "lo_off": "0x009c88",
+    "op": "addiu"
+   }
+  ],
+  "jp": "でも苦労して{hsp}優勝したわりには{nl}賞品は{hsp}意外と{kata}ショボイ{hira}よね{half}?{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002CE4",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002ce4",
+  "addr": "0x800ccce4",
+  "raw_len": 56,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009cc0",
+    "lo_off": "0x009cc4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "優勝できなくて{hsp}よかったよ{half}!{nl}{full}この年で{hsp}目標を失っちゃ{nl}ろくな大人に{hsp}なれやしないもん{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002D20",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002d20",
+  "addr": "0x800ccd20",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009cfc",
+    "lo_off": "0x009d00",
+    "op": "addiu"
+   }
+  ],
+  "jp": "人間{half}、欲{full}をかいたら{hsp}おしまいだ{nl}上を向いたら{hsp}{kata}キリ{hira}がない{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002D48",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002d48",
+  "addr": "0x800ccd48",
+  "raw_len": 57,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009d14",
+    "lo_off": "0x009d18",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お天道様の{hsp}当たるところで{nl}平々凡々に{hsp}生きてくだけなら{nl}三番くらいが{hsp}ちょうどいいんだよ{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002D84",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002d84",
+  "addr": "0x800ccd84",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009d50",
+    "lo_off": "0x009d54",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ビリ{hira}ね{half}! {full}けっこうじゃない{half}!{nl}後{full}がないってのが{hsp}いいね{kata}ェ{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002DAC",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002dac",
+  "addr": "0x800ccdac",
+  "raw_len": 55,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009d68",
+    "lo_off": "0x009d6c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "這い上がった分{hsp}全部が{nl}自分の力だって{hsp}自慢できるよ{nl}あたしゃ{hsp}{kata}ファイト{hira}がわくね{kata}ェ{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002DE4",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002de4",
+  "addr": "0x800ccde4",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009d9c",
+    "lo_off": "0x009da0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＹがＧぜでＬどぱでぐず！　％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: YaGinLounch! %d\n"
+ },
+ {
+  "id": "YAROH_002E10",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002e10",
+  "addr": "0x800cce10",
+  "raw_len": 13,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009e5c",
+    "lo_off": "0x009e60",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さすがだね{half}、{prince}{macro:01}■{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002E20",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002e20",
+  "addr": "0x800cce20",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009e74",
+    "lo_off": "0x009e78",
+    "op": "addiu"
+   }
+  ],
+  "jp": "表彰台の{hsp}一番上って{nl}なんか{hsp}照れくさいね{ellip}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002E40",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002e40",
+  "addr": "0x800cce40",
+  "raw_len": 39,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009eb0",
+    "lo_off": "0x009eb4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:01}{half}、{nl}次{full}は{hsp}優勝だね{half}!{nl}{kata}{full}ボク{hira}たちなら{hsp}できるよね{half}!?{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002E68",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002e68",
+  "addr": "0x800cce68",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009eec",
+    "lo_off": "0x009ef0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:01}{half}、{nl}三等賞{full}じゃ{nl}大きな顔{hsp}できないよねぇ{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002E88",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002e88",
+  "addr": "0x800cce88",
+  "raw_len": 37,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009f28",
+    "lo_off": "0x009f2c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ビリ{hira}かあ{ellip}{nl}{kata}ミジメ{hira}だよね{half}、{full}ちょっと{half}?{wait}{page}{ellip}{ellip}{ellip}{full}かなり{half}?{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002EB0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002eb0",
+  "addr": "0x800cceb0",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x009f5c",
+    "lo_off": "0x009f60",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＹがＣずぜＬどぱでぐず！　％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: YaChiLounch! %d\n"
+ },
+ {
+  "id": "YAROH_002EDC",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002edc",
+  "addr": "0x800ccedc",
+  "raw_len": 75,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00a018",
+    "lo_off": "0x00a01c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ま{kata}ッ{hsp}最強タッグコンビ{hira}の{nl}俺たちが{hsp}優勝するのは{nl}当然なんだけどよ{ellip}{wait}{page}やっぱ嬉しい{kata}ゼ{half}、{hira}{full}この野郎∥{nl}{kata}ガハハハハ{ellip}{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002F28",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002f28",
+  "addr": "0x800ccf28",
+  "raw_len": 52,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00a048",
+    "lo_off": "0x00a04c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ま{kata}ッ{hsp}最強タッグコンビ{hira}が{nl}優勝するのは{hsp}当たり前だもんなあ{nl}嬉しくも{hsp}何ともねぇや{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002F60",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002f60",
+  "addr": "0x800ccf60",
+  "raw_len": 98,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00a140",
+    "lo_off": "0x00a144",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}チェッ{ellip}{hsp}最強タッグコンビ{hira}の{nl}俺たちが{hsp}[82][51]番かよ{ellip}{wait}{page}ま{kata}ッ{hsp}終{hira}わっちまった{kata}コト{hira}を{nl}{kata}クヨクヨ{hira}しても{hsp}仕方ねぇや{nl}次だ{half}、次! 次{full}こそ優勝をねらう{kata}ゾ{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002FC4",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002fc4",
+  "addr": "0x800ccfc4",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00a158",
+    "lo_off": "0x00a15c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お姉ちゃんとなら{nl}余裕で{hsp}優勝できてたね{ellip}{nl}ごめんね{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_002FE8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x002fe8",
+  "addr": "0x800ccfe8",
+  "raw_len": 49,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00a1c4",
+    "lo_off": "0x00a1c8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "実力ＮＯ{half}.１{full}の俺を{nl}{kata}パートナー{hira}にしながら{hsp}[82][52]着じゃ{nl}{kata}シャレ{hira}に{hsp}なんねぇぞ{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_00301C",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x00301c",
+  "addr": "0x800cd01c",
+  "raw_len": 68,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00a1dc",
+    "lo_off": "0x00a1e0",
+    "op": "addiu"
+   }
+  ],
+  "jp": "運動音痴の{hsp}私と{kata}ペア{hira}を組んで{nl}[82][52]位なんだから{hsp}上出来ですよね{half}、{nl}{full}でも{ellip}{wait}{page}ま{kata}ッ{hsp}{hira}いいか{ellip}{nl}いいや{half}!{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_003064",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x003064",
+  "addr": "0x800cd064",
+  "raw_len": 53,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00a248",
+    "lo_off": "0x00a24c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{wait}{page}{prince}{macro:01}{half}、悪{full}いけどよ{ellip}{nl}次は{hsp}組む相手を{nl}変えさせてもらうわ{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_00309C",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x00309c",
+  "addr": "0x800cd09c",
+  "raw_len": 33,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00a260",
+    "lo_off": "0x00a264",
+    "op": "addiu"
+   }
+  ],
+  "jp": "私{half}、自分{full}の気持ちに{nl}自信が{hsp}持てなくなりそう{wait}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0030C0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0030c0",
+  "addr": "0x800cd0c0",
+  "raw_len": 16,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00a294",
+    "lo_off": "0x00a298",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＹがＭがぶＬどぱでぐず！　％げ{page}",
+  "en": "",
+  "status": "data",
+  "notes": "ascii_format: YaMarLounch! %d\n"
+ },
+ {
+  "id": "YAROH_0030E8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0030e8",
+  "addr": "0x800cd0e8",
+  "raw_len": 19,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00a338",
+    "lo_off": "0x00a33c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＶＩＳＵＡＬ￥ＭＡＲ＿Ｃ１＿Ｄ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: VISUAL\\MAR_C1_D.BIN"
+ },
+ {
+  "id": "YAROH_0030FC",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0030fc",
+  "addr": "0x800cd0fc",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00a998",
+    "lo_off": "0x00a99c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｈ２．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06H2.BIN"
+ },
+ {
+  "id": "YAROH_00310C",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x00310c",
+  "addr": "0x800cd10c",
+  "raw_len": 41,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00a9c0",
+    "lo_off": "0x00a9c4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "やったあ{half}!{nl}{full}やっぱり{hsp}私と{macro:00}の{nl}{kata}タッグコンビ{hira}って{hsp}最強でしたね{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_003138",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x003138",
+  "addr": "0x800cd138",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00a9d4",
+    "lo_off": "0x00a9d8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ふぅ{ellip}{nl}本当に{hsp}優勝しちゃった{ellip}{nl}優勝{ellip}{hsp}しちゃったね{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_00315C",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x00315c",
+  "addr": "0x800cd15c",
+  "raw_len": 9,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00a9f0",
+    "lo_off": "0x00a9f4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さよならだね{ellip}{ellip}{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_003168",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x003168",
+  "addr": "0x800cd168",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00aa00",
+    "lo_off": "0x00aa04",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０８Ｂ．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M08B.BIN"
+ },
+ {
+  "id": "YAROH_003178",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x003178",
+  "addr": "0x800cd178",
+  "raw_len": 46,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00aa14",
+    "lo_off": "0x00aa18",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ねぇ{half}、{prince}{macro:00}{nl}{full}お別れの前に{hsp}聞いておきたいことが{nl}あるんですけど{ellip}{hsp}いいかしら{half}?",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0031A8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0031a8",
+  "addr": "0x800cd1a8",
+  "raw_len": 32,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00aa28",
+    "lo_off": "0x00aa2c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "お姉ちゃんと{hsp}私と{nl}{kata}ホント{hira}は{hsp}どっちが好きですか{half}?{nl}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0031CC",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0031cc",
+  "addr": "0x800cd1cc",
+  "raw_len": 27,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00aa80",
+    "lo_off": "0x00aa84",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{page}{delay:00}{choice}{kata}マレイン{nl}{choice}ミノネット{nl}{choice}二人{hira}とも■",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0031E8",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0031e8",
+  "addr": "0x800cd1e8",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00aac4",
+    "lo_off": "0x00aac8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ありがと{ellip}{nl}{prince}{macro:00}{half}、{nl}{full}もう何も思い残すことは{hsp}ないわ",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_003208",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x003208",
+  "addr": "0x800cd208",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00aad8",
+    "lo_off": "0x00aadc",
+    "op": "addiu"
+   }
+  ],
+  "jp": "どうか{hsp}私の分まで{nl}お姉ちゃんの{kata}コト{half}、大切{hira}{full}にしてね",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_00322C",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x00322c",
+  "addr": "0x800cd22c",
+  "raw_len": 42,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00aaf4",
+    "lo_off": "0x00aaf8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さっ{half}!{nl}私{full}の気が{hsp}変わらないうちに{nl}{kata}マレイン{hira}を{hsp}目覚めさせてあげて",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_003258",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x003258",
+  "addr": "0x800cd258",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00ad08",
+    "lo_off": "0x00ad0c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ＳＯＵＮＤ￥Ｍ０６Ｈ１．ＢＩＮ",
+  "en": "",
+  "status": "data",
+  "notes": "id_or_path: SOUND\\M06H1.BIN"
+ },
+ {
+  "id": "YAROH_003268",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x003268",
+  "addr": "0x800cd268",
+  "raw_len": 8,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00ad38",
+    "lo_off": "0x00ad3c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "うおおおおお{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_003274",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x003274",
+  "addr": "0x800cd274",
+  "raw_len": 24,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00ad4c",
+    "lo_off": "0x00ad50",
+    "op": "addiu"
+   }
+  ],
+  "jp": "な{half}、何{full}すんだよ{half}、{full}この{kata}ヘンタイ{macro:01}{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_003290",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x003290",
+  "addr": "0x800cd290",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00ad8c",
+    "lo_off": "0x00ad90",
+    "op": "addiu"
+   }
+  ],
+  "jp": "やめろおお{half}! {kata}{full}スケベ{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0032A0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0032a0",
+  "addr": "0x800cd2a0",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00ae08",
+    "lo_off": "0x00ae0c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "やめろって{hsp}言ってんのに{half}!",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0032B0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0032b0",
+  "addr": "0x800cd2b0",
+  "raw_len": 12,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00ae88",
+    "lo_off": "0x00ae8c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "やめて{half}! {full}やめてよ{ellip}",
+  "en": "",
+  "status": "todo"
+ },
+ {
+  "id": "YAROH_0032C0",
+  "file": "MOD/YAROH.BIN",
+  "offset": "0x0032c0",
+  "addr": "0x800cd2c0",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x00afa4",
+    "lo_off": "0x00afa8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "ここじゃ{hsp}{kata}イヤ{ellip}{nl}人{hira}が{hsp}見てる{ellip}",
+  "en": "",
+  "status": "todo"
+ }
+]
