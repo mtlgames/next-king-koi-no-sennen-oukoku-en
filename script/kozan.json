@@ -1230,7 +1230,7 @@
    }
   ],
   "jp": "壷の中は{half}、狭{full}くてな{ellip}{nl}暗いんだ{ellip}{nl}三百年は{hsp}長かった{kata}ゼ{ellip}",
-  "en": "It's cramped inside a jar… and dark… Three hundred years was a long time…",
+  "en": "It's cramped inside that jar… and dark… Three hundred years was a long time…",
   "status": "todo"
  },
  {
@@ -1350,7 +1350,7 @@
    }
   ],
   "jp": "こんな{kata}マズ{hira}そうな{hsp}人間のために{nl}そんないい{kata}ニオイ{hira}を{hsp}不用意に{nl}出すなんて{hsp}おまえらしくない{kata}ゼ",
-  "en": "Lettin' off such a tasty smell, all careless, for the sake of a foul-tastin' human like this… That ain't like you.",
+  "en": "Givin' off such a tasty smell, all careless, for the sake of a foul-tastin' human like this… That ain't like you.",
   "status": "todo"
  },
  {
@@ -1470,7 +1470,7 @@
    }
   ],
   "jp": "なーんて{hsp}言って欲しかったのかい？{nl}あははは{ellip}{hsp}笑わせないでよ！{nl}{kata}マンダー坊{hira}や！",
-  "en": "…Is that what you were hoping I'd say? Ahahaha… Don't make me laugh, Mander, little boy!",
+  "en": "…Is that what you were hoping I'd say? Ahahaha… Don't make me laugh, Mander, you little boy!",
   "status": "todo"
  },
  {
@@ -1550,7 +1550,7 @@
    }
   ],
   "jp": "{kata}サボリー鉱山{hira}に{ellip}{nl}{kata}マンダー{hira}の死体が{hsp}あるから{ellip}",
-  "en": "Tell her Mander's corpse… is lyin' in the Savory Mine…",
+  "en": "Tell her Mander's corpse… is lyin' in Savory Mine…",
   "status": "todo"
  },
  {
@@ -1812,7 +1812,7 @@
    }
   ],
   "jp": "愛した男の前で{hsp}醜い姿をさらして{nl}これから先{half}、{full}どう生きる？",
-  "en": "You've shown your ugly self in front of the man you loved. How ya gonna live from here on?",
+  "en": "You've shown your ugly self in front of the man you love. How ya gonna live from here on?",
   "status": "todo"
  },
  {
@@ -1913,7 +1913,7 @@
    }
   ],
   "jp": "私{half}、昔{full}から{hsp}頭に血が昇ると{half}、{nl}{full}わけがわかんなく{hsp}なっちゃって{nl}いつも{hsp}後悔ばっかりして{ellip}",
-  "en": "I've always been this way. When the blood rushes to my head, I lose all track of myself, and then I always regret it…",
+  "en": "I've always been this way. When the blood rushes to my head, I stop thinking straight, and I always regret it…",
   "status": "todo"
  },
  {

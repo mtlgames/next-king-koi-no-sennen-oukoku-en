@@ -65,9 +65,11 @@ def stage(files, name):
 
 def build(name=NAME, texts=None):
     import insert  # needs the unpacked tree
+    import movie
     check_rom.check()
     unpack()
     files, log = insert.build_files(insert.english() if texts is None else texts)
+    files |= movie.files()
     (ROOT / "build").mkdir(exist_ok=True)
     with open(ROOT / f"build/{name}.writes.txt", "w", encoding="utf-8", newline="\n") as f:
         f.writelines(f"{rel}\t{off:X}\t{old.hex()}\t{new.hex()}\t{by}\n" for rel, off, old, new, by in log)

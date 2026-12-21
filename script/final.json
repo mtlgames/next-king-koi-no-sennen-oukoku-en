@@ -199,7 +199,7 @@
    }
   ],
   "jp": "前の投票では{hsp}評価しなかった{nl}{macro:01}たちの{hsp}違う面を{nl}なるべく{hsp}見てやってくれ！",
-  "en": "Do try your best to look at the sides of the princes you didn't give them credit for in the last vote!",
+  "en": "Do try your best to look at the sides of the princes you overlooked in the last vote!",
   "status": "todo"
  },
  {
@@ -540,7 +540,7 @@
    }
   ],
   "jp": "若者は{half}、{kata}{full}チャレンジスピリット{hira}じゃ！",
-  "en": "Youth is all about the challenge spirit!",
+  "en": "Youth is all about the spirit of challenge!",
   "status": "todo"
  },
  {
@@ -1242,7 +1242,7 @@
    }
   ],
   "jp": "わしも{hsp}ちょびっと期待しておるぞ！{nl}この国の未来は{half}、{full}おまえ次第じゃ！{nl}さーて{half}、{full}お楽しみは{half}、{full}これからじゃ！",
-  "en": "I'm expecting a teensy bit of you too! This country's future is up to you! Now then, the real fun starts here!",
+  "en": "I'm expecting a teensy bit from you too! This country's future is up to you! Now then, the fun starts here!",
   "status": "todo"
  },
  {
@@ -1762,7 +1762,7 @@
    }
   ],
   "jp": "しかし{hsp}私の命を捧げて{nl}悔いのない方は{hsp}残念ですが{nl}見つかりませんでした{ellip}",
-  "en": "Yet, to my regret, I have found no one for whom I could lay down my life without remorse…",
+  "en": "Yet, sad to say, I have found no one for whom I could lay down my life without regret…",
   "status": "todo"
  },
  {
@@ -1882,7 +1882,7 @@
    }
   ],
   "jp": "{prince}{macro:00}を{nl}次の王様に{hsp}推薦いたします{half}。{nl}{full}　　　{kata}コリアンダー{half}・{full}ウォータークレス{wait}",
-  "en": "I recommend Prince {prince} to be our next king.{wait}{page}Coriander Watercress{wait}",
+  "en": "I recommend Prince {prince}{nl}to be our next king.{nl}Coriander Watercress{wait}",
   "status": "todo"
  },
  {
@@ -1922,7 +1922,7 @@
    }
   ],
   "jp": "保留いたします{half}。{nl}{nl}{full}　　　{kata}コリアンダー{half}・{full}ウォータークレス{wait}",
-  "en": "I abstain.{wait}{page}Coriander Watercress{wait}",
+  "en": "I abstain.{nl}{nl}Coriander Watercress{wait}",
   "status": "todo"
  },
  {
@@ -2022,7 +2022,7 @@
    }
   ],
   "jp": "何者にも負けない強さを{hsp}もちながら{nl}それを{hsp}いたずらに{nl}誇示することもない{ellip}",
-  "en": "Um… someone with the strength to lose to nobody… but who never flaunts it for no reason…",
+  "en": "Um… someone with the strength to never lose to anybody… but who never flaunts it for no reason…",
   "status": "todo"
  },
  {
@@ -2202,7 +2202,7 @@
    }
   ],
   "jp": "引退なんて{hsp}お考えにならず{nl}末長く{hsp}私たちの王様でいてください{nl}{ellip}という{kata}コト{hira}なので",
-  "en": "Please don't even think of retiring, and stay our king for ever and ever! …So, well, that means…",
+  "en": "Please don't even think of retiring, and stay our king forever and ever! …So, well, that means…",
   "status": "todo"
  },
  {
@@ -2262,7 +2262,7 @@
    }
   ],
   "jp": "{kata}オレ{ellip}{hsp}{hira}じゃなくて{half}、{nl}私{full}なんかより{hsp}ずっと強い人です{nl}男はこうでなきゃ！{hsp}って思います",
-  "en": "He's way stronger than m'self… I mean, than I am! That's how a man oughta be, if ya ask me!",
+  "en": "He's way stronger than the likes o' me… I mean, than I am! That's how a man oughta be, if ya ask me!",
   "status": "todo"
  },
  {
@@ -2442,7 +2442,7 @@
    }
   ],
   "jp": "難しい{kata}コト{half}、{hira}{full}よくわかんないし{kata}ィ",
-  "en": "I don't, like, really get the hard stuffff…",
+  "en": "I don't, like, really get the hard stuuuuff…",
   "status": "todo"
  },
  {
@@ -2862,7 +2862,7 @@
    }
   ],
   "jp": "そういう意味じゃ{hsp}{macro:00}たちは{nl}あたしに{hsp}言わせりゃ{nl}まだまだ{hsp}甘ちゃんだねぇ",
-  "en": "By that measure, if ye ask me, you princes are still wet behind the ears.",
+  "en": "By that measure, if ye ask me, you princes are still far too soft.",
   "status": "todo"
  },
  {
@@ -3022,7 +3022,7 @@
    }
   ],
   "jp": "しかし{hsp}隣の国の王となる私とともに{nl}とわに平和を{hsp}築いてくださると{nl}確信できたのは{hsp}おひとりです",
-  "en": "Yet there is only one who I am certain will build a lasting peace with me, the future ruler of the neighboring country.",
+  "en": "Yet there is only one who I am certain will build an eternal peace with me, the future ruler of the neighboring country.",
   "status": "todo"
  },
  {
@@ -3260,7 +3260,7 @@
    }
   ],
   "jp": "{kata}ゼンゼン相手{hira}に{nl}されてなかったようだ{ellip}{wait}",
-  "en": "Apparently, she never gave him a second thought…{wait}",
+  "en": "Apparently, she never took him seriously at all…{wait}",
   "status": "todo"
  },
  {
@@ -3601,7 +3601,7 @@
    }
   ],
   "jp": "私{half}、立派過{full}ぎる男には{hsp}興味がないの{nl}ごめんあそばせ",
-  "en": "I've no interest in men who are too impressive. Do forgive me, darling.",
+  "en": "I've no interest in men who are too impressive. Do forgive me.",
   "status": "todo"
  },
  {
@@ -3819,7 +3819,7 @@
    }
   ],
   "jp": "はい{half}、喜{kata}{full}ケロ{hira}ん{kata}グェ！",
-  "en": "Yes, with plearrribbit! Grrbt!",
+  "en": "Yes, with pleasurrribbit! Grrbt!",
   "status": "todo"
  },
  {
@@ -3859,7 +3859,7 @@
    }
   ],
   "jp": "はい{half}、{full}こちらこそ{nl}よろしく{hsp}お願いします",
-  "en": "Yes! I'm the one who should be saying it! I'm in your care!",
+  "en": "Yes, likewise! I'm looking forward to it!",
   "status": "todo"
  },
  {
@@ -4225,7 +4225,7 @@
    }
   ],
   "jp": "まかせて{half}! 二{kata}{full}ケタ{hira}は{hsp}いけるわ！",
-  "en": "Leave it to me! I can manage a two-digit number!",
+  "en": "Leave it to me! I can manage double digits!",
   "status": "todo"
  },
  {
@@ -4266,7 +4266,7 @@
    }
   ],
   "jp": "いつまでも{hsp}そばにおいてください",
-  "en": "Please let me stay by your side for ever and ever!",
+  "en": "Please let me stay by your side forever and ever!",
   "status": "todo"
  },
  {
@@ -4346,7 +4346,7 @@
    }
   ],
   "jp": "ふつ{kata}ツツツツ{ellip}{hira}つか者ですが{nl}どうかよろしく{hsp}お願いします",
-  "en": "I'm inex-ex-ex-ex…perienced in so many ways, but… p-please take good care of me…",
+  "en": "I'm un-un-un-un…worthy of you, but… p-please take good care of me…",
   "status": "todo"
  },
  {
@@ -5027,7 +5027,7 @@
    }
   ],
   "jp": "ずっと{hsp}仲良しでいてね",
-  "en": "Let's be best buddies forever, okay?",
+  "en": "Let's stay close forever, okay?",
   "status": "todo"
  },
  {
@@ -5891,7 +5891,7 @@
    }
   ],
   "jp": "{nl}{str}お兄ちゃん{half} {int:00}票∥{wait}",
-  "en": "Votes for Big Brother {str}: {int:00}!!{wait}",
+  "en": "{nl}Votes for Big Brother {str}: {int:00}!!{wait}",
   "status": "todo"
  },
  {
@@ -5911,7 +5911,7 @@
    }
   ],
   "jp": "{nl}それとまだ決めてない人{half} {int:00}名∥{wait}",
-  "en": "And girls who haven't decided yet: {int:00}!!{wait}",
+  "en": "{nl}And girls who haven't decided yet: {int:00}!!{wait}",
   "status": "todo"
  },
  {

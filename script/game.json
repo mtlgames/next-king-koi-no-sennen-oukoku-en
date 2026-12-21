@@ -1485,7 +1485,7 @@
    }
   ],
   "jp": "{delay:01}{choice}{cx:02}日付変更{nl}{choice}{cx:02}{half}さいころ{full}の数{nl}{choice}{cx:02}{half}さい{full}の目{half}いんちき{nl}{choice}{cx:02}いんちき西部てすと{nl}{choice}{cx:02}{full}お好み焼き■{nl}{choice}{cx:02}盗升{half}([67]ゅー)",
-  "en": "{delay:01}{choice}{cx:02}Change Date{nl}{choice}{cx:02}Dice Count{nl}{choice}{cx:02}Rigged Dice{nl}{choice}{cx:02}Fake West Test{nl}{choice}{cx:02}Okonomiyaki♥{nl}{choice}{cx:02}Sake Thief (Ju)",
+  "en": "{delay:01}{choice}{cx:02}Change Date{nl}{choice}{cx:02}Dice Count{nl}{choice}{cx:02}Rigged Dice{nl}{choice}{cx:02}Fake Save Test{nl}{choice}{cx:02}Okonomiyaki♥{nl}{choice}{cx:02}Sake Thief (Ju)",
   "status": "todo"
  },
  {
@@ -1547,7 +1547,7 @@
    }
   ],
   "jp": "{choice}{cx:02}{half}{kata}{full}メッセージ{full}速度",
-  "en": "{choice}{cx:02}Message Speed",
+  "en": "{choice}{cx:02}Text Speed",
   "status": "todo"
  },
  {
@@ -2089,7 +2089,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "{cx:04}{choice}通常{kata}ゲーム{nl}{cx:04}{choice}戦闘",
-  "en": "{cx:04}{choice}Game{nl}{cx:04}{choice}Duel",
+  "en": "{cx:04}{choice}Normal Game{nl}{cx:04}{choice}Battle",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },
@@ -2455,7 +2455,7 @@
    }
   ],
   "jp": "あげます",
-  "en": "given away",
+  "en": "give that item away",
   "status": "todo"
  },
  {
@@ -2475,7 +2475,7 @@
    }
   ],
   "jp": "使います",
-  "en": "used",
+  "en": "use that item",
   "status": "todo"
  },
  {
@@ -2495,7 +2495,7 @@
    }
   ],
   "jp": "奪います",
-  "en": "stolen",
+  "en": "steal that item",
   "status": "todo"
  },
  {
@@ -2515,7 +2515,7 @@
    }
   ],
   "jp": "{page}{delay:00}『{str}』を{str}{nl}よろしいですか？",
-  "en": "{page}{delay:00}\"{str}\" will be {str}. Are you sure?",
+  "en": "{page}{delay:00}You chose \"{str}\". Are you sure you want to {str}?",
   "status": "todo"
  },
  {
@@ -10632,7 +10632,7 @@
    }
   ],
   "jp": "自分に対する■増減が{kata}ライバル{hira}に影響",
-  "en": "Changes in your ♥ affect rivals too",
+  "en": "Changes in ♥ for you affect rivals too",
   "status": "todo"
  },
  {
@@ -10784,7 +10784,7 @@
    }
   ],
   "jp": "{macro:02}中移動時{half}、魔物{full}が現れやすくなる",
-  "en": "When moving: monsters appear more",
+  "en": "When moving: more monsters appear",
   "status": "todo"
  },
  {
@@ -11183,7 +11183,7 @@
    }
   ],
   "jp": "{kata}カギ{hira}のかかった扉を開く{half}(自動消費)",
-  "en": "Opens a locked door (used up by itself)",
+  "en": "Opens a locked door (consumed on use)",
   "status": "todo"
  },
  {
@@ -11848,7 +11848,7 @@
    }
   ],
   "jp": "{macro:02}中{half}、{kata}{full}パートナー{hira}のおねだり増",
-  "en": "On adventures: partner begs for more",
+  "en": "On adventures: partner begs more often",
   "status": "todo"
  },
  {
@@ -12342,7 +12342,7 @@
    }
   ],
   "jp": "{macro:02}中移動時使用{half}、移動{full}の{kata}サイコロ増減",
-  "en": "Use when moving: more or fewer dice",
+  "en": "Use when moving: changes move dice",
   "status": "todo"
  },
  {
@@ -12817,7 +12817,7 @@
    }
   ],
   "jp": "{kata}ドラゴン系{hira}の魔物からの攻撃を弱める",
-  "en": "Weakens attacks by dragon monsters",
+  "en": "Weakens attacks from dragon monsters",
   "status": "todo"
  },
  {
@@ -12884,7 +12884,7 @@
    }
   ],
   "jp": "特定の魔物からの攻撃を弱める",
-  "en": "Weakens attacks by certain monsters",
+  "en": "Weakens attacks from certain monsters",
   "status": "todo"
  },
  {
@@ -13630,7 +13630,7 @@
    }
   ],
   "jp": "{macro:02}中移動時{half}、宝箱{full}が出やすくなる",
-  "en": "When moving: chests appear more",
+  "en": "When moving: chests appear more often",
   "status": "todo"
  },
  {
@@ -13782,7 +13782,7 @@
    }
   ],
   "jp": "{macro:02}中{half}、魔物{full}におそわれやすくなる",
-  "en": "On adventures: monsters attack more",
+  "en": "On adventures: more monster attacks",
   "status": "todo"
  },
  {
@@ -15664,7 +15664,7 @@
    }
   ],
   "jp": "{prince}{macro:01}の「{c16:06}」が{nl}{int:00}{kata}ポイントＤＯＷＮ∥{wait}",
-  "en": "Prince {prince}'s \"{c16:06}\" DOWN by {int:00}!!{wait}",
+  "en": "Prince {prince}'s \"{c16:06}\" went DOWN by {int:00}!!{wait}",
   "status": "todo"
  },
  {
@@ -15684,7 +15684,7 @@
    }
   ],
   "jp": "{prince}{macro:01}の「{c16:06}」が{nl}{int:00}{kata}ポイントＵＰ∥{wait}",
-  "en": "Prince {prince}'s \"{c16:06}\" UP by {int:00}!!{wait}",
+  "en": "Prince {prince}'s \"{c16:06}\" went UP by {int:00}!!{wait}",
   "status": "todo"
  },
  {
@@ -15824,7 +15824,7 @@
    }
   ],
   "jp": "{prince}{macro:01}は{nl}{c16:05}と{hsp}週末の{str}に{nl}一緒に行く{hsp}約束をした{wait}",
-  "en": "Prince {prince} and {c16:05} agreed to visit {str} this weekend.{wait}",
+  "en": "Prince {prince} and {c16:05} made plans for this weekend's {str} together.{wait}",
   "status": "todo"
  },
  {
@@ -15844,7 +15844,7 @@
    }
   ],
   "jp": "{prince}{macro:01}は{nl}{c16:05}を{hsp}週末の{str}に{nl}誘ったが{hsp}断られてしまった{ellip}{wait}",
-  "en": "Prince {prince} asked {c16:05} to {str} this weekend. She said no…{wait}",
+  "en": "Prince {prince} invited {c16:05} to this weekend's {str}. She said no…{wait}",
   "status": "todo"
  },
  {
@@ -15926,7 +15926,7 @@
    }
   ],
   "jp": "{c16:05}は{hsp}険しい表情で{nl}{prince}{macro:01}に{nl}何か{hsp}訴えているようだ{ellip}{wait}",
-  "en": "With a grim look, {c16:05} seems to be pleading with Prince {prince} about something…{wait}",
+  "en": "With a grim look, {c16:05} seems to be pressing Prince {prince} about something…{wait}",
   "status": "todo"
  },
  {

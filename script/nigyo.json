@@ -417,7 +417,7 @@
    }
   ],
   "jp": "半魚人が人間に{hsp}あらゆる点で{nl}優っているのは{half}、一目瞭然!{nl}火{full}を見るより{hsp}明らかな事実{half}!",
-  "en": "That Fishman surpasses human in every respect is obvious at a glance! A fact plainer than fire!",
+  "en": "That a Fishman surpasses a human in every respect is obvious at a glance! A fact plainer than day!",
   "status": "todo"
  },
  {
@@ -497,7 +497,7 @@
    }
   ],
   "jp": "わっかりました{half}!",
-  "en": "Very weeell!",
+  "en": "Understooood!",
   "status": "todo"
  },
  {
@@ -745,7 +745,7 @@
    }
   ],
   "jp": "女王{kata}アルカネット様{half}、{hira}{full}ご照覧あれ{half}!{nl}半魚人{macro:01}{full}と{hsp}人間{macro:01}の力には{nl}天と地のごとき{hsp}差があることを{half}!",
-  "en": "Queen Alkanet, bear witness! The power of a Fishman prince and a human prince are as far apart as heaven and earth!",
+  "en": "Queen Alkanet, bear witness! Fishman princes and human princes are as far apart in power as heaven and earth!",
   "status": "todo"
  },
  {
@@ -1101,7 +1101,7 @@
    }
   ],
   "jp": "私に{hsp}追いつけた時にだけ{nl}記念に{hsp}戦ってやるのであーる！{nl}断っておくが{hsp}どう見えようと{ellip}",
-  "en": "Only if you catch me shall I fight you, as a keepsake! And let me warn you, no matter how it may look…",
+  "en": "Only if you catch me shall I fight you, to mark the occasion! And let me warn you, no matter how it may look…",
   "status": "todo"
  },
  {
@@ -1201,7 +1201,7 @@
    }
   ],
   "jp": "私の{kata}スピード{hira}はね{half}、{full}こう見えても{nl}世界最速と称えられる{hsp}{kata}マグロ{hira}の{nl}次の次の半分くらい{hsp}速いんだぞ！",
-  "en": "I may not look it, but I am a good half as fast as the one after the one after the tuna, hailed as the world's fastest!",
+  "en": "I may not look it, but I am about half as fast as the one after the one after the tuna, hailed as the world's fastest!",
   "status": "todo"
  },
  {
@@ -1347,7 +1347,7 @@
    }
   ],
   "jp": "私の華麗な{kata}ステップ{hira}に{hsp}人間の鈍足で{nl}追いつくことなど{hsp}無理{kata}ムリ{hira}むり！",
-  "en": "Catch up to my magnificent footwork on slow human feet? Impossible, impossible, impossibllle!",
+  "en": "Catch up to my magnificent footwork on slow human feet? Impossible, impossible, impossiiible!",
   "status": "todo"
  },
  {
@@ -1407,7 +1407,7 @@
    }
   ],
   "jp": "征服された者が{hsp}なにを{kata}ザレゴト{hira}を！{nl}おまえは{hsp}私の人質なんだ{kata}ゾ{hira}お！{nl}{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}",
-  "en": "What drivel from one who has been conquered! You are my hostage, you aaare! Uhya, uhyahyahyahya…",
+  "en": "What drivel from one who has been conquered! You are my hostaaage! Uhya, uhyahyahyahya…",
   "status": "todo"
  },
  {
@@ -1447,7 +1447,7 @@
    }
   ],
   "jp": "わ{half}、私{full}は{half}、半魚人{macro:01}{full}の名誉にかけて{nl}このような暴力には{hsp}決して屈しない{nl}命尽きるまで{hsp}戦う{kata}ゾ{hira}お！",
-  "en": "O-on my honor as a Fishman prince, I shall never yield to such violence! I shall fight until my life is spent!",
+  "en": "O-on my honor as a Fishman prince, I shall never yield to such violence! I shall fight until my life is speeent!",
   "status": "todo"
  },
  {
@@ -1689,7 +1689,7 @@
    }
   ],
   "jp": "やっぱり{hsp}顔の悪い男は{kata}ダメ{hira}ね",
-  "en": "An ugly man simply won't do, will he?",
+  "en": "An ugly man simply won't do after all, will he?",
   "status": "todo"
  },
  {
@@ -2019,7 +2019,7 @@
    }
   ],
   "jp": "○{kata}ボタン{hira}を{hsp}そっと押して{nl}憩いのひと時を{nl}心ゆくまで{hsp}楽しむがよい∥{wait}",
-  "en": "Gently press the circle button, and savor this moment of repose to thy heart's content!!{wait}",
+  "en": "Gently press the circle button, and savor this moment of repose to your heart's content!!{wait}",
   "status": "todo"
  },
  {
@@ -2039,7 +2039,7 @@
    }
   ],
   "jp": "その後は、嵐の後半戦に{nl}突入するぞよ∥{wait}",
-  "en": "After that, we plunge into the stormy second half, we do!!{wait}",
+  "en": "After that, we shall plunge into the stormy second half, forsooth!!{wait}",
   "status": "todo"
  },
  {
@@ -2380,7 +2380,7 @@
    }
   ],
   "jp": "たしかに",
-  "en": "Just so.",
+  "en": "Duly received.",
   "status": "todo"
  },
  {
@@ -2758,7 +2758,7 @@
    }
   ],
   "jp": "ところで{hsp}私がお返しにかけた呪いは{nl}ちゃんと{hsp}{kata}カモミール{hira}の{kata}ヤツ{hira}に{nl}当りましたか？",
-  "en": "By the way, that curse I cast to pay her back, did it hit that Chamomile like it should?",
+  "en": "By the way, that curse I cast to pay her back, did it hit that Chamomile properly?",
   "status": "todo"
  },
  {
@@ -2818,7 +2818,7 @@
    }
   ],
   "jp": "いくら{hsp}人体実験がしたいからって{nl}父親の食事に{hsp}薬を混ぜるか{half}、普通{full}？{nl}いい根性しやがって{half}、{kata}{full}アハハハ",
-  "en": "You may love human experiments, but who slips drugs into her father's dinner? You've got some nerve, ahahaha!",
+  "en": "You may love human experiments, but who drugs their own father's dinner? You've got some nerve, ahahaha!",
   "status": "todo"
  },
  {
@@ -2838,7 +2838,7 @@
    }
   ],
   "jp": "ところで{hsp}私がお返しにかけた呪いは{nl}ちゃんと{hsp}おまえに当たったか？{nl}{kata}ケロケロ{hira}ってきただろ？{hsp}{kata}アハハハ",
-  "en": "By the way, did that curse I cast to pay you back hit you like it should? Had you going ribbit-ribbit, right? Ahahaha!",
+  "en": "By the way, did that curse I cast to pay you back hit you properly? Had you going ribbit-ribbit, right? Ahahaha!",
   "status": "todo"
  },
  {
@@ -2918,7 +2918,7 @@
    }
   ],
   "jp": "だが{hsp}いい加減{hsp}私の邪魔をするのを{nl}やめてくれないと{hsp}{kata}ケガ{hira}をするよ",
-  "en": "Even so, unless you kindly stop getting in my way, you're going to get hurt.",
+  "en": "But it's high time you stopped getting in my way, or you're going to get hurt.",
   "status": "todo"
  },
  {
@@ -2938,7 +2938,7 @@
    }
   ],
   "jp": "罪のない女の子を{hsp}脅してまで{nl}お宝を集める{hsp}{kata}クソ野郎{hira}が{nl}聞いたふうな{kata}クチ{half}、{hira}{full}たたかないでよ！",
-  "en": "A bastard who threatens innocent girls just to collect treasures has no business lecturing me!",
+  "en": "Don't you get all high and mighty with me, you bastard! You threaten innocent girls just to collect treasures!",
   "status": "todo"
  },
  {

@@ -2,6 +2,13 @@
 
 Per D5 (`docs/decisions.md`), all graphics text is in scope (translate titles, menus, banners, cards; keep the original Japanese logo only if no official English version exists). All archive images below were decompressed with the verified LZSS decoder from `SLPS_008.58` (`0x80025ea0`) and visually inspected.
 
+**State, 2026-12-22:** every row below is redrawn (`gfx/out/`, drawn by `tools/gfx_labels.py`, imported by `tools/gfx.py`
+in the build), also `DATATTL.BIN[16]` (マスターまであと) and `BATTLE/DATAIT.BIN[1]` (weekday kanji), which the first survey
+missed. Kept Japanese: the logo (rows 2, 3, 9 and its flash in the opening; D5, it has no official English version) and
+the 体 / 心 scrolls in Myeline's dojo (`MAR_B1_D[33]`, scenery). `work/sweep.py` put every image chunk on 27 contact
+sheets and the review agent read them all: no other Japanese. Section 2 is done with that.
+Opening movie: `tools/movie.py` (section 3).
+
 ## 1. Archive graphics containing Japanese text (**verified**)
 
 | # | Source | Size | Screen / element | Japanese text | State / plan |
@@ -46,6 +53,9 @@ All `STR/*.STR` files are exact 2336-byte sectors (`mod 2336 == 0`). Use `str235
   - Character profile cards (Japanese name/tagline alongside English `AGE`/`BIRTH`/`HEIGHT`/`BLOOD TYPE`)
   - Character name-wall & final title logo overlay (frame ~2880)
   - Official English spellings from the opening movie cards: **Fennel, Anise, Chicory, Myeline, Rosemary, Cumin, Ginger, Coriander, Dill**; name wall adds **Chamomile, Caraway, Saffron**.
+  - **Done:** `tools/movie.py` redraws the prologue (frames 23..230), the voice credits on the 12 name cards and the
+    taglines on the profile cards with jPSXdec partial replacement. 1,093 frames, about 8.8 MB in the xdelta (limit 16).
+    320x208 at 15 fps, 2,118 frames. Output cached in `work/movie/OP.STR`; needs Java and `tools/jpsxdec/`.
 - **`STR/BANDAI.STR`** (2.1 MB, ~6 s): Bandai logo.
 - **`STR/_BLACK1..10.STR`** (0.8 MB each, ~2.3 s): blank/transition placeholders.
 - **10 ending movies** (check for voice/subtitles and on-screen Japanese cards in Phase 2/6):

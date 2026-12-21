@@ -7,15 +7,21 @@ the patched engine without English (title, gmain, yaroh, test2, nepti, wend scen
 - Control code `0x17` (unused in the original) switches the renderer to width mode 3. `en.encode` puts it first in every
   English string; the Japanese modes still draw as before.
 - Mode 3: `0x20..0x7e` ASCII, `0x7f` = `…`, `0x80` = `♥`, `0x81..0x83` + byte = kana and symbols from the 12x12 font,
-  `0x84..0xff` = dictionary entry (`script/dict.txt`; rebuild with `en.py dict`). No kanji in mode 3.
+  `0x84..0xff` = dictionary entry (`script/dict.txt`, 200 words; rebuild with `en.py dict`, 35 s). No kanji in mode 3.
+- `0x81..0x83` + `0x01..0x3f` (never a Shift-JIS pair) = 189 more entries: the rest of the dictionary, then **spilled
+  strings**. A binary whose English doesn't fit gives up its longest strings (`en.spill`): they lie whole in the font file
+  and a two-byte code stays behind. About 30, all in GSUB; `can_spill` fails the build when the slots run out.
+- An entry is pushed like the game's own inserted strings (stack of 4). Over a wait the patch saves 3 levels: spilled
+  string, item name, dictionary word. Verified in the test room (`work/spillshot.py`).
 - Font: Helvetica 12, average 6 px a letter. It is appended to `DATAMAIN.BIN[2]`, which grows the file from 93,308 to about
-  96,100 B. All scenes toured so far run with it (**guess**: the loader sizes its buffer from the file). The opening movie still plays identically after
+  100,400 B. All scenes toured so far run with it (**guess**: the loader sizes its buffer from the file). The opening movie still plays identically after
   the files behind it move.
 - The engine breaks a line in mid-word at the window's edge. A line may be exactly as wide as its window.
 
 ## Insertion (`tools/insert.py`)
 - Strings move into the space of the Japanese ones, then past the end of the overlay; pointers and `lui`/low pairs are
-  rewritten in every binary that uses them. **SLPS_008.58 cannot grow**: its English must fit its Japanese plus the dictionary.
+  rewritten in every binary that uses them. **SLPS_008.58 cannot grow**: its English must fit its Japanese; what doesn't
+  is spilled (above). Window sizes and positions changed in code: `tools/wider.py`.
 - `script/nontext.txt` lists what decodes as text but isn't: number tables, animation scripts, `0x80020fd0` debug log
   lines (off in retail), a table nobody reads, and `GOPEN.BIN`, whose name no
   binary references (`disc.md`). If any of it shows up Japanese in QA, take it off the list and run `extract.py --update`.
@@ -31,10 +37,16 @@ the patched engine without English (title, gmain, yaroh, test2, nepti, wend scen
 ## Hazards for phases 6 and 7
 - **Fixed buffers.** The girl profile copies each field into 32 B (`0x800b2b54..`), the prince status screen into 32 B slots
   (`0x800b37b4`), with `王子` and the two level lines copied by constant length (5, 21, 21 B). Byte limits are in `boxes_manual.tsv`.
-- **Name entry** (`TITLE_001018`, `TITLE_001030`, `TITLE_001100..001560`): a kana grid, plus lists of random names glued to
-  suffixes. It needs a Latin grid and new lists, not a translation. `fit.INSERTS` assumes names up to 60 px.
-- **Memory-card titles** (`SLPS_001940`, `SLPS_0019A8`) go through `sprintf` into the card's directory: Shift-JIS full-width
-  letters, not `en.encode`.
-- **Name tags** are 80 px wide: "Coriander's foster father" needs a wider window (`0x8002ffc4`, `0x80030098`).
+- **Name entry: open, the first job of phase 7** (`TITLE_001018`, `TITLE_001030`, `TITLE_001100..001560`, 88 strings;
+  `batches.py lint` fails until they are done). It needs a Latin grid and new lists, not a translation. `fit.INSERTS`
+  assumes names up to 60 px. Known so far (`TITLE.BIN`, base `0x800a3000`):
+  - `0x800a6e70(i)` returns the grid's character i as a one-byte kana code from `TITLE_001030`. Each letter is a sprite that
+    hops into its 12 px cell (`0x800a7208`), and the name is kept as Shift-JIS pairs at `[0x800bb458] + 0x2c`.
+  - `0x80028004` clears and `0x80028014(str)` appends to the name buffer. The random names are built with it:
+    `0x800acd84` surname of 33 (`0x800b6c14`), `0x800ab7dc` princes' names (`0x800b6ca4`) with the suffixes,
+    `0x800abd1c` colour + 右/左 (`0x800b6bf4`, `0x800b6c04`). So `en.encode` (mode code, dictionary) is wrong for all of them.
+  - Idea: store full-width Latin letters (`0x82xx`, the engine draws them already) and let `str_char` in `asm/vwf.asm`
+    map them to the proportional glyphs in mode 3.
+- **Memory-card titles** (`SLPS_001940`, `SLPS_0019A8`): full-width Shift-JIS, `en.card_title`.
 - Windows sized by constants (`WIN` calls, `0x800c3ce8(columns, rows)`) can be widened by patching the constant.
 - Profile name window: x = 194, so only 126 of its 150 px are on screen.

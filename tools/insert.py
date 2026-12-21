@@ -129,7 +129,7 @@ def insert_file(stem, texts, patches, log):
             kept.append(span)
             continue
         try:
-            data = en.encode(text)
+            data = en.card_title(text) if e["id"] in en.CARD_TITLES else en.encode(text)
         except ValueError as err:
             problems.append(f"{e['id']}: {err}")
             kept.append(span)
@@ -168,8 +168,9 @@ def insert_file(stem, texts, patches, log):
     top = limit(stem, base)
     tail = None if top is None else append_start(stem) - base
     # Strings that don't fit go into the font file whole, the longest first; a dictionary code stays behind.
-    # Not those that insert other strings: the engine keeps two levels of nesting over a wait.
-    spillable = sorted({d for e, d in moved.values() if not re.search(r"\{(macro|str)|%", texts[e["id"]])}
+    # Not macros, which hold macros themselves: the engine keeps three levels of nesting over a wait.
+    spillable = sorted({d for e, d in moved.values()
+                        if d[0] == en.VWF and not re.search(r"\{(macro|str)|%", texts[e["id"]])}
                        - {d for e, d in moved.values() if re.search(r"\{(macro|str)|%", texts[e["id"]])}, key=len)
     while True:
         places, end, over = pack({d for _, d in moved.values()}, pieces, tail, None if top is None else top - base)

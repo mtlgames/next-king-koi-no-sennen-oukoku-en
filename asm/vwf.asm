@@ -440,10 +440,11 @@ int_mode:
     nop
 
 ; The game's text state is global. Another task that draws while this one waits would switch this
-; string back to Japanese mode, so keep it on this task's stack.
+; string back to Japanese mode, so keep it on this task's stack, with three nested strings: a whole
+; string from the font file (en.spill), an item name in it, a dictionary entry in that.
 text_yield:
-    addiu sp, sp, -0x58
-    sw ra, 0x54(sp)
+    addiu sp, sp, -0x60
+    sw ra, 0x5c(sp)
     lui t0, hi(state)
     addiu t0, t0, lo(state)
     addiu t1, sp, 0x10
@@ -466,12 +467,18 @@ text_yield:
     lw v1, lo(STR_STACK + 4)(t0)
     lw a0, lo(STR_STACK + 8)(t0)
     lw a1, lo(STR_STACK + 12)(t0)
+    lw a2, lo(STR_STACK + 16)(t0)
+    lw a3, lo(STR_STACK + 20)(t0)
     sw v0, 0x3c(sp)
     sw v1, 0x40(sp)
     sw a0, 0x44(sp)
+    sw a2, 0x4c(sp)
+    sw a3, 0x50(sp)
     jal YIELD
     sw a1, 0x48(sp)
     lui t0, hi(STR_STACK)
+    lw a2, 0x4c(sp)
+    lw a3, 0x50(sp)
     lw v0, 0x3c(sp)
     lw v1, 0x40(sp)
     lw a0, 0x44(sp)
@@ -480,6 +487,8 @@ text_yield:
     sw v1, lo(STR_STACK + 4)(t0)
     sw a0, lo(STR_STACK + 8)(t0)
     sw a1, lo(STR_STACK + 12)(t0)
+    sw a2, lo(STR_STACK + 16)(t0)
+    sw a3, lo(STR_STACK + 20)(t0)
     lui t0, hi(BANK)
     lhu v0, 0x34(sp)
     lbu v1, 0x36(sp)
@@ -498,10 +507,10 @@ text_yield:
     addiu t0, t0, 4
     bne t0, t2, @@restore
     nop
-    lw ra, 0x54(sp)
+    lw ra, 0x5c(sp)
     nop
     jr ra
-    addiu sp, sp, 0x58
+    addiu sp, sp, 0x60
 
 .align 4
 ; +0 ctx, +4 cursor x, +5 cursor y, +6 pixels used in the column at x, +7 typing toggle,

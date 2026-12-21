@@ -149,6 +149,17 @@ def encode(text, use_dict=True):
         out += bytes([code]) + args
 
 
+CARD_TITLES = {"SLPS_001940", "SLPS_0019A8"}  # shown by the console's memory card manager, not by the game
+
+
+def card_title(text):
+    """Full-width Shift-JIS, the only letters the card manager draws; %s stays for sprintf."""
+    data = b"%s".join("".join(chr(ord(c) + 0xFEE0) if c != " " else "\u3000" for c in part).encode("shift_jis")
+                      for part in text.split("%s"))
+    assert len(data) <= 64  # the title field of a save's header
+    return data
+
+
 spilled = []  # whole encoded strings that tools/insert.py keeps in the slots after the dictionary
 
 
@@ -227,6 +238,7 @@ if __name__ == "__main__":
     else:
         assert encode("Hi{nl}", False) == b"\x17Hi\x0d"
         assert encode("{prince}{macro:00}♥", False) == b"\x17\x15\x1f\x00\x80"
+        assert card_title("A %s") == b"\x82\x60\x81\x40%s"
         assert width("il") < width("WM") and len(glyphs()) == GLYPHS
         for bad in ("{half}a", "日", "[7E]", "{int}"):
             try:

@@ -37,7 +37,7 @@
    }
   ],
   "jp": "{prince}{macro:01}と{nl}{kata}マジョラム{hira}は{nl}何ごとか{hsp}話している{wait}",
-  "en": "Prince {prince} and Marjoram are talking about something or other…{wait}",
+  "en": "Prince {prince} and Marjoram are talking about something or other.{wait}",
   "status": "todo"
  },
  {
@@ -429,7 +429,7 @@
    }
   ],
   "jp": "{kata}マスク{hira}をつけて{half}、生{full}まれてきたんだもの{nl}額も頬も鼻も{ellip}{hsp}{kata}ホント{hira}は唇も{nl}ぜーんぶ{half}、{kata}{full}ファーストキス{hira}よ！",
-  "en": "I was born wearing this mask, you know! Forehead, cheeks, nose… and yes, lips too! They'll all be first kisses!",
+  "en": "I was born wearing this mask, you know! Forehead, cheeks, nose… and honestly, my lips too! They'll all be first kisses!",
   "status": "todo"
  },
  {
@@ -758,7 +758,7 @@
    }
   ],
   "jp": "私{half}、投票{full}しなきゃ！{nl}王様になれると{hsp}いいですね",
-  "en": "But I have a vote to cast! I hope you will become king.",
+  "en": "I have a vote to cast! I hope you will become king.",
   "status": "todo"
  },
  {
@@ -1138,7 +1138,7 @@
    }
   ],
   "jp": "当家を愚弄した者が{hsp}いつの間にか{nl}消えて行く{hsp}仕組みは{nl}よーく{hsp}存じておりますことよ",
-  "en": "But as to how those who mock our house come to vanish before anyone notices, one is veeery well informed.",
+  "en": "But as to how those who mock our house come to vanish before anyone notices, I am veeery well informed.",
   "status": "todo"
  },
  {
@@ -1558,7 +1558,7 @@
    }
   ],
   "jp": "いいえ！{nl}お婆ちゃんには{hsp}わからないのよ！",
-  "en": "On the contrary! You could never understand, Grandma!",
+  "en": "No! You could never understand, Grandma!",
   "status": "todo"
  },
  {
@@ -1578,7 +1578,7 @@
    }
   ],
   "jp": "五十も離れた恋人を作って{nl}七十過ぎてから{hsp}{kata}ママ{hira}を産んだ{nl}お婆ちゃんにはね！",
-  "en": "Not you, who took a lover fifty years apart from you and gave birth to Mama past the age of seventy!",
+  "en": "Not you, who took a lover with a fifty-year age gap and gave birth to Mama past seventy!",
   "status": "todo"
  },
  {
@@ -1698,7 +1698,7 @@
    }
   ],
   "jp": "許せよ{ellip}{nl}わしでよければ{hsp}憎んで{kata}エエ{hira}ぞ",
-  "en": "Forgive me… If I'll do for it, go on and hate me.",
+  "en": "Forgive me… If it'll help ya any, go on and hate me.",
   "status": "todo"
  },
  {
@@ -1818,7 +1818,7 @@
    }
   ],
   "jp": "{kata}キャラウェイ{hira}よ{half}、{nl}{full}もう少しだけ{hsp}信じてみい",
-  "en": "Caraway, try believin', just a little longer.",
+  "en": "Caraway, try believin', just a little more.",
   "status": "todo"
  },
  {
@@ -2358,7 +2358,7 @@
    }
   ],
   "jp": "まったく{hsp}{kata}ベトニー{hira}ちゅう{kata}ヤツ{hira}も{nl}罪作りな男よのぉ{ellip}",
-  "en": "Honestly, that Betony was one sinful man…",
+  "en": "Honestly, that Betony, what a cruel heartbreaker of a man…",
   "status": "todo"
  },
  {
@@ -2378,7 +2378,7 @@
    }
   ],
   "jp": "まっ{hsp}しょせん男が女に与える{nl}影響なんて{hsp}長続きはせん",
-  "en": "Ah well, what a man does to a woman never lasts all that long anyhow.",
+  "en": "Ah well, the mark a man leaves on a woman never lasts all that long anyhow.",
   "status": "todo"
  },
  {
@@ -2678,7 +2678,7 @@
    }
   ],
   "jp": "そのお父ちゃんを{hsp}{kata}コテンパン{hira}に{nl}負かせるとしたら{ellip}",
-  "en": "So if there's somebody who could beat that Pa of mine to a pulp…",
+  "en": "So if there's somebody who could wipe the floor with that Pa of mine…",
   "status": "todo"
  },
  {
@@ -2718,7 +2718,7 @@
    }
   ],
   "jp": "お婆ちゃんじゃなけりゃ{hsp}誰なの？",
-  "en": "If it wasn't you, granny, then who was it?",
+  "en": "If it wasn't you, Granny, then who was it?",
   "status": "todo"
  },
  {
@@ -2858,7 +2858,7 @@
    }
   ],
   "jp": "「{kata}ア」ンゼリカ{hira}め∥",
-  "en": "Curse you, \"A\" for Angelica!!",
+  "en": "Curse you, \"A\"ngelica!!",
   "status": "todo"
  },
  {
@@ -3038,7 +3038,7 @@
    }
   ],
   "jp": "元気そうじゃな{half}、{kata}{full}サフラン{nl}{hira}その後{hsp}体の調子はどうじゃ？{nl}真っすぐひとりで{hsp}歩けるかよ？",
-  "en": "Yer lookin' well, Saffron. How's yer body been since then? Can ya walk straight on yer own?",
+  "en": "Yer lookin' well, Saffron. How've ya been keepin' since then? Can ya walk straight on yer own?",
   "status": "todo"
  },
  {
@@ -3058,7 +3058,7 @@
    }
   ],
   "jp": "はい！{hsp}{kata}マジョラム様{half}、{nl}{hira}{full}その節は{hsp}{kata}チョーサンキュー{hira}ね",
-  "en": "Yup! Lady Marjoram, like, super thanks for that time!",
+  "en": "Yup! Lady Marjoram, like, super thanks for back then!",
   "status": "todo"
  },
  {
@@ -3138,7 +3138,7 @@
    }
   ],
   "jp": "少しくらい{hsp}だまされたって{nl}せっかくの人生を{hsp}自分から{nl}つまんなく{hsp}したくないし{kata}ィ",
-  "en": "So what if I get fooled a little? I totally don't wanna go making my one and only life boring all by myselfff.",
+  "en": "So what if I get fooled a little? I totally don't wanna go making my one and only life boooring all by myself.",
   "status": "todo"
  },
  {
@@ -3198,7 +3198,7 @@
    }
   ],
   "jp": "その{kata}ムチ{hira}から{hsp}察するに{ellip}{nl}{prince}{macro:01}の{hsp}連れが{nl}人間嫌いの「{kata}ディル」{hira}かい？",
-  "en": "Judgin' by that whip… Prince {prince}'s companion must be \"Dill\", the people-hater?",
+  "en": "Judgin' by that whip… Prince {prince}'s companion must be \"Dill the People-Hater\"?",
   "status": "todo"
  },
  {
@@ -3379,7 +3379,7 @@
    }
   ],
   "jp": "ほぉ{half}、{full}そりゃ初恋って{kata}ヤツ{hira}かい{ellip}？{nl}近ごろの{kata}ガキ{hira}は{hsp}色気づくのが{nl}早いんじゃの{kata}ォ",
-  "en": "Ohh, so that's what they call first love, eh…? Brats these days sure do start early.",
+  "en": "Ohh, so that's what they call first love, eh…? Brats these days sure do start chasin' love early.",
   "status": "todo"
  },
  {
@@ -3419,7 +3419,7 @@
    }
   ],
   "jp": "ふむ{half}、{full}あいわかったぞ",
-  "en": "Hmm, I see how it is.",
+  "en": "Hmm. Very well, I hear ya.",
   "status": "todo"
  },
  {
@@ -3619,7 +3619,7 @@
    }
   ],
   "jp": "たまに{kata}ワガママ{hira}を{hsp}言ってやるのも{nl}かわいい女の{hsp}務めだよ{nl}男への{hsp}{kata}サービス{hira}みたいな{kata}モノ{hira}さ",
-  "en": "Bein' a bit selfish now and then is part of a cute woman's job. Think of it as a little service for the men.",
+  "en": "Bein' a bit selfish now and then is part of a cute woman's job. Think of it as a little treat for the men.",
   "status": "todo"
  },
  {
@@ -3659,7 +3659,7 @@
    }
   ],
   "jp": "じゃ{hsp}わしにも{kata}フェンネル{hira}ちゃんと{nl}おそろいの{hsp}羽毛の{kata}ショール{hira}を{nl}{kata}プレゼント{hira}しておくれ",
-  "en": "Then buy me a feather shawl too, one to match dear little Fennel-chan's!",
+  "en": "Then get me a feather shawl too, one to match dear little Fennel-chan's!",
   "status": "todo"
  },
  {
@@ -3771,7 +3771,7 @@
    }
   ],
   "jp": "あんたが連れとる{nl}{kata}ガタイ{hira}のえらくええ{hsp}{kata}オナゴ{hira}は{nl}「{kata}マ」{hira}と「{kata}ミ」{hira}のどっちじゃ？",
-  "en": "That mighty well-built lass ya've got with ya, is she the \"My\" or the \"Mi\"?",
+  "en": "That mighty sturdy-built lass ya've got with ya, is she the \"My\" or the \"Mi\"?",
   "status": "todo"
  },
  {
@@ -3929,7 +3929,7 @@
    }
   ],
   "jp": "え{kata}ッ{ellip}！{hsp}ウソ{half}!?{nl}{hira}{full}お婆さんには{hsp}関係ないでしょ！",
-  "en": "Huh…! No way!? That's none of your business, granny!",
+  "en": "Huh…! No way!? That's none of your business, Granny!",
   "status": "todo"
  },
  {
@@ -3949,7 +3949,7 @@
    }
   ],
   "jp": "あら{half}、{kata}{full}ヤー{hira}だ！{hsp}帰って来るの？",
-  "en": "Oh, my gosh! She's coming back?",
+  "en": "Oh, ewww! She's coming back?",
   "status": "todo"
  },
  {
@@ -3969,7 +3969,7 @@
    }
   ],
   "jp": "それ以上{hsp}ごたくを並べてると{nl}お婆さんの舌{half}、{nl}引{full}っこ抜いちゃうんだからね！",
-  "en": "If you keep on babbling like that, granny, I'll yank that tongue of yours right out, so there!",
+  "en": "If you keep on babbling like that, Granny, I'll yank that tongue of yours right out, so there!",
   "status": "todo"
  },
  {
@@ -4089,7 +4089,7 @@
    }
   ],
   "jp": "まあ！{nl}お誉めにあずかって{hsp}{kata}ウレシイ{hira}わ",
-  "en": "Oh, my! I'm so happy to have your compliments, honey…",
+  "en": "Oh, my! I'm so happy to hear such lovely compliments…",
   "status": "todo"
  },
  {
@@ -4169,7 +4169,7 @@
    }
   ],
   "jp": "いろいろためになる{hsp}{kata}アドバイス{half}、{nl}重{hira}{full}ね重ね{hsp}ありがとう{half}、{nl}{full}おばあちゃん！",
-  "en": "Thank you again and again for all that very useful advice, Granny darling!",
+  "en": "Thank you again and again for all that very useful advice, Granny!",
   "status": "todo"
  },
  {
@@ -4189,7 +4189,7 @@
    }
   ],
   "jp": "せいぜい死ぬまで{hsp}長生きしてね{nl}お{half}、{full}ば{half}、{full}あ{half}、{full}ちゃん！",
-  "en": "Do try to live a nice, long life, right up till you die, G, r, a, n, n, y!",
+  "en": "Do try to live a nice, long life, right up till you die, Graaan-nyyy!",
   "status": "todo"
  },
  {
@@ -4369,7 +4369,7 @@
    }
   ],
   "jp": "わしを見事{hsp}負かすことができたら{nl}好きな女の子の{hsp}{kata}ラブラブ度{hira}を{nl}{kata}サイコロ[82][53]{hira}つ分{hsp}上げてやるぞ",
-  "en": "If ya can manage to beat me, I'll raise the lovey-dovey level of any girl ya like by 4 dice' worth.",
+  "en": "If ya can manage to beat me, I'll raise the lovey-dovey level of any girl ya like by 4 dice.",
   "status": "todo"
  },
  {
@@ -4550,7 +4550,7 @@
    }
   ],
   "jp": "{kata}マジョラム{hira}は{nl}{prince}{macro:01}の{hsp}精気を{nl}吸い取り、体力を回復した{wait}",
-  "en": "Marjoram drained Prince {prince}'s life force and recovered stamina.{wait}",
+  "en": "Marjoram drained Prince {prince}'s life force and recovered HP.{wait}",
   "status": "todo"
  },
  {
@@ -4650,7 +4650,7 @@
    }
   ],
   "jp": "ちと{hsp}早いが{ellip}{nl}{kata}メリークリスマス{hira}じゃ！",
-  "en": "It's a mite early, but… merry Christmas!",
+  "en": "It's a mite early, but… Merry Christmas!",
   "status": "todo"
  },
  {

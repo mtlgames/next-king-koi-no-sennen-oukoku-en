@@ -122,8 +122,6 @@ def write_doc(path, doc):
 
 def needs_english(entry):
     """Not needed: digits and codes alone, and the developer screens (retail players can't open them)."""
-    if entry["box"].startswith("NAME ENTRY"):
-        return False  # replaced by the Latin entry screen (tools/names.py), not translated
     jp = re.sub("[０-９Ａ-Ｚ　]", "", TOKEN.sub("", entry.get("jp") or ""))
     return bool(JAPANESE.search(jp)) and not entry.get("en")
 

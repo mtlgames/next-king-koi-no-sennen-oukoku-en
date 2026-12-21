@@ -56,7 +56,7 @@
    }
   ],
   "jp": "{prince}{macro:01}が{hsp}いれば{half}、{nl}{full}もう大丈夫！{hsp}きっと全部集めて{nl}母さんの目を{hsp}覚ましてあげるから！",
-  "en": "With Prince {prince} around, we've got it made! We'll collect every last one and open those eyes of yours, Mom!",
+  "en": "With Prince {prince} around, we've got it made! We'll collect every last one and wake you up, Mom!",
   "status": "todo"
  },
  {
@@ -76,7 +76,7 @@
    }
   ],
   "jp": "ねぇ{half}、母{full}さん{ellip}{hsp}気持ち良さそーうに{nl}寝てるとこ{half}、悪{full}いんだけど{ellip}{nl}そろそろ{hsp}起きてくれない？",
-  "en": "Hey, Mom… I hate to bug you when you're sleeping sooo comfily, but… d'you think you could wake up soon?",
+  "en": "Hey, Mom… I hate to bug you when you're sleeping sooo peacefully, but… d'you think you could wake up soon?",
   "status": "todo"
  },
  {
@@ -157,7 +157,7 @@
    }
   ],
   "jp": "真ん中の橋の向こう側に{hsp}のん気に{nl}十六年間も寝てる{hsp}困った人がいるの{nl}それが{hsp}{kata}ボク{hira}の母さんだよ",
-  "en": "Across that bridge in the middle, there's a hopeless case who's been snoozing away for sixteen years.{wait}{page}That's my mom!",
+  "en": "Across that bridge in the middle, there's a hopeless case who's been snoozing away without a care for sixteen years.{wait}{page}That's my mom!",
   "status": "todo"
  },
  {
@@ -419,7 +419,7 @@
    }
   ],
   "jp": "この{kata}メス{half}、生意気{hira}{full}に色気づきやがって！{nl}お仕置きだぁ！",
-  "en": "Cocky little female, gettin' all frisky on me! Time ya got punished!",
+  "en": "Cocky little female, gettin' all boy-crazy! Time ya got punished!",
   "status": "todo"
  },
  {
@@ -439,7 +439,7 @@
    }
   ],
   "jp": "{kata}ククク{ellip}{nl}{hira}お気楽な{kata}モン{hira}だな{half}、人間{full}って{kata}ヤツ{hira}は",
-  "en": "Kukuku… You humans sure got it easy, don'tcha?",
+  "en": "Kukuku… You humans sure are a carefree bunch, ain'tcha?",
   "status": "todo"
  },
  {
@@ -929,7 +929,7 @@
    }
   ],
   "jp": "{kata}フフフフ{ellip}{hsp}頼{hira}もしいな！{nl}それだけ{hsp}威勢がよければ{half}、{nl}念{full}を押す必要も{hsp}ないだろうが{ellip}",
-  "en": "Hu hu hu hu… How reassuring! With spirit like that, I hardly need to remind you, but…",
+  "en": "Heh heh heh… How reassuring! With spirit like that, I hardly need to remind you, but…",
   "status": "todo"
  },
  {
@@ -1009,7 +1009,7 @@
    }
   ],
   "jp": "{kata}フフフフ{ellip}{nl}チコリ{half}、{hira}{full}もうひとつ頼んでいいかな？",
-  "en": "Hu hu hu hu… Chicory, might I ask one more favor?",
+  "en": "Heh heh heh… Chicory, might I ask one more favor?",
   "status": "todo"
  },
  {
@@ -1049,7 +1049,7 @@
    }
   ],
   "jp": "女に泣かれると{hsp}なぜかこっちが{nl}悪いような{hsp}気がしてくる{nl}{kata}アレ{hira}は{hsp}{kata}ヒキョー{hira}だぞ！",
-  "en": "When a woman cries at me, I somehow start to feel I'm the one at fault. That's just not playing fair!",
+  "en": "When a woman cries on me, I somehow start to feel I'm the one at fault. That's just not playing fair!",
   "status": "todo"
  },
  {
@@ -1231,7 +1231,7 @@
    }
   ],
   "jp": "あっ{ellip}！{hsp}最後に{hsp}ひとつだけ{half}、{nl}前々{full}から{hsp}不思議だったことがある{nl}教えてもらえると{hsp}あきらめもつく",
-  "en": "Ah…! Just one last thing. There's something I've long found curious. If you'd tell me, I could give up in peace.",
+  "en": "Ah…! Just one last thing. There's something I've long found curious. If you'd tell me, I'd have no regrets.",
   "status": "todo"
  },
  {
@@ -1251,7 +1251,7 @@
    }
   ],
   "jp": "{kata}フフフフ{ellip}{hsp}{hira}やるな{half}、{kata}{full}チコリ！{nl}{hira}この私と{hsp}引き分けるとは{nl}大したものだ！{hsp}見直したぞ！",
-  "en": "Hu hu hu hu… Not bad, Chicory! Fighting me to a draw is quite a feat! I misjudged you!",
+  "en": "Heh heh heh… Not bad, Chicory! Fighting me to a draw is quite a feat! You've gone up in my esteem!",
   "status": "todo"
  },
  {
@@ -1331,7 +1331,7 @@
    }
   ],
   "jp": "いや{ellip}",
-  "en": "No…",
+  "en": "No, wait…",
   "status": "todo"
  },
  {
@@ -1511,7 +1511,7 @@
    }
   ],
   "jp": "{kata}フフフフフ{ellip}{nl}{hira}ただ{hsp}それだけか{ellip}？{nl}それだけの{hsp}{kata}コト{hira}でな{ellip}",
-  "en": "Hu hu hu hu hu… That's all it is…? Just for that…",
+  "en": "Heh heh heh heh… That's all it is…? Just for that…",
   "status": "todo"
  },
  {
@@ -1551,7 +1551,7 @@
    }
   ],
   "jp": "{kata}フフフフ{ellip}{hsp}アハハハハ{ellip}{nl}{hira}それだけ聞けば{hsp}十分だ！",
-  "en": "Hu hu hu hu… Ahahahaha… That's all I needed to hear!",
+  "en": "Heh heh heh… Ahahahaha… That's all I needed to hear!",
   "status": "todo"
  },
  {

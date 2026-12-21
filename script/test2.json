@@ -756,7 +756,7 @@
    }
   ],
   "jp": "{delay:00}{kata}ハハッ、芝{hira}であります{wait}{page}{kata}ハッ、{nl}{hira}どれがお好みでしょうか",
-  "en": "{delay:00}Haha! Shiba here, sir!{wait}{page}Yes, sir! Which one would you like?",
+  "en": "{delay:00}Yes, sir! Shiba here, sir!{wait}{page}Sir! Which one would you like?",
   "status": "todo"
  },
  {

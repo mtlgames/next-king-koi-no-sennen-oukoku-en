@@ -514,7 +514,7 @@
    }
   ],
   "jp": "お察しくださいませ{half}。{nl}今{full}の気持ちは{hsp}こんな感じです{half}。{wait}",
-  "en": "Please try to guess. This is how I feel at the moment.{wait}",
+  "en": "I trust you can guess. This is how I feel at the moment.{wait}",
   "status": "todo"
  },
  {
@@ -634,7 +634,7 @@
    }
   ],
   "jp": "{prince}{macro:00}が{nl}お困りと{hsp}聞きましたので{ellip}{wait}{page}今朝は{hsp}少し熱っぽいのですが{nl}無理をおして{hsp}参りました{ellip}{nl}よろしく{hsp}お願いいたします{wait}",
-  "en": "I heard that you were in difficulty, Prince {prince}, and so…{wait}{page}I have a slight fever this morning, but I simply had to come all the same… I am at your service.{wait}",
+  "en": "I heard that you were in difficulty, Prince {prince}, and so…{wait}{page}I have a slight fever this morning, but I forced myself to come all the same… I am at your service.{wait}",
   "status": "todo"
  },
  {
@@ -654,7 +654,7 @@
    }
   ],
   "jp": "{prince}{macro:00}と{nl}{macro:02}してみたくて{nl}{c16:0F}さんに{hsp}相談したら{ellip}{wait}{page}たった馬車{int:00}台分の{hsp}宝物で{nl}快く{hsp}代わってくださいましたのよ{nl}欲のない{hsp}いい方ですね{wait}",
-  "en": "I did so want to go on an adventure with you, Prince {prince}, so I had a word with {c16:0F}-san…{wait}{page}For a mere pittance of treasure (carriage loads: {int:00}), she gladly traded places with me.{wait}{page}What a dear, unselfish girl.{wait}",
+  "en": "I did so want to go on an adventure with you, Prince {prince}, so I had a word with {c16:0F}-san…{wait}{page}For a mere {int:00}-carriage load of treasure, she gladly traded places with me.{wait}{page}What a dear, unselfish girl.{wait}",
   "status": "todo"
  },
  {
@@ -694,7 +694,7 @@
    }
   ],
   "jp": "ねぇねぇ{hsp}{kata}ジョン君{half}、{nl}{prince}{macro:00}{hira}{full}のこと{nl}お慰めしたほうが{hsp}いいよね{wait}{page}{c16:0F}に{hsp}すっぽかされて{nl}相当{hsp}{kata}ガッカリ{hira}されてるようだし{ellip}{wait}{page}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}∥{wait}{page}「忘れさせてやるよ{nl}　この四日間で{hsp}何も考えられない{nl}　体にしてやるよ！{hsp}{kata}アハハハ{ellip}」{wait}",
-  "en": "Hey, hey, John-kun, don't you think we ought to comfort Prince {prince}?{wait}{page}He seems awfully let down that {c16:0F} stood him up…{wait}{page}……………………………………!!{wait}{page}\"I'll make you forget her! After these four days, your body won't let you think of a thing! Ahahaha…\"{wait}",
+  "en": "Hey, hey, John-kun, don't you think we ought to comfort Prince {prince}?{wait}{page}He seems awfully let down that {c16:0F} stood him up…{wait}{page}……………………………………!!{wait}{page}\"I'll make you forget her! In these four days, I'll break you in till you can't think of a thing! Ahahaha…\"{wait}",
   "status": "todo"
  },
  {
@@ -754,7 +754,7 @@
    }
   ],
   "jp": "すぐに{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{wait}「その口を{hsp}引き裂いてやるからね∥{nl}　{kata}アハハハハ{ellip}」{wait}",
-  "en": "And right away, I'll………………………………{wait}{page}\"Rip that mouth of yours wide open!! Ahahahaha…\"{wait}",
+  "en": "And right away, I'll………………………………{wait}{page}\"rip that mouth of yours wide open!! Ahahahaha…\"{wait}",
   "status": "todo"
  },
  {
@@ -1120,7 +1120,7 @@
    }
   ],
   "jp": "{c16:0F}さんは{nl}風邪を{hsp}こじらせちゃったらしいの{wait}{page}大丈夫よ！{nl}{c16:0C}さんに{nl}代わりを{hsp}頼んでおいたから！{wait}",
-  "en": "It sounds like {c16:0F}-san has come down with a nasty cold.{wait}{page}But don't worry! I already asked {c16:0C}-san to take her place!{wait}",
+  "en": "It sounds like {c16:0F}-san's cold has taken a turn for the worse.{wait}{page}But don't worry! I already asked {c16:0C}-san to take her place!{wait}",
   "status": "todo"
  },
  {

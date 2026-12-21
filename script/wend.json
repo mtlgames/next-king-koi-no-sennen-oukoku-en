@@ -205,7 +205,7 @@
    }
   ],
   "jp": "{kata}ジンジャー{hira}ちゃんの{hsp}無事を{nl}一番に確認した{macro:01}には{hsp}わしから{nl}特別にほうびを{hsp}つかわすぞよ",
-  "en": "Whichever prince is first to see that Ginger-chan is safe shall have a special reward from me, eh?",
+  "en": "Whichever prince is first to see that Ginger-chan is safe shall have a special reward from me, mark my words!",
   "status": "todo"
  },
  {
@@ -488,7 +488,7 @@
    }
   ],
   "jp": "見事取り戻した{macro:01}には{half}、{kata}{full}ホウビ{hira}として{nl}その『王家の紋章』を{nl}ゆずることに{hsp}するぞよ{wait}",
-  "en": "And the prince who wins it back shall keep that very \"Royal Crest\" as his reward, eh?{wait}",
+  "en": "And the prince who wins it back shall keep that very \"Royal Crest\" as his reward, I declare!{wait}",
   "status": "todo"
  },
  {
@@ -589,7 +589,7 @@
    }
   ],
   "jp": "見事取り戻した{macro:01}には{half}、{kata}{full}ホウビ{hira}として{nl}その『黄金の{kata}バラ』{hira}を{nl}ゆずることに{hsp}するぞよ{wait}",
-  "en": "And the prince who wins it back shall keep that very \"Golden Rose\" as his reward, eh?{wait}",
+  "en": "And the prince who wins it back shall keep that very \"Golden Rose\" as his reward, I declare!{wait}",
   "status": "todo"
  },
  {
@@ -669,7 +669,7 @@
    }
   ],
   "jp": "見事取り戻した{macro:01}には{half}、{kata}{full}ホウビ{hira}として{nl}その『{kata}ウォー{hira}の首飾り』を{nl}ゆずることに{hsp}するぞよ{wait}",
-  "en": "And the prince who wins it back shall keep that very \"Woad's Necklace\" as his reward, eh?{wait}",
+  "en": "And the prince who wins it back shall keep that very \"Woad's Necklace\" as his reward, I declare!{wait}",
   "status": "todo"
  },
  {
@@ -749,7 +749,7 @@
    }
   ],
   "jp": "見事取り戻した{macro:01}には{half}、{kata}{full}ホウビ{hira}として{nl}その『竜のぬいぐるみ』を{nl}ゆずることに{hsp}するぞよ{wait}",
-  "en": "And the prince who wins it back shall keep that very \"Dragon Plushie\" as his reward, eh?{wait}",
+  "en": "And the prince who wins it back shall keep that very \"Dragon Plushie\" as his reward, I declare!{wait}",
   "status": "todo"
  },
  {
@@ -869,7 +869,7 @@
    }
   ],
   "jp": "{kata}ヤロー族{hira}に{hsp}{kata}バカ{hira}にされぬよう{nl}王家の名に恥じぬ{hsp}戦いを{nl}心がけるのじゃぞ！{hsp}よいな！",
-  "en": "Don't let the Yarrows make fools of you! See that you fight in a manner worthy of the royal name! Understood, eh?",
+  "en": "Don't let the Yarrows make fools of you! See that you fight in a manner worthy of the royal name! Understood?",
   "status": "todo"
  },
  {
@@ -1251,7 +1251,7 @@
    }
   ],
   "jp": "投票する{hsp}女の子たちへの{nl}「最後のお願い」は{nl}ぬかりなく{hsp}しておくのじゃぞ",
-  "en": "Mind you don't forget to make your \"one last plea\" to the girls who'll be voting, eh?",
+  "en": "Mind you don't forget to make your \"one last plea\" to the girls who'll be voting, lads!",
   "status": "todo"
  },
  {
@@ -3194,7 +3194,7 @@
    }
   ],
   "jp": "入手の方法は{hsp}問いません{nl}私{half}、結果{full}にしか興味ありませんから{nl}では{hsp}あしからず",
-  "en": "I shan't ask how you get it. Results are the only thing that interests me. Good day to you.",
+  "en": "I shan't ask how you get it. Results are the only thing that interests me. No hard feelings.",
   "status": "todo"
  },
  {
@@ -3494,7 +3494,7 @@
    }
   ],
   "jp": "それとも{hsp}いい歳した大の男が{nl}女の子と{hsp}お花摘みなんて{nl}笑わせますか？",
-  "en": "Or is it laughable for a great big man of your age to go picking flowers with a girl?",
+  "en": "Or is it laughable for a grown man of your age to go picking flowers with a girl?",
   "status": "todo"
  },
  {
@@ -3934,7 +3934,7 @@
    }
   ],
   "jp": "{prince}{macro:01}が{hsp}私の力不足を{nl}補えれば{hsp}十分に勝機はあります{nl}あとは{hsp}お任せください",
-  "en": "If you can make up for what I lack in strength, Prince {prince}, we have a fair chance. Leave the rest to me.",
+  "en": "If you can make up for what I lack in strength, Prince {prince}, we have a good chance. Leave the rest to me.",
   "status": "todo"
  },
  {
@@ -3954,7 +3954,7 @@
    }
   ],
   "jp": "性格の悪さだけなら{hsp}{kata}チャービル{hira}と{nl}お婆ちゃんの二人を{hsp}敵に回しても{nl}私{half}、負{full}ける気がしませんから",
-  "en": "In rottenness of character alone, I could take on Chervil and Grandma together and not feel I'd lose.",
+  "en": "In rottenness of character alone, I could take on Chervil and Grandma together, and I doubt I'd lose.",
   "status": "todo"
  },
  {
@@ -4754,7 +4754,7 @@
    }
   ],
   "jp": "とにかく{half}、{kata}{full}イイ年{hira}こいて{nl}ちょこざいな{hsp}{kata}オジサン{hira}なのよ{nl}{kata}チコリ{hira}の{hsp}宿命の{kata}ライバル{hira}ってわけ！",
-  "en": "Anyway, he's a sneaky old guy who oughta act his age. He's Chicory's fated rival, that's what he is!",
+  "en": "Anyway, he's a cheeky old guy who oughta act his age. He's Chicory's fated rival, that's what he is!",
   "status": "todo"
  },
  {
@@ -5154,7 +5154,7 @@
    }
   ],
   "jp": "母さんのほうは{hsp}{kata}クソ婆{hira}ばあの聖水が{nl}効いてるのか{half}、{full}とりあえずは{half} {nl}心配{full}ないみたいだったけど{ellip}",
-  "en": "Maybe that rotten old hag's holy water is working, 'cause Mom looked like she's okay for now, but…",
+  "en": "Maybe that rotten old hag's holy water is working, 'cause Mom looked okay for now, but…",
   "status": "todo"
  },
  {
@@ -5434,7 +5434,7 @@
    }
   ],
   "jp": "こんばんわ{half}、夜{full}ばいに来たよ！",
-  "en": "Evening! Your midnight prowler's here!",
+  "en": "Evening! I'm here to sneak into your bed!",
   "status": "todo"
  },
  {
@@ -5878,7 +5878,7 @@
    }
   ],
   "jp": "まんいち{hsp}きさまたちか{hsp}こなけれは{nl}しようおう{hsp}あるかねつとの{nl}いのちわ{hsp}ないものと{hsp}おもえ！",
-  "en": "If by sum chanse you do not cum, say gudby to the life of Kween Alkanet!",
+  "en": "If by sum chanse you do not kum, say gudby to the life of Kween Alkanet!",
   "status": "todo"
  },
  {
@@ -6970,7 +6970,7 @@
    }
   ],
   "jp": "古代の国の{hsp}女王様なんだけど{nl}相当{kata}ハデハデ{hira}に{hsp}生きた女性でね{half}、{nl}私、{full}あこがれてるのよ！",
-  "en": "She was the queen of an ancient land, honey, and she lived her life good and loud. I simply adore her!",
+  "en": "She was the queen of an ancient land, and she lived her life good and loud. I simply adore her!",
   "status": "todo"
  },
  {
@@ -7070,7 +7070,7 @@
    }
   ],
   "jp": "『黄金の{kata}バラ』{hira}といえば{half}、 私{full}の{nl}あこがれている{hsp}古代王朝の女王様{half}、{nl}{kata}{full}ステビア{hira}の{hsp}{kata}シンボル{hira}なんですよ！",
-  "en": "The \"Golden Rose\" is the symbol of Stevia, darling, the queen of that ancient dynasty I adore so much!",
+  "en": "The \"Golden Rose\" is the symbol of Stevia, the queen of that ancient dynasty I adore so much!",
   "status": "todo"
  },
  {
@@ -7170,7 +7170,7 @@
    }
   ],
   "jp": "あいつを{hsp}やっつけちゃえば{half}、{nl}呪{full}いも解けて{half}、{kata}{full}キャラウェイ{hira}の{nl}{kata}マスク{half}、{hira}{full}はずれるんでしょ？",
-  "en": "Beat him, and the curse is broken and Caraway's mask comes off, isn't that right, honey?",
+  "en": "Beat him, and the curse is broken and Caraway's mask comes off, isn't that right?",
   "status": "todo"
  },
  {
@@ -7270,7 +7270,7 @@
    }
   ],
   "jp": "ちょっと{hsp}気になることがあるのよね{nl}だから{hsp}「{c16:02}」には{half}、{nl}私{full}を{hsp}連れてってくださらない",
-  "en": "There's something on my mind, honey. So won't you take me along to {c16:02}?",
+  "en": "There's something on my mind. So won't you take me along to {c16:02}?",
   "status": "todo"
  },
  {
@@ -7496,7 +7496,7 @@
    }
   ],
   "jp": "{kata}オホホホ{ellip}{hsp}ホホホ{ellip}{hira}って{kata}サ{nl}{hira}あ一れ{kata}ッ？{hsp}私{half}、{hira}{full}なんでこんな{kata}トコ{hira}で{nl}高笑いしてるのよ{half}???",
-  "en": "Ohohoho… Hoho… ho? Huuuh? Now why am I standing in a place like this, laughing my head off???",
+  "en": "Ohohoho… Hoho… ho? Huuuh? Now why am I standing in a place like this, laughing like some grand lady???",
   "status": "todo"
  },
  {
@@ -7516,7 +7516,7 @@
    }
   ],
   "jp": "やだ{kata}ナ{half}、{hira}{full}まーた寝{kata}ボケ{hira}たのかしら？{nl}{prince}{macro:00}{half}、{full}みんなに{nl}言いふらしたり{hsp}しないでよ",
-  "en": "Oh, no, was I half asleep again? Prince {prince}, honey, don't you go telling everybody!",
+  "en": "Oh, no, was I half asleep again? Prince {prince}, don't you go telling everybody!",
   "status": "todo"
  },
  {
@@ -7616,7 +7616,7 @@
    }
   ],
   "jp": "{kata}サフラン{hira}に{hsp}誘われて{nl}気づいたんだけど{half}、今年{full}の夏は{nl}まだ一度も{hsp}泳ぎに行ってないのよ",
-  "en": "Saffron asked me to go swimming, and it hit me, honey. I haven't been in the water once this summer!",
+  "en": "Saffron asked me to go swimming, and it hit me. I haven't been in the water once this summer!",
   "status": "todo"
  },
  {
@@ -7676,7 +7676,7 @@
    }
   ],
   "jp": "{macro:00}が{hsp}誘いにいらっしゃった時{half}、{nl}{full}たまたま{half}、偶然、間{full}が悪く{half}、試着{full}の{nl}真っ最中って{kata}コト{hira}も{hsp}あるかもねぇ",
-  "en": "And if, by pure chance and terrible timing, you came to ask me just as I was trying it on… Well, it could happen!",
+  "en": "And if, by chance, by accident, by bad timing, you came to ask me just as I was trying it on… Well, it could happen!",
   "status": "todo"
  },
  {
@@ -7816,7 +7816,7 @@
    }
   ],
   "jp": "せっかく{hsp}次の王様を選ぶ{nl}大切なお役目を{hsp}仰せつかったのに{half}、{nl}果{full}たせなく{hsp}なりそうなんです",
-  "en": "You trusted me with the important job of choosing the next king, and it looks like I can't see it through.",
+  "en": "I was given the important job of choosing the next king, and it looks like I can't see it through.",
   "status": "todo"
  },
  {
@@ -8456,7 +8456,7 @@
    }
   ],
   "jp": "この日のために{hsp}苦労して集めた{nl}私の{hsp}銀の{kata}コレクション{hira}が{nl}ついに{hsp}日の目を見るのですわ！",
-  "en": "The silver collection I worked so hard to gather for this very day will finally see the light!",
+  "en": "The silver collection I worked so hard to gather for this very day will finally see the light of day!",
   "status": "todo"
  },
  {
@@ -8802,7 +8802,7 @@
    }
   ],
   "jp": "そうだ{half}、声{full}も出るようになったんだし{nl}海に行ったら{hsp}夕陽に向かって{nl}叫ぶのが{hsp}お約束ですよね！",
-  "en": "That's right, I have my voice back! So when we get to the sea, I simply have to shout at the setting sun!",
+  "en": "That's right, I have my voice back! And when you get to the sea, shouting at the setting sun is tradition, isn't it!",
   "status": "todo"
  },
  {
@@ -9002,7 +9002,7 @@
    }
   ],
   "jp": "私{half}、彼女{full}の役に立ちたいんです{nl}お母さんと{hsp}会わせてあげたい！{nl}だから{ellip}",
-  "en": "I want to be of help to her. I want to let her meet her mother! So…",
+  "en": "I want to be of help to her. I want to help her see her mother! So…",
   "status": "todo"
  },
  {
@@ -9123,7 +9123,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}手紙を渡した{nl}少しにじんだような{hsp}跡がある{nl}こう書かれていた{wait}",
-  "en": "Coriander handed over a letter. The ink looks a little smudged. It read:{wait}",
+  "en": "Coriander handed over a letter. The ink looked a little smudged. It read:{wait}",
   "status": "todo"
  },
  {
@@ -9205,7 +9205,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}手紙を渡した{nl}いつもより{hsp}やや大きな字で{nl}こう書かれていた{wait}",
-  "en": "Coriander handed over a letter. In writing a bit larger than usual, it read:{wait}",
+  "en": "Coriander handed over a letter. Written a bit larger than usual, it read:{wait}",
   "status": "todo"
  },
  {
@@ -9225,7 +9225,7 @@
    }
   ],
   "jp": "死んだ後まで{hsp}母の魂を{nl}愚弄する{hsp}{kata}ベトニー男爵{hira}を{nl}私は{hsp}許すことができません{half}。{wait}{page}{prince}{macro:00}、{nl}一生{full}のお願いです{half}。{wait}{page}{full}この手で{hsp}あの怪物を{nl}葬り去れるよう{nl}私に{hsp}お力添えください{half}。{wait}{page}敬愛{full}する{half} {prince}{macro:00}{full}へ{nl}　　　　　　　　　{kata}コリアンダー{wait}",
-  "en": "Baron Betony makes a mockery of my mother's soul even after her death. I cannot forgive him.{wait}{page}Prince {prince}, this is the one great favor I'll ever ask of you.{wait}{page}Please lend me your strength, so that I may lay that monster to rest with my own hands.{wait}{page}To my dear and esteemed Prince {prince}, from Coriander{wait}",
+  "en": "Baron Betony makes a mockery of my mother's soul even after her death. I cannot forgive him.{wait}{page}Prince {prince}, this is the one great favor I'll ever ask of you.{wait}{page}Please lend me your strength, so that I may destroy that monster with my own hands.{wait}{page}To my dear and esteemed Prince {prince}, from Coriander{wait}",
   "status": "todo"
  },
  {
@@ -10857,7 +10857,7 @@
    }
   ],
   "jp": "{kata}ボ{hira}し{kata}ボ{hira}のときは{hsp}{kata}ダンデケロリン家{hira}の{nl}名を{kata}ケロ{hira}がさすぬように{hsp}{kata}ジ{hira}たい{kata}ド{hira}で{nl}お{kata}デヅ{hira}だい{hsp}{kata}グ{hira}ださいま{kata}ズ{hira}よーに",
-  "en": "Ssshould the worst occurrribbit, kindly asssist me in ending it all, lessst I croak… sssoil the name of Danderibbit.",
+  "en": "Ssshould the worst occurrribbit, kindly asssist me in ending it all, lessst I croak… sssoil the name of House Danderibbit.",
   "status": "todo"
  },
  {
@@ -11837,7 +11837,7 @@
    }
   ],
   "jp": "見逃すと{ellip}{hsp}{kata}ナハハハ{ellip}{nl}絶対{half}、後悔{hira}{full}する{ellip}{hsp}{kata}ニョホホ{hira}がね{ellip}{nl}{kata}ウヒウヒヒ{ellip}{hsp}{hira}あるんだから！",
-  "en": "If you miss it… nahahaha… you'll be, like, totally sorry… There's… nyohoho… something… uhee-heehee… super there!",
+  "en": "If you miss it… nahahaha… you'll be, like, totally sorry… There's… nyohoho… something… uhee-heehee… you gotta see!",
   "status": "todo"
  },
  {
@@ -12037,7 +12037,7 @@
    }
   ],
   "jp": "行く{half}、行{full}く{half}、行{full}きますよお！{nl}お面{half}、{full}お面{half}、{kata}{full}チャビン{hira}のお面と！{nl}{ellip}おいくらくらい{hsp}だろうね？",
-  "en": "I'm goin', I'm goin', you bet I'm goin'! That mask, that mask, for Chirpy's mask! …How much would it fetch, d'you think?",
+  "en": "I'm goin', I'm goin', you bet I'm goin'! That mask, that mask, ol' Chirpy's mask! …How much would it fetch, d'you think?",
   "status": "todo"
  },
  {
@@ -12577,7 +12577,7 @@
    }
   ],
   "jp": "{macro:00}が{hsp}本気で首輪を{nl}ご所望になっても{ellip}{hsp}ないよねえ{half}!?{nl}{full}そんな{kata}カッコ{hira}いい{hsp}首輪なんて{ellip}",
-  "en": "What if the prince, um, really does ask for a collar…? No, he wouldn't… would he!? Not such a cool collar…",
+  "en": "What if the prince, um, really does want a collar…? We don't have one… do we!? Not a collar that cool…",
   "status": "todo"
  },
  {
@@ -13057,7 +13057,7 @@
    }
   ],
   "jp": "「{prince}{macro:00}{half}、{nl}{full}　今までのこと{hsp}許して{ellip}{nl}　{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}{ellip}",
-  "en": "\"Prince {prince}, for everything I've done, please forgive…… ……………………",
+  "en": "\"Prince {prince}, for everything up till now, forgive…… ……………………",
   "status": "todo"
  },
  {
@@ -13077,7 +13077,7 @@
    }
   ],
   "jp": "　やっても{half}、{full}いいわよ∥{nl}　{kata}アハハハハハ{ellip}",
-  "en": " …you, is what I just might do!! Ahahahahaha…",
+  "en": " …you? Why, I just might!! Ahahahahaha…",
   "status": "todo"
  },
  {
@@ -13417,7 +13417,7 @@
    }
   ],
   "jp": "誘いに来て{hsp}いただければ{nl}私がちゃんとしゃべれる{hsp}魔法の{nl}秘密も{hsp}教えてさしあげる",
-  "en": "If you come and invite me, I'll even let you in on the secret of the magic that lets me talk so well.",
+  "en": "If you come and invite me, I'll even let you in on the secret of the magic that lets me talk properly.",
   "status": "todo"
  },
  {
@@ -13537,7 +13537,7 @@
    }
   ],
   "jp": "俺は{half}、他{full}のお嬢さん方みたいに{nl}「こんどの{macro:02}には{hsp}誘ってね」とか{nl}「一生のお願いがあるの」とかよ",
-  "en": "I ain't like them other little ladies, with their \"Invite me on your next adventure, 'kay?\" and \"I've got a favor to ask\"…",
+  "en": "I ain't like them other little ladies, with their \"Invite me on your next adventure!\" and \"It's my one wish in life!\"…",
   "status": "todo"
  },
  {
@@ -13617,7 +13617,7 @@
    }
   ],
   "jp": "{ellip}どうだ{half}、今週{full}あたり？{nl}試しに{hsp}誘いに来てみやがれ！{nl}じゃ{hsp}待ってる{ellip}",
-  "en": "…So how 'bout this week? Go on, just try 'n' invite me, damn it! Right, I'll be waitin'…",
+  "en": "…So how 'bout this week? Go on, just try 'n' invite me, I dare ya! Right, I'll be waitin'…",
   "status": "todo"
  },
  {
@@ -13657,7 +13657,7 @@
    }
   ],
   "jp": "かわいい俺の{hsp}夢でも見て{nl}うなされてる頃かと{hsp}思ったら{nl}まだ{hsp}起きてやがったか{half}!?",
-  "en": "Here I figured you'd be moanin' in your sleep, dreamin' of cute li'l me, and you're still up!?",
+  "en": "Here I figured you'd be havin' nightmares 'bout cute li'l me, and you're still up!?",
   "status": "todo"
  },
  {
@@ -13777,7 +13777,7 @@
    }
   ],
   "jp": "明日にも妹が{ellip}{hsp}いや{ellip}{hsp}だから{ellip}{nl}とにかく{half}、今{full}のうちに自分の口で{nl}伝えとこうと{hsp}思ってさ{ellip}",
-  "en": "Any day now, my sister's gonna… No… I mean… Anyway, I wanted to tell ya with my own mouth while I still can…",
+  "en": "Any day now, my sister's gonna… No… I mean… Anyway, I wanted to tell ya myself while I still can…",
   "status": "todo"
  },
  {
@@ -14017,7 +14017,7 @@
    }
   ],
   "jp": "私{half}、優勝{full}ねらってるんですけど！{nl}やっぱり{hsp}{kata}ムチャ{hira}だと思います？",
-  "en": "I'm going for first place! Do you think that's too crazy after all?",
+  "en": "I'm going for first place! Do you think that's too crazy?",
   "status": "todo"
  },
  {
@@ -14758,7 +14758,7 @@
    }
   ],
   "jp": "これから言う{hsp}二つの幸福のうち{half}、{nl}{full}どちらが{hsp}重要か{half}、難{full}しいか{half}、{nl}誇{full}れるか{half}、考{full}えてみるがよい",
-  "en": "Of the two kinds of happiness I'm about to name, ponder which matters more, which is harder, which is the prouder.",
+  "en": "I'll name two kinds of happiness. Ponder which matters more, which is harder, which brings more pride.",
   "status": "todo"
  },
  {
@@ -15018,7 +15018,7 @@
    }
   ],
   "jp": "わかるな{half}、{macro:01}{full}たちよ{nl}『男子たる者{half}、{full}かくあるべき！』{nl}女性には{half}、{full}いつも優しくだぞよ",
-  "en": "You see, lads? \"What a Man Ought to Be!\" is always kind to the ladies, eh?",
+  "en": "You see, lads? \"What a Man Ought to Be!\" Always be kind to the ladies, eh?",
   "status": "todo"
  },
  {
@@ -15098,7 +15098,7 @@
    }
   ],
   "jp": "生身の身体であった{hsp}時でさえ{half}、{nl}{kata}{full}ヤツ{hira}の魔力と{hsp}性格の悪さは{half}、{nl}{kata}{full}マジョラム殿{hira}を{hsp}しのぐほど{ellip}",
-  "en": "Even when he was flesh and blood, his magic and his nasty temper outdid Lady Marjoram's own…",
+  "en": "Even when he was flesh and blood, his magic and his rotten nature outdid Lady Marjoram's own…",
   "status": "todo"
  },
  {
@@ -15279,7 +15279,7 @@
    }
   ],
   "jp": "いかに{hsp}男の強さと優しさを{nl}{kata}アピール{hira}するかが{hsp}{kata}ポイント{hira}じゃ{half}!{nl}{full}せいぜい男を{hsp}磨くがよい",
-  "en": "The key is how well you show off a man's strength and kindness! So polish up your manhood as best you can!",
+  "en": "The key is how well you show off a man's strength and kindness! So make fine men of yourselves as best you can!",
   "status": "todo"
  },
  {
@@ -15380,7 +15380,7 @@
    }
   ],
   "jp": "あげるわ！",
-  "en": "You may have it.",
+  "en": "You can have it!",
   "status": "todo"
  },
  {
@@ -15700,7 +15700,7 @@
    }
   ],
   "jp": "許して{kata}チョーネンテン",
-  "en": "Forgive me? I'm choco-lots of sorry!",
+  "en": "Forgive me? I'm cocoa-pletely sorry!",
   "status": "todo"
  },
  {

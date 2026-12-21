@@ -562,7 +562,7 @@
    }
   ],
   "jp": "過去三回の戦いで{hsp}{macro:00}たちの{nl}比類なきお力は{hsp}骨身に染みて{nl}思い知ってございます{ellip}",
-  "en": "Three battles now have taught me, right down to the bone, just how peerless you princes' might is…",
+  "en": "Three battles now have taught me, right down to the bone, just how peerless the might of you princes is…",
   "status": "todo"
  },
  {
@@ -662,7 +662,7 @@
    }
   ],
   "jp": "血で血を洗う{hsp}骨肉の兄弟{kata}バトル！{nl}{hira}いやいや{half}、見世物{full}としては{hsp}これ以上{nl}楽しいものは{hsp}ございません！",
-  "en": "Blood washing blood, a battle of brother against brother! Oh my, as a spectacle, nothing could be more fun!",
+  "en": "A blood-soaked battle of brother against brother! Oh my, as a spectacle, nothing could be more fun!",
   "status": "todo"
  },
  {
@@ -1844,7 +1844,7 @@
    }
   ],
   "jp": "{kata}ウヒャ{half}、{full}ウヒャヒャヒャヒャ{ellip}{nl}ヒャヒャ{half}、{full}ヒャ{half}、{full}ヒャクマン{half}!?{nl}百万{full}ゴールド{hira}だあ！",
-  "en": "Uhya, uhyahyahyahya… Hyahya, hya, hya-million!? A million gold, you say!?",
+  "en": "Uhya, uhyahyahyahya… Hyahya, hya… a m-m-million!? A million gold, you say!?",
   "status": "todo"
  },
  {
@@ -1931,7 +1931,7 @@
    }
   ],
   "jp": "明日から{hsp}俺たちゃいねぇがよ{nl}船のほうは{hsp}自由に使っていい{kata}ゼ！{nl}使用料{hira}は{hsp}{kata}サービス{hira}しといてやるよ",
-  "en": "Come tomorrow, me and the boys'll be gone, but feel free to use the ship! We'll throw in the rental fee for nothin'.",
+  "en": "Come tomorrow, me and the boys'll be gone, but feel free to use the ship! The rental fee's on the house.",
   "status": "todo"
  },
  {
@@ -2609,7 +2609,7 @@
    }
   ],
   "jp": "ちがうよ{half}、{full}お父ちゃん！",
-  "en": "Not quite, Pa!",
+  "en": "That's not it, Pa!",
   "status": "todo"
  },
  {
@@ -2690,7 +2690,7 @@
    }
   ],
   "jp": "おおおおお{ellip}{hsp}神よ{ellip}{nl}優しい娘を{hsp}授けてくださったことを{nl}心から感謝します{ellip}{hsp}{kata}トホホホ{ellip}",
-  "en": "Ooooooh… Dear God… From the bottom of my heart, I thank you for such a kind daughter… Boo hoo hoo…",
+  "en": "Ooooooh… Dear God… From the bottom of my heart, I thank you for blessing me with such a kind daughter… Boo hoo…",
   "status": "todo"
  },
  {
@@ -2710,7 +2710,7 @@
    }
   ],
   "jp": "これからも{hsp}海賊でも何でもして{nl}一日でも早く{hsp}あたしに{nl}お金を{hsp}返してちょうだい！",
-  "en": "So keep on piratin', or whatever it takes, and pay me my money back, even one day sooner!",
+  "en": "So keep on piratin', or whatever it takes, and pay me my money back, the sooner the better!",
   "status": "todo"
  },
  {
@@ -2852,7 +2852,7 @@
    }
   ],
   "jp": "いざ{hsp}しょ[7E]ぶ！{hsp}しょ[7E]ぶ！",
-  "en": "Now, en gaaarde! En gaaarde!",
+  "en": "Now, let us dueeel! Dueeel!",
   "status": "todo"
  },
  {
@@ -2893,7 +2893,7 @@
    }
   ],
   "jp": "降参、降参！{hsp}命ばかりはお助けを！{nl}もちろん{hsp}これはお返しします",
-  "en": "I surrender, I surrender! Spare me my life, at least! I'll give this back, of course!",
+  "en": "I surrender, I surrender! Spare my life, at least! I'll give this back, of course!",
   "status": "todo"
  }
 ]

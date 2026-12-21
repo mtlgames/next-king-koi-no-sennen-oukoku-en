@@ -838,7 +838,7 @@
    }
   ],
   "jp": "{page}これから先{hsp}何が起こるか{nl}わかんないけど{half}、{kata}{full}セーブ{hira}しないよね{half}?",
-  "en": "{page}Who knows what might happen from here on, but you won't save, right?",
+  "en": "{page}Who knows what might happen from here on, but you're not saving, right?",
   "status": "todo"
  },
  {
@@ -858,7 +858,7 @@
    }
   ],
   "jp": "{page}{kata}チマチマ{hsp}記録{hira}を残すなんて{nl}面倒くさいから{half}、{kata}{full}セーブ{hira}しないよね{half}?",
-  "en": "{page}Keeping fiddly little records is such a bother, so you won't save, right?",
+  "en": "{page}Keeping fiddly little records is such a bother, so you're not saving, right?",
   "status": "todo"
  },
  {
@@ -1005,7 +1005,7 @@
    }
   ],
   "jp": "{page}{delay:00}はい{half}、{full}お待たせ{half}! {kata}{full}セーブ完了{half}!{nl}{hira}{full}この{kata}ゲーム{hira}は{hsp}ここから先が{nl}{kata}スゴイ{hira}のよ{half}、楽{full}しみにしててね{half}!{wait}",
-  "en": "{page}{delay:00}Thanks for waiting! Save complete! The game gets amazing from here, so look forward to it!{wait}",
+  "en": "{page}{delay:00}Thanks for waiting! Save complete! The game gets amazing from here, so you're in for a treat!{wait}",
   "status": "todo"
  },
  {
@@ -1065,7 +1065,7 @@
    }
   ],
   "jp": "{page}どの{kata}メモリーカード{hira}に{nl}記録しますか？{hsp}選んでください",
-  "en": "{page}Which memory card should I record it on? Please choose.",
+  "en": "{page}Which memory card should I save it to? Please choose.",
   "status": "todo"
  },
  {
@@ -1506,7 +1506,7 @@
    }
   ],
   "jp": "{page}{kata}ウフフ{ellip}{hsp}{hira}やーねぇ{ellip}{nl}{kata}メモリーカード{hira}を{hsp}差し込むのを{nl}忘れてるよ∥{wait}",
-  "en": "{page}Teehee… Oh, you… You forgot to put in the memory card!!{wait}",
+  "en": "{page}Heehee… Oh, you… You forgot to put in the memory card!!{wait}",
   "status": "todo"
  },
  {
@@ -1751,7 +1751,7 @@
    }
   ],
   "jp": "{page}{kata}セーブ{hira}した{kata}ファイル{hira}は{hsp}全部で{int:00}個よ{nl}どれの続きを{hsp}遊びましょうか{half}?{nl}方向{kata}{full}キー{hira}の左右で{hsp}選んでね",
-  "en": "{page}Saved files: {int:00}. Which one shall we continue? Press left or right to choose.",
+  "en": "{page}Let's see, saved files: {int:00}! Which one shall we continue? Press left or right to choose.",
   "status": "todo"
  },
  {

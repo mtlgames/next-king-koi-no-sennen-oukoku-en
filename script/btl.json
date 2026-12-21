@@ -2047,7 +2047,7 @@
    }
   ],
   "jp": "{c14}{delay:00}{cx:02}{choice}エフェクト同期ツ[81][5B]ル{nl}{cx:02}{choice}キャラ単品テスト{nl}{cx:02}{choice}エフェクト座標補正{nl}{cx:02}{choice}戦闘デモ{nl}{cx:02}{choice}エフェクトテスト{nl}{cx:02}{choice}アクションテスト{nl}{cx:02}{choice}王子[82][CC]変身テスト{nl}{cx:02}{choice}ステ[81][5B]ジ選択",
-  "en": "{c14}{delay:00}{cx:02}{choice}Effect sync tool{nl}{cx:02}{choice}Single character test{nl}{cx:02}{choice}Effect position fix{nl}{cx:02}{choice}Battle demo{nl}{cx:02}{choice}Effect test{nl}{cx:02}{choice}Action test{nl}{cx:02}{choice}Prince transform test{nl}{cx:02}{choice}Stage select",
+  "en": "{c14}{delay:00}{cx:02}{choice}Effect sync tool{nl}{cx:02}{choice}Single character test{nl}{cx:02}{choice}Effect position adjust{nl}{cx:02}{choice}Battle demo{nl}{cx:02}{choice}Effect test{nl}{cx:02}{choice}Action test{nl}{cx:02}{choice}Prince transform test{nl}{cx:02}{choice}Stage select",
   "status": "todo"
  },
  {
@@ -5242,7 +5242,7 @@
    }
   ],
   "jp": "溶けちゃえ{half}!{wait}",
-  "en": "Dissolve!{wait}",
+  "en": "Just dissolve already!{wait}",
   "status": "todo"
  },
  {
@@ -6120,7 +6120,7 @@
    }
   ],
   "jp": "も{kata}ォ{hira}おこった{kata}ゾォ{half}!{wait}",
-  "en": "Now I'm, like, super mad!{wait}",
+  "en": "Now I'm, like, suuuper mad!{wait}",
   "status": "todo"
  },
  {
@@ -7491,7 +7491,7 @@
    }
   ],
   "jp": "{kata}セルリアック{hira}の攻撃∥{nl}天をも焦がす{hsp}爆烈{kata}ファイアー∥{wait}",
-  "en": "Celeriac attacks!! An exploding fire that scorches the very heavens!!{wait}",
+  "en": "Celeriac attacks!! An explosive blaze that scorches the very heavens!!{wait}",
   "status": "todo"
  },
  {
@@ -7719,7 +7719,7 @@
    }
   ],
   "jp": "{kata}ミイラ男{hira}の攻撃∥{nl}あの世へ伸びる{hsp}呪いの{kata}テープ∥{wait}",
-  "en": "Mummy attacks!! Cursed wrappings that stretch all the way to the next world!!{wait}",
+  "en": "Mummy attacks!! Cursed tape that stretches all the way to the next world!!{wait}",
   "status": "todo"
  },
  {
@@ -7871,7 +7871,7 @@
    }
   ],
   "jp": "{kata}ゴブリン{hira}は{nl}{kata}メイス{hira}を{hsp}たたきつけた∥{wait}",
-  "en": "Goblin took a hard swing with a mace!!{wait}",
+  "en": "Goblin slammed its mace down!!{wait}",
   "status": "todo"
  },
  {
@@ -8097,7 +8097,7 @@
    }
   ],
   "jp": "{str}は{hsp}気おされた∥{nl}攻撃の{kata}サイコロ{hira}が{hsp}[82][50]個減った{wait}",
-  "en": "{str} was overawed!! One less attack die.{wait}",
+  "en": "{str} was overawed!! One fewer attack die.{wait}",
   "status": "todo"
  },
  {
@@ -8553,7 +8553,7 @@
    }
   ],
   "jp": "{str}は{nl}{str}に{nl}格の違いを{hsp}見せつけた∥{wait}",
-  "en": "{str} showed {str} who's in a class above!!{wait}",
+  "en": "{str} showed {str} what a difference in class looks like!!{wait}",
   "status": "todo"
  },
  {
@@ -8610,7 +8610,7 @@
    }
   ],
   "jp": "{str}は{nl}『気合の{kata}サイコロ』{hira}を{nl}{int:00}個{half}、足{full}した{wait}",
-  "en": "{str} added \"Spirit Dice\": {int:00}.{wait}",
+  "en": "{str} added \"Spirit Dice\" (x{int:00}).{wait}",
   "status": "todo"
  },
  {

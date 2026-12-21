@@ -160,7 +160,7 @@
    }
   ],
   "jp": "{page}{delay:00}対戦{kata}モード{nl}プレイ時間　{c14}",
-  "en": "{page}{delay:00}Versus Mode Length: {c14}",
+  "en": "{page}{delay:00}Versus Mode{nl}Length: {c14}",
   "status": "todo"
  },
  {
@@ -194,7 +194,7 @@
    }
   ],
   "jp": "{delay:14}{page}はじめまして{half}、王様候補{full}の{nl}お兄ちゃんたち∥{wait}",
-  "en": "{delay:14}{page}Hello, big brothers who would be king!!{wait}",
+  "en": "{delay:14}{page}Nice to meet you, king-to-be big brothers!!{wait}",
   "status": "todo"
  },
  {
@@ -553,7 +553,7 @@
   "kind": "unreferenced_text",
   "refs": [],
   "jp": "{delay:14}{page}次はこの国でのあなたの{nl}姿を決めなきゃ{kata}ネ{half}!",
-  "en": "{delay:14}{page}Now let's pick your look!",
+  "en": "{delay:14}{page}Next we have to pick your look in this land!",
   "status": "todo",
   "notes": "no direct word/lui ref found; verify caller before relocating"
  },
@@ -732,7 +732,7 @@
    }
   ],
   "jp": "{delay:14}{page}では{half}、{full}お兄ちゃんたちの{nl}この国での名前と{wait}{delay:14}{page}[82][50]週目の{kata}スタート{hira}の{nl}順番を発表しまーす∥{wait}{delay:14}{page}呼ばれた方から元気よく{nl}出て来てくださいね∥{wait}",
-  "en": "{delay:14}{page}Now for my big brothers' names in this land,{wait}{delay:14}{page}and the starting order for week ooone!!{wait}{delay:14}{page}When I call you, come on out, full of pep!!{wait}",
+  "en": "{delay:14}{page}Now for my big brothers' names in this land,{wait}{delay:14}{page}and the starting order for week one!!{wait}{delay:14}{page}When I call you, come on out, full of pep!!{wait}",
   "status": "todo"
  },
  {
@@ -966,7 +966,7 @@
    }
   ],
   "jp": "{delay:14}{page}じゃ{half}、王様{full}がお呼びだから{nl}大広間に急いで{half}!{wait}{delay:14}{page}{full}またあとでね{half}、{nl}{full}お兄ちゃんたち∥{wait}",
-  "en": "{delay:14}{page}Now hurry to the great hall, the king's calling!{wait}{delay:14}{page}See you later, big brothers!!{wait}",
+  "en": "{delay:14}{page}The king's calling, so hurry to the great hall!{wait}{delay:14}{page}See you later, big brothers!!{wait}",
   "status": "todo"
  },
  {
@@ -5411,7 +5411,7 @@
    }
   ],
   "jp": "{delay:00}○○{kata}キャラクタテーマ○○{nl}{cx:02}{choice}{half}6A{full}カモミール　　{choice}{half}6B{full}キャラウェイ{full}{nl}{cx:02}{choice}{half}6C{full}コリアンダー　{choice}{half}6D{full}アニス{full}{nl}{cx:02}{choice}{half}6E{full}フェンネル　　{choice}{half}6F{full}ディル{full}{nl}{cx:02}{choice}{half}6G{full}サフラン　　　{choice}{half}6H1{full}マレイン{full}{nl}{cx:02}{choice}{half}6I2{full}チコリ　　　　{choice}{half}6J{full}ローズマリー{full}{nl}{cx:02}{choice}{half}6K{full}ジンジャー　　{choice}{half}6L2{full}クミン{full}{nl}{cx:02}{choice}{half}6M_N{full}アンゼリカ{choice}{half}3L{full}キングヘンリー{full}{nl}{cx:02}{choice}{half}6O{full}ニゲラ　　　　{choice}{half}6P{full}ステビア？{full}{nl}{cx:02}{choice}{half}6H2{full}ミノネット　{choice}{half}6I{full}チコリアレンジ{full}{nl}{cx:02}{choice}{half}6L1{full}ピナータ{full}",
-  "en": "{delay:00}-- Character themes --{nl}{cx:02}{choice}6A Chamomile  {choice}6B Caraway{nl}{cx:02}{choice}6C Coriander  {choice}6D Anise{nl}{cx:02}{choice}6E Fennel  {choice}6F Dill{nl}{cx:02}{choice}6G Saffron  {choice}6H1 Myeline{nl}{cx:02}{choice}6I2 Chicory  {choice}6J Rosemary{nl}{cx:02}{choice}6K Ginger  {choice}6L2 Cumin{nl}{cx:02}{choice}6M_N Angelica  {choice}3L King Henry{nl}{cx:02}{choice}6O Nigella  {choice}6P Stevia?{nl}{cx:02}{choice}6H2 Mignonette  {choice}6I Chicory arr.{nl}{cx:02}{choice}6L1 Pinata",
+  "en": "{delay:00}-- Character themes --{nl}{cx:02}{choice}6A Chamomile  {choice}6B Caraway{nl}{cx:02}{choice}6C Coriander  {choice}6D Anise{nl}{cx:02}{choice}6E Fennel  {choice}6F Dill{nl}{cx:02}{choice}6G Saffron  {choice}6H1 Myeline{nl}{cx:02}{choice}6I2 Chicory  {choice}6J Rosemary{nl}{cx:02}{choice}6K Ginger  {choice}6L2 Cumin{nl}{cx:02}{choice}6M_N Angelica  {choice}3L King Henry{nl}{cx:02}{choice}6O Nigella  {choice}6P Stevia?{nl}{cx:02}{choice}6H2 Mignonette  {choice}6I Chicory arrangement{nl}{cx:02}{choice}6L1 Pinata",
   "status": "todo"
  },
  {
@@ -7118,7 +7118,7 @@
    }
   ],
   "jp": "{page}{kata}プレイヤー[82][50]{hira}の{macro:00}は{nl}お使いになる{hsp}{kata}コントローラ{hira}の{nl}□{kata}ボタン{hira}を{hsp}そっと押してくださいね{half}!",
-  "en": "{page}Prince of Player 1, please gently press the square button on the controller you'll be using!",
+  "en": "{page}Player 1, Your Highness, please gently press the square button on the controller you'll be using!",
   "status": "todo"
  },
  {
@@ -7158,7 +7158,7 @@
    }
   ],
   "jp": "{page}{kata}プレイヤー[82][51]{hira}の{macro:00}も{nl}□{kata}ボタン{hira}を押して{half}、{full}お使いになる{nl}{kata}コントローラ{hira}を{hsp}教えてくださいね{half}!",
-  "en": "{page}Prince of Player 2, press the square button to show me which controller you'll be using, too!",
+  "en": "{page}Player 2, Your Highness, press the square button to show me which controller you'll be using, too!",
   "status": "todo"
  },
  {
@@ -7198,7 +7198,7 @@
    }
   ],
   "jp": "{page}じゃ{half}、次{full}は{hsp}{kata}プレイヤー[82][52]{hira}の{macro:00}の番です{nl}お使いになる{hsp}{kata}コントローラ{hira}の{nl}□{kata}ボタン{hira}ですよ{half}、間違{full}えないでくださいね",
-  "en": "{page}Next up is the prince of Player 3. The square button on the controller you'll use, and no mistakes!",
+  "en": "{page}Next up is Player 3, Your Highness. The square button on the controller you'll use, and no mistakes!",
   "status": "todo"
  },
  {
@@ -7218,7 +7218,7 @@
    }
   ],
   "jp": "{page}はい{half}、確認{full}しました{half}!{nl}{macro:00}{full}が三人なら{hsp}{kata}スタートボタン{half}、{nl}四人{hira}{full}いらっしゃるなら{hsp}○{kata}ボタン{hira}です",
-  "en": "{page}Yes, confirmed! If you're three princes, the Start button. If there are four, the circle button.",
+  "en": "{page}Yes, confirmed! If there are three princes, the Start button. If there are four, the circle button.",
   "status": "todo"
  },
  {
@@ -7238,7 +7238,7 @@
    }
   ],
   "jp": "{page}お待たせしまして{hsp}ごめんなさいね{half}、{nl}{kata}{full}プレイヤー[82][53]{hira}の{macro:00}∥{hsp}お使いになる{nl}{kata}コントローラ{hira}の□{kata}ボタン{hira}を{hsp}やさしくね",
-  "en": "{page}So sorry to keep you waiting, prince of Player 4!! The square button on your controller, gently now.",
+  "en": "{page}So sorry to keep you waiting, Player 4, Your Highness!! The square button on your controller, gently now.",
   "status": "todo"
  },
  {
@@ -7777,7 +7777,7 @@
    }
   ],
   "jp": "{delay:14}{page}{cx:02}口がきけないので{half}、{full}いろいろと{nl}{cx:02}ご面倒を{hsp}おかけします{wait}",
-  "en": "{delay:14}{page}I am unable to speak, so I fear I shall be a bother to you in many ways.{wait}",
+  "en": "{delay:14}{page}I can't speak, so I'm afraid I'll be a bother to you in all sorts of ways.{wait}",
   "status": "todo"
  },
  {
@@ -7797,7 +7797,7 @@
    }
   ],
   "jp": "{delay:14}{page}{cx:02}本当にごめんなさいね{wait}",
-  "en": "{delay:14}{page}I am truly sorry.{wait}",
+  "en": "{delay:14}{page}I'm truly sorry.{wait}",
   "status": "todo"
  },
  {
@@ -7877,7 +7877,7 @@
    }
   ],
   "jp": "{delay:14}{page}{cx:02}あとは{half}、{full}その時の気分で{nl}{cx:02}{kata}ハープ{hira}を{hsp}弾きますから{nl}{cx:02}お察しくださいね{wait}",
-  "en": "{delay:14}{page}Otherwise, I'll play the harp however the mood takes me, so please do try to guess.{wait}",
+  "en": "{delay:14}{page}Otherwise, I'll play the harp as the mood takes me, so please do try to guess.{wait}",
   "status": "todo"
  },
  {
