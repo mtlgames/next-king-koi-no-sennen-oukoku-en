@@ -1,0 +1,730 @@
+# first id	last id	speaker	scene (tools/batches.py shows them to translators; read by agents, not proven)
+FINAL_000038	FINAL_000150	King Henry	voting, tie, runoff
+FINAL_000160	FINAL_0001FC	King Henry	introduces thirteenth voter Angelica
+FINAL_000210	FINAL_000238	King Henry	result declared
+FINAL_00024C	FINAL_00024C	system	vote count
+FINAL_00026C	FINAL_0002D8	King Henry	proposal turn order
+FINAL_00030C	FINAL_000428	King Henry	confirm chosen girl
+FINAL_000470	FINAL_00059C	King Henry	asks girl's answer
+FINAL_0005E8	FINAL_00061C	King Henry	congratulates winner
+FINAL_000660	FINAL_000724	King Henry	love attack chance
+FINAL_00073C	FINAL_000854	King Henry	proposals open, refusals allowed
+FINAL_000890	FINAL_0008F0	King Henry	failed prince, arranged wedding
+FINAL_000950	FINAL_0009E4	Chamomile	vote reasons, abstain
+FINAL_0009F0	FINAL_000A98	Caraway	knight's vote, abstain
+FINAL_000AA8	FINAL_000B10	Coriander	spoken vote
+FINAL_000B24	FINAL_000C10	Coriander	written vote (system narration included)
+FINAL_000C38	FINAL_000CB4	Anise	worth shown in adversity
+FINAL_000CE0	FINAL_000D84	Dill	strong but modest king
+FINAL_000D94	FINAL_000E3C	Fennel	best smile: King Henry
+FINAL_000E48	FINAL_000F10	Myeline	vote, abstain
+FINAL_000F1C	FINAL_000FDC	Mignonette	cheering presence, abstain
+FINAL_000FE8	FINAL_0010DC	Saffron	vote, abstain
+FINAL_0010E8	FINAL_00119C	Cumin	country girl's vote
+FINAL_0011AC	FINAL_001218	Rosemary	easygoing choice
+FINAL_001230	FINAL_001264	Rosemary	young men not sexy
+FINAL_0012A0	FINAL_0013CC	Ginger	practical-minded vote, abstain
+FINAL_0013D4	FINAL_00146C	Chicory	human king, abstain
+FINAL_0014A4	FINAL_001510	Angelica	deciding vote
+FINAL_001520	FINAL_001520	Chamomile	refusal
+FINAL_001528	FINAL_00153C	Caraway	refusal
+FINAL_00154C	FINAL_00154C	Coriander	refusal: loves another
+FINAL_001568	FINAL_0015B8	system	Coriander plays harp, rejects
+FINAL_0015E4	FINAL_0015E4	Anise	refusal
+FINAL_0015F0	FINAL_0015F0	Anise	refusal while frog
+FINAL_0015F8	FINAL_0015F8	Dill	refusal: has Jon
+FINAL_00160C	FINAL_00160C	Fennel	refusal
+FINAL_001634	FINAL_001634	Myeline	refusal
+FINAL_00164C	FINAL_00164C	Mignonette	refusal
+FINAL_001664	FINAL_001664	Saffron	refusal: home too far
+FINAL_001684	FINAL_001684	Cumin	refusal: unworthy
+FINAL_001694	FINAL_001694	Rosemary	refusal: too young
+FINAL_0016A4	FINAL_001770	Rosemary	apology poem
+FINAL_00178C	FINAL_00178C	Anise	refusal
+FINAL_0017B0	FINAL_0017B0	Chicory	refusal
+FINAL_0017C0	FINAL_0017C0	Ginger	refusal: status gap
+FINAL_0017E4	FINAL_0017E4	Chamomile	accepts as friends
+FINAL_001800	FINAL_001800	Chamomile	accepts as test subject
+FINAL_001820	FINAL_001820	Caraway	accepts as friends
+FINAL_001830	FINAL_001830	Caraway	reluctant acceptance
+FINAL_001850	FINAL_001874	system	Coriander plays harp, accepts
+FINAL_001884	FINAL_001884	Anise	accepts
+FINAL_001898	FINAL_001898	Anise	accepts while frog
+FINAL_0018AC	FINAL_0018AC	Dill	accepts
+FINAL_0018BC	FINAL_0018BC	Fennel	accepts
+FINAL_0018D4	FINAL_0018E4	Myeline	accepts
+FINAL_0018FC	FINAL_00190C	Mignonette	accepts
+FINAL_001920	FINAL_001920	Saffron	accepts
+FINAL_00194C	FINAL_001960	Cumin	accepts
+FINAL_001970	FINAL_001994	Rosemary	accepts, invites to bar
+FINAL_0019B8	FINAL_0019C8	Ginger	accepts
+FINAL_0019F0	FINAL_0019F0	Chicory	accepts
+FINAL_001A14	FINAL_001AB0	Chamomile	proposal accepted
+FINAL_001ADC	FINAL_001AF0	Fennel	proposal accepted
+FINAL_001B04	FINAL_001B04	Caraway	proposal accepted
+FINAL_001B14	FINAL_001B1C	Dill	stammered acceptance
+FINAL_001B40	FINAL_001B5C	Cumin	overjoyed acceptance
+FINAL_001B74	FINAL_001BC8	Myeline	proposal accepted
+FINAL_001BE0	FINAL_001C1C	Mignonette	returns, greets everyone
+FINAL_001C48	FINAL_001C48	Myeline	stunned
+FINAL_001C74	FINAL_001CC4	Mignonette	says she studied abroad
+FINAL_001D00	FINAL_001D00	Myeline	nervous laugh
+FINAL_001D34	FINAL_001D34	Mignonette	gagged Papa
+FINAL_001D74	FINAL_001D74	Saffron	asks if true
+FINAL_001D90	FINAL_001DB0	Saffron	moved to tears
+FINAL_001DDC	FINAL_001DE4	Cumin	asks time
+FINAL_001DF8	FINAL_001E38	Rosemary	accepts, in love
+FINAL_001E50	FINAL_001E7C	Ginger	engagement sale
+FINAL_001E98	FINAL_001EC4	Chicory	accepts
+FINAL_002864	FINAL_002900	Angelica	Saffron's divined poll
+GMAIN_000000	GMAIN_0003C0	system	menus, visit messages (000000 speaker unknown)
+GMAIN_0003D0	GMAIN_000E20	Chamomile	greetings, date replies, gifts, walk
+GMAIN_000E98	GMAIN_001410	Chamomile's mother	greetings, training, daughter's whereabouts
+GMAIN_00144C	GMAIN_001C94	Caraway	greetings, date replies, gifts, walk
+GMAIN_001CC4	GMAIN_002140	Caraway's father	greetings, training, whereabouts
+GMAIN_002178	GMAIN_002530	Coriander	greetings, gifts, date replies
+GMAIN_002570	GMAIN_002570	system	Coriander passes memo
+GMAIN_002598	GMAIN_002598	Coriander	memo refusal
+GMAIN_0025D0	GMAIN_0025D0	system	Coriander passes memo
+GMAIN_0025F4	GMAIN_002770	Coriander	drawn memo, refusals
+GMAIN_0027A8	GMAIN_0027A8	system	Coriander passes memo
+GMAIN_0027D8	GMAIN_002960	Coriander	asks for date
+GMAIN_002970	GMAIN_002970	system	Coriander passes memo
+GMAIN_002990	GMAIN_002990	Coriander	asks for item
+GMAIN_0029BC	GMAIN_0029BC	system	Coriander passes memo
+GMAIN_0029E4	GMAIN_002A28	Coriander	asks for item
+GMAIN_002A7C	GMAIN_002A7C	system	Coriander passes memo
+GMAIN_002AA4	GMAIN_002AA4	Coriander	thanks
+GMAIN_002AFC	GMAIN_002AFC	system	Coriander passes memo
+GMAIN_002B24	GMAIN_002CE4	Coriander	thanks, meets at others', walk
+GMAIN_002D0C	GMAIN_0032B8	Coriander's father	greetings, music/art training, whereabouts
+GMAIN_0032D8	GMAIN_003F34	Anise	greetings, frog speech, dates, gifts, walk
+GMAIN_003F70	GMAIN_004668	Anise's father	greetings, training, whereabouts
+GMAIN_0046B0	GMAIN_005090	Dill	greetings, dates, gifts, Jon
+GMAIN_0050F0	GMAIN_005714	Dill's father	rough greetings, monster-tamer training
+GMAIN_005740	GMAIN_005DD4	Fennel	greetings, date replies, gifts, walk
+GMAIN_005DE8	GMAIN_006510	Fennel's guardian, the priest	church greetings, training, whereabouts
+GMAIN_00655C	GMAIN_006D48	Myeline	greetings, dates, gifts, walk (00655C, 006A78)
+GMAIN_006D70	GMAIN_0073E0	Mignonette	greetings, dates, gifts, walk
+GMAIN_0073F8	GMAIN_00797C	Myeline's father	dojo training, whereabouts
+GMAIN_0079B0	GMAIN_0080F8	Saffron	greetings, fortunes, dates, walk
+GMAIN_00810C	GMAIN_008684	Saffron's foster mother	fortune-teller training, whereabouts
+GMAIN_0086D8	GMAIN_0086D8	Saffron	crystal-ball fortune check
+GMAIN_008724	GMAIN_008CA8	Cumin	greetings, dates, gifts, walk
+GMAIN_008CC4	GMAIN_009128	Cumin's foster father	ninja training, whereabouts
+GMAIN_009154	GMAIN_009460	Rosemary	greetings, gifts, date replies
+GMAIN_009488	GMAIN_009488	Rosemary	date acceptance
+GMAIN_0094B8	GMAIN_0094C0	system	number characters
+GMAIN_0094D0	GMAIN_009C44	Rosemary	date replies, gift reactions, walk
+GMAIN_009C50	GMAIN_00A27C	Rosemary's father	tavern greetings, training, whereabouts
+GMAIN_00A2B8	GMAIN_00AD08	Ginger	shop, gifts, dates, walk
+GMAIN_00AD30	GMAIN_00B488	Ginger's mother	shop greetings, training, whereabouts
+GMAIN_00B4CC	GMAIN_00BE38	Chicory	greetings, loot, dates, walk
+GMAIN_00BE60	GMAIN_00C428	Chicory's grandmother	greetings, training, whereabouts
+GMAIN_00C43C	GMAIN_00CCC0	Angelica	tutorial, destinations, birthdays, holidays, warnings
+GMAIN_00CDBC	GMAIN_00DF70	Anise	events: treasure, frog illness, confession
+GMAIN_00DF8C	GMAIN_00E928	Caraway	events: Chervil, mask, father
+GMAIN_00E960	GMAIN_010614	Chamomile	events: Marjoram, stones, drunk, experiments
+GMAIN_010644	GMAIN_011110	Cumin	events: confession, true monster nature
+GMAIN_011148	GMAIN_0115E4	Coriander	Dill/Coriander trauma, Betony quest (011658 excluded)
+GMAIN_011658	GMAIN_011658	system	Coriander passes memo
+GMAIN_011678	GMAIN_0116A4	Coriander	memo thanks
+GMAIN_011710	GMAIN_011710	system	Coriander passes memo
+GMAIN_011744	GMAIN_0117F8	Coriander	memo pleas; 0117F8 is narration
+GMAIN_011820	GMAIN_011A78	Coriander	priest fear, Betony aftermath
+GMAIN_011AF0	GMAIN_0121E0	Saffron	events: mermaid secret, Nigella, omens
+GMAIN_012218	GMAIN_012C20	Ginger	events: money, treasures, Tarragon
+GMAIN_012C3C	GMAIN_013910	Chicory	events: treasures, Hyssop, Betony, parents
+GMAIN_01391C	GMAIN_014534	Dill	events: Jon, mother, dragons
+GMAIN_01454C	GMAIN_0150C0	Fennel	events: heaven, tower, silver
+GMAIN_0150D4	GMAIN_0153D0	Myeline	events: tsundere, farewell
+GMAIN_0153E0	GMAIN_015B5C	Mignonette	events: her story, tag team
+GMAIN_015B90	GMAIN_015EAC	Myeline	events: cooking, summer (015D6C-015DA8)
+GMAIN_015EB4	GMAIN_015FA4	Mignonette	she alone remains
+GMAIN_015FBC	GMAIN_0160F4	Myeline	learning makeup
+GMAIN_016100	GMAIN_0170D0	Rosemary	events: Stevia, mother, Caraway, Mignonette
+GMAIN_0171F0	GMAIN_017254	system	girl and prince choice lists
+GMAIN_0172A0	GMAIN_0175E4	Rosemary	item appraisal, love advice
+GMAIN_017624	GMAIN_017684	Chamomile	Christmas
+GMAIN_0176A0	GMAIN_0176C0	Caraway	Christmas
+GMAIN_0176F0	GMAIN_017730	Coriander	Christmas, vote secret
+GMAIN_01774C	GMAIN_01774C	system	Coriander passes memo
+GMAIN_017774	GMAIN_017774	Coriander	Christmas thanks
+GMAIN_0177C4	GMAIN_0177C4	system	Coriander passes memo
+GMAIN_0177E8	GMAIN_0177E8	Coriander	promises song
+GMAIN_01781C	GMAIN_017850	Anise	Christmas
+GMAIN_01787C	GMAIN_017894	Dill	Christmas
+GMAIN_0178B0	GMAIN_0178EC	Fennel	Christmas
+GMAIN_017920	GMAIN_017950	Myeline	Christmas
+GMAIN_01796C	GMAIN_01797C	Mignonette	Christmas
+GMAIN_0179A4	GMAIN_017A0C	Saffron	Christmas fortune
+GMAIN_017A2C	GMAIN_017A50	Cumin	Christmas farewell
+GMAIN_017A60	GMAIN_017AF4	Rosemary	Christmas, tavern party
+GMAIN_017B1C	GMAIN_017B54	Ginger	Christmas, vote hint
+GMAIN_017B90	GMAIN_017C00	Chicory	Christmas
+GMAIN_017C2C	GMAIN_017C6C	Chamomile	Valentine
+GMAIN_017C84	GMAIN_017CCC	Caraway	Valentine
+GMAIN_017CD4	GMAIN_017CD4	system	Coriander passes memo
+GMAIN_017CFC	GMAIN_017CFC	Coriander	Valentine
+GMAIN_017D38	GMAIN_017D88	Anise	Valentine
+GMAIN_017DB0	GMAIN_017DF8	Dill	Valentine
+GMAIN_017E04	GMAIN_017E68	Fennel	Valentine
+GMAIN_017E78	GMAIN_017EB4	Myeline	Valentine
+GMAIN_017EC4	GMAIN_017F1C	Saffron	Valentine
+GMAIN_017F30	GMAIN_017F38	Cumin	Valentine (includes 017F34)
+GMAIN_017F44	GMAIN_017F80	Rosemary	Valentine
+GMAIN_017FB4	GMAIN_017FDC	Ginger	Valentine
+GMAIN_018014	GMAIN_01804C	Chicory	Valentine
+GMAIN_01806C	GMAIN_01806C	Angelica	Valentine
+GMAIN_01809C	GMAIN_0180F8	Chamomile	present thanks
+GMAIN_018128	GMAIN_018194	Caraway	present thanks
+GMAIN_0181BC	GMAIN_0181BC	Coriander	present thanks
+GMAIN_0181D8	GMAIN_0181D8	system	Coriander passes memo
+GMAIN_01820C	GMAIN_01820C	Coriander	present thanks
+GMAIN_01825C	GMAIN_01825C	system	Coriander passes memo
+GMAIN_018284	GMAIN_0182EC	Coriander	present thanks
+GMAIN_018310	GMAIN_018384	Anise	present thanks
+GMAIN_0183BC	GMAIN_0184A4	Dill	present thanks
+GMAIN_0184D8	GMAIN_018544	Fennel	present thanks
+GMAIN_018558	GMAIN_01856C	Mignonette	present thanks
+GMAIN_01857C	GMAIN_018620	Myeline	present thanks
+GMAIN_018654	GMAIN_0186A8	Saffron	present thanks
+GMAIN_0186C8	GMAIN_018734	Cumin	present thanks
+GMAIN_018750	GMAIN_018804	Rosemary	present thanks
+GMAIN_018814	GMAIN_018880	Ginger	present thanks
+GMAIN_0188B8	GMAIN_0188F4	Chicory	present thanks
+GMAIN_0189E0	GMAIN_0189E0	system	visit prompt
+GMAIN_018B84	GMAIN_018B84	Myeline	popularity advice
+GMAIN_018BFC	GMAIN_018BFC	Chicory	popularity advice
+GMAIN_018C64	GMAIN_018C64	Ginger	popularity advice
+GMAIN_018CF0	GMAIN_018CF0	Cumin	popularity advice
+GMAIN_018D80	GMAIN_018D80	Saffron	popularity advice
+GSUB_000000	GSUB_0000A4	system	battle, item, rest menus
+GSUB_0002A0	GSUB_00037C	Angelica	adventure tutorial
+GSUB_000434	GSUB_000D74	system	chest, card and status messages
+GSUB_000D94	GSUB_000D94	system (beaten enemy)	begs for life, returns item
+GSUB_000DBC	GSUB_000DE0	system (enemy)	battle taunts
+GSUB_000DF0	GSUB_000E9C	system	debug warning, item and event messages
+GSUB_001168	GSUB_001620	Chamomile	offers untested medicines, wants items
+GSUB_001654	GSUB_00187C	Caraway	omens, advance, gifts, first aid
+GSUB_0018B0	GSUB_0018B0	system	harp
+GSUB_0018C8	GSUB_0018C8	Coriander	quiets monsters
+GSUB_001914	GSUB_001914	system	memo handed
+GSUB_00193C	GSUB_00193C	Coriander	offers comfort
+GSUB_001970	GSUB_001970	system	memo handed
+GSUB_001990	GSUB_001990	Coriander	forgot something
+GSUB_0019C0	GSUB_0019C0	system	memo handed
+GSUB_0019E8	GSUB_0019E8	Coriander	dreamt of dead mother
+GSUB_001A28	GSUB_001A28	system	memo handed
+GSUB_001A50	GSUB_001A50	Coriander	let's hurry
+GSUB_001A78	GSUB_001A78	system	memo handed
+GSUB_001AA0	GSUB_001AA0	Coriander	slept well
+GSUB_001AF4	GSUB_001AF4	system	memo handed
+GSUB_001B20	GSUB_001B88	Coriander	will follow; quiets monsters
+GSUB_001BC4	GSUB_001BC4	system	memo handed
+GSUB_001BEC	GSUB_001E78	Coriander	spoken travel lines, love question
+GSUB_001EC0	GSUB_001EC0	system	choice
+GSUB_001ECC	GSUB_001EDC	Coriander	reaction to answer
+GSUB_001EF0	GSUB_001F30	Coriander	keeps handing over items
+GSUB_001F44	GSUB_0023D4	Anise	noble lady; later frog-speech
+GSUB_0023FC	GSUB_0023FC	Dill	hears Jon
+GSUB_002410	GSUB_002410	system	whip swung
+GSUB_002438	GSUB_00283C	Dill	relays Jon; whip persona in quotes
+GSUB_00286C	GSUB_002D74	Fennel	healing, prayers, clumsiness
+GSUB_002DB8	GSUB_003148	Myeline	fights, training, spit cure
+GSUB_003190	GSUB_003244	Mignonette	flees, lunch, asks who's liked
+GSUB_003264	GSUB_003264	system	choice
+GSUB_003280	GSUB_003498	Mignonette	reactions, begs item, lures monsters
+GSUB_003514	GSUB_00399C	Saffron	fortune telling, walking, items, quiz
+GSUB_0039C0	GSUB_0039C0	system	choice
+GSUB_0039CC	GSUB_003B3C	Saffron	reactions, moving place
+GSUB_003B80	GSUB_003F4C	Chicory	treasure shares, gifts, fleeing
+GSUB_003F8C	GSUB_004638	Rosemary	teasing gossip interrogation, taunts rivals
+GSUB_00466C	GSUB_004828	Rosemary	breakfast, flirting, healing, curse
+GSUB_004838	GSUB_004CA8	Ginger	proverbs, merchant talk, freebies
+GSUB_004CBC	GSUB_0051A8	Cumin	ninja running, hiding, pills
+GSUB_0051E4	GSUB_0053A8	Chamomile	after battle: analysis, advice
+GSUB_0053D8	GSUB_005580	Caraway	after battle: formal praise, caution
+GSUB_0055E8	GSUB_0055E8	system	memo handed
+GSUB_005610	GSUB_005634	Coriander	congratulates
+GSUB_00564C	GSUB_00564C	system	memo handed
+GSUB_005678	GSUB_005678	Coriander	praise
+GSUB_005694	GSUB_005694	system	memo handed
+GSUB_0056AC	GSUB_0056AC	Coriander	worried
+GSUB_0056E4	GSUB_0056E4	system	memo handed
+GSUB_005704	GSUB_005704	Coriander	surprised
+GSUB_005728	GSUB_005728	system	memo handed
+GSUB_005750	GSUB_0058BC	Coriander	after battle, win or loss
+GSUB_0058F8	GSUB_005A58	Anise	after battle, frog and normal
+GSUB_005AB8	GSUB_005C0C	Dill	after battle, to Jon
+GSUB_005C28	GSUB_005C3C	Fennel	admires rival / praises prince
+GSUB_005C58	GSUB_005E00	Fennel	prayers, scolding brothers' fights
+GSUB_005E18	GSUB_005F50	Myeline	after battle
+GSUB_005FAC	GSUB_006108	Mignonette	after battle, mentions big sister
+GSUB_006128	GSUB_006258	Saffron	after battle
+GSUB_006270	GSUB_006470	Chicory	after battle
+GSUB_00649C	GSUB_006648	Rosemary	after battle, sultry
+GSUB_00667C	GSUB_006864	Ginger	after battle, merchant advice
+GSUB_0068D0	GSUB_006A20	Cumin	after battle, excited by blood
+GSUB_006A50	GSUB_006A80	Chamomile	splits spoils, takes Wing of Purity
+GSUB_006ACC	GSUB_006B1C	system	Nigella taunts
+GSUB_006B38	GSUB_006B74	Nigella	challenge
+GSUB_006BA0	GSUB_006C04	system	Nigella flees
+GSUB_006C20	GSUB_006C70	Nigella	parting lines
+WEDD_000000	WEDD_000A40	system	staff and cast credits
+WEDD_000B80	WEDD_000B80	system	closing wish
+WEND_0000E0	WEND_0001D8	King Henry	Ginger missing at Anise Waterworks
+WEND_000210	WEND_000310	King Henry	Ginger missing at Marjoram's mansion
+WEND_000364	WEND_000408	King Henry	Tarragon steals Royal Crest
+WEND_000450	WEND_0004E0	King Henry	Tarragon steals Golden Rose
+WEND_00051C	WEND_0005D0	King Henry	Tarragon steals necklace
+WEND_00060C	WEND_0006C4	King Henry	Tarragon steals dragon plush
+WEND_0006FC	WEND_00076C	King Henry	Christmas week notice
+WEND_0007A8	WEND_0007A8	King Henry	Christmas pun
+WEND_0007E0	WEND_0008B4	King Henry	seasonal fighting tournament announcements
+WEND_0008E8	WEND_000A9C	King Henry	next destination announcements
+WEND_000B04	WEND_000B6C	King Henry	election week, weekend schedule
+WEND_000B84	WEND_000BD0	King Henry	duels banned in town
+WEND_000BFC	WEND_000C48	King Henry	Anise's frog illness cured
+WEND_000C7C	WEND_000CA0	King Henry	Coriander's voice returns
+WEND_000CD4	WEND_000CD4	King Henry	weekly MVP
+WEND_000CEC	WEND_000CEC	system	MVP reward
+WEND_000D0C	WEND_000D3C	King Henry	ranking, Ginger rescue reward
+WEND_000D6C	WEND_000D6C	system	reward received
+WEND_000F74	WEND_00115C	Angelica	announces night visitors, teases
+WEND_001174	WEND_001254	Chamomile	visit Grandma Marjoram's mansion
+WEND_001268	WEND_001314	Chamomile	red flower errand, Fairy Forest
+WEND_001348	WEND_0014BC	Chamomile	mansion traps, Ginger "memorial"
+WEND_0014F0	WEND_00169C	Chamomile	researching kerokero disease
+WEND_0016D0	WEND_0016D0	Chamomile	treasure vaults would take years
+WEND_0016F8	WEND_001728	Saffron	crystal ball shows waterway
+WEND_001758	WEND_001758	Angelica	frog hunt this weekend
+WEND_001790	WEND_0017B0	Saffron	wants to join frog hunt
+WEND_0017E0	WEND_001824	Chamomile	plans drugging the waterworks
+WEND_00182C	WEND_00184C	Chamomile	wants to join
+WEND_00187C	WEND_001944	Chamomile	Bluestone, Savory Mine
+WEND_001978	WEND_0019F4	Chamomile	reminds prince of request
+WEND_001A28	WEND_001AEC	Chamomile	Redstone victims, blames grandmother
+WEND_001B1C	WEND_001C7C	Chamomile	stinking blue flower, Scorching Shrine
+WEND_001C98	WEND_001DF0	Chamomile	grudging swim invitation
+WEND_001DFC	WEND_001F4C	Chamomile	black dragon Mander, crystal
+WEND_001F84	WEND_002030	Chamomile	Chervil, Marjoram's granddaughter
+WEND_002070	WEND_002138	Chamomile	only she can end Chervil
+WEND_002168	WEND_0022FC	Chamomile	Wings of Purity, Sky Tower
+WEND_002340	WEND_002420	Chamomile	yields Eye of Rakia
+WEND_002444	WEND_0024F8	Chicory	mother is in Fairy Forest
+WEND_002538	WEND_002634	Chicory	Sun Egg, punching Nigella
+WEND_002660	WEND_002788	Chicory	Goddess's Fang, Cursed Cathedral
+WEND_0027B4	WEND_0028E4	Chicory	Hyssop rivalry
+WEND_002914	WEND_002994	Chicory	helping froggy Anise
+WEND_0029C8	WEND_002AC0	Chicory	Baron Betony returns
+WEND_002AE8	WEND_002BA0	Chicory	silver gear against Betony
+WEND_002BDC	WEND_002C7C	Chicory	blue dragon Woad, mother in danger
+WEND_002CA0	WEND_002D64	Chicory	Pelt of Virtue
+WEND_002D80	WEND_002E20	Chicory	red dragon Ruddar, Orb
+WEND_002E30	WEND_002EBC	Chicory	second try against Ruddar
+WEND_002EC4	WEND_002FA8	Chicory	Hyssop's treasure wager
+WEND_002FC8	WEND_00302C	Chicory	wants to punch Nigella
+WEND_003054	WEND_003054	Angelica	odd letter arrived
+WEND_00308C	WEND_00310C	Nigella	kana-only challenge letter, read aloud
+WEND_003130	WEND_0031BC	Angelica	reaction; second letter arrives
+WEND_0031FC	WEND_003284	Nigella	second letter: island, Alkanet hostage
+WEND_0032B0	WEND_003394	Angelica	describes Saffron's laughing fit
+WEND_0033CC	WEND_0033FC	Angelica	threat letter at Anise's
+WEND_00340C	WEND_003478	Hyssop	ransom letter, read aloud
+WEND_0034B0	WEND_0035FC	Angelica	advice; second threat arrives
+WEND_003638	WEND_0036DC	Angelica	advises caution
+WEND_0036E8	WEND_003760	Angelica	third threat arrives
+WEND_003790	WEND_0037FC	Hyssop	second letter
+WEND_003820	WEND_003908	Hyssop	third letter, exchange locations
+WEND_003924	WEND_003924	Angelica	party invitation arrived
+WEND_003960	WEND_003A54	Tarragon	invitation: Saffron "kidnapped"
+WEND_003A7C	WEND_003AE8	Angelica	wants star's autograph
+WEND_003AFC	WEND_003BA8	Angelica	Anise hopping on roof
+WEND_003BC8	WEND_003C74	Rosemary	admires Queen Stevia, tomb trip
+WEND_003C9C	WEND_003D70	Rosemary	recover Golden Rose
+WEND_003DAC	WEND_003E18	Rosemary	Chervil and Caraway's mask
+WEND_003E4C	WEND_003F18	Rosemary	goodnight kiss, has a concern
+WEND_003F2C	WEND_003F9C	Rosemary	offers naughty reward
+WEND_003FD8	WEND_00401C	Stevia	speaks through Rosemary
+WEND_004044	WEND_004134	Rosemary	snaps out, embarrassed
+WEND_004154	WEND_0041E8	Rosemary	swimsuit, swim trip
+WEND_004230	WEND_00431C	Fennel	found as baby at tower
+WEND_00435C	WEND_004464	Fennel	relatives call her away
+WEND_004484	WEND_00452C	Fennel	farewell memories
+WEND_004570	WEND_004628	Fennel	resolves to defeat Celeriac
+WEND_004650	WEND_0046A4	Fennel	heaven's gate closing
+WEND_0046CC	WEND_004764	Fennel	cleric versus ghost Chervil
+WEND_004790	WEND_00480C	Fennel	wants to see comedy star
+WEND_00483C	WEND_004844	Fennel	also must save Saffron
+WEND_004854	WEND_004964	Fennel	vampire hunting, silver collection
+WEND_004998	WEND_004A14	Fennel	Mermaid Island taken over
+WEND_004A40	WEND_004A40	system	Coriander hands note
+WEND_004A68	WEND_004B1C	Coriander	note: Betony took voice, mother
+WEND_004B34	WEND_004B34	Coriander	note: swim invitation
+WEND_004BBC	WEND_004C24	Coriander	speaking now, shout at sunset
+WEND_004C34	WEND_004C34	system	back of the memo
+WEND_004C5C	WEND_004C5C	Coriander	postscript: bought swimsuit
+WEND_004C98	WEND_004D30	Coriander	dragon fight, "for Dill"
+WEND_004D58	WEND_004DC4	Coriander	help Chicory find treasure
+WEND_004DE0	WEND_004E30	Coriander	voice fails when singing
+WEND_004E74	WEND_004E74	system	Coriander hands note
+WEND_004EBC	WEND_004EBC	Coriander	note: mother's trapped soul
+WEND_004FB0	WEND_004FB0	system	Coriander hands note
+WEND_004FE0	WEND_004FE0	Coriander	note: destroy Betony
+WEND_005078	WEND_005078	system	Coriander hands note
+WEND_0050A4	WEND_0050A4	Coriander	note: last chance
+WEND_005170	WEND_005170	system	Coriander hands note
+WEND_0051A0	WEND_0051A0	Coriander	note: join Ginger search
+WEND_005220	WEND_0052A8	Cumin	dragon in Fairy Forest
+WEND_0052B8	WEND_0052C8	Cumin	flustered, flees
+WEND_0052D0	WEND_0053D4	Cumin	lewd blue dragon
+WEND_0053FC	WEND_0054D8	Cumin	grandfather saved her; kunoichi
+WEND_005518	WEND_0055DC	Cumin	twice-jilted red dragon
+WEND_005604	WEND_005680	Cumin	bad premonition
+WEND_0056B4	WEND_005768	Cumin	three years of ninja training
+WEND_00576C	WEND_0057DC	Cumin	premonition, Savory Mine
+WEND_005814	WEND_00589C	Cumin	help rescue Saffron
+WEND_0058C8	WEND_005954	Cumin	stolen necklace alarms her
+WEND_00597C	WEND_0059EC	Cumin	wants end-of-summer memory
+WEND_0059F8	WEND_005B14	Anise	Ginger missing at her waterworks
+WEND_005B48	WEND_005C3C	Anise	dumping surplus treasure
+WEND_005C50	WEND_005DC0	Anise	croaking as frog, pleads
+WEND_005E08	WEND_005E50	Anise	picnic invitation
+WEND_005E84	WEND_005EC0	Anise	beach trip, frog stroke
+WEND_005EFC	WEND_005FB0	Caraway	Ginger search at mansion
+WEND_005FC0	WEND_006014	Caraway	vows to cut Chervil
+WEND_006038	WEND_0060E4	Caraway	father sent her; mask
+WEND_006118	WEND_0061C0	Caraway	desperate to remove mask
+WEND_0061D0	WEND_00620C	Caraway	Sky Tower, self-mockery
+WEND_00623C	WEND_0062D4	Caraway	worried about Rosemary
+WEND_006308	WEND_00634C	Caraway	"don't invite me this week"
+WEND_006360	WEND_006468	Saffron	secret out: tail and legs
+WEND_006478	WEND_006504	Saffron	forced engagement to Nigella
+WEND_00652C	WEND_0065D0	Saffron	asking while laughing uncontrollably
+WEND_0065F8	WEND_0066FC	Saffron	Marjoram, love fortune
+WEND_006738	WEND_0067D4	Ginger	Chervil and mask price
+WEND_0067F8	WEND_0068A0	Ginger	rich idiot Nigella
+WEND_0068CC	WEND_00697C	Ginger	gold at Sky Tower
+WEND_0069B0	WEND_006A4C	Ginger	lecture Captain Tarragon
+WEND_006A64	WEND_006B20	Ginger	Rain Chalice, Stevia's Tomb
+WEND_006B30	WEND_006CF8	Dill	rehearses invitation with Jon
+WEND_006D3C	WEND_006E78	Dill	abusive rehearsal, regret
+WEND_006EA0	WEND_006FA8	Dill	lewd-queen rehearsal
+WEND_006FD4	WEND_00712C	Dill	apology turns abusive
+WEND_007134	WEND_007298	Dill	apologizes facing away
+WEND_0072C0	WEND_00733C	Dill	speaks normally by magic
+WEND_007370	WEND_0073C4	Dill	Jon in trouble
+WEND_0073D8	WEND_00763C	Myeline	refuses to beg, begs
+WEND_007678	WEND_007740	Myeline	at her limit, confession
+WEND_007748	WEND_007850	Mignonette	cheerful date invitation
+WEND_007888	WEND_0079A4	Mignonette	wants to beat sister
+WEND_0079DC	WEND_007AA4	Mignonette	tournament as campaign tactic
+WEND_007AD4	WEND_007BD4	Mignonette	last chance to meet Myeline
+WEND_007BF4	WEND_007D30	Myeline	deja vu, unexplained tears
+WEND_007D3C	WEND_007DA8	Mignonette	Mermaid Island summer event
+WEND_007DD4	WEND_007EB8	King Henry	brides to be chosen too
+WEND_007F00	WEND_007FE0	King Henry	which happiness matters more
+WEND_00801C	WEND_0081B8	King Henry	ancestor spared female monster
+WEND_0081F0	WEND_008350	King Henry	Chervil has revived
+WEND_008378	WEND_00846C	King Henry	election rules, game start
+WEND_008490	WEND_0084D0	Chamomile	Valentine lab byproduct
+WEND_0084E8	WEND_008530	Caraway	Valentine chocolate
+WEND_008538	WEND_008538	system	Coriander hands memo
+WEND_008560	WEND_008560	Coriander	Valentine memo
+WEND_00859C	WEND_0085EC	Anise	first-ever cooking
+WEND_008614	WEND_00865C	Dill	chocolate, blurts "Shake!"
+WEND_008668	WEND_0086CC	Fennel	broken heart chocolate
+WEND_0086DC	WEND_008718	Myeline	shares her own haul
+WEND_008728	WEND_008780	Saffron	handmade chocolate
+WEND_008794	WEND_00879C	Cumin	shy handover
+WEND_0087A8	WEND_0087DC	Rosemary	changing flavours
+WEND_0087E4	WEND_0087E4	Rosemary	"tasted like my navel"
+WEND_008818	WEND_008840	Ginger	free chocolate, with catch
+WEND_008878	WEND_0088B0	Chicory	salt for sugar
+WEND_0088D0	WEND_0088D0	Angelica	consolation chocolate
+WORLD_000068	WORLD_000118	system	map place names
+WORLD_00012C	WORLD_00012C	system	Angelica introduces partner
+WORLD_000148	WORLD_000148	Chamomile	introduces herself as {c14}
+WORLD_000188	WORLD_000188	girl who drank the potion	turned into Chamomile lookalike
+WORLD_0001E0	WORLD_000238	Chamomile	substitute partner greeting
+WORLD_000278	WORLD_0002AC	Caraway	substitute partner greeting
+WORLD_00031C	WORLD_000398	Coriander	memo and spoken greetings (00031C narration)
+WORLD_0003C8	WORLD_0004D4	Anise	substitute greetings
+WORLD_00052C	WORLD_000704	Dill	substitute greetings with Jon
+WORLD_00073C	WORLD_00073C	Fennel	greeting
+WORLD_000754	WORLD_000754	Myeline	greeting
+WORLD_000774	WORLD_000798	Mignonette	greeting in Myeline's body
+WORLD_0007D8	WORLD_0007D8	Saffron	greeting
+WORLD_000818	WORLD_000840	Ginger	greeting
+WORLD_000850	WORLD_000898	Cumin	greetings
+WORLD_0008B0	WORLD_000920	Rosemary	greetings
+WORLD_00092C	WORLD_000964	Chicory	greetings
+WORLD_00098C	WORLD_000BCC	Angelica	arranges replacement partner
+YAROH_000034	YAROH_000324	system	Yarrow tournament announcer speeches
+YAROH_000364	YAROH_0003F4	system	season and girl names
+YAROH_000D4C	YAROH_000EFC	system	matches, scores, winners
+YAROH_001C10	YAROH_001DA4	Anise	tournament reactions
+YAROH_001DFC	YAROH_001E98	Fennel	tournament reactions
+YAROH_001F28	YAROH_002008	Chamomile	tournament reactions
+YAROH_0020DC	YAROH_002238	Saffron	tournament reactions
+YAROH_0022A0	YAROH_002384	Caraway	tournament reactions
+YAROH_0024C0	YAROH_0025A0	Dill	tournament reactions
+YAROH_0026E0	YAROH_002724	Coriander	win reaction
+YAROH_002744	YAROH_002790	Coriander	memo reactions
+YAROH_0027CC	YAROH_0027CC	Coriander	spoken consolation
+YAROH_0027F8	YAROH_00283C	Coriander	memo reactions
+YAROH_002880	YAROH_002880	Coriander	spoken placing
+YAROH_0028AC	YAROH_0028AC	Coriander	memo
+YAROH_002908	YAROH_002908	Coriander	words fail her
+YAROH_00292C	YAROH_002978	Coriander	memo reactions
+YAROH_0029E4	YAROH_002A04	Cumin	win reactions
+YAROH_002A2C	YAROH_002AE8	Cumin	loss reactions
+YAROH_002B30	YAROH_002C20	Rosemary	suggestive reactions
+YAROH_002C74	YAROH_002DAC	Ginger	tournament reactions
+YAROH_002E10	YAROH_002E88	Chicory	tournament reactions
+YAROH_002EDC	YAROH_002F60	Myeline	tournament reactions
+YAROH_002FC4	YAROH_002FC4	Mignonette	apology
+YAROH_002FE8	YAROH_002FE8	Myeline	angry at third
+YAROH_00301C	YAROH_00301C	Mignonette	proud of third
+YAROH_003064	YAROH_003064	Myeline	wants new partner
+YAROH_00309C	YAROH_00309C	Mignonette	doubts feelings
+YAROH_00310C	YAROH_0031A8	Mignonette	wins, farewell, which sister
+YAROH_0031CC	YAROH_0031CC	system	choice menu
+YAROH_0031E8	YAROH_00322C	Mignonette	entrusts Myeline, says goodbye
+YAROH_003268	YAROH_0032C0	Myeline	wakes, fends prince off
+ANISU_000064	ANISU_00012C	dragon	hunts Pinata
+ANISU_000158	ANISU_000198	system	debug label, item drop
+ANISU_0001F4	ANISU_000234	Hyssop	demands twig
+ANISU_00024C	ANISU_00024C	system	twig handed
+ANISU_000274	ANISU_0002A8	Hyssop	releases frog / force
+ANISU_0002D0	ANISU_0002D0	system	twig stolen
+ANISU_0002F8	ANISU_00044C	Hyssop	results, releases captive
+ANISU_00045C	ANISU_000670	Chamomile's father	freed from the frog curse
+ANISU_0006B0	ANISU_0006F0	Hyssop	warns Chicory
+ANISU_00071C	ANISU_00071C	Chicory	retorts
+ANISU_00075C	ANISU_000764	Hyssop	won't back down
+ANISU_000798	ANISU_0007AC	Anise	thanks
+ANISU_0007DC	ANISU_0007DC	system	twig given
+HOKORA_000010	HOKORA_000160	Ruddar	red dragon, betrayal warning
+HOKORA_000190	HOKORA_0001CC	Cumin	denies lying
+HOKORA_000594	HOKORA_0006A8	Caraway	duplicate of mask scene
+HOKORA_0006E8	HOKORA_00085C	Chervil	duplicate taunts
+HOKORA_000894	HOKORA_000924	Caraway	duplicate despair
+HOKORA_000944	HOKORA_000B28	Chervil	duplicate Chervil lines
+KOZAN_0003A0	KOZAN_0004B4	Caraway	Chervil down, asks for kiss
+KOZAN_0004F4	KOZAN_000668	Chervil	taunts; how mask lifts
+KOZAN_0006A0	KOZAN_000730	Caraway	despair
+KOZAN_000750	KOZAN_0008A4	Chervil	meets Goldenrod daughter
+KOZAN_0008C8	KOZAN_000934	Chervil	defeat or escape
+KOZAN_000E10	KOZAN_001068	Mander	black dragon menaces Pinata
+KOZAN_00109C	KOZAN_0010F4	Cumin	Pinata mocks Mander
+KOZAN_001128	KOZAN_001174	Mander	dying message
+KOZAN_00119C	KOZAN_00122C	Mander	gloats at weak attack
+KOZAN_001240	KOZAN_001240	Cumin	strikes back
+KOZAN_001250	KOZAN_0012F8	Mander	death curse
+KOZAN_001314	KOZAN_001428	Cumin	exposed, will leave
+MAJOR_000010	MAJOR_00002C	system	talk, fortune telling
+MAJOR_000084	MAJOR_000138	Chervil	promises girl a horrid present
+MAJOR_0004F8	MAJOR_00060C	Caraway	asks kiss as mask comes off
+MAJOR_00064C	MAJOR_0007C0	Chervil	mocks; explains how mask comes off
+MAJOR_0007F8	MAJOR_000888	Caraway	mask stays; despair
+MAJOR_0008A8	MAJOR_000A8C	Chervil	released from jar, battle, defeat
+MAJOR_000A9C	MAJOR_000A9C	Marjoram	Anise visits
+MAJOR_000AD8	MAJOR_000B08	Anise	veiled threat
+MAJOR_000B40	MAJOR_000B68	Marjoram	Anise's mother's flight
+MAJOR_000B98	MAJOR_000B98	Anise	croaks
+MAJOR_000BA0	MAJOR_000BA0	Marjoram	mocks
+MAJOR_000BC4	MAJOR_000BC4	Anise	croaks
+MAJOR_000BD4	MAJOR_000BF0	Marjoram	"can't" cure
+MAJOR_000C18	MAJOR_000C18	Anise	croaks
+MAJOR_000C3C	MAJOR_000C74	Marjoram	mocks; greets Chamomile
+MAJOR_000C90	MAJOR_000C90	Chamomile	asks for "it"
+MAJOR_000CB8	MAJOR_000DD0	Marjoram	ingredient list
+MAJOR_000DFC	MAJOR_000E14	Chamomile	grandma wouldn't understand
+MAJOR_000E48	MAJOR_000E8C	Marjoram	on happiness
+MAJOR_000ECC	MAJOR_000ECC	Chamomile	defends Papa
+MAJOR_000F04	MAJOR_000F4C	Marjoram	apologizes for mask
+MAJOR_000F64	MAJOR_000F74	Caraway	knight's duty
+MAJOR_000FB0	MAJOR_000FE8	Marjoram	Caraway's hidden beauty
+MAJOR_001018	MAJOR_001018	Caraway	used to despair
+MAJOR_001044	MAJOR_001044	Marjoram	believe a bit
+MAJOR_001060	MAJOR_001060	Caraway	in what
+MAJOR_001090	MAJOR_001090	Marjoram	the woman in you
+MAJOR_0010CC	MAJOR_0010CC	Caraway	accepts
+MAJOR_0010F0	MAJOR_0010F0	Marjoram	asks Chicory
+MAJOR_001114	MAJOR_001114	Chicory	seven is hard
+MAJOR_001140	MAJOR_001140	Marjoram	use the fool
+MAJOR_00117C	MAJOR_00117C	Chicory	already am
+MAJOR_0011A0	MAJOR_001238	Marjoram	lists seven treasures
+MAJOR_001278	MAJOR_001278	Chicory	will collect
+MAJOR_001294	MAJOR_0012C0	Marjoram	mother may not return
+MAJOR_0012F0	MAJOR_0012F0	Chicory	what
+MAJOR_001300	MAJOR_00142C	Marjoram	examines mute Coriander
+MAJOR_001448	MAJOR_001448	Coriander	sorry
+MAJOR_001450	MAJOR_0014C8	Marjoram	Betony, time heals
+MAJOR_0014E8	MAJOR_0014E8	Coriander	"but..."
+MAJOR_0014F0	MAJOR_00154C	Marjoram	mother's song
+MAJOR_001558	MAJOR_001568	Coriander	why both phrases
+MAJOR_00158C	MAJOR_0015AC	Marjoram	think; greets Ginger
+MAJOR_0015D8	MAJOR_001650	Ginger	who beat Dad
+MAJOR_001670	MAJOR_001670	Marjoram	not me
+MAJOR_0016AC	MAJOR_0016AC	Ginger	then who
+MAJOR_0016C0	MAJOR_0016C0	Marjoram	wicked woman hint
+MAJOR_0016EC	MAJOR_0016EC	Ginger	prompts
+MAJOR_0016F4	MAJOR_0016F4	Marjoram	starts with "A"
+MAJOR_001734	MAJOR_00177C	Ginger	Angelica; revenge
+MAJOR_00178C	MAJOR_0017F4	Marjoram	advises Cumin
+MAJOR_001824	MAJOR_001824	Cumin	thanks, "borrowing today"
+MAJOR_001848	MAJOR_001884	Marjoram	denies; greets Saffron
+MAJOR_0018BC	MAJOR_0018BC	Saffron	thanks
+MAJOR_0018E0	MAJOR_0018E0	Marjoram	offers training
+MAJOR_001920	MAJOR_001920	Saffron	declines
+MAJOR_001954	MAJOR_001954	Marjoram	calm life
+MAJOR_00198C	MAJOR_0019BC	Saffron	no spinsterhood
+MAJOR_0019FC	MAJOR_001A40	Marjoram	scoffs; greets Dill
+MAJOR_001A70	MAJOR_001A70	Dill	stammered greeting
+MAJOR_001A9C	MAJOR_001AB4	Marjoram	asks about Jon
+MAJOR_001AC8	MAJOR_001AD4	Dill	you can talk to him
+MAJOR_001AF8	MAJOR_001B90	Marjoram	talks with Jon
+MAJOR_001BC4	MAJOR_001BC4	Dill	thanks
+MAJOR_001BD8	MAJOR_001C50	Marjoram	prince not ready; shawl hint
+MAJOR_001C84	MAJOR_001CBC	Fennel	fools don't catch colds
+MAJOR_001CD8	MAJOR_001E20	Marjoram	wings, advice; asks which twin
+MAJOR_001E50	MAJOR_001E50	Myeline	none of your business
+MAJOR_001E68	MAJOR_001E94	Marjoram	other twin alive, returning
+MAJOR_001EC0	MAJOR_001ED0	Myeline	threatens
+MAJOR_001EFC	MAJOR_001EFC	Marjoram	two tongues
+MAJOR_001F1C	MAJOR_001F58	Mignonette	same reactions, girlish
+MAJOR_001F88	MAJOR_002034	Marjoram	sizes up Rosemary
+MAJOR_002064	MAJOR_00207C	Rosemary	"grandma"
+MAJOR_002084	MAJOR_002098	Marjoram	offended
+MAJOR_0020D8	MAJOR_002108	Rosemary	barbed thanks
+MAJOR_00245C	MAJOR_002578	Marjoram	dice game
+MAJOR_002590	MAJOR_002590	system	drains prince
+MAJOR_0025B8	MAJOR_002648	Marjoram	gloats, Christmas present
+NEPTI_000190	NEPTI_000370	Tarragon	welcome, spot-the-captain game
+NEPTI_00039C	NEPTI_000434	Tarragon	introduces bodyguard Ashitaba
+NEPTI_00045C	NEPTI_000534	Tarragon	surrender trick, sibling battle
+NEPTI_0006A8	NEPTI_0006C0	Saffron	tied up, delays rescue
+NEPTI_0006F8	NEPTI_0006F8	system	Saffron asks something
+NEPTI_000714	NEPTI_0007C4	Tarragon	introduces star
+NEPTI_0007F8	NEPTI_000854	Nigella	entrance, pirates are his
+NEPTI_0008A4	NEPTI_0008A4	Tarragon	flattery
+NEPTI_0008E0	NEPTI_00098C	Saffron	directs the rescue show
+NEPTI_0009A8	NEPTI_0009A8	Tarragon	asks payment
+NEPTI_0009D0	NEPTI_0009D0	Nigella	accepts estimate
+NEPTI_000A00	NEPTI_000A24	Tarragon	thanks
+NEPTI_000A30	NEPTI_000A58	Nigella	taunts princes
+NEPTI_000A90	NEPTI_000B4C	Tarragon	surcharge demand
+NEPTI_000B8C	NEPTI_000B8C	Nigella	agrees
+NEPTI_000BB8	NEPTI_000C08	Tarragon	flattery
+NEPTI_000C2C	NEPTI_000CD8	Saffron	scripts her own line
+NEPTI_000CE0	NEPTI_000D00	Tarragon	holiday pay
+NEPTI_000D38	NEPTI_000D38	Nigella	grudging
+NEPTI_000D68	NEPTI_000D98	Tarragon	flattery, laughs
+NEPTI_000DAC	NEPTI_000DAC	Nigella	laughs
+NEPTI_000DD0	NEPTI_000DD0	Tarragon	asks a million
+NEPTI_000DF4	NEPTI_000E3C	Nigella	refuses
+NEPTI_000E50	NEPTI_000ED4	Tarragon	ends contract
+NEPTI_000EE8	NEPTI_0010B0	Nigella	boasts, slanders humans
+NEPTI_0010F0	NEPTI_0011B4	Saffron	blows cover, flees
+NEPTI_0011C8	NEPTI_0011C8	Nigella	calls Princess Saffron
+NEPTI_001294	NEPTI_001294	Ginger	finds her father
+NEPTI_0012B4	NEPTI_00131C	Tarragon	gambling regrets
+NEPTI_00132C	NEPTI_00134C	Ginger	debt can be paid
+NEPTI_001378	NEPTI_0013A8	Tarragon	thinks he's free
+NEPTI_0013DC	NEPTI_001418	Ginger	debt now owed her
+NEPTI_001450	NEPTI_001450	Tarragon	dismay
+NEPTI_001488	NEPTI_0014BC	Ginger	demands repayment
+NEPTI_0014D0	NEPTI_0014D0	Tarragon	gives in
+NEPTI_001508	NEPTI_00152C	Ashitaba	sword challenge
+NEPTI_00154C	NEPTI_00154C	Tarragon	surrender
+NIGYO_000000	NIGYO_000090	Alkanet	receives gifts
+NIGYO_0000CC	NIGYO_000298	Nigella	insults gifts
+NIGYO_0002D0	NIGYO_0002D0	system	gift given
+NIGYO_000304	NIGYO_0003B0	Nigella	urges wedding
+NIGYO_0003F8	NIGYO_0003F8	Alkanet	promise with princess
+NIGYO_000424	NIGYO_0004BC	Nigella	will prove superiority
+NIGYO_000624	NIGYO_0008E0	Nigella	ambush, battle, results
+NIGYO_000A6C	NIGYO_000CF4	Nigella	race/chase
+NIGYO_000D28	NIGYO_000D54	Alkanet	asks him to leave
+NIGYO_000D80	NIGYO_000D80	Nigella	refuses
+NIGYO_000DC0	NIGYO_000DC0	Alkanet	asks again
+NIGYO_000DE8	NIGYO_000DE8	Nigella	won't yield
+NIGYO_000E2C	NIGYO_000E2C	Alkanet	firmer
+NIGYO_000E60	NIGYO_000E60	Nigella	obeys
+NIGYO_000E70	NIGYO_000EB4	Alkanet	perform at Saffron's wedding
+NIGYO_000EF0	NIGYO_000F28	Nigella	agrees, leaves
+NIGYO_000F40	NIGYO_000F40	Alkanet	farewell
+NIGYO_000F84	NIGYO_000F84	Saffron	"then I'm free"
+NIGYO_000FAC	NIGYO_000FAC	Alkanet	ugly men no good
+NIGYO_000FC0	NIGYO_000FC0	Saffron	joy
+NIGYO_00101C	NIGYO_001078	system	item drop, queen's kind words
+NIGYO_0010A0	NIGYO_001134	Alkanet	greetings
+NIGYO_001178	NIGYO_0011E0	system	staff's halfway bonus
+NIGYO_0012EC	NIGYO_00132C	Hyssop	demands Twig of Paradise
+NIGYO_001344	NIGYO_001344	system	Anise hands it over
+NIGYO_00136C	NIGYO_0013A0	Hyssop	releases frog / uses force
+NIGYO_0013C8	NIGYO_0013C8	system	Hyssop steals twig
+NIGYO_0013F0	NIGYO_001544	Hyssop	duel results, releases captive
+NIGYO_001554	NIGYO_001768	Chamomile's father	freed from the frog curse
+NIGYO_0017A8	NIGYO_0017E8	Hyssop	warns Chicory
+NIGYO_001814	NIGYO_001814	Chicory	retorts
+NIGYO_001854	NIGYO_00185C	Hyssop	won't back down
+NIGYO_001890	NIGYO_0018A4	Anise	thanks prince
+NIGYO_0018D4	NIGYO_0018D4	system	twig given to prince
+SEDOH_0000D0	SEDOH_000130	Betony	flirts with girl
+SEDOH_000160	SEDOH_000190	Betony (posing as mother)	lures Coriander
+SEDOH_0001B8	SEDOH_0003A8	Betony	seduces, attacks, dies
+SEDOH_0003DC	SEDOH_00051C	Coriander's mother	farewell
+SEDOH_00054C	SEDOH_000598	system	drain, item drop
+SEDOH_0005F4	SEDOH_000634	Hyssop	demands twig
+SEDOH_00064C	SEDOH_00064C	system	twig handed
+SEDOH_000674	SEDOH_0006A8	Hyssop	releases frog / force
+SEDOH_0006D0	SEDOH_0006D0	system	twig stolen
+SEDOH_0006F8	SEDOH_00084C	Hyssop	results, releases captive
+SEDOH_00085C	SEDOH_000A70	Chamomile's father	freed from the frog curse
+SEDOH_000AB0	SEDOH_000AF0	Hyssop	warns Chicory
+SEDOH_000B1C	SEDOH_000B1C	Chicory	retorts
+SEDOH_000B5C	SEDOH_000B64	Hyssop	won't back down
+SEDOH_000B98	SEDOH_000BAC	Anise	thanks
+SEDOH_000BDC	SEDOH_000BDC	system	twig given
+STEBI_000000	STEBI_000058	Rosemary	knows secret room unbidden
+STEBI_00008C	STEBI_00009C	system	location label, locked door
+STEBI_0000B0	STEBI_00036C	Stevia	reincarnation, the question
+STEBI_0003A0	STEBI_000430	Rosemary	comes to, confused
+STEBI_000484	STEBI_000484	system	locked door
+STEBI_0004AC	STEBI_000648	Stevia	asks question again
+STEBI_000674	STEBI_0007E8	Stevia	answers, farewell kiss
+STEBI_000824	STEBI_0008FC	Rosemary	flustered by kiss
+TENKU_000010	TENKU_000130	Fennel	tower feels familiar
+TENKU_0002D4	TENKU_0003EC	Fennel	pigeon letters from heaven
+TENKU_0003FC	TENKU_0004F4	Celeriac	reveals he killed parents
+TENKU_00052C	TENKU_00052C	Celeriac	rematch taunt
+TENKU_00055C	TENKU_00068C	Fennel	heaven queen candidate, leaving
+TENKU_000698	TENKU_000760	Celeriac	dying, pushes prince off
+TENKU_00076C	TENKU_000824	Celeriac	demands the hidden woman
+TENKU_000850	TENKU_0008A4	Celeriac	battle and death lines
+YOSEI_000000	YOSEI_0002E0	Chicory	introduces sleeping mother, quest
+YOSEI_00032C	YOSEI_000490	Blue Dragon Woad	hunts Pinata
+YOSEI_0004A8	YOSEI_00051C	Cumin	asks about "Pinata"
+YOSEI_0006DC	YOSEI_0006DC	Hyssop	challenge
+YOSEI_00071C	YOSEI_00077C	Chicory	boasts
+YOSEI_0007A4	YOSEI_0007F4	Hyssop	no grudges
+YOSEI_000824	YOSEI_000824	Chicory	will win
+YOSEI_000848	YOSEI_0008B8	Hyssop	don't cry
+YOSEI_0008D0	YOSEI_0008E8	system	Hyssop hands over item
+YOSEI_000908	YOSEI_000B18	Hyssop	loss, draw, win; asks why
+YOSEI_000B34	YOSEI_000B78	Chicory	to wake mother
+YOSEI_000B84	YOSEI_000BFC	Hyssop	gives treasures
+YOSEI_000C18	YOSEI_000C6C	Chicory	accepts
+YOSEI_000CA4	YOSEI_000CB0	Iris	wakes
+YOSEI_000CE0	YOSEI_000CE0	Hyssop	greets Iris
+YOSEI_000D0C	YOSEI_000D54	Iris	recognizes her daughter
+YOSEI_000D84	YOSEI_000D90	Chicory	"Father"
+YOSEI_000DA8	YOSEI_000DBC	Hyssop	must leave
+YOSEI_000DF8	YOSEI_000DF8	Iris	insists on going
+YOSEI_000E18	YOSEI_000E44	Hyssop	farewell to daughter
+YOSEI_000E58	YOSEI_000EA0	Iris	farewell
+YOSEI_000EC0	YOSEI_000FC4	Chicory	alone again; letter, meet Hyssop

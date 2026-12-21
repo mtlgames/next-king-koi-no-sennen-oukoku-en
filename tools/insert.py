@@ -28,6 +28,13 @@ FONT = "DATA/DATAMAIN.BIN"
 # above slot 3 only the heap follows.
 SLOT2, SLOT3, HEAP = 0x800CA000, 0x800E7000, 0x80120000
 LIMIT = {"slps": None, "game": SLOT2, "title": SLOT2, "gopen": 0x800BD000, "gmain": HEAP}
+# Window x and width constants (ori $a0/$a2, $zero, n) widened for English: (file, address, old, new)
+WIDER = [
+    (EXE, 0x8002FFB8, 0x340400E2, 0x340400AE), (EXE, 0x8002FFC0, 0x34060050, 0x34060084),  # name tag, 80 -> 132 px
+    (EXE, 0x8003008C, 0x340400E2, 0x340400AE), (EXE, 0x80030094, 0x34060050, 0x34060084),
+    ("MOD/GAME.BIN", 0x800B0408, 0x34040070, 0x34040060),  # item name in the item ring, 96 -> 128 px
+    ("MOD/GAME.BIN", 0x800B0410, 0x34060060, 0x34060080),
+]
 BSS_MARGIN = 0x80  # past the last variable the code addresses behind the file
 
 
@@ -218,6 +225,11 @@ def build_files(texts):
     """texts = {id: English}. Returns ({tree path: bytes}, write log)."""
     patches = {t[1]: bytearray(original(t[1])) for t in TARGETS}
     log, problems = [], []
+    for rel, addr, old, new in WIDER:
+        off = addr - next(t[2] for t in TARGETS if t[1] == rel)
+        assert struct.unpack_from("<I", original(rel), off)[0] == old, hex(addr)
+        struct.pack_into("<I", patches[rel], off, new)
+        log.append((rel, off, struct.pack("<I", old), struct.pack("<I", new), "wider window"))
     for stem, *_ in TARGETS:
         problems += insert_file(stem, texts, patches, log)
     if problems:

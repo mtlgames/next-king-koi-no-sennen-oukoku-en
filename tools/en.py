@@ -124,6 +124,7 @@ def encode_run(run, use_dict=True):
 def encode(text, use_dict=True):
     """Bytes without the terminator. Every English string starts with the mode switch."""
     codec, out, i = default_codec(), bytearray([VWF]), 0
+    use_dict = use_dict and "%s" not in text  # a dictionary code must not swallow a sprintf conversion
     for m in [*TOKEN_RE.finditer(text), None]:
         out += encode_run(text[i:m.start() if m else len(text)], use_dict)
         if not m:

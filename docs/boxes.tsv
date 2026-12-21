@@ -10,22 +10,22 @@ game/calendar	px	240	docs/boxes/240x16.png	1 rows
 game/menu 96x48	px	96	docs/boxes/96x48.png	3 rows
 game/menu 96x64	px	96	docs/boxes/96x64.png	4 rows
 game/menu row	px	72	docs/boxes/72x16.png	1 rows
-game/stat name	px	36	docs/boxes/36x16.png	1 rows
+game/stat name	px	66	docs/boxes/68x16.png	1 rows
 game/turn	px	150	docs/boxes/152x32.png	2 rows
-game/weekday	px	24	docs/boxes/24x16.png	1 rows
+game/weekday	px	26	docs/boxes/28x16.png	1 rows
 gmain/town menu	px	84	docs/boxes/84x16.png	1 rows
 gsub/rival list	px	96	docs/boxes/96x32.png	2 rows
 item/description	px	240	docs/boxes/240x16.png	1 rows
 item/kind	px	48	docs/boxes/48x16.png	1 rows
-item/list row	px	96	docs/boxes/96x16.png	1 rows
+item/list row	px	128	docs/boxes/128x16.png	1 rows
 item/trait	px	96	docs/boxes/96x16.png	1 rows
 memory card title	px	252	docs/boxes/252x16.png	1 rows
-name tag	px	80	docs/boxes/80x16.png	1 rows
+name tag	px	132	docs/boxes/132x16.png	1 rows
 name/girl	px	72	docs/boxes/72x16.png	1 rows
-name/item	px	84	docs/boxes/84x16.png	1 rows
+name/item	px	124	docs/boxes/124x16.png	1 rows
 name/macro	px	36	docs/boxes/36x16.png	1 rows
 name/monster	px	96	docs/boxes/96x16.png	1 rows
-name/place	px	96	docs/boxes/96x16.png	1 rows
+name/place	px	108	docs/boxes/108x16.png	1 rows
 name/place on map	px	108	docs/boxes/108x16.png	1 rows
 name/training	px	72	docs/boxes/72x16.png	1 rows
 profile/likes	px	120	docs/boxes/120x16.png	1 rows

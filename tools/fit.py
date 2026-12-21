@@ -22,7 +22,11 @@ from extract import TARGETS  # noqa: E402
 
 Box = collections.namedtuple("Box", "group px rows bytes flags")
 # Widest text a token can insert, in pixels: a five-kana prince name is 60 px, the English entry allows no more.
-INSERTS = {"prince": 60, "c14": 60, "c16": 62, "str": 100}
+INSERTS = {"prince": 60, "c14": 60, "str": 100}
+# {c16:NN} (0x800282c4) by what it inserts: these from a table, the others a prince (60 px) or a girl (62 px)
+C16_GROUPS = {"02": "name/place", "06": "game/stat name", "07": "status/rank", "0E": "name/item"}
+C16_PRINCE = {"00", "01", "04", "0A", "0D"}
+PRINTF_IDS = {"SLPS_001940", "SLPS_00200C", "SLPS_00201C", "SLPS_007584"}  # sprintf formats
 MACRO = {"00": "王子様", "01": "王子", "02": "冒険"}
 SPEECH = re.compile(r"dialogue|title/speech|battle/(shout|message)|yaroh/announcer|win\d+x\d+")
 
@@ -68,7 +72,21 @@ def token_px(m):
         return 12 * len(MACRO[arg])
     if name in ("int", "idxint"):
         return 8 * max(int(arg, 16) & 15, 1)
+    if name == "c16":
+        return 60 if arg in C16_PRINCE else widest(C16_GROUPS[arg]) if arg in C16_GROUPS else 62
     return INSERTS.get(name, 0)
+
+
+@lru_cache(None)
+def widest(group):
+    """Pixels of the widest name of a table, in English once translated."""
+    names = [e["en"] or "" for sid, e in entries().items() if any(b.group == group for b in boxes()[sid])]
+    return max(en.width(n) for n in names) if all(names) else 96
+
+
+def speech(found, text):
+    """Free-flowing text that layout() wraps."""
+    return bool(found) and all(SPEECH.fullmatch(b.group) and b.rows > 1 for b in found) and "{choice}" not in text
 
 
 def line_px(line):
@@ -85,7 +103,8 @@ def jp_px(line):
             return px
         pos = m.end()
         size = 8 if m[1] == "half" else 12 if m[1] == "full" else size
-        px += 8 if m[1] == "hsp" else 12 if m[1] == "ellip" or m[3] is not None else token_px(m)
+        px += 8 if m[1] == "hsp" else 12 if m[1] == "ellip" or m[3] is not None else \
+            62 if m[1] == "c16" else token_px(m)
 
 
 def split_lines(text):
@@ -131,7 +150,7 @@ def layout(sid, text):
     if not found:
         return text
     px = min(b.px for b in found)
-    if all(SPEECH.fullmatch(b.group) and b.rows > 1 for b in found) and "{choice}" not in text:
+    if speech(found, text):
         text = "{page}".join("{nl}".join("{nl}".join(wrap(x, px)) for x in p) for p in split_lines(text))
     if any(b.flags == "centre" for b in found):
         text = re.sub(r"\{cx:..\}", "", text)
