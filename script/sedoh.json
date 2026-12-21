@@ -17,7 +17,8 @@
   ],
   "jp": "{hira}く{choice}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "SEDOH_000038",
@@ -43,7 +44,8 @@
   ],
   "jp": "{nl}く{wait}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "SEDOH_000044",
@@ -63,7 +65,8 @@
   ],
   "jp": "{c10:B8}{delay:00}{int:B8}{delay:00}{str}く{delay:00}{idxint:B8}{delay:00}{c14}く{delay:00}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table"
  },
  {
   "id": "SEDOH_00005C",
@@ -83,7 +86,8 @@
   ],
   "jp": "{prince}く{delay:00}{c16:B8}{delay:00}{c17}く{delay:00}{c18}く{delay:00}{c19}く{delay:00}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "SEDOH_000074",
@@ -103,7 +107,8 @@
   ],
   "jp": "！く{choice}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "SEDOH_000084",
@@ -971,7 +976,8 @@
   ],
   "jp": "＆％{half}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "SEDOH_000598",

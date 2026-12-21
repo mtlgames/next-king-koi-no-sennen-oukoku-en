@@ -1029,7 +1029,8 @@
   ],
   "jp": "{page}修業値[82][DC][82][F1][82][BD][82][F1]",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "GMAIN_0003C0",
@@ -13504,7 +13505,8 @@
   ],
   "jp": "{hsp}い{color:80}ぺい{color:80}栖{color:80}ぃい{color:80}たい{color:80}{c16:01}{macro:00}が{nl}お姉ちゃんと{hsp}週末の約束を{nl}してたみたいだけど{ellip}{wait}{page}私{half}、知{full}らな[7E]いっと{ellip}{wait}{page}{kata}ミノン{hira}と{hsp}行きましょ{half}、{nl}{prince}{macro:00}{full}！{wait}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GMAIN_006ED0",
@@ -46876,7 +46878,8 @@
   ],
   "jp": "女[82][CC]子（％げ）ぴがぢ（％げ），げぜべぼ（％げ）{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "GMAIN_018934",

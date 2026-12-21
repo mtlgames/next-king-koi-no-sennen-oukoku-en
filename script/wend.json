@@ -1564,7 +1564,8 @@
   ],
   "jp": "{page}同行依頼[82][CC]不履行",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "WEND_000D9C",
@@ -1584,7 +1585,8 @@
   ],
   "jp": "{page}ホワイトディ不履行",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "WEND_000DD4",
@@ -1604,7 +1606,8 @@
   ],
   "jp": "{cy:B3}{cy:00}{wait}う{cy:00}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table"
  },
  {
   "id": "WEND_000E24",
@@ -1624,7 +1627,8 @@
   ],
   "jp": "{c0f}う{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "WEND_000E50",
@@ -1644,7 +1648,8 @@
   ],
   "jp": "{c1c}う{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "WEND_000E64",
@@ -1664,7 +1669,8 @@
   ],
   "jp": "{c18}う{choice}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "WEND_000E78",
@@ -1684,7 +1690,8 @@
   ],
   "jp": "{c1d}う{c1e}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "WEND_000E8C",
@@ -1704,7 +1711,8 @@
   ],
   "jp": "！う{cy:00}”う{cy:00}＃うＦ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "WEND_000E9C",
@@ -1724,7 +1732,8 @@
   ],
   "jp": "％う{full}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "WEND_000EB4",
@@ -1744,7 +1753,8 @@
   ],
   "jp": "＊う{c0f}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "WEND_000ECC",
@@ -1764,7 +1774,8 @@
   ],
   "jp": "－う{delay:00}．う{cy:00}／う{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "WEND_000EE4",
@@ -1784,7 +1795,8 @@
   ],
   "jp": "２う{delay:00}３う{full}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "WEND_000F10",
@@ -1804,7 +1816,8 @@
   ],
   "jp": "＜う{kata}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "WEND_000F1C",
@@ -1824,7 +1837,8 @@
   ],
   "jp": "＞う{kata}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "WEND_000F28",
@@ -1844,7 +1858,8 @@
   ],
   "jp": "＠う{kata}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "WEND_000F34",
@@ -1864,7 +1879,8 @@
   ],
   "jp": "Ｂう{kata}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "WEND_000F40",

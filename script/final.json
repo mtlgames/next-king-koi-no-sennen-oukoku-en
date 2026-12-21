@@ -5047,7 +5047,8 @@
   ],
   "jp": "？え（",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "FINAL_001EF4",
@@ -5066,7 +5067,8 @@
   ],
   "jp": "３え{wait}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "FINAL_001F28",
@@ -5085,7 +5087,8 @@
   ],
   "jp": "３え{wait}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "FINAL_001F9C",
@@ -5104,7 +5107,8 @@
   ],
   "jp": "％え２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "FINAL_001FDC",
@@ -5123,7 +5127,8 @@
   ],
   "jp": "{c1d}え２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "FINAL_00202C",
@@ -5142,7 +5147,8 @@
   ],
   "jp": "＃え{cx:00}＄え{cx:00}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "FINAL_002038",
@@ -5161,7 +5167,8 @@
   ],
   "jp": "＊えＷ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "FINAL_002090",
@@ -5180,7 +5187,8 @@
   ],
   "jp": "Ｕえ{nl}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "FINAL_0020B4",
@@ -5199,7 +5207,8 @@
   ],
   "jp": "Ｎえ２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "FINAL_0020EC",
@@ -5218,7 +5227,8 @@
   ],
   "jp": "Ｓえ{cx:00}Ｔえ{cx:00}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "FINAL_0020F8",
@@ -5237,7 +5247,8 @@
   ],
   "jp": "￥え２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "FINAL_002124",
@@ -5256,7 +5267,8 @@
   ],
   "jp": "げえ２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "FINAL_002144",
@@ -5275,7 +5287,8 @@
   ],
   "jp": "{hsp}え２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "FINAL_00219C",
@@ -5294,7 +5307,8 @@
   ],
   "jp": "ぎえ{full}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "FINAL_0021A8",
@@ -5313,7 +5327,8 @@
   ],
   "jp": "ぞえ２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "FINAL_0021E8",
@@ -5332,7 +5347,8 @@
   ],
   "jp": "ろえ２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "FINAL_002220",
@@ -5351,7 +5367,8 @@
   ],
   "jp": "閥２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "FINAL_002238",
@@ -5370,7 +5387,8 @@
   ],
   "jp": "盒２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "FINAL_002264",
@@ -5389,7 +5407,8 @@
   ],
   "jp": "匐２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "FINAL_0022A0",
@@ -5408,7 +5427,8 @@
   ],
   "jp": "蟠２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "FINAL_0022D8",
@@ -5427,7 +5447,8 @@
   ],
   "jp": "擽２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "FINAL_002334",
@@ -5446,7 +5467,8 @@
   ],
   "jp": "しえ２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "FINAL_002350",
@@ -5465,7 +5487,8 @@
   ],
   "jp": "ぽえ２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "FINAL_002394",
@@ -5484,7 +5507,8 @@
   ],
   "jp": "ねえ２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "FINAL_0023FC",
@@ -5503,7 +5527,8 @@
   ],
   "jp": "斡２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "FINAL_002468",
@@ -5522,7 +5547,8 @@
   ],
   "jp": "ーえ（",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "FINAL_002508",
@@ -5541,7 +5567,8 @@
   ],
   "jp": "・え＃",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "FINAL_002538",
@@ -5560,7 +5587,8 @@
   ],
   "jp": "もえ{cx:00}めえ{delay:00}もえ{cx:00}やえ{cx:00}ゆえ{cx:00}よえ{delay:00}ゆえ{cx:00}やえ{cx:00}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "FINAL_00255C",
@@ -5579,7 +5607,8 @@
   ],
   "jp": "橋２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "FINAL_0025AC",
@@ -5598,7 +5627,8 @@
   ],
   "jp": "つえげ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "FINAL_0025CC",
@@ -5617,7 +5647,8 @@
   ],
   "jp": "[7F]え２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "FINAL_002610",
@@ -5636,7 +5667,8 @@
   ],
   "jp": "りえ{half}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "FINAL_002624",
@@ -5655,7 +5687,8 @@
   ],
   "jp": "抄２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "FINAL_0026D8",
@@ -5674,7 +5707,8 @@
   ],
   "jp": "かえ２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "FINAL_00271C",
@@ -5693,7 +5727,8 @@
   ],
   "jp": "ぃえ２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "FINAL_002760",
@@ -5713,7 +5748,8 @@
   ],
   "jp": "{kata}エ{choice}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "FINAL_002788",
@@ -5733,7 +5769,8 @@
   ],
   "jp": "{c17}え{cy:00}{c18}え{cy:00}{c19}えＦ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "FINAL_002840",

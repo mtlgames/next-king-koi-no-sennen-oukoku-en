@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build, not started. Extract (phase 4) done 2026-12-22.
+- **Phase:** 6. Translate, not started. Engine, marker build and width gate (phase 5) done 2026-12-22.
 - **Done:**
   - Phase 0 (2026-12-22): repo wired (hooks, `rom.sha1` for all 3 tracks, `tools/sk.py`), tools fetched, guard blocks
     canary, emulator selfcheck and smoke pass.
@@ -31,6 +31,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - Added `tests/test_extract.py` verifying byte-exact `encode(decode())`, every `word`/`lui` ref, and zero
       unexplained gaps in all `.data`/`.sdata` ranges (`tools/check.py`: 6/6 OK in 2.9s).
     - Swept all 319 `.BIN` archives (8,339 chunks): zero hidden text chunks outside `SLPS_008.58` and `MOD/*.BIN`.
+  - Phase 5 (2026-12-22), all in `docs/re/english.md`:
+    - `asm/vwf.asm` + `tools/en.py`: proportional font, dictionary codes. `tools/insert.py` relocates every string.
+      `tools/build.py --marker` builds `build/marker.cue` (every line replaced by `<offset>` filler; boots).
+    - `tools/fit.py` (the gate) knows the box of all 6,197 remaining strings: 130 groups, 105 window sizes, each shot
+      in-game at its exact limit (`docs/boxes/`). It also wraps speech and centres name tags at build time.
+    - 671 more entries ruled non-text (`script/nontext.txt`).
 - **Known so far:**
   - Keep `work/tree/` and `work/layout.xml` as the clean unmodified unpack so `tests/test_identity.py` stays green in
     later phases; stage patched files in a separate directory (e.g. `work/build_tree/`).
@@ -54,7 +60,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - 26 `unreferenced_text` strings (no `word`/`lui` ref in their file) remain in `script/*.json` for verification
     before relocating in Phase 7.
   - `script/game.json` (`0x002558`) has a stray unreferenced `0x39` padding byte at `0x002557` immediately before it.
-- **Next:** phase 5 — engine spike (lowercase ASCII / VWF font patch in `DATAMAIN[2]` + `0x80028a50`, check `0x60`/`0x7a`/`0xa0` intercepts) and marker build + width gate (`docs/boxes.tsv`, `boxes.py` exits 0).
+- **Next:** phase 6. Fill the glossary (names, places, items; style and voices), copy `assets/batches.py` to `tools/` and
+  fit its adapter to `script/*.json` and `fit.problems`, write the translator brief (rules of `docs/re/english.md`: no
+  `{nl}` in speech, pages of 3 rows), then batches and reviews. Beside it: the graphics text in `docs/re/graphics.md`, the
+  Latin name entry, wider name tags, full-width memory-card titles (`docs/re/english.md`, Hazards).
 - **Open bugs:** none.
 - **Waiting on the user:**
   - Windows Defender blocks the qa-2 PCSX-Redux fork (`Trojan:Script/Wacatac.C!ml`) here and in the sibling repos that

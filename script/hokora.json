@@ -278,7 +278,8 @@
   ],
   "jp": "腕{color:80}{half}[73]{color:80}D[73]{color:80}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "loaded as numbers"
  },
  {
   "id": "HOKORA_000528",
@@ -298,7 +299,8 @@
   ],
   "jp": "Ｄべ{color:80}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "loaded as numbers"
  },
  {
   "id": "HOKORA_000578",

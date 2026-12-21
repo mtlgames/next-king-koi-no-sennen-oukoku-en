@@ -3519,7 +3519,8 @@
   ],
   "jp": "！{hira}{hira}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table"
  },
  {
   "id": "TITLE_001284",
@@ -4906,7 +4907,8 @@
   ],
   "jp": "{c1e}＠{suppress}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "TITLE_001574",
@@ -4931,7 +4933,8 @@
   ],
   "jp": "{kata}＠{suppress}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "TITLE_001588",
@@ -4956,7 +4959,8 @@
   ],
   "jp": "，＠{suppress}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "TITLE_0015CC",
@@ -6528,7 +6532,8 @@
   ],
   "jp": "カモミ[81][5B]ル　",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "TITLE_002524",
@@ -6620,7 +6625,8 @@
   ],
   "jp": "エンディング[82][60]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "TITLE_002534",
@@ -6640,7 +6646,8 @@
   ],
   "jp": "エンディング[82][61]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "TITLE_002544",
@@ -6660,7 +6667,8 @@
   ],
   "jp": "キャラウェイ　",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "TITLE_002554",
@@ -6680,7 +6688,8 @@
   ],
   "jp": "コリアンダ[81][5B]　",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "TITLE_002564",
@@ -6700,7 +6709,8 @@
   ],
   "jp": "アニス　",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "TITLE_00256C",
@@ -6720,7 +6730,8 @@
   ],
   "jp": "ディル　",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "TITLE_002574",
@@ -6740,7 +6751,8 @@
   ],
   "jp": "フェンネル　",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "TITLE_002580",
@@ -6760,7 +6772,8 @@
   ],
   "jp": "マレイン　",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "TITLE_00258C",
@@ -6780,7 +6793,8 @@
   ],
   "jp": "サフラン　",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "TITLE_002598",
@@ -6800,7 +6814,8 @@
   ],
   "jp": "クミン　",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "TITLE_0025A0",
@@ -6820,7 +6835,8 @@
   ],
   "jp": "ロ[81][5B]ズマリ[81][5B]　",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "TITLE_0025B0",
@@ -6840,7 +6856,8 @@
   ],
   "jp": "ジンジャ[81][5B]　",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "TITLE_0025BC",
@@ -6860,7 +6877,8 @@
   ],
   "jp": "チコリ　",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "TITLE_0025C4",
@@ -6880,7 +6898,8 @@
   ],
   "jp": "アンゼリカ　",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "TITLE_002608",

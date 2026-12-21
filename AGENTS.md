@@ -5,6 +5,7 @@ Skill: translate-retro-game; `python tools/skill.py` prints its folder. Read its
 ## Commands (run from repo root)
 - Build:    `python -X utf8 tools/build.py`  -> build/next-king_en.cue + .bin (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py`  (every test; the pre-commit hook runs this)
+- Width gate: `python -X utf8 tools/fit.py [ID...]`  (with ids: the string's box and wrapped English)
 - Smoke:    `python -X utf8 tools/sk.py emu.py build/next-king_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke`
 - Release:  `python -X utf8 tools/release.py --version X.Y` (written in phase 9; patch + verify; never publish without the user)
 - Clone setup: `git config core.hooksPath tools/hooks`

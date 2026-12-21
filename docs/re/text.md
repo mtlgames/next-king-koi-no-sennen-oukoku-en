@@ -88,7 +88,7 @@ Note: `0x09`–`0x16` handlers for `0x10`, `0x14`, `0x16` exact semantic labels 
   - Unpacked to 4bpp by `0x800259f8` (12 rows × 4 bytes = 48 B; `0x34` B buffer allocated in `0x80027944`).
 - **Full-width 12×12 1bpp font:** `DATA/DATAMAIN.BIN[0]` (63,276 B), pointed to by `0x5f4($gp)`.
   - First 40 bytes: 20 `u16` row offsets (`0x28`, `0x7d2`, `0x1456`, ...), mapped from Shift-JIS high bytes `0x81..0x83`, `0x88..0x98` via `SLPS_008.58` `0x8001094c`.
-  - Each glyph is 18 bytes (`12 rows × 12 bits`).
+  - Each glyph is 18 bytes: 12 bytes with the left 8 pixels of each row, then 6 bytes with the right 4 pixels (high nibble = even row).
   - 4 extra inline glyphs in `SLPS_008.58` at `0x800502e0` (`0x81a1`), `0x800502f4` (`0x819f`), `0x80050308` (`0x8161`), `0x8005031c` (`0x9281`).
 
 ## 4. Script ranges and pointer format (**verified** by Phase 4 extraction + roundtrip test)

@@ -17,7 +17,8 @@
   ],
   "jp": "{cy:B6}{delay:00}{wait}か{delay:00}{page}か{delay:00}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table"
  },
  {
   "id": "NEPTI_00008C",
@@ -37,7 +38,8 @@
   ],
   "jp": "＝か＠",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "NEPTI_0000D0",
@@ -57,7 +59,8 @@
   ],
   "jp": "：か＠",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "NEPTI_000124",
@@ -77,7 +80,8 @@
   ],
   "jp": "Ｍか＠",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "NEPTI_000148",
@@ -97,7 +101,8 @@
   ],
   "jp": "Ｕか＠",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "NEPTI_000190",
@@ -274,7 +279,8 @@
   ],
   "jp": "{c18}{hira}ー",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "NEPTI_0002B8",
@@ -294,7 +300,8 @@
   ],
   "jp": "た",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "number"
  },
  {
   "id": "NEPTI_0002C8",
@@ -434,7 +441,8 @@
   ],
   "jp": "み",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "number"
  },
  {
   "id": "NEPTI_00039C",
@@ -687,7 +695,8 @@
   ],
   "jp": "{kata}カ{cx:00}{suppress}[B6]{cx:00}{kata}[B6]{cx:00}{suppress}[B6]{cx:00}{half}か{delay:00}{full}カ{delay:00}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "NEPTI_0005A0",
@@ -707,7 +716,8 @@
   ],
   "jp": "{choice}か{cx:00}{cx:B6}{full}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table"
  },
  {
   "id": "NEPTI_0005AC",
@@ -727,7 +737,8 @@
   ],
   "jp": "{cy:B6}{delay:00}{wait}か{delay:00}{page}か{delay:00}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table"
  },
  {
   "id": "NEPTI_000604",
@@ -759,7 +770,8 @@
   ],
   "jp": "{c17}か{full}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "NEPTI_000614",
@@ -779,7 +791,8 @@
   ],
   "jp": "{c1a}か{full}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "NEPTI_000620",
@@ -799,7 +812,8 @@
   ],
   "jp": "{c1c}か{full}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "NEPTI_000630",
@@ -819,7 +833,8 @@
   ],
   "jp": "{macro:B6}{cx:00}！か{cx:00}　か{cx:00}！か{cx:00}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "NEPTI_000644",
@@ -851,7 +866,8 @@
   ],
   "jp": "％か{full}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "NEPTI_000658",
@@ -871,7 +887,8 @@
   ],
   "jp": "（か２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "NEPTI_000698",
@@ -2349,7 +2366,8 @@
   ],
   "jp": "{cy:B6}{delay:00}{wait}か{delay:00}{page}か{delay:00}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table"
  },
  {
   "id": "NEPTI_001238",
@@ -2369,7 +2387,8 @@
   ],
   "jp": "{c10:B6}{cy:00}{int:B6}{cy:00}{str}か{cy:00}{idxint:B6}{cy:00}{c14}か{wait}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table"
  },
  {
   "id": "NEPTI_001254",
@@ -2389,7 +2408,8 @@
   ],
   "jp": "{prince}か{full}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "NEPTI_00126C",
@@ -2409,7 +2429,8 @@
   ],
   "jp": "”か{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "NEPTI_001294",

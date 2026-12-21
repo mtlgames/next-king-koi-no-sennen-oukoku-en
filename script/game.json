@@ -17,7 +17,8 @@
   ],
   "jp": "エンブレム二重定義{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "GAME_000014",
@@ -37,7 +38,8 @@
   ],
   "jp": "エンブレム未定義消去{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "GAME_00032C",
@@ -2387,7 +2389,8 @@
   ],
   "jp": "・",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "number"
  },
  {
   "id": "GAME_000E94",
@@ -2765,7 +2768,8 @@
   ],
   "jp": "[81][40]アイテム[82][C8][82][B5]",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0010B4",
@@ -2784,7 +2788,8 @@
   ],
   "jp": "{half} {full}チロノレチョコ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0010C8",
@@ -2803,7 +2808,8 @@
   ],
   "jp": "{half} {full}[82][A2][82][D1][82][C2][82][C8]チョコ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0010DC",
@@ -2822,7 +2828,8 @@
   ],
   "jp": "{half} {full}[81][40]白紙[82][CC]巻物",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0010EC",
@@ -2841,7 +2848,8 @@
   ],
   "jp": "[81][40]オセロ[82][CC]巻物",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0010FC",
@@ -2860,7 +2868,8 @@
   ],
   "jp": "{half} {full}[81][40]王家[82][CC]紋章",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_00110C",
@@ -2879,7 +2888,8 @@
   ],
   "jp": "{half} {full}[81][40][81][40]月[82][CC]薬",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_00111C",
@@ -2898,7 +2908,8 @@
   ],
   "jp": "[81][40]アニス[82][CC]色紙",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_00112C",
@@ -2917,7 +2928,8 @@
   ],
   "jp": "[81][40][81][40]銅メダル",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_00113C",
@@ -2936,7 +2948,8 @@
   ],
   "jp": "[81][40][81][40]銀メダル",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_00114C",
@@ -2955,7 +2968,8 @@
   ],
   "jp": "[81][40][81][40]金メダル",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_00115C",
@@ -2974,7 +2988,8 @@
   ],
   "jp": "[81][40][81][40]純潔[82][CC]翼",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_00116C",
@@ -2993,7 +3008,8 @@
   ],
   "jp": "[81][40][81][40]太陽[82][CC]卵",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_00117C",
@@ -3012,7 +3028,8 @@
   ],
   "jp": "{half} {full}[81][40][81][40]雨[82][CC]盃",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_00118C",
@@ -3031,7 +3048,8 @@
   ],
   "jp": "{half} {full}[81][40]楽園[82][CC]小枝",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_00119C",
@@ -3050,7 +3068,8 @@
   ],
   "jp": "[81][40]秩序[82][CC]オ[81][5B]ブ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0011AC",
@@ -3069,7 +3088,8 @@
   ],
   "jp": "{half} {full}[81][40]ラキア[82][CC]瞳",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0011BC",
@@ -3088,7 +3108,8 @@
   ],
   "jp": "{half} {full}[81][40]道徳[82][CC]毛皮",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0011CC",
@@ -3107,7 +3128,8 @@
   ],
   "jp": "[81][40][81][40]女神[82][CC]牙",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0011DC",
@@ -3126,7 +3148,8 @@
   ],
   "jp": "{half} {full}[81][40]舶来ドレス",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0011EC",
@@ -3145,7 +3168,8 @@
   ],
   "jp": "{half} {full}レッドスト[81][5B]ン",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001200",
@@ -3164,7 +3188,8 @@
   ],
   "jp": "{half} {full}ブル[81][5B]スト[81][5B]ン",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001214",
@@ -3183,7 +3208,8 @@
   ],
   "jp": "{half} {full}[81][40]夜店[82][CC]指輪",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001224",
@@ -3202,7 +3228,8 @@
   ],
   "jp": "{half} {full}[81][40][82][67][82][C8]布[82][AB][82][EA]",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001234",
@@ -3221,7 +3248,8 @@
   ],
   "jp": "[81][40]古代[82][CC][82][73]バック",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001248",
@@ -3240,7 +3268,8 @@
   ],
   "jp": "{half} {full}[81][40]バラ[82][CC]花束",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001258",
@@ -3259,7 +3288,8 @@
   ],
   "jp": "{half} {full}[81][40]舞踏会[82][CC]靴",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001268",
@@ -3278,7 +3308,8 @@
   ],
   "jp": "{half} {full}竜[82][CC][82][CA][82][A2][82][AE][82][E9][82][DD]",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_00127C",
@@ -3297,7 +3328,8 @@
   ],
   "jp": "[81][40]葬送[82][CC]リボン",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_00128C",
@@ -3316,7 +3348,8 @@
   ],
   "jp": "[81][40]空色[82][CC]リボン",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_00129C",
@@ -3335,7 +3368,8 @@
   ],
   "jp": "[81][40]チラシ[82][CC]腕輪",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0012AC",
@@ -3354,7 +3388,8 @@
   ],
   "jp": "{half} {full}[82][E9][82][E8]色[82][CC]耳飾[82][E8]",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0012C0",
@@ -3373,7 +3408,8 @@
   ],
   "jp": "{half} {full}年代物[82][CC]ドレス",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0012D4",
@@ -3392,7 +3428,8 @@
   ],
   "jp": "{half} {full}[81][40]欲情[82][CC]背骨",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0012E4",
@@ -3411,7 +3448,8 @@
   ],
   "jp": "[81][40][81][40]緑[82][CC]指輪",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0012F4",
@@ -3430,7 +3468,8 @@
   ],
   "jp": "[81][40][81][40]盗賊[82][CC]鍵",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001304",
@@ -3449,7 +3488,8 @@
   ],
   "jp": "[81][40][81][40]サイコロ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001314",
@@ -3468,7 +3508,8 @@
   ],
   "jp": "{half} {full}[81][40]先祖[82][CC]指輪",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001324",
@@ -3487,7 +3528,8 @@
   ],
   "jp": "{half} {full}[81][40]花柄[82][CC]下着",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001334",
@@ -3506,7 +3548,8 @@
   ],
   "jp": "[81][40]金ピカ[82][CC]指輪",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001344",
@@ -3525,7 +3568,8 @@
   ],
   "jp": "{half} {full}[81][40]黄金[82][CC]バラ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001354",
@@ -3544,7 +3588,8 @@
   ],
   "jp": "[81][40]踊[82][E8]子[82][CC]仕事着",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001368",
@@ -3563,7 +3608,8 @@
   ],
   "jp": "{half} {full}[81][40]若草[82][CC]水着",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001378",
@@ -3582,7 +3628,8 @@
   ],
   "jp": "{half} {full}[81][40]花柄[82][CC]水着",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001388",
@@ -3601,7 +3648,8 @@
   ],
   "jp": "[81][40]シルバ[81][5B]オ[81][5B]ブ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_00139C",
@@ -3620,7 +3668,8 @@
   ],
   "jp": "{half} {full}[81][40][81][40]金[82][CC]玉",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0013AC",
@@ -3639,7 +3688,8 @@
   ],
   "jp": "[81][40]ペルシャ[82][CC]靴",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0013BC",
@@ -3658,7 +3708,8 @@
   ],
   "jp": "[81][40]ガラス[82][CC]指輪",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0013CC",
@@ -3677,7 +3728,8 @@
   ],
   "jp": "{half} {full}ギヤマン[82][CC]水着",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0013E0",
@@ -3696,7 +3748,8 @@
   ],
   "jp": "{half} {full}シンデレラ[82][CC]靴",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0013F4",
@@ -3715,7 +3768,8 @@
   ],
   "jp": "[81][40]ビ[81][5B]ドロ人形",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001404",
@@ -3734,7 +3788,8 @@
   ],
   "jp": "{half} {full}成金オヤジ[82][CC]像",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001418",
@@ -3753,7 +3808,8 @@
   ],
   "jp": "{half} {full}[82][B4][82][AD][82][EB]石[82][CC]指輪",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_00142C",
@@ -3772,7 +3828,8 @@
   ],
   "jp": "{half} {full}鋼鉄[82][CC]パンティ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001440",
@@ -3791,7 +3848,8 @@
   ],
   "jp": "[81][40]喪中[82][CC]ビキニ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001450",
@@ -3810,7 +3868,8 @@
   ],
   "jp": "[81][40]右青左赤[82][CC]靴",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001460",
@@ -3829,7 +3888,8 @@
   ],
   "jp": "{half} {full}[81][40]ヒスイ[82][CC]像",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001470",
@@ -3848,7 +3908,8 @@
   ],
   "jp": "{half} {full}ホ[81][5B]リ[81][5B]リング",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001484",
@@ -3867,7 +3928,8 @@
   ],
   "jp": "[81][40]聖火[82][CC]ビキニ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001494",
@@ -3886,7 +3948,8 @@
   ],
   "jp": "{half} {full}[81][40]天使[82][CC]水晶",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0014A4",
@@ -3905,7 +3968,8 @@
   ],
   "jp": "[81][40]教会[82][CC]黒竜像",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0014B4",
@@ -3924,7 +3988,8 @@
   ],
   "jp": "[81][40][81][40]銀[82][CC]指輪",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0014C4",
@@ -3943,7 +4008,8 @@
   ],
   "jp": "{half} {full}[81][40]月光[82][CC]バラ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0014D4",
@@ -3962,7 +4028,8 @@
   ],
   "jp": "{half} {full}[81][40]銀糸[82][CC]靴下",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0014E4",
@@ -3981,7 +4048,8 @@
   ],
   "jp": "[81][40]闇[82][C9]咲[82][AD]バラ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0014F4",
@@ -4000,7 +4068,8 @@
   ],
   "jp": "[81][40]金ラメ[82][CC]水着",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001504",
@@ -4019,7 +4088,8 @@
   ],
   "jp": "{half} {full}ヒラヒラパンツ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001518",
@@ -4038,7 +4108,8 @@
   ],
   "jp": "{half} {full}女王様[82][CC][82][A9][82][A9][82][C6]",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_00152C",
@@ -4057,7 +4128,8 @@
   ],
   "jp": "[81][40]欲望[82][CC]水晶玉",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_00153C",
@@ -4076,7 +4148,8 @@
   ],
   "jp": "[81][40]鋼鉄[82][CC]ドレス",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_00154C",
@@ -4095,7 +4168,8 @@
   ],
   "jp": "{half} {full}赤竜[82][CC]パンティ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001560",
@@ -4114,7 +4188,8 @@
   ],
   "jp": "{half} {full}ドラゴンビキニ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001574",
@@ -4138,7 +4213,8 @@
   ],
   "jp": "[81][40][81][40]竜[82][CC]指輪",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001584",
@@ -4157,7 +4233,8 @@
   ],
   "jp": "{half} {full}[81][40][82][A2][82][CE][82][E7][82][CC]鞭",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001594",
@@ -4176,7 +4253,8 @@
   ],
   "jp": "{half} {full}[81][40][81][40]金[82][CC]鞭",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0015A4",
@@ -4195,7 +4273,8 @@
   ],
   "jp": "{half} {full}[81][40]殉教者[82][CC]鞭",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0015B4",
@@ -4214,7 +4293,8 @@
   ],
   "jp": "{half} {full}[81][40]ドス黒[82][A2]鞭",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0015C4",
@@ -4233,7 +4313,8 @@
   ],
   "jp": "[81][40]ルビ[81][5B][82][CC]指輪",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0015D4",
@@ -4252,7 +4333,8 @@
   ],
   "jp": "[81][40]真[82][C1]赤[82][C8]バラ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0015E4",
@@ -4271,7 +4353,8 @@
   ],
   "jp": "イケイケ[82][73]バック",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0015F8",
@@ -4290,7 +4373,8 @@
   ],
   "jp": "{half} {full}真[82][C1]赤[82][C8]ビキニ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_00160C",
@@ -4309,7 +4393,8 @@
   ],
   "jp": "{half} {full}レッドシュ[81][5B]ズ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001620",
@@ -4328,7 +4413,8 @@
   ],
   "jp": "{half} {full}[81][40]錆[82][D1][82][BD]彫像",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001630",
@@ -4347,7 +4433,8 @@
   ],
   "jp": "{half} {full}[81][40]紅レン[82][CC]鞭",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001640",
@@ -4366,7 +4453,8 @@
   ],
   "jp": "{half} {full}[81][40][81][40]命[82][CC]薬",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001650",
@@ -4385,7 +4473,8 @@
   ],
   "jp": "{half} {full}[81][40][81][40]光[82][CC]薬",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001660",
@@ -4404,7 +4493,8 @@
   ],
   "jp": "{half} {full}[81][40][81][40]闇[82][CC]薬",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001670",
@@ -4423,7 +4513,8 @@
   ],
   "jp": "{half} {full}[81][40][81][40]水[82][CC]薬",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001680",
@@ -4442,7 +4533,8 @@
   ],
   "jp": "{half} {full}[81][40][81][40]火[82][CC]薬",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001690",
@@ -4461,7 +4553,8 @@
   ],
   "jp": "[81][40]ダイヤ[82][CC]指輪",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0016A0",
@@ -4480,7 +4573,8 @@
   ],
   "jp": "[81][40]ダイヤ[82][CC]バラ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0016B0",
@@ -4499,7 +4593,8 @@
   ],
   "jp": "{half} {full}[81][40][81][40]金剛像",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0016C0",
@@ -4518,7 +4613,8 @@
   ],
   "jp": "[81][40]ブル[81][5B]ダイヤ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0016D0",
@@ -4537,7 +4633,8 @@
   ],
   "jp": "{half} {full}[82][51]トン[82][CC]ダイヤ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0016E4",
@@ -4556,7 +4653,8 @@
   ],
   "jp": "[81][40]折花[82][CC]首飾[82][E8]",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0016F4",
@@ -4575,7 +4673,8 @@
   ],
   "jp": "[82][50][82][57]金ネックレス",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001708",
@@ -4594,7 +4693,8 @@
   ],
   "jp": "[81][40]真珠[82][CC]首飾[82][E8]",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001718",
@@ -4613,7 +4713,8 @@
   ],
   "jp": "{half} {full}[81][40]銀[82][CC]首飾[82][E8]",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001728",
@@ -4632,7 +4733,8 @@
   ],
   "jp": "[81][40]聖竜[82][CC]首飾[82][E8]",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001738",
@@ -4651,7 +4753,8 @@
   ],
   "jp": "{half} {full}ルビ[81][5B][82][CC]首飾[82][E8]",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_00174C",
@@ -4670,7 +4773,8 @@
   ],
   "jp": "{half} {full}ダイヤ[82][CC]首飾[82][E8]",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001760",
@@ -4689,7 +4793,8 @@
   ],
   "jp": "{half} {full}賛美歌[82][CC]ハ[81][5B]プ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001774",
@@ -4708,7 +4813,8 @@
   ],
   "jp": "{half} {full}シルバ[81][5B]ナイフ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001788",
@@ -4727,7 +4833,8 @@
   ],
   "jp": "[81][40]聖[82][C8][82][E9]森[82][CC]鞭",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001798",
@@ -4746,7 +4853,8 @@
   ],
   "jp": "[81][40]花柄[82][CC]ドレス",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0017A8",
@@ -4765,7 +4873,8 @@
   ],
   "jp": "{half} {full}未亡人[82][CC]ドレス",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0017BC",
@@ -4784,7 +4893,8 @@
   ],
   "jp": "{half} {full}銀モ[81][5B]ルドレス",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0017D0",
@@ -4803,7 +4913,8 @@
   ],
   "jp": "[81][40]金[82][E7][82][F1][82][C7][82][F1][82][B7]",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0017E0",
@@ -4822,7 +4933,8 @@
   ],
   "jp": "[81][40][81][40]花柄[82][CC]鎧",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0017F0",
@@ -4841,7 +4953,8 @@
   ],
   "jp": "{half} {full}クリスタル[82][CC]鎧",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001804",
@@ -4860,7 +4973,8 @@
   ],
   "jp": "{half} {full}[81][40]羊飼[82][A2][82][CC]鎧",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001814",
@@ -4879,7 +4993,8 @@
   ],
   "jp": "{half} {full}ドラゴンガ[81][5B]ド",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001828",
@@ -4898,7 +5013,8 @@
   ],
   "jp": "{half} {full}アイアンメイル",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_00183C",
@@ -4917,7 +5033,8 @@
   ],
   "jp": "{half} {full}シルバ[81][5B]メイル",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001850",
@@ -4936,7 +5053,8 @@
   ],
   "jp": "{half} {full}ゴ[81][5B]ルドメイル",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001864",
@@ -4955,7 +5073,8 @@
   ],
   "jp": "[81][40]ゾンビキラ[81][5B]",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001874",
@@ -4974,7 +5093,8 @@
   ],
   "jp": "{half} {full}ドラゴンキラ[81][5B]",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001888",
@@ -4993,7 +5113,8 @@
   ],
   "jp": "{half} {full}アイアンソ[81][5B]ド",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_00189C",
@@ -5012,7 +5133,8 @@
   ],
   "jp": "{half} {full}シルバ[81][5B]ソ[81][5B]ド",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0018B0",
@@ -5031,7 +5153,8 @@
   ],
   "jp": "{half} {full}ゴ[81][5B]ルドソ[81][5B]ド",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0018C4",
@@ -5050,7 +5173,8 @@
   ],
   "jp": "{half} {full}青緑[82][CC]ル[81][5B]ジュ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0018D8",
@@ -5069,7 +5193,8 @@
   ],
   "jp": "{half} {full}真紅[82][CC]ル[81][5B]ジュ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0018EC",
@@ -5088,7 +5213,8 @@
   ],
   "jp": "{half} {full}魔法[82][CC]ル[81][5B]ジュ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001900",
@@ -5107,7 +5233,8 @@
   ],
   "jp": "{half} {full}[81][40]魔法[82][CC]指輪",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001910",
@@ -5126,7 +5253,8 @@
   ],
   "jp": "{half} {full}魔女[82][CC]パンティ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001924",
@@ -5145,7 +5273,8 @@
   ],
   "jp": "{half} {full}[81][40]魔女[82][CC]水着",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001934",
@@ -5164,7 +5293,8 @@
   ],
   "jp": "[81][40][81][40]魔法[82][CC]靴",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001944",
@@ -5183,7 +5313,8 @@
   ],
   "jp": "[81][40]魔法[82][CC]首飾[82][E8]",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001954",
@@ -5202,7 +5333,8 @@
   ],
   "jp": "{half} {full}マジックメイル",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001968",
@@ -5221,7 +5353,8 @@
   ],
   "jp": "{half} {full}マジックソ[81][5B]ド",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_00197C",
@@ -5240,7 +5373,8 @@
   ],
   "jp": "[81][40][82][B4][82][F1][82][B0][82][CC]巻物",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_00198C",
@@ -5259,7 +5393,8 @@
   ],
   "jp": "{half} {full}[81][40]祝福[82][CC]巻物",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_00199C",
@@ -5278,7 +5413,8 @@
   ],
   "jp": "{half} {full}[81][40]大地[82][CC]巻物",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0019AC",
@@ -5297,7 +5433,8 @@
   ],
   "jp": "{half} {full}[81][40]精霊[82][CC]巻物",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0019BC",
@@ -5316,7 +5453,8 @@
   ],
   "jp": "{half} {full}[81][40]火柱[82][CC]巻物",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0019CC",
@@ -5335,7 +5473,8 @@
   ],
   "jp": "{half} {full}[81][40]先駆者[82][CC]靴",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0019DC",
@@ -5354,7 +5493,8 @@
   ],
   "jp": "[81][40]真綿[82][CC]首飾[82][E8]",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_0019EC",
@@ -5373,7 +5513,8 @@
   ],
   "jp": "{half} {full}孤独[82][C8]ダイヤ像",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001A00",
@@ -5392,7 +5533,8 @@
   ],
   "jp": "{half} {full}火遊[82][D1][82][CC]首飾[82][E8]",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001A14",
@@ -5411,7 +5553,8 @@
   ],
   "jp": "[81][40]誘惑[82][CC]ハ[81][5B]プ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001A24",
@@ -5430,7 +5573,8 @@
   ],
   "jp": "{half} {full}[81][40]血塗[82][EA][82][CC]鎧",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001A34",
@@ -5449,7 +5593,8 @@
   ],
   "jp": "[81][40][81][40]魔王[82][CC]剣",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001A44",
@@ -5468,7 +5613,8 @@
   ],
   "jp": "[81][40][81][40]ネコユリ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001A54",
@@ -5487,7 +5633,8 @@
   ],
   "jp": "{half} {full}[81][40]ブタスミレ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001A64",
@@ -5506,7 +5653,8 @@
   ],
   "jp": "{half} {full}[81][40]ヘビアカネ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "unreferenced table (centred item names)"
  },
  {
   "id": "GAME_001A74",
@@ -5546,7 +5694,8 @@
   ],
   "jp": "{half}{c19}{full}{c19}{choice}{c19}{cx:19}{cy:19}{wait}{c19}{page}{c19}{c0b}{c19}{delay:19}{nl}{c19}{color:19}{c0f}{c19}{c10:19}{int:19}{str}{c19}{idxint:19}{c14}{c19}{prince}{c19}{c16:19}{c17}{c19}{c18}{c19}{c19}{c19}{c1a}{c19}{c1b}{c19}”{c19}＃{c19}＄{c19}＃{c19}％{c19}＃{c19}＆{c19}＃{c19}’{c19}＃{c19}（{c19}＃{c19}）{c19}＃{c19}＊{c19}＃{c19}＋{c19}＃{c19}，{c19}＃{c19}－{c19}＃{c19}．{c19}＃{c19}{c16:00}{c14}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GAME_001A82",
@@ -5566,7 +5715,8 @@
   ],
   "jp": "{full}{c19}{choice}{c19}{cx:19}{cy:19}{wait}{c19}{page}{c19}{c0b}{c19}{delay:19}{nl}{c19}{color:19}{c0f}{c19}{c10:19}{int:19}{str}{c19}{idxint:19}{c14}{c19}{prince}{c19}{c16:19}{c17}{c19}{c18}{c19}{c19}{c19}{c1a}{c19}{c1b}{c19}”{c19}＃{c19}＄{c19}＃{c19}％{c19}＃{c19}＆{c19}＃{c19}’{c19}＃{c19}（{c19}＃{c19}）{c19}＃{c19}＊{c19}＃{c19}＋{c19}＃{c19}，{c19}＃{c19}－{c19}＃{c19}．{c19}＃{c19}{c16:00}{c14}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GAME_001AB0",
@@ -5586,7 +5736,8 @@
   ],
   "jp": "”{c19}＃{c19}＄{c19}＃{c19}％{c19}＃{c19}＆{c19}＃{c19}’{c19}＃{c19}（{c19}＃{c19}）{c19}＃{c19}＊{c19}＃{c19}＋{c19}＃{c19}，{c19}＃{c19}－{c19}＃{c19}．{c19}＃{c19}{c16:00}{c14}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GAME_001AB2",
@@ -5606,7 +5757,8 @@
   ],
   "jp": "＃{c19}＄{c19}＃{c19}％{c19}＃{c19}＆{c19}＃{c19}’{c19}＃{c19}（{c19}＃{c19}）{c19}＃{c19}＊{c19}＃{c19}＋{c19}＃{c19}，{c19}＃{c19}－{c19}＃{c19}．{c19}＃{c19}{c16:00}{c14}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GAME_001BCC",
@@ -5869,7 +6021,8 @@
   ],
   "jp": "{half}{c18}{choice}{c18}{cy:18}{page}{c18}{delay:18}{color:18}{c10:18}{str}{c18}{c14}{c18}{c16:18}{c18}{c18}{c1a}{c18}{c1c}{c18}{c1e}{c18} {c18}\"{c18}${c18}&{c18}({c18}*{c18},{c18}.{c18}0{c18}2{c18}{full}{c18}{cx:18}{wait}{c18}{c0b}{c18}{nl}{c18}{c0f}{c18}{int:18}{idxint:18}{prince}{c18}{c17}{c18}{c19}{c18}{c1b}{c18}{c1d}{c18}{macro:18}！{c18}＃{c18}％{c18}’{c18}）{c18}＋{c18}－{c18}／{c18}１{c18}３{c18}／",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GAME_001C8A",
@@ -5925,7 +6078,8 @@
   ],
   "jp": "{choice}{c18}{cy:18}{page}{c18}{delay:18}{color:18}{c10:18}{str}{c18}{c14}{c18}{c16:18}{c18}{c18}{c1a}{c18}{c1c}{c18}{c1e}{c18}　{c18}”{c18}＄{c18}＆{c18}（{c18}＊{c18}，{c18}．{c18}０{c18}２{c18}{full}{c18}{cx:18}{wait}{c18}{c0b}{c18}{nl}{c18}{c0f}{c18}{int:18}{idxint:18}{prince}{c18}{c17}{c18}{c19}{c18}{c1b}{c18}{c1d}{c18}{macro:18}！{c18}＃{c18}％{c18}’{c18}）{c18}＋{c18}－{c18}／{c18}１{c18}３{c18}／",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GAME_001CB8",
@@ -5981,7 +6135,8 @@
   ],
   "jp": "{full}{c18}{cx:18}{wait}{c18}{c0b}{c18}{nl}{c18}{c0f}{c18}{int:18}{idxint:18}{prince}{c18}{c17}{c18}{c19}{c18}{c1b}{c18}{c1d}{c18}{macro:18}！{c18}＃{c18}％{c18}’{c18}）{c18}＋{c18}－{c18}／{c18}１{c18}３{c18}／",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GAME_001CBA",
@@ -6037,7 +6192,8 @@
   ],
   "jp": "{cx:18}{wait}{c18}{c0b}{c18}{nl}{c18}{c0f}{c18}{int:18}{idxint:18}{prince}{c18}{c17}{c18}{c19}{c18}{c1b}{c18}{c1d}{c18}{macro:18}！{c18}＃{c18}％{c18}’{c18}）{c18}＋{c18}－{c18}／{c18}１{c18}３{c18}／",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GAME_001D18",
@@ -6056,7 +6212,8 @@
   ],
   "jp": "：{c18}２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GAME_001D5C",
@@ -6075,7 +6232,8 @@
   ],
   "jp": "＠{c18}２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GAME_001DA0",
@@ -6094,7 +6252,8 @@
   ],
   "jp": "Ｉ{c18}２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GAME_001DDC",
@@ -6113,7 +6272,8 @@
   ],
   "jp": "Ｌ{c18}２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GAME_001E2C",
@@ -6132,7 +6292,8 @@
   ],
   "jp": "Ｐ{c18}２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GAME_001EAC",
@@ -6151,7 +6312,8 @@
   ],
   "jp": "Ｕ{c18}２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GAME_001EC4",
@@ -6170,7 +6332,8 @@
   ],
   "jp": "Ｚ{c18}２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GAME_001F00",
@@ -6189,7 +6352,8 @@
   ],
   "jp": "＾{c18}２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GAME_001F5C",
@@ -6208,7 +6372,8 @@
   ],
   "jp": "ざ{c18}＃",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GAME_001F8C",
@@ -6227,7 +6392,8 @@
   ],
   "jp": "ぜ{c18}２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GAME_001FD0",
@@ -6246,7 +6412,8 @@
   ],
   "jp": "び{c18}（",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GAME_002020",
@@ -6265,7 +6432,8 @@
   ],
   "jp": "ぷ{c18}２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GAME_002120",
@@ -6920,7 +7088,8 @@
   ],
   "jp": "ばぱべず＿じづ＿ばぢがぽじぜぶぢえらー￥で",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "GAME_002388",
@@ -6940,7 +7109,8 @@
   ],
   "jp": "ばどば＿じづ＿ばぢがぽじぜぶぢえらー￥で",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "GAME_0023B8",
@@ -6990,7 +7160,8 @@
   ],
   "jp": "{wait}{kata}{color:0C}{choice}{full}{wait}{page}{half}{cx:0E}{c0b}{choice}{delay:00}{color:07}{cy:0B}{cx:0E}{full}{delay:0A}{c0b}{cx:0E}{cy:0B}{hira}{wait}{full}{c0b}{cy:0E}{half}{choice}{delay:0A}{full}{color:09}{page}{half}{kata}{cy:0E}{delay:03}{full}{choice}{half}ヤロ[81][5B]族[82][CC]村",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GAME_0023EC",
@@ -14524,7 +14695,8 @@
   ],
   "jp": "{kata}オ{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "GAME_00382C",
@@ -14543,7 +14715,8 @@
   ],
   "jp": "{full}お{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "GAME_003840",
@@ -14562,7 +14735,8 @@
   ],
   "jp": "{c0b}お{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GAME_003868",
@@ -14581,7 +14755,8 @@
   ],
   "jp": "{hira}％{suppress}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GAME_003898",
@@ -14600,7 +14775,8 @@
   ],
   "jp": "{nl}％{suppress}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GAME_0038C8",
@@ -14619,7 +14795,8 @@
   ],
   "jp": "{c19}％{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GAME_0038DC",
@@ -14638,7 +14815,8 @@
   ],
   "jp": "{c1c}％{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GAME_0038F0",
@@ -14800,7 +14978,8 @@
   ],
   "jp": "対応[82][B5][82][BD]　ＷＡＬＫＥＲ　[82][AA][81][41]見[82][C2][82][A9][82][E8][82][DC][82][B9][82][F1][82][C5][82][B5][82][BD][81][42]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "GAME_0039AC",
@@ -14820,7 +14999,8 @@
   ],
   "jp": "[82][BF][82][E1][82][F1][82][C6]直[82][B7][82][DC][82][C5]動[82][AB][82][DC][82][B9][82][F1][81][42]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "GAME_0039CC",
@@ -14942,7 +15122,8 @@
   ],
   "jp": "っ{c10:00}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "loaded as numbers"
  },
  {
   "id": "GAME_003F04",
@@ -15342,7 +15523,8 @@
   ],
   "jp": "{page}王子（％げ）[82][D6][82][CC]女[82][CC]子（％げ）[82][CC]好感度[82][AA]ＤＩＣＥ％Ｄ個分ＤＯＷＮ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "GAME_004038",
@@ -15362,7 +15544,8 @@
   ],
   "jp": "{page}王子（％げ）[82][D6][82][CC]女[82][CC]子（％げ）[82][CC]好感度[82][AA]ＤＩＣＥ％Ｄ個分ＵＰ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "GAME_004068",
@@ -16227,6 +16410,7 @@
   ],
   "jp": "{page}ぶごづどぴご　ぜぼごづえらー",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  }
 ]

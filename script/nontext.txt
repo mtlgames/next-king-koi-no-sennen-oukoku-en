@@ -1,0 +1,672 @@
+# Not text: tools/extract.py marks these ids as data. id<TAB>reason<TAB>decoded as
+ANISU_000000	table: halfwords	{kata}コ{full}
+ANISU_000014	table: halfwords	{choice}こ{full}
+ANISU_000028	table: halfwords	{page}こ{full}
+ANISU_000174	table: halfwords	＆％{half}
+BTL_000E0C	table: halfwords	{hira}っ{full}
+BTL_000EC0	table: halfwords	{hira}。{full}
+BTL_000F40	table: halfwords	{hira}「{full}
+BTL_000F98	table: halfwords	{hira}、{full}
+BTL_000FE0	table: halfwords	{hira}・{full}
+BTL_0018C8	table	{kata}{half}[6E]ぃる
+BTL_001F60	number	・
+BTL_001F64	number	ぬ
+BTL_001FA8	number	」
+BTL_001FC0	number	ゃ
+BTL_0020CC	number	ょ
+BTL_0020E0	number	ゃ
+BTL_002108	number	っ
+BTL_00211C	number	ー
+BTL_002134	number	・
+BTL_0021AC	number	、
+BTL_0021D8	number	」
+BTL_0021E8	number	ぁ
+BTL_0021FC	number	を
+BTL_002380	number	。
+BTL_002454	number	の
+BTL_00246C	number	は
+BTL_002484	number	ぬ
+FINAL_001EF4	table: halfwords	３え{wait}
+FINAL_001F28	table: halfwords	３え{wait}
+FINAL_001FDC	table: unused control codes	{c1d}え２
+FINAL_002090	table: halfwords	Ｕえ{nl}
+FINAL_002144	table: halfwords	{hsp}え２
+FINAL_00219C	table: halfwords	ぎえ{full}
+FINAL_002220	table: halfwords	閥２
+FINAL_002238	table: halfwords	盒２
+FINAL_002264	table: halfwords	匐２
+FINAL_0022A0	table: halfwords	蟠２
+FINAL_0022D8	table: halfwords	擽２
+FINAL_0023FC	table: halfwords	斡２
+FINAL_00255C	table: halfwords	橋２
+FINAL_0025CC	table: halfwords	[7F]え２
+FINAL_002610	table: halfwords	りえ{half}
+FINAL_002624	table: halfwords	抄２
+FINAL_002760	table: halfwords	{kata}エ{choice}
+FINAL_002788	table: unused control codes	{c17}え{cy:00}{c18}え{cy:00}{c19}えＦ
+GAME_000E4C	number	・
+GAME_001A80	table: unused control codes	{half}{c19}{full}{c19}{choice}{c19}{cx:19}{cy:19}{wait}{c19}
+GAME_001A82	table: unused control codes	{full}{c19}{choice}{c19}{cx:19}{cy:19}{wait}{c19}{page}{c19}
+GAME_001AB0	table: unused control codes	”{c19}＃{c19}＄{c19}＃{c19}％{c19}＃{c19}＆{c19}＃{c19}’{c19}＃{c19}
+GAME_001AB2	table: unused control codes	＃{c19}＄{c19}＃{c19}％{c19}＃{c19}＆{c19}＃{c19}’{c19}＃{c19}（{c19}
+GAME_001C88	table: unused control codes	{half}{c18}{choice}{c18}{cy:18}{page}{c18}{delay:18}{color:1
+GAME_001C8A	table: unused control codes	{choice}{c18}{cy:18}{page}{c18}{delay:18}{color:18}{c10:18}{
+GAME_001CB8	table: unused control codes	{full}{c18}{cx:18}{wait}{c18}{c0b}{c18}{nl}{c18}{c0f}{c18}{i
+GAME_001CBA	table: unused control codes	{cx:18}{wait}{c18}{c0b}{c18}{nl}{c18}{c0f}{c18}{int:18}{idxi
+GAME_001D18	table: unused control codes	：{c18}２
+GAME_001D5C	table: unused control codes	＠{c18}２
+GAME_001DA0	table: unused control codes	Ｉ{c18}２
+GAME_001DDC	table: unused control codes	Ｌ{c18}２
+GAME_001E2C	table: unused control codes	Ｐ{c18}２
+GAME_001EAC	table: unused control codes	Ｕ{c18}２
+GAME_001EC4	table: unused control codes	Ｚ{c18}２
+GAME_001F00	table: unused control codes	＾{c18}２
+GAME_001F5C	table: unused control codes	ざ{c18}＃
+GAME_001F8C	table: unused control codes	ぜ{c18}２
+GAME_001FD0	table: unused control codes	び{c18}（
+GAME_002020	table: unused control codes	ぷ{c18}２
+GAME_0023B8	table: unused control codes	{wait}{kata}{color:0C}{choice}{full}{wait}{page}{half}{cx:0E
+GAME_003818	table: halfwords	{kata}オ{page}
+GAME_00382C	table: halfwords	{full}お{page}
+GAME_003840	table: unused control codes	{c0b}お{page}
+GAME_003868	table: unused control codes	{hira}％{suppress}
+GAME_003898	table: unused control codes	{nl}％{suppress}
+GAME_0038C8	table: unused control codes	{c19}％{page}
+GAME_0038DC	table: unused control codes	{c1c}％{page}
+GAME_003A08	loaded as numbers	っ{c10:00}
+GMAIN_006EBC	table: unused control codes	{hsp}い{color:80}ぺい{color:80}栖{color:80}ぃい{color:80}たい{color:
+GOPEN_0001EC	table: unused control codes	{c17}　{cy:00}{c18}　{cy:00}{c19}　Ｆ
+HOKORA_000520	loaded as numbers	腕{color:80}{half}[73]{color:80}D[73]{color:80}
+HOKORA_000528	loaded as numbers	Ｄべ{color:80}
+KOZAN_000B7C	table	倶　
+KOZAN_000D34	loaded as numbers	Ｄぽ{color:80}Ｐぽ{color:80}ぼぽ{color:80}笥{color:80}ずぽ{color:80}
+KOZAN_000D3C	loaded as numbers	ぼぽ{color:80}笥{color:80}ずぽ{color:80}
+KOZAN_000D40	loaded as numbers	笥{color:80}ずぽ{color:80}
+KOZAN_000D6C	loaded as numbers	８[7B]{color:80}Ｔ[7B]{color:80}[7C][7B]{color:80}悳{color:80}{
+KOZAN_000D74	loaded as numbers	[7C][7B]{color:80}悳{color:80}{delay:7B}{color:80}，[7B]{color
+KOZAN_000D78	loaded as numbers	悳{color:80}{delay:7B}{color:80}，[7B]{color:80}謎
+KOZAN_000D84	loaded as numbers	謎
+KOZAN_000DD4	number	ぁ
+MAJOR_000050	table: halfwords	{kata}ケ{page}
+MAJOR_00230C	table: halfwords	曄＃
+MAJOR_00235C	table: unused control codes	{c1e}け{delay:00}{macro:B9}{delay:00}　け{delay:00}{macro:B9}{d
+MAJOR_0023B0	table: halfwords	！け{c14}
+NEPTI_000034	table	{cy:B6}{delay:00}{wait}か{delay:00}{page}か{delay:00}
+NEPTI_000298	table: unused control codes	{c18}{hira}ー
+NEPTI_0002B8	number	た
+NEPTI_000384	number	み
+NEPTI_000584	table: unused control codes	{kata}カ{cx:00}{suppress}[B6]{cx:00}{kata}[B6]{cx:00}{suppres
+NEPTI_0005A0	table	{choice}か{cx:00}{cx:B6}{full}
+NEPTI_0005AC	table	{cy:B6}{delay:00}{wait}か{delay:00}{page}か{delay:00}
+NEPTI_000604	table: unused control codes	{c17}か{full}
+NEPTI_000614	table: unused control codes	{c1a}か{full}
+NEPTI_000620	table: unused control codes	{c1c}か{full}
+NEPTI_000630	table: unused control codes	{macro:B6}{cx:00}！か{cx:00}　か{cx:00}！か{cx:00}
+NEPTI_000644	table: halfwords	％か{full}
+NEPTI_001214	table	{cy:B6}{delay:00}{wait}か{delay:00}{page}か{delay:00}
+NEPTI_001238	table	{c10:B6}{cy:00}{int:B6}{cy:00}{str}か{cy:00}{idxint:B6}{cy:00
+NEPTI_001254	table: halfwords	{prince}か{full}
+NEPTI_00126C	table: halfwords	”か{page}
+NIGYO_000578	table: halfwords	５：{full}
+NIGYO_000920	table: unused control codes	{c1a}：{hira}
+NIGYO_0009D0	table: halfwords	Ｃ：{hira}
+NIGYO_000A1C	table: halfwords	Ｗ：{choice}
+NIGYO_000A38	table: halfwords	Ｏ：{half}
+NIGYO_000A44	table: unused control codes	Ｑ：{suppress}
+NIGYO_000FF8	table: halfwords	＆％{half}
+SEDOH_000000	table: halfwords	{hira}く{choice}
+SEDOH_000038	table: halfwords	{nl}く{wait}
+SEDOH_000044	table	{c10:B8}{delay:00}{int:B8}{delay:00}{str}く{delay:00}{idxint:
+SEDOH_00005C	table: unused control codes	{prince}く{delay:00}{c16:B8}{delay:00}{c17}く{delay:00}{c18}く{
+SEDOH_000074	table: halfwords	！く{choice}
+SEDOH_000574	table: halfwords	＆％{half}
+SLPS_001220	table: unused control codes	[7F][7E]ぴぞ［Ｇ０{c18}
+SLPS_002FB8	table: unused control codes	{a0}{hira}Ｐ{kata}{hira}[7F][7F][7F]
+SLPS_003B50	table	{hira}Ｎ
+SLPS_004720	table	{hsp}{hira}た{kata}{hira}[7F][7F][7F]
+SLPS_00581C	table	{hira}[7B]{hira}{hira}ぽ{hira}{hira}{ellip}{hira}
+SLPS_005830	table	Ｐ{hira}み
+SLPS_005E60	table	{hira}Ｌ
+SLPS_005E8C	table	　{hira}　{hira}{hira}[7F][7F][7F]
+SLPS_0063F8	table	{hira}％
+SLPS_006410	table	０{hira}ー{hira}{hira}[7F][7F][7F]
+SLPS_006960	table	{hira}．{hira}{hira}－{hira}
+SLPS_006978	table: unused control codes	　{kata}　{suppress}{hira}[7F][7F][7F]
+SLPS_006F00	table	{hira}Ｐ
+SLPS_0070F0	table: unused control codes	{c0b}（{wait}
+SLPS_007128	table: unused control codes	{c16:28}{cy:00}{c17}（{cy:00}{c18}（{cy:00}{c19}（{cy:00}{c1a}（
+SLPS_007144	table: unused control codes	{c1d}（{wait}
+SLPS_007180	table: unused control codes	{c0b}）{wait}
+SLPS_0071B8	table: unused control codes	{c16:29}{cy:00}{c17}）{cy:00}{c18}）{cy:00}{c19}）{cy:00}{c1a}）
+SLPS_0071D4	table: unused control codes	{c1d}）{wait}
+SLPS_007210	table: unused control codes	{c0b}＊{wait}
+SLPS_007248	table: unused control codes	{c16:2A}{cy:00}{c17}＊{cy:00}{c18}＊{cy:00}{c19}＊{cy:00}{c1a}＊
+SLPS_007264	table: unused control codes	{c1d}＊{wait}
+SLPS_0072A0	table: unused control codes	{c0b}＋{wait}
+SLPS_0072D8	table: unused control codes	{c16:2B}{cy:00}{c17}＋{cy:00}{c18}＋{cy:00}{c19}＋{cy:00}{c1a}＋
+SLPS_0072F4	table: unused control codes	{c1d}＋{wait}
+SLPS_00AA5C	table: halfwords	{nl}ゆ２
+SLPS_00AB98	table: unused control codes	{nl}り{delay:00}{color:D8}{delay:00}{c0f}り{delay:00}{color:D8
+TENKU_000184	table: unused control codes	{c0b}き{choice}
+TENKU_0001B8	table: halfwords	＝き{full}
+TENKU_0001D8	table: unused control codes	”き{suppress}
+TENKU_0001E4	table: unused control codes	{c1d}き{suppress}
+TENKU_0001F0	table: unused control codes	{c18}き{suppress}
+TENKU_000208	table: unused control codes	＄き{suppress}
+TENKU_00027C	table: unused control codes	{c1a}き２
+TENKU_00028C	table: halfwords	{prince}き２
+TENKU_0002AC	table: halfwords	Ｍき{choice}
+TITLE_001252	table	！{hira}{hira}
+TITLE_001560	table: unused control codes	{c1e}＠{suppress}
+TITLE_001574	table: unused control codes	{kata}＠{suppress}
+TITLE_001588	table: unused control codes	，＠{suppress}
+WEND_000DD4	table	{cy:B3}{cy:00}{wait}う{cy:00}
+WEND_000E24	table: unused control codes	{c0f}う{page}
+WEND_000E50	table: unused control codes	{c1c}う{page}
+WEND_000E64	table: unused control codes	{c18}う{choice}
+WEND_000E78	table: unused control codes	{c1d}う{c1e}
+WEND_000E9C	table: halfwords	％う{full}
+WEND_000EB4	table: unused control codes	＊う{c0f}
+WEND_000F10	table: halfwords	＜う{kata}
+WEND_000F1C	table: halfwords	＞う{kata}
+WEND_000F28	table: halfwords	＠う{kata}
+WEND_000F34	table: halfwords	Ｂう{kata}
+WORLD_00000C	table	{wait}＄{cy:00}{page}＄{cy:00}
+WORLD_000024	table	{full}＄{cy:00}{choice}＄{cy:00}
+YAROH_000720	fullwidth number	　[82][58][82][58]
+YAROH_000728	fullwidth number	　[82][58][82][57]
+YAROH_000730	fullwidth number	　[82][58][82][56]
+YAROH_000738	fullwidth number	　[82][58][82][55]
+YAROH_000740	fullwidth number	　[82][58][82][54]
+YAROH_000748	fullwidth number	　[82][58][82][53]
+YAROH_000750	fullwidth number	　[82][58][82][52]
+YAROH_000758	fullwidth number	　[82][58][82][51]
+YAROH_000760	fullwidth number	　[82][58][82][50]
+YAROH_000768	fullwidth number	　[82][58][82][4F]
+YAROH_000770	fullwidth number	　[82][57][82][58]
+YAROH_000778	fullwidth number	　[82][57][82][57]
+YAROH_000780	fullwidth number	　[82][57][82][56]
+YAROH_000788	fullwidth number	　[82][57][82][55]
+YAROH_000790	fullwidth number	　[82][57][82][54]
+YAROH_000798	fullwidth number	　[82][57][82][53]
+YAROH_0007A0	fullwidth number	　[82][57][82][52]
+YAROH_0007A8	fullwidth number	　[82][57][82][51]
+YAROH_0007B0	fullwidth number	　[82][57][82][50]
+YAROH_0007B8	fullwidth number	　[82][57][82][4F]
+YAROH_0007C0	fullwidth number	　[82][56][82][58]
+YAROH_0007C8	fullwidth number	　[82][56][82][57]
+YAROH_0007D0	fullwidth number	　[82][56][82][56]
+YAROH_0007D8	fullwidth number	　[82][56][82][55]
+YAROH_0007E0	fullwidth number	　[82][56][82][54]
+YAROH_0007E8	fullwidth number	　[82][56][82][53]
+YAROH_0007F0	fullwidth number	　[82][56][82][52]
+YAROH_0007F8	fullwidth number	　[82][56][82][51]
+YAROH_000800	fullwidth number	　[82][56][82][50]
+YAROH_000808	fullwidth number	　[82][56][82][4F]
+YAROH_000810	fullwidth number	　[82][55][82][58]
+YAROH_000818	fullwidth number	　[82][55][82][57]
+YAROH_000820	fullwidth number	　[82][55][82][56]
+YAROH_000828	fullwidth number	　[82][55][82][55]
+YAROH_000830	fullwidth number	　[82][55][82][54]
+YAROH_000838	fullwidth number	　[82][55][82][53]
+YAROH_000840	fullwidth number	　[82][55][82][52]
+YAROH_000848	fullwidth number	　[82][55][82][51]
+YAROH_000850	fullwidth number	　[82][55][82][50]
+YAROH_000858	fullwidth number	　[82][55][82][4F]
+YAROH_000860	fullwidth number	　[82][54][82][58]
+YAROH_000868	fullwidth number	　[82][54][82][57]
+YAROH_000870	fullwidth number	　[82][54][82][56]
+YAROH_000878	fullwidth number	　[82][54][82][55]
+YAROH_000880	fullwidth number	　[82][54][82][54]
+YAROH_000888	fullwidth number	　[82][54][82][53]
+YAROH_000890	fullwidth number	　[82][54][82][52]
+YAROH_000898	fullwidth number	　[82][54][82][51]
+YAROH_0008A0	fullwidth number	　[82][54][82][50]
+YAROH_0008A8	fullwidth number	　[82][54][82][4F]
+YAROH_0008B0	fullwidth number	　[82][53][82][58]
+YAROH_0008B8	fullwidth number	　[82][53][82][57]
+YAROH_0008C0	fullwidth number	　[82][53][82][56]
+YAROH_0008C8	fullwidth number	　[82][53][82][55]
+YAROH_0008D0	fullwidth number	　[82][53][82][54]
+YAROH_0008D8	fullwidth number	　[82][53][82][53]
+YAROH_0008E0	fullwidth number	　[82][53][82][52]
+YAROH_0008E8	fullwidth number	　[82][53][82][51]
+YAROH_0008F0	fullwidth number	　[82][53][82][50]
+YAROH_0008F8	fullwidth number	　[82][53][82][4F]
+YAROH_000900	fullwidth number	　[82][52][82][58]
+YAROH_000908	fullwidth number	　[82][52][82][57]
+YAROH_000910	fullwidth number	　[82][52][82][56]
+YAROH_000918	fullwidth number	　[82][52][82][55]
+YAROH_000920	fullwidth number	　[82][52][82][54]
+YAROH_000928	fullwidth number	　[82][52][82][53]
+YAROH_000930	fullwidth number	　[82][52][82][52]
+YAROH_000938	fullwidth number	　[82][52][82][51]
+YAROH_000940	fullwidth number	　[82][52][82][50]
+YAROH_000948	fullwidth number	　[82][52][82][4F]
+YAROH_000950	fullwidth number	　[82][51][82][58]
+YAROH_000958	fullwidth number	　[82][51][82][57]
+YAROH_000960	fullwidth number	　[82][51][82][56]
+YAROH_000968	fullwidth number	　[82][51][82][55]
+YAROH_000970	fullwidth number	　[82][51][82][54]
+YAROH_000978	fullwidth number	　[82][51][82][53]
+YAROH_000980	fullwidth number	　[82][51][82][52]
+YAROH_000988	fullwidth number	　[82][51][82][51]
+YAROH_000990	fullwidth number	　[82][51][82][50]
+YAROH_000998	fullwidth number	　[82][51][82][4F]
+YAROH_0009A0	fullwidth number	　[82][50][82][58]
+YAROH_0009A8	fullwidth number	　[82][50][82][57]
+YAROH_0009B0	fullwidth number	　[82][50][82][56]
+YAROH_0009B8	fullwidth number	　[82][50][82][55]
+YAROH_0009C0	fullwidth number	　[82][50][82][54]
+YAROH_0009C8	fullwidth number	　[82][50][82][53]
+YAROH_0009D0	fullwidth number	　[82][50][82][52]
+YAROH_0009D8	fullwidth number	　[82][50][82][51]
+YAROH_0009E0	fullwidth number	　[82][50][82][50]
+YAROH_0009E8	fullwidth number	　[82][50][82][4F]
+YAROH_0009F0	fullwidth number	　　[82][58]
+YAROH_0009F8	fullwidth number	　　[82][57]
+YAROH_000A00	fullwidth number	　　[82][56]
+YAROH_000A08	fullwidth number	　　[82][55]
+YAROH_000A10	fullwidth number	　　[82][54]
+YAROH_000A18	fullwidth number	　　[82][53]
+YAROH_000A20	fullwidth number	　　[82][52]
+YAROH_000A28	fullwidth number	　　[82][51]
+YAROH_000A30	fullwidth number	　　[82][50]
+YAROH_000A38	fullwidth number	　　[82][4F]
+YAROH_001304	table: halfwords	鐘２
+YAROH_0013AC	table: halfwords	倨２
+YAROH_001798	table: halfwords	矜＃
+YAROH_0017C8	table: halfwords	萵＃
+YAROH_0017F8	table: halfwords	鰲２
+YOSEI_000550	table: halfwords	Ａお{kata}
+YOSEI_000570	table: halfwords	Ｆお{kata}
+YOSEI_00059C	table: halfwords	{kata}オ（
+YOSEI_0005B8	table: halfwords	{wait}お{half}
+YOSEI_000658	table: halfwords	）お{nl}
+YOSEI_000688	table: halfwords	１お{half}
+YOSEI_000698	table: halfwords	３お{half}
+YOSEI_0006A8	table: halfwords	Ｍお{half}
+YAROH_001348	table: halfwords	謂げ
+SLPS_0010C4	debug log, off in retail (0x80095898)	ＷＡＲＮ：転送領域[82][AA]ハミ出[82][C4][82][A2][82]
+SLPS_0010F0	debug log, off in retail (0x80095898)	ＷＡＲＮ：転送領域[82][AA]ハミ出[82][C4][82][A2][82]
+SLPS_00117C	debug log, off in retail (0x80095898)	選択位置[82][F0]登録[82][C5][82][AB][82][DC][8
+SLPS_0011A0	debug log, off in retail (0x80095898)	ぐずどどべご：選択番号[82][AA]大[82][AB][82][B7][82]
+SLPS_001610	debug log, off in retail (0x80095898)	ＳべＶがぎＯばごでＨごがげ失敗！{page}
+SLPS_001624	debug log, off in retail (0x80095898)	ＳべＶがぎＴぶがでべＢどげぽ失敗！{page}
+SLPS_00245C	debug log, off in retail (0x80095898)	現在[81][41]’ＣＥＬＬ＿Ａ’[82][CD][81][41]使用[82]
+SLPS_002480	debug log, off in retail (0x80095898)	現在[81][41]’ＣＥＬＬ＿Ｂ’[82][CD][81][41]使用[82]
+SLPS_0024A4	debug log, off in retail (0x80095898)	現在[81][41]’ＣＥＬＬ＿Ｃ’[82][CD][81][41]使用[82]
+SLPS_0024C8	debug log, off in retail (0x80095898)	現在[81][41]’ＣＥＬＬ＿Ｄ’[82][CD][81][41]使用[82]
+SLPS_0024EC	debug log, off in retail (0x80095898)	ビジュアルシ[81][5B]ケンスデ[81][5B]タ[82][C9]何等[82
+SLPS_002524	debug log, off in retail (0x80095898)	シ[81][5B]ケンスデ[81][5B]タ[82][F0]確認[82][B5]
+SLPS_007158	debug log, off in retail (0x80095898)	城下町[81][69]春[81][6A]開始[81][49]{page}
+SLPS_00716C	debug log, off in retail (0x80095898)	城下町[81][69]春[81][6A]開放[81][49]{page}
+SLPS_0071E8	debug log, off in retail (0x80095898)	城下町[81][69]夏[81][6A]開始[81][49]{page}
+SLPS_0071FC	debug log, off in retail (0x80095898)	城下町[81][69]夏[81][6A]開放[81][49]{page}
+SLPS_007278	debug log, off in retail (0x80095898)	城下町[81][69]秋[81][6A]開始[81][49]{page}
+SLPS_00728C	debug log, off in retail (0x80095898)	城下町[81][69]秋[81][6A]開放[81][49]{page}
+SLPS_007308	debug log, off in retail (0x80095898)	城下町[81][69]冬[81][6A]開始[81][49]{page}
+SLPS_00731C	debug log, off in retail (0x80095898)	城下町[81][69]冬[81][6A]開放[81][49]{page}
+SLPS_007330	debug log, off in retail (0x80095898)	妖精[82][CC]森[81][69]春[81][45]メインブロック[81][
+SLPS_007358	debug log, off in retail (0x80095898)	妖精[82][CC]森[81][69]春[81][45]ドラゴン部屋[81][6
+SLPS_00737C	debug log, off in retail (0x80095898)	妖精[82][CC]森[81][69]春[81][45]メインブロック[81][
+SLPS_0073A4	debug log, off in retail (0x80095898)	妖精[82][CC]森[81][69]春[81][45]ドラゴン部屋[81][6
+SLPS_0073C8	debug log, off in retail (0x80095898)	妖精[82][CC]森[81][69]夏[81][45]メインブロック[81][
+SLPS_0073F0	debug log, off in retail (0x80095898)	妖精[82][CC]森[81][69]夏[81][45]ドラゴン部屋[81][6
+SLPS_007414	debug log, off in retail (0x80095898)	妖精[82][CC]森[81][69]夏[81][45]メインブロック[81][
+SLPS_00743C	debug log, off in retail (0x80095898)	妖精[82][CC]森[81][69]夏[81][45]ドラゴン部屋[81][6
+SLPS_007460	debug log, off in retail (0x80095898)	妖精[82][CC]森[81][69]秋[81][45]メインブロック[81][
+SLPS_007488	debug log, off in retail (0x80095898)	妖精[82][CC]森[81][69]秋[81][45]ドラゴン部屋[81][6
+SLPS_0074AC	debug log, off in retail (0x80095898)	妖精[82][CC]森[81][69]秋[81][45]メインブロック[81][
+SLPS_0074D4	debug log, off in retail (0x80095898)	妖精[82][CC]森[81][69]秋[81][45]ドラゴン部屋[81][6
+SLPS_0074F8	debug log, off in retail (0x80095898)	妖精[82][CC]森[81][69]冬[81][45]メインブロック[81][
+SLPS_007520	debug log, off in retail (0x80095898)	妖精[82][CC]森[81][69]冬[81][45]ドラゴン部屋[81][6
+SLPS_007544	debug log, off in retail (0x80095898)	妖精[82][CC]森[81][69]冬[81][45]メインブロック[81][
+SLPS_00756C	debug log, off in retail (0x80095898)	妖精[82][CC]森[81][69]冬[81][45]ドラゴン部屋[81][6
+SLPS_007590	debug log, off in retail (0x80095898)	天空[82][CC]塔[81][69][82][50][82][65][81][
+SLPS_0075A8	debug log, off in retail (0x80095898)	天空[82][CC]塔[81][69][82][51][82][65][81][
+SLPS_0075C0	debug log, off in retail (0x80095898)	天空[82][CC]塔[81][69][82][52][82][65][81][
+SLPS_0075D8	debug log, off in retail (0x80095898)	天空[82][CC]塔[81][69][82][53][82][65][81][
+SLPS_0075F0	debug log, off in retail (0x80095898)	天空[82][CC]塔[81][69][82][54][82][65][81][
+SLPS_007608	debug log, off in retail (0x80095898)	天空[82][CC]塔[81][69][82][55][82][65][81][
+SLPS_007620	debug log, off in retail (0x80095898)	天空[82][CC]塔[81][69][82][56][82][65][81][
+SLPS_007638	debug log, off in retail (0x80095898)	天空[82][CC]塔[81][69][82][57][82][65][81][
+SLPS_007650	debug log, off in retail (0x80095898)	天空[82][CC]塔[81][69][82][50][82][65][81][
+SLPS_007668	debug log, off in retail (0x80095898)	天空[82][CC]塔[81][69][82][51][82][65][81][
+SLPS_007680	debug log, off in retail (0x80095898)	天空[82][CC]塔[81][69][82][52][82][65][81][
+SLPS_007698	debug log, off in retail (0x80095898)	天空[82][CC]塔[81][69][82][53][82][65][81][
+SLPS_0076B0	debug log, off in retail (0x80095898)	天空[82][CC]塔[81][69][82][54][82][65][81][
+SLPS_0076C8	debug log, off in retail (0x80095898)	天空[82][CC]塔[81][69][82][55][82][65][81][
+SLPS_0076E0	debug log, off in retail (0x80095898)	天空[82][CC]塔[81][69][82][56][82][65][81][
+SLPS_0076F8	debug log, off in retail (0x80095898)	天空[82][CC]塔[81][69][82][57][82][65][81][
+SLPS_007774	debug log, off in retail (0x80095898)	サボリ[81][5B]鉱山[81][69]地上[81][6A]開始[81][49
+SLPS_007790	debug log, off in retail (0x80095898)	サボリ[81][5B]鉱山[81][69]地下[81][6A]開始[81][49
+SLPS_0077AC	debug log, off in retail (0x80095898)	サボリ[81][5B]鉱山[81][69]ボス[81][6A]開始[81][49
+SLPS_0077C8	debug log, off in retail (0x80095898)	サボリ[81][5B]鉱山[81][69]地上[81][6A]開放[81][49
+SLPS_0077E4	debug log, off in retail (0x80095898)	サボリ[81][5B]鉱山[81][69]地下[81][6A]開放[81][49
+SLPS_007800	debug log, off in retail (0x80095898)	サボリ[81][5B]鉱山[81][69]ボス[81][6A]開放[81][49
+SLPS_007840	debug log, off in retail (0x80095898)	マジョラム[82][CC]館[81][69][82][50][82][65][8
+SLPS_007860	debug log, off in retail (0x80095898)	マジョラム[82][CC]館[81][69][82][51][82][65][8
+SLPS_007880	debug log, off in retail (0x80095898)	マジョラム[82][CC]館[81][69]地下[81][6A]開始[81][4
+SLPS_0078A0	debug log, off in retail (0x80095898)	マジョラム[82][CC]館[81][69][82][50][82][65][8
+SLPS_0078C0	debug log, off in retail (0x80095898)	マジョラム[82][CC]館[81][69][82][51][82][65][8
+SLPS_0078E0	debug log, off in retail (0x80095898)	マジョラム[82][CC]館[81][69]地下[81][6A]開放[81][4
+SLPS_007954	debug log, off in retail (0x80095898)	アニス上水開始[81][49]{page}
+SLPS_007968	debug log, off in retail (0x80095898)	アニス上水開放[81][49]{page}
+SLPS_0079A0	debug log, off in retail (0x80095898)	灼熱[82][CC][82][D9][82][B1][82][E7][81][6
+SLPS_0079C0	debug log, off in retail (0x80095898)	灼熱[82][CC][82][D9][82][B1][82][E7][81][6
+SLPS_0079E0	debug log, off in retail (0x80095898)	灼熱[82][CC][82][D9][82][B1][82][E7][81][6
+SLPS_007A00	debug log, off in retail (0x80095898)	灼熱[82][CC][82][D9][82][B1][82][E7][81][6
+SLPS_007A2C	debug log, off in retail (0x80095898)	人魚[82][CC]島[81][69]海岸[81][6A]開始[81][49]{
+SLPS_007A44	debug log, off in retail (0x80095898)	人魚[82][CC]島[81][69]エリア[82][50][81][6A]開始
+SLPS_007A60	debug log, off in retail (0x80095898)	人魚[82][CC]島[81][69]エリア[82][51][81][6A]開始
+SLPS_007A7C	debug log, off in retail (0x80095898)	人魚[82][CC]島[81][69]海岸[81][6A]開放[81][49]{
+SLPS_007A94	debug log, off in retail (0x80095898)	人魚[82][CC]島[81][69]エリア[82][50][81][6A]開放
+SLPS_007AB0	debug log, off in retail (0x80095898)	人魚[82][CC]島[81][69]エリア[82][51][81][6A]開放
+SLPS_007AD4	debug log, off in retail (0x80095898)	ステビア[82][CC]墓[81][69][82][50][82][65][81
+SLPS_007AF0	debug log, off in retail (0x80095898)	ステビア[82][CC]墓[81][69][82][61][82][50][82
+SLPS_007B10	debug log, off in retail (0x80095898)	ステビア[82][CC]墓[81][69][82][61][82][51][82
+SLPS_007B30	debug log, off in retail (0x80095898)	ステビア[82][CC]墓[81][69]女王[82][CC]間[81][6A]
+SLPS_007B50	debug log, off in retail (0x80095898)	ステビア[82][CC]墓[81][69][82][50][82][65][81
+SLPS_007B6C	debug log, off in retail (0x80095898)	ステビア[82][CC]墓[81][69][82][61][82][50][82
+SLPS_007B8C	debug log, off in retail (0x80095898)	ステビア[82][CC]墓[81][69][82][61][82][51][82
+SLPS_007BAC	debug log, off in retail (0x80095898)	ステビア[82][CC]墓[81][69]女王[82][CC]間[81][6A]
+SLPS_007BCC	debug log, off in retail (0x80095898)	呪[82][A2][82][CC]大聖堂[81][69][82][50][82]
+SLPS_007BE8	debug log, off in retail (0x80095898)	呪[82][A2][82][CC]大聖堂[81][69][82][51][82]
+SLPS_007C04	debug log, off in retail (0x80095898)	呪[82][A2][82][CC]大聖堂[81][69]地下[81][6A]開始
+SLPS_007C20	debug log, off in retail (0x80095898)	呪[82][A2][82][CC]大聖堂[81][69][82][50][82]
+SLPS_007C3C	debug log, off in retail (0x80095898)	呪[82][A2][82][CC]大聖堂[81][69][82][51][82]
+SLPS_007C58	debug log, off in retail (0x80095898)	呪[82][A2][82][CC]大聖堂[81][69]地下[81][6A]開放
+SLPS_007C74	debug log, off in retail (0x80095898)	海賊船[81][69]港[81][6A]開始[81][49]{page}
+SLPS_007C88	debug log, off in retail (0x80095898)	海賊船[81][69][82][50][82][65][81][6A]開始[81
+SLPS_007CA0	debug log, off in retail (0x80095898)	海賊船[81][69][82][51][82][65][81][6A]開始[81
+SLPS_007CB8	debug log, off in retail (0x80095898)	海賊船[81][69]甲板[81][6A]開始[81][49]{page}
+SLPS_007CD0	debug log, off in retail (0x80095898)	海賊船[81][69]港[81][6A]開放[81][49]{page}
+SLPS_007CE4	debug log, off in retail (0x80095898)	海賊船[81][69][82][50][82][65][81][6A]開放[81
+SLPS_007CFC	debug log, off in retail (0x80095898)	海賊船[81][69][82][51][82][65][81][6A]開放[81
+SLPS_007D14	debug log, off in retail (0x80095898)	海賊船[81][69]甲板[81][6A]開放[81][49]{page}
+GAME_000000	debug log, off in retail (0x80095898)	エンブレム二重定義{page}
+GAME_000014	debug log, off in retail (0x80095898)	エンブレム未定義消去{page}
+GAME_002370	debug log, off in retail (0x80095898)	ばぱべず＿じづ＿ばぢがぽじぜぶぢえらー￥で
+GAME_002388	debug log, off in retail (0x80095898)	ばどば＿じづ＿ばぢがぽじぜぶぢえらー￥で
+GAME_003980	debug log, off in retail (0x80095898)	対応[82][B5][82][BD]　ＷＡＬＫＥＲ　[82][AA][81][4
+GAME_0039AC	debug log, off in retail (0x80095898)	[82][BF][82][E1][82][F1][82][C6]直[82][B7
+GAME_004008	debug log, off in retail (0x80095898)	{page}王子（％げ）[82][D6][82][CC]女[82][CC]子（％
+GAME_004038	debug log, off in retail (0x80095898)	{page}王子（％げ）[82][D6][82][CC]女[82][CC]子（％
+GAME_004440	debug log, off in retail (0x80095898)	{page}ぶごづどぴご　ぜぼごづえらー
+TITLE_002518	debug log, off in retail (0x80095898)	カモミ[81][5B]ル　
+TITLE_002524	debug log, off in retail (0x80095898)	エンディング[82][60]{page}
+TITLE_002534	debug log, off in retail (0x80095898)	エンディング[82][61]{page}
+TITLE_002544	debug log, off in retail (0x80095898)	キャラウェイ　
+TITLE_002554	debug log, off in retail (0x80095898)	コリアンダ[81][5B]　
+TITLE_002564	debug log, off in retail (0x80095898)	アニス　
+TITLE_00256C	debug log, off in retail (0x80095898)	ディル　
+TITLE_002574	debug log, off in retail (0x80095898)	フェンネル　
+TITLE_002580	debug log, off in retail (0x80095898)	マレイン　
+TITLE_00258C	debug log, off in retail (0x80095898)	サフラン　
+TITLE_002598	debug log, off in retail (0x80095898)	クミン　
+TITLE_0025A0	debug log, off in retail (0x80095898)	ロ[81][5B]ズマリ[81][5B]　
+TITLE_0025B0	debug log, off in retail (0x80095898)	ジンジャ[81][5B]　
+TITLE_0025BC	debug log, off in retail (0x80095898)	チコリ　
+TITLE_0025C4	debug log, off in retail (0x80095898)	アンゼリカ　
+FINAL_001ED4	table: animation	？え（
+FINAL_001F9C	table: animation	％え２
+FINAL_00202C	table: animation	＃え{cx:00}＄え{cx:00}
+FINAL_002038	table: animation	＊えＷ
+FINAL_0020B4	table: animation	Ｎえ２
+FINAL_0020EC	table: animation	Ｓえ{cx:00}Ｔえ{cx:00}
+FINAL_0020F8	table: animation	￥え２
+FINAL_002124	table: animation	げえ２
+FINAL_0021A8	table: animation	ぞえ２
+FINAL_0021E8	table: animation	ろえ２
+FINAL_002334	table: animation	しえ２
+FINAL_002350	table: animation	ぽえ２
+FINAL_002394	table: animation	ねえ２
+FINAL_002468	table: animation	ーえ（
+FINAL_002508	table: animation	・え＃
+FINAL_002538	table: animation	もえ{cx:00}めえ{delay:00}もえ{cx:00}やえ{cx:00}ゆ
+FINAL_0025AC	table: animation	つえげ
+FINAL_0026D8	table: animation	かえ２
+FINAL_00271C	table: animation	ぃえ２
+GMAIN_0003B0	debug log, off in retail (0x80095898)	{page}修業値[82][DC][82][F1][82][BD][82][F1
+GMAIN_018918	debug log, off in retail (0x80095898)	女[82][CC]子（％げ）ぴがぢ（％げ），げぜべぼ（％げ）{page}
+GSUB_0000B8	debug log, off in retail (0x80095898)	は゜ーとな異常！！{page}
+GSUB_000224	debug log, off in retail (0x80095898)	＊＊＊＊＊＊　ＷＡＲＮ　＊＊＊＊＊＊＊{page}ＴぶごがべぱぶごＴがでげどづＣ
+GSUB_0006F4	debug log, off in retail (0x80095898)	{page}女[82][CC]子（％げ）　がぐぼぜどで（％げ）
+WEND_000D88	debug log, off in retail (0x80095898)	{page}同行依頼[82][CC]不履行
+WEND_000D9C	debug log, off in retail (0x80095898)	{page}ホワイトディ不履行
+WEND_000E8C	table: animation	！う{cy:00}”う{cy:00}＃うＦ
+WEND_000ECC	table: animation	－う{delay:00}．う{cy:00}／う{page}
+WEND_000EE4	table: animation	２う{delay:00}３う{full}
+YAROH_000C1C	debug log, off in retail (0x80095898)	順位－０　ぜげ：％げ，％げ，ぐぜげ　％げ，は゜ーとな：％げ　{page}
+YAROH_000C40	debug log, off in retail (0x80095898)	順位－１　ぜげ：％げ，％げ，ぐぜげ　％げ，は゜ーとな：％げ　{page}
+YAROH_000C64	debug log, off in retail (0x80095898)	順位－２　ぜげ：％げ，％げ，ぐぜげ　％げ，は゜ーとな：％げ　{page}
+YAROH_000C88	debug log, off in retail (0x80095898)	順位－３　ぜげ：％げ，％げ，ぐぜげ　％げ，は゜ーとな：％げ　{page}
+YAROH_000CBC	debug log, off in retail (0x80095898)	Ｂ順位－０　ぜげ：％げ，％げ，ぐぜげ　％げ，は゜ーとな：％げ　{page}
+YAROH_000CE0	debug log, off in retail (0x80095898)	Ｂ順位－１　ぜげ：％げ，％げ，ぐぜげ　％げ，は゜ーとな：％げ　{page}
+YAROH_000D04	debug log, off in retail (0x80095898)	Ｂ順位－２　ぜげ：％げ，％げ，ぐぜげ　％げ，は゜ーとな：％げ　{page}
+YAROH_000D28	debug log, off in retail (0x80095898)	Ｂ順位－３　ぜげ：％げ，％げ，ぐぜげ　％げ，は゜ーとな：％げ　{page}
+BTL_001778	debug log, off in retail (0x80095898)	御免[82][E6]．{page}
+BTL_001784	debug log, off in retail (0x80095898)	気合[82][A2][82][CC]サイコロ[82][F0]使[82][C1][
+BTL_0017B8	debug log, off in retail (0x80095898)	コンピュ[81][5B]タ側[82][CD]気合[82][A2][82][CC]
+BTL_001828	debug log, off in retail (0x80095898)	★　Ｓぱぎづがば＝％げ　　＝＝＝＝＝＝{page}
+BTL_001868	debug log, off in retail (0x80095898)	バトルアニメ[82][CC]終了待[82][BF]{page}
+BTL_001B3C	debug log, off in retail (0x80095898)	好意度順位[82][F0]入[82][EA][82][E9]．[82][B1][
+BTL_001B7C	debug log, off in retail (0x80095898)	好意度順位[82][F0]入[82][EA][82][BD]．どだ[82][BE
+BTL_001BB8	debug log, off in retail (0x80095898)	★　Ｓぼがぶぼ　Ｂがぼぼぢご　＝＝＝＝＝＝{page}
+BTL_001BD0	debug log, off in retail (0x80095898)	★　Ｅでげ　　　Ｂがぼぼぢご　＝＝＝＝＝＝{page}
+BTL_001BF8	debug log, off in retail (0x80095898)	タスク多[82][A2][82][BC]！ＢＵＧ{page}
+BTL_001EC4	debug log, off in retail (0x80095898)	ダイス振[82][E9][81][81]％げ個{page}
+BTL_001ED8	debug log, off in retail (0x80095898)	ダイス値[81][81]％げ{page}
+BTL_002494	debug log, off in retail (0x80095898)	★エラ[81][5B][81][46]女[82][CC]子[82][CC]ＩＤ[
+BTL_002594	debug log, off in retail (0x80095898)	追加攻撃[82][B7][82][E9]
+BTL_0025A4	debug log, off in retail (0x80095898)	ＢぼぢＧぜぶぢ＿べごぼぶでげ（％べ）：＝％げ（行動ぜでげごぺ）　＜％べ＞　サブア
+BTL_00262C	debug log, off in retail (0x80095898)	戦闘中[82][CC]自分[82][CC]サイコロ全部[82][50]{page
+BTL_00264C	debug log, off in retail (0x80095898)	ベトニ[81][5B]男爵[82][CC]攻撃サイコロ[82][CC]数　[81
+BTL_002674	debug log, off in retail (0x80095898)	対ベトニ[81][5B]男爵[82][C5]王子[82][CC]攻撃サイコロ[8
+BTL_0026A4	debug log, off in retail (0x80095898)	ドラゴン[82][C6][82][CC]戦闘時[82][CC]自分[82][CC
+BTL_0026D0	debug log, off in retail (0x80095898)	アンデッド系[82][CC]モンスタ[81][5B][82][C6][82][C
+BTL_00270C	debug log, off in retail (0x80095898)	ドラゴン[82][CC]攻撃サイコロ[82][CC]数　[81][7C][82]
+BTL_002730	debug log, off in retail (0x80095898)	ベトニ[81][5B][82][B3][82][F1][82][C9]通序[82
+BTL_002764	debug log, off in retail (0x80095898)	ベトニ[81][5B]男爵[82][CC]攻撃サイコロ[82][CC]目[82]
+BTL_002790	debug log, off in retail (0x80095898)	ベトニ[81][5B]男爵[82][C9]通常[82][CC]ダメ[81][5B
+BTL_0027BC	debug log, off in retail (0x80095898)	装備チェック：　　ごびぱ１＝％げ{page}
+BTL_0027D4	debug log, off in retail (0x80095898)	装備チェック：　　ごびぱ２＝％げ{page}
+BTL_002E70	debug log, off in retail (0x80095898)	コンピュ[81][5B]タ側[82][CD]気合[82][A2][82][CC]
+KOZAN_000B38	table: animation	丈{c10:00}蝉{color:00}台{color:00}剃{c10:00}
+MAJOR_002300	table: animation	掘{cx:00}Ｔけ{cx:00}
+MAJOR_002370	table: animation	そ＠げ
+MAJOR_0023CC	table: animation	ろ＠２
+MAJOR_002418	table: animation	Ｑけ{cx:00}Ｐけ{choice}
+NEPTI_00008C	table: animation	＝か＠
+NEPTI_0000D0	table: animation	：か＠
+NEPTI_000124	table: animation	Ｍか＠
+NEPTI_000148	table: animation	Ｕか＠
+NEPTI_000658	table: animation	（か２
+TENKU_000144	table: animation	Ｑき{delay:00}Ｒき{delay:00}Ｓき{delay:00}Ｒき{d
+TENKU_00022C	table: animation	－き２
+TENKU_00023C	table: animation	０き２
+TENKU_00024C	table: animation	３き２
+TENKU_00025C	table: animation	６き２
+YOSEI_00066C	table: animation	，お（
+GAME_0010A4	unreferenced table (centred item names)	[81][40]アイテム[82][C8][82][B5]
+GAME_0010B4	unreferenced table (centred item names)	{half} {full}チロノレチョコ
+GAME_0010C8	unreferenced table (centred item names)	{half} {full}[82][A2][82][D1][82][C2][82
+GAME_0010DC	unreferenced table (centred item names)	{half} {full}[81][40]白紙[82][CC]巻物
+GAME_0010EC	unreferenced table (centred item names)	[81][40]オセロ[82][CC]巻物
+GAME_0010FC	unreferenced table (centred item names)	{half} {full}[81][40]王家[82][CC]紋章
+GAME_00110C	unreferenced table (centred item names)	{half} {full}[81][40][81][40]月[82][CC]薬
+GAME_00111C	unreferenced table (centred item names)	[81][40]アニス[82][CC]色紙
+GAME_00112C	unreferenced table (centred item names)	[81][40][81][40]銅メダル
+GAME_00113C	unreferenced table (centred item names)	[81][40][81][40]銀メダル
+GAME_00114C	unreferenced table (centred item names)	[81][40][81][40]金メダル
+GAME_00115C	unreferenced table (centred item names)	[81][40][81][40]純潔[82][CC]翼
+GAME_00116C	unreferenced table (centred item names)	[81][40][81][40]太陽[82][CC]卵
+GAME_00117C	unreferenced table (centred item names)	{half} {full}[81][40][81][40]雨[82][CC]盃
+GAME_00118C	unreferenced table (centred item names)	{half} {full}[81][40]楽園[82][CC]小枝
+GAME_00119C	unreferenced table (centred item names)	[81][40]秩序[82][CC]オ[81][5B]ブ
+GAME_0011AC	unreferenced table (centred item names)	{half} {full}[81][40]ラキア[82][CC]瞳
+GAME_0011BC	unreferenced table (centred item names)	{half} {full}[81][40]道徳[82][CC]毛皮
+GAME_0011CC	unreferenced table (centred item names)	[81][40][81][40]女神[82][CC]牙
+GAME_0011DC	unreferenced table (centred item names)	{half} {full}[81][40]舶来ドレス
+GAME_0011EC	unreferenced table (centred item names)	{half} {full}レッドスト[81][5B]ン
+GAME_001200	unreferenced table (centred item names)	{half} {full}ブル[81][5B]スト[81][5B]ン
+GAME_001214	unreferenced table (centred item names)	{half} {full}[81][40]夜店[82][CC]指輪
+GAME_001224	unreferenced table (centred item names)	{half} {full}[81][40][82][67][82][C8]布[8
+GAME_001234	unreferenced table (centred item names)	[81][40]古代[82][CC][82][73]バック
+GAME_001248	unreferenced table (centred item names)	{half} {full}[81][40]バラ[82][CC]花束
+GAME_001258	unreferenced table (centred item names)	{half} {full}[81][40]舞踏会[82][CC]靴
+GAME_001268	unreferenced table (centred item names)	{half} {full}竜[82][CC][82][CA][82][A2][8
+GAME_00127C	unreferenced table (centred item names)	[81][40]葬送[82][CC]リボン
+GAME_00128C	unreferenced table (centred item names)	[81][40]空色[82][CC]リボン
+GAME_00129C	unreferenced table (centred item names)	[81][40]チラシ[82][CC]腕輪
+GAME_0012AC	unreferenced table (centred item names)	{half} {full}[82][E9][82][E8]色[82][CC]耳飾
+GAME_0012C0	unreferenced table (centred item names)	{half} {full}年代物[82][CC]ドレス
+GAME_0012D4	unreferenced table (centred item names)	{half} {full}[81][40]欲情[82][CC]背骨
+GAME_0012E4	unreferenced table (centred item names)	[81][40][81][40]緑[82][CC]指輪
+GAME_0012F4	unreferenced table (centred item names)	[81][40][81][40]盗賊[82][CC]鍵
+GAME_001304	unreferenced table (centred item names)	[81][40][81][40]サイコロ
+GAME_001314	unreferenced table (centred item names)	{half} {full}[81][40]先祖[82][CC]指輪
+GAME_001324	unreferenced table (centred item names)	{half} {full}[81][40]花柄[82][CC]下着
+GAME_001334	unreferenced table (centred item names)	[81][40]金ピカ[82][CC]指輪
+GAME_001344	unreferenced table (centred item names)	{half} {full}[81][40]黄金[82][CC]バラ
+GAME_001354	unreferenced table (centred item names)	[81][40]踊[82][E8]子[82][CC]仕事着
+GAME_001368	unreferenced table (centred item names)	{half} {full}[81][40]若草[82][CC]水着
+GAME_001378	unreferenced table (centred item names)	{half} {full}[81][40]花柄[82][CC]水着
+GAME_001388	unreferenced table (centred item names)	[81][40]シルバ[81][5B]オ[81][5B]ブ
+GAME_00139C	unreferenced table (centred item names)	{half} {full}[81][40][81][40]金[82][CC]玉
+GAME_0013AC	unreferenced table (centred item names)	[81][40]ペルシャ[82][CC]靴
+GAME_0013BC	unreferenced table (centred item names)	[81][40]ガラス[82][CC]指輪
+GAME_0013CC	unreferenced table (centred item names)	{half} {full}ギヤマン[82][CC]水着
+GAME_0013E0	unreferenced table (centred item names)	{half} {full}シンデレラ[82][CC]靴
+GAME_0013F4	unreferenced table (centred item names)	[81][40]ビ[81][5B]ドロ人形
+GAME_001404	unreferenced table (centred item names)	{half} {full}成金オヤジ[82][CC]像
+GAME_001418	unreferenced table (centred item names)	{half} {full}[82][B4][82][AD][82][EB]石[8
+GAME_00142C	unreferenced table (centred item names)	{half} {full}鋼鉄[82][CC]パンティ
+GAME_001440	unreferenced table (centred item names)	[81][40]喪中[82][CC]ビキニ
+GAME_001450	unreferenced table (centred item names)	[81][40]右青左赤[82][CC]靴
+GAME_001460	unreferenced table (centred item names)	{half} {full}[81][40]ヒスイ[82][CC]像
+GAME_001470	unreferenced table (centred item names)	{half} {full}ホ[81][5B]リ[81][5B]リング
+GAME_001484	unreferenced table (centred item names)	[81][40]聖火[82][CC]ビキニ
+GAME_001494	unreferenced table (centred item names)	{half} {full}[81][40]天使[82][CC]水晶
+GAME_0014A4	unreferenced table (centred item names)	[81][40]教会[82][CC]黒竜像
+GAME_0014B4	unreferenced table (centred item names)	[81][40][81][40]銀[82][CC]指輪
+GAME_0014C4	unreferenced table (centred item names)	{half} {full}[81][40]月光[82][CC]バラ
+GAME_0014D4	unreferenced table (centred item names)	{half} {full}[81][40]銀糸[82][CC]靴下
+GAME_0014E4	unreferenced table (centred item names)	[81][40]闇[82][C9]咲[82][AD]バラ
+GAME_0014F4	unreferenced table (centred item names)	[81][40]金ラメ[82][CC]水着
+GAME_001504	unreferenced table (centred item names)	{half} {full}ヒラヒラパンツ
+GAME_001518	unreferenced table (centred item names)	{half} {full}女王様[82][CC][82][A9][82][A9]
+GAME_00152C	unreferenced table (centred item names)	[81][40]欲望[82][CC]水晶玉
+GAME_00153C	unreferenced table (centred item names)	[81][40]鋼鉄[82][CC]ドレス
+GAME_00154C	unreferenced table (centred item names)	{half} {full}赤竜[82][CC]パンティ
+GAME_001560	unreferenced table (centred item names)	{half} {full}ドラゴンビキニ
+GAME_001574	unreferenced table (centred item names)	[81][40][81][40]竜[82][CC]指輪
+GAME_001584	unreferenced table (centred item names)	{half} {full}[81][40][82][A2][82][CE][82
+GAME_001594	unreferenced table (centred item names)	{half} {full}[81][40][81][40]金[82][CC]鞭
+GAME_0015A4	unreferenced table (centred item names)	{half} {full}[81][40]殉教者[82][CC]鞭
+GAME_0015B4	unreferenced table (centred item names)	{half} {full}[81][40]ドス黒[82][A2]鞭
+GAME_0015C4	unreferenced table (centred item names)	[81][40]ルビ[81][5B][82][CC]指輪
+GAME_0015D4	unreferenced table (centred item names)	[81][40]真[82][C1]赤[82][C8]バラ
+GAME_0015E4	unreferenced table (centred item names)	イケイケ[82][73]バック
+GAME_0015F8	unreferenced table (centred item names)	{half} {full}真[82][C1]赤[82][C8]ビキニ
+GAME_00160C	unreferenced table (centred item names)	{half} {full}レッドシュ[81][5B]ズ
+GAME_001620	unreferenced table (centred item names)	{half} {full}[81][40]錆[82][D1][82][BD]彫像
+GAME_001630	unreferenced table (centred item names)	{half} {full}[81][40]紅レン[82][CC]鞭
+GAME_001640	unreferenced table (centred item names)	{half} {full}[81][40][81][40]命[82][CC]薬
+GAME_001650	unreferenced table (centred item names)	{half} {full}[81][40][81][40]光[82][CC]薬
+GAME_001660	unreferenced table (centred item names)	{half} {full}[81][40][81][40]闇[82][CC]薬
+GAME_001670	unreferenced table (centred item names)	{half} {full}[81][40][81][40]水[82][CC]薬
+GAME_001680	unreferenced table (centred item names)	{half} {full}[81][40][81][40]火[82][CC]薬
+GAME_001690	unreferenced table (centred item names)	[81][40]ダイヤ[82][CC]指輪
+GAME_0016A0	unreferenced table (centred item names)	[81][40]ダイヤ[82][CC]バラ
+GAME_0016B0	unreferenced table (centred item names)	{half} {full}[81][40][81][40]金剛像
+GAME_0016C0	unreferenced table (centred item names)	[81][40]ブル[81][5B]ダイヤ
+GAME_0016D0	unreferenced table (centred item names)	{half} {full}[82][51]トン[82][CC]ダイヤ
+GAME_0016E4	unreferenced table (centred item names)	[81][40]折花[82][CC]首飾[82][E8]
+GAME_0016F4	unreferenced table (centred item names)	[82][50][82][57]金ネックレス
+GAME_001708	unreferenced table (centred item names)	[81][40]真珠[82][CC]首飾[82][E8]
+GAME_001718	unreferenced table (centred item names)	{half} {full}[81][40]銀[82][CC]首飾[82][E8]
+GAME_001728	unreferenced table (centred item names)	[81][40]聖竜[82][CC]首飾[82][E8]
+GAME_001738	unreferenced table (centred item names)	{half} {full}ルビ[81][5B][82][CC]首飾[82][E8
+GAME_00174C	unreferenced table (centred item names)	{half} {full}ダイヤ[82][CC]首飾[82][E8]
+GAME_001760	unreferenced table (centred item names)	{half} {full}賛美歌[82][CC]ハ[81][5B]プ
+GAME_001774	unreferenced table (centred item names)	{half} {full}シルバ[81][5B]ナイフ
+GAME_001788	unreferenced table (centred item names)	[81][40]聖[82][C8][82][E9]森[82][CC]鞭
+GAME_001798	unreferenced table (centred item names)	[81][40]花柄[82][CC]ドレス
+GAME_0017A8	unreferenced table (centred item names)	{half} {full}未亡人[82][CC]ドレス
+GAME_0017BC	unreferenced table (centred item names)	{half} {full}銀モ[81][5B]ルドレス
+GAME_0017D0	unreferenced table (centred item names)	[81][40]金[82][E7][82][F1][82][C7][82][F1
+GAME_0017E0	unreferenced table (centred item names)	[81][40][81][40]花柄[82][CC]鎧
+GAME_0017F0	unreferenced table (centred item names)	{half} {full}クリスタル[82][CC]鎧
+GAME_001804	unreferenced table (centred item names)	{half} {full}[81][40]羊飼[82][A2][82][CC]鎧
+GAME_001814	unreferenced table (centred item names)	{half} {full}ドラゴンガ[81][5B]ド
+GAME_001828	unreferenced table (centred item names)	{half} {full}アイアンメイル
+GAME_00183C	unreferenced table (centred item names)	{half} {full}シルバ[81][5B]メイル
+GAME_001850	unreferenced table (centred item names)	{half} {full}ゴ[81][5B]ルドメイル
+GAME_001864	unreferenced table (centred item names)	[81][40]ゾンビキラ[81][5B]
+GAME_001874	unreferenced table (centred item names)	{half} {full}ドラゴンキラ[81][5B]
+GAME_001888	unreferenced table (centred item names)	{half} {full}アイアンソ[81][5B]ド
+GAME_00189C	unreferenced table (centred item names)	{half} {full}シルバ[81][5B]ソ[81][5B]ド
+GAME_0018B0	unreferenced table (centred item names)	{half} {full}ゴ[81][5B]ルドソ[81][5B]ド
+GAME_0018C4	unreferenced table (centred item names)	{half} {full}青緑[82][CC]ル[81][5B]ジュ
+GAME_0018D8	unreferenced table (centred item names)	{half} {full}真紅[82][CC]ル[81][5B]ジュ
+GAME_0018EC	unreferenced table (centred item names)	{half} {full}魔法[82][CC]ル[81][5B]ジュ
+GAME_001900	unreferenced table (centred item names)	{half} {full}[81][40]魔法[82][CC]指輪
+GAME_001910	unreferenced table (centred item names)	{half} {full}魔女[82][CC]パンティ
+GAME_001924	unreferenced table (centred item names)	{half} {full}[81][40]魔女[82][CC]水着
+GAME_001934	unreferenced table (centred item names)	[81][40][81][40]魔法[82][CC]靴
+GAME_001944	unreferenced table (centred item names)	[81][40]魔法[82][CC]首飾[82][E8]
+GAME_001954	unreferenced table (centred item names)	{half} {full}マジックメイル
+GAME_001968	unreferenced table (centred item names)	{half} {full}マジックソ[81][5B]ド
+GAME_00197C	unreferenced table (centred item names)	[81][40][82][B4][82][F1][82][B0][82][CC]
+GAME_00198C	unreferenced table (centred item names)	{half} {full}[81][40]祝福[82][CC]巻物
+GAME_00199C	unreferenced table (centred item names)	{half} {full}[81][40]大地[82][CC]巻物
+GAME_0019AC	unreferenced table (centred item names)	{half} {full}[81][40]精霊[82][CC]巻物
+GAME_0019BC	unreferenced table (centred item names)	{half} {full}[81][40]火柱[82][CC]巻物
+GAME_0019CC	unreferenced table (centred item names)	{half} {full}[81][40]先駆者[82][CC]靴
+GAME_0019DC	unreferenced table (centred item names)	[81][40]真綿[82][CC]首飾[82][E8]
+GAME_0019EC	unreferenced table (centred item names)	{half} {full}孤独[82][C8]ダイヤ像
+GAME_001A00	unreferenced table (centred item names)	{half} {full}火遊[82][D1][82][CC]首飾[82][E8
+GAME_001A14	unreferenced table (centred item names)	[81][40]誘惑[82][CC]ハ[81][5B]プ
+GAME_001A24	unreferenced table (centred item names)	{half} {full}[81][40]血塗[82][EA][82][CC]鎧
+GAME_001A34	unreferenced table (centred item names)	[81][40][81][40]魔王[82][CC]剣
+GAME_001A44	unreferenced table (centred item names)	[81][40][81][40]ネコユリ
+GAME_001A54	unreferenced table (centred item names)	{half} {full}[81][40]ブタスミレ
+GAME_001A64	unreferenced table (centred item names)	{half} {full}[81][40]ヘビアカネ
+GOPEN_000000	GOPEN.BIN is never loaded	王子たちよ{half}、{full}おまえたちの中から{nl}次の王を{half
+GOPEN_00002C	GOPEN.BIN is never loaded	その前に{half} {kata}{full}ワシ{hira}の経験から{nl}
+GOPEN_000050	GOPEN.BIN is never loaded	「王様に{half} {full}なったって{half}、{nl}{full}　
+GOPEN_000088	GOPEN.BIN is never loaded	そこでじゃ{half}! 王様選挙{full}の{nl}投票者は{half}、{
+GOPEN_0000C8	GOPEN.BIN is never loaded	いかに{half} 男{full}の強さと優しさを{nl}{kata}アピール{
+GOPEN_000108	GOPEN.BIN is never loaded	では{half}、{kata}{full}ゲームスタート{hira}じゃ{hal
+GOPEN_000220	GOPEN.BIN is never loaded	王子たちよ{half}、元気{full}であったかな{half}?{nl}今日{
+GOPEN_000258	GOPEN.BIN is never loaded	実は{half}、次{full}の王様が決まった後に{nl}そちたちの妃も{ha
+GOPEN_000294	GOPEN.BIN is never loaded	考えてみれば{half}、{full}この{kata}ワシ{hira}でも務まる
+GOPEN_0002DC	GOPEN.BIN is never loaded	想像してみい{half}?{nl}王様{full}に選ばれたは{half}、{f
+GOPEN_000314	GOPEN.BIN is never loaded	こりゃ{half}、{full}す{kata}ン{hira}ごく{kata}カッ
+GOPEN_000360	GOPEN.BIN is never loaded	今日は{half}、{full}おまえたちにひとつ{nl}問いたいことが{hal
+GOPEN_000384	GOPEN.BIN is never loaded	これから言う{half} 二{full}つの幸福のうち{half}、{nl}{f
+GOPEN_0003C8	GOPEN.BIN is never loaded	ひとつは{half}、王様{full}になって{nl}国中の民を{half} 公
+GOPEN_000408	GOPEN.BIN is never loaded	もうひとつは{half}、{full}ただひとりの女性を{nl}生涯に渡り深く愛
+GOPEN_000450	GOPEN.BIN is never loaded	どうじゃな{half}? 選挙{full}までには{half}、{nl}{ful
+GOPEN_000490	GOPEN.BIN is never loaded	今日{half}、{full}おまえたちを{half} 集{full}めたのは{
+GOPEN_0004D8	GOPEN.BIN is never loaded	わしの十代前の王{half}、{full}つまりおまえたちの{nl}ひーひーひー
+GOPEN_000510	GOPEN.BIN is never loaded	当時{half}、地底{full}の闇から{half} {full}この国をねら
+GOPEN_000548	GOPEN.BIN is never loaded	ひーひーひーひーひーひーひーひー{nl}爺さんは{half}、{full}その魔
+GOPEN_000580	GOPEN.BIN is never loaded	ひーひーひーひーひーひーひーひー{nl}爺さんは{half}、見事{full}に
+GOPEN_0005BC	GOPEN.BIN is never loaded	ひーひーひーひーひー…{nl}{half}({full}ちょっと{half}、{
+GOPEN_0005E0	GOPEN.BIN is never loaded	ひー爺さんは{half}、残{full}りの一匹だけは{nl}逃してやったのじゃ
+GOPEN_000618	GOPEN.BIN is never loaded	残りの一匹は{half}、{kata}{full}メス{hira}だったのじゃ{
+GOPEN_000648	GOPEN.BIN is never loaded	で{half}、{kata}{full}ボイン{half}!
+GOPEN_000654	GOPEN.BIN is never loaded	わかるな{half}、王子{full}たちよ{nl}『男子たる者{half}、{
+GOPEN_000690	GOPEN.BIN is never loaded	王子たちよ{half}! {full}たいへんなことになった{half}!{nl
+GOPEN_0006E0	GOPEN.BIN is never loaded	何者かの手で{half} 館{full}の地下にあった{nl}{kata}チャー
+GOPEN_000728	GOPEN.BIN is never loaded	わしは心底{half}、恐{full}ろしい…
+GOPEN_00073C	GOPEN.BIN is never loaded	生身の身体であった{half} 時{full}でさえ{half}、{nl}{ka
+GOPEN_000784	GOPEN.BIN is never loaded	そやつが死して{half} 悪霊{full}になったのじゃ{half}!{nl}
+GOPEN_0007CC	GOPEN.BIN is never loaded	王子たちよ{half}、{kata}{full}ヤツ{hira}が力を取り戻す前
+GOPEN_000818	GOPEN.BIN is never loaded	それが{half} 王{full}を目指す者の使命ぞよ
+SLPS_0041F4	table	{hira}８{hira}{hira}Ｙ{hira}{hira}７{hira}
+SLPS_005124	table	{kata}ア{hira}{kata}、{hira}{hira}Ｍ
+YAROH_000020	table	overlaps YAROH_000034

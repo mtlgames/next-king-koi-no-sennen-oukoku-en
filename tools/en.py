@@ -1,0 +1,203 @@
+"""English text: encoder, proportional font and widths for asm/vwf.asm (width mode 3).
+
+    python -X utf8 tools/en.py                 # self-test
+    python -X utf8 tools/en.py dict            # rebuild script/dict.txt from the current English
+
+English strings use the control tokens of tools/codec.py ({nl}, {wait}, {page}, {prince}, {int:00}, ...) and plain
+ASCII. The width/kana modes ({half}, {full}, {hira}, {kata}, {hsp}, {ellip}) are Japanese only."""
+import collections
+import json
+import re
+import struct
+import sys
+from functools import lru_cache
+from pathlib import Path
+
+from codec import SPECIAL_ENC, TOKEN_RE, default_codec
+
+ROOT = Path(__file__).resolve().parents[1]
+BDF = ROOT / "fonts/helvR12.bdf"
+DICT = ROOT / "script/dict.txt"
+
+# must match asm/vwf.asm
+F_WIDTH, F_GLYPH, F_DICT = 0xC00, 0xC64, 0x157C
+FIRST, GLYPHS, DICT_FIRST, DICT_MAX = 0x20, 97, 0x84, 124
+VWF = 0x17
+JP_ONLY = {"half", "full", "hira", "kata", "suppress", *SPECIAL_ENC}
+
+# codes after ASCII; drawn here, not in the BDF
+EXTRA = {
+    "…": (0x7F, 9, ["", "", "", "", "", "", "", "#..#..#"]),
+    "♥": (0x80, 10, ["", ".##.##", "#######", "#######", "#######", ".#####", "..###", "...#"]),
+}
+CODE = {chr(c): c for c in range(0x20, 0x7F)} | {ch: v[0] for ch, v in EXTRA.items()}
+
+
+@lru_cache(None)
+def glyphs():
+    """[(advance, 12 rows of 16 bits, leftmost pixel = bit 15)] for codes 0x20..0x80"""
+    text = BDF.read_text(encoding="latin-1")
+    ascent = 9
+    out = {}
+    for m in re.finditer(r"ENCODING (\d+)\n.*?DWIDTH (\d+) 0\nBBX (\d+) (\d+) (-?\d+) (-?\d+)\nBITMAP\n(.*?)ENDCHAR",
+                         text, re.S):
+        code, adv, w, h, x, y = map(int, m.groups()[:6])
+        if not 0x20 <= code <= 0x7E:
+            continue
+        rows = [0] * 12
+        top = max(ascent - y - h, 0)  # the backquote is one row too high
+        for i, line in enumerate(m[7].split()):
+            bits = int(line, 16) << (16 - 4 * len(line))
+            if bits:
+                rows[top + i] |= bits >> x if x >= 0 else bits << -x
+        out[code] = (adv, rows)
+    for code, adv, art in EXTRA.values():
+        rows = [int(r.ljust(16, ".").replace("#", "1").replace(".", "0"), 2) for r in art]
+        out[code] = (adv, rows + [0] * (12 - len(rows)))
+    for code, (adv, rows) in out.items():
+        ink = max((16 - (r & -r).bit_length() + 1 for r in rows if r), default=0)
+        if not ink < adv <= 13 and code != 0x20:  # one more pixel for the shadow
+            out[code] = (ink + 1, rows)
+        assert out[code][0] <= 13, code
+    return [out[c] for c in range(FIRST, FIRST + GLYPHS)]
+
+
+def width(text):
+    """Pixels of one row without control tokens that insert text."""
+    g, codec, px = glyphs(), default_codec(), 0
+    for ch in TOKEN_RE.sub("", text):
+        px += g[CODE[ch] - FIRST][0] if ch in CODE else 12
+        if ch not in CODE and ch not in codec.sjis_enc:
+            raise ValueError(f"no glyph for {ch!r}")
+    return px
+
+
+_override = None
+
+
+def set_dict(words):
+    """Use these dictionary entries instead of script/dict.txt (marker builds)."""
+    global _override
+    _override = words
+    _dict_re.cache_clear()
+
+
+def load_dict():
+    if _override is not None:
+        return _override
+    if not DICT.is_file():
+        return []
+    return [json.loads(line) for line in DICT.read_text(encoding="utf-8").splitlines() if line]
+
+
+def plain(ch):
+    if ch in CODE:
+        return bytes([CODE[ch]])
+    code = default_codec().sjis_enc.get(ch)
+    if code is None or not 0x81 <= code[0] <= 0x83:
+        raise ValueError(f"unencodable in English: {ch!r}")
+    return code
+
+
+@lru_cache(None)
+def _dict_re():
+    words = load_dict()
+    assert len(words) <= DICT_MAX
+    return {w: DICT_FIRST + i for i, w in enumerate(words)}, max(map(len, words), default=0)
+
+
+def encode_run(run, use_dict=True):
+    """Shortest encoding of a run without control codes (dynamic programming over dictionary entries)."""
+    words, longest = _dict_re() if use_dict else ({}, 0)
+    n = len(run)
+    best = [(0, b"")] * (n + 1)
+    for i in range(n - 1, -1, -1):
+        b = plain(run[i])
+        best[i] = (len(b) + best[i + 1][0], b + best[i + 1][1])
+        for k in range(2, min(longest, n - i) + 1):
+            code = words.get(run[i:i + k])
+            if code and 1 + best[i + k][0] < best[i][0]:
+                best[i] = (1 + best[i + k][0], bytes([code]) + best[i + k][1])
+    return best[0][1]
+
+
+def encode(text, use_dict=True):
+    """Bytes without the terminator. Every English string starts with the mode switch."""
+    codec, out, i = default_codec(), bytearray([VWF]), 0
+    for m in [*TOKEN_RE.finditer(text), None]:
+        out += encode_run(text[i:m.start() if m else len(text)], use_dict)
+        if not m:
+            return bytes(out)
+        i = m.end()
+        if m[3] is not None or m[1] in JP_ONLY or m[1] not in codec.ctrl_enc:
+            raise ValueError(f"{m[0]} is not allowed in English: {text!r}")
+        code, argc = codec.ctrl_enc[m[1]]
+        args = bytes.fromhex(m[2] or "")
+        if len(args) != argc:
+            raise ValueError(f"{m[0]}: expected {argc} argument bytes")
+        out += bytes([code]) + args
+
+
+def font_blob(half_font):
+    """DATAMAIN.BIN[2] with the English font and dictionary appended."""
+    assert len(half_font) == F_WIDTH
+    g = glyphs()
+    blob = bytearray(half_font)
+    blob += bytes(a for a, _ in g).ljust(F_GLYPH - F_WIDTH, b"\0")
+    for _, rows in g:
+        blob += struct.pack(">12H", *rows)
+    assert len(blob) == F_DICT
+    offs, strings = [], bytearray()
+    for w in load_dict() + [""] * (DICT_MAX - len(load_dict())):
+        offs.append(2 * DICT_MAX + len(strings))
+        strings += b"".join(map(plain, w)) + b"\0"
+    blob += struct.pack(f"<{DICT_MAX}H", *offs) + strings
+    return bytes(blob.ljust((len(blob) + 3) & ~3, b"\0"))
+
+
+def build_dict(runs):
+    """Greedy: repeatedly take the substring that saves most, replacing it by a separator."""
+    runs, words = collections.Counter(runs), []
+    while len(words) < DICT_MAX:
+        count = collections.Counter()
+        for run, n in runs.items():
+            for i in range(len(run)):
+                for k in range(2, min(14, len(run) - i) + 1):
+                    count[run[i:i + k]] += n
+        word, save = max(((w, (n - 1) * (len(w) - 1) - 2) for w, n in count.items()), key=lambda t: (t[1], t[0]))
+        if save < 1:
+            break
+        words.append(word)
+        split = collections.Counter()
+        for run, n in runs.items():
+            for part in run.split(word):
+                if len(part) > 1:
+                    split[part] += n
+        runs = split
+    return words
+
+
+def script_entries():
+    for path in sorted((ROOT / "script").glob("*.json")):
+        yield from json.loads(path.read_text(encoding="utf-8"))
+
+
+if __name__ == "__main__":
+    if sys.argv[1:] == ["dict"]:
+        words = build_dict(r for e in script_entries() if e["en"] and e["status"] != "data"
+                           for r in TOKEN_RE.split(e["en"]) if r)
+        DICT.write_text("".join(json.dumps(w, ensure_ascii=False) + "\n" for w in words), encoding="utf-8",
+                        newline="\n")
+        print(len(words), "entries")
+    else:
+        assert encode("Hi{nl}", False) == b"\x17Hi\x0d"
+        assert encode("{prince}{macro:00}♥", False) == b"\x17\x15\x1f\x00\x80"
+        assert width("il") < width("WM") and len(glyphs()) == GLYPHS
+        for bad in ("{half}a", "日", "[7E]", "{int}"):
+            try:
+                encode(bad)
+            except ValueError:
+                continue
+            raise AssertionError(bad)
+        assert build_dict(["the cat", "the dog", "the owl"])[0] == "the "
+        print("en selftest ok: average advance %.1f px" % (width("the quick brown fox jumps over the lazy dog") / 43))

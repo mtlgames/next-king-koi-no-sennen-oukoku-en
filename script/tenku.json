@@ -184,7 +184,8 @@
   ],
   "jp": "Ｑき{delay:00}Ｒき{delay:00}Ｓき{delay:00}Ｒき{delay:00}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "TENKU_000184",
@@ -204,7 +205,8 @@
   ],
   "jp": "{c0b}き{choice}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "TENKU_0001B8",
@@ -224,7 +226,8 @@
   ],
   "jp": "＝き{full}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "TENKU_0001D8",
@@ -243,7 +246,8 @@
   ],
   "jp": "”き{suppress}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "TENKU_0001E4",
@@ -262,7 +266,8 @@
   ],
   "jp": "{c1d}き{suppress}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "TENKU_0001F0",
@@ -281,7 +286,8 @@
   ],
   "jp": "{c18}き{suppress}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "TENKU_000208",
@@ -301,7 +307,8 @@
   ],
   "jp": "＄き{suppress}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "TENKU_00022C",
@@ -320,7 +327,8 @@
   ],
   "jp": "－き２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "TENKU_00023C",
@@ -339,7 +347,8 @@
   ],
   "jp": "０き２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "TENKU_00024C",
@@ -358,7 +367,8 @@
   ],
   "jp": "３き２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "TENKU_00025C",
@@ -377,7 +387,8 @@
   ],
   "jp": "６き２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "TENKU_00026C",
@@ -416,7 +427,8 @@
   ],
   "jp": "{c1a}き２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "TENKU_00028C",
@@ -435,7 +447,8 @@
   ],
   "jp": "{prince}き２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "TENKU_00029C",
@@ -475,7 +488,8 @@
   ],
   "jp": "Ｍき{choice}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "TENKU_0002C4",

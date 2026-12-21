@@ -578,7 +578,8 @@
   ],
   "jp": "５：{full}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "NIGYO_000614",
@@ -891,7 +892,8 @@
   ],
   "jp": "{c1a}：{hira}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "NIGYO_0009D0",
@@ -911,7 +913,8 @@
   ],
   "jp": "Ｃ：{hira}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "NIGYO_000A1C",
@@ -931,7 +934,8 @@
   ],
   "jp": "Ｗ：{choice}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "NIGYO_000A38",
@@ -957,7 +961,8 @@
   ],
   "jp": "Ｏ：{half}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "NIGYO_000A44",
@@ -983,7 +988,8 @@
   ],
   "jp": "Ｑ：{suppress}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "NIGYO_000A5C",
@@ -1730,7 +1736,8 @@
   ],
   "jp": "＆％{half}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "NIGYO_00101C",

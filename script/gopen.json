@@ -17,7 +17,8 @@
   ],
   "jp": "王子たちよ{half}、{full}おまえたちの中から{nl}次の王を{half} 選{full}ぶ時が来た{half}!",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_00002C",
@@ -37,7 +38,8 @@
   ],
   "jp": "その前に{half} {kata}{full}ワシ{hira}の経験から{nl}ひとつ忠告しておこう",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_000050",
@@ -57,7 +59,8 @@
   ],
   "jp": "「王様に{half} {full}なったって{half}、{nl}{full}　女に{half} {full}もてなきゃ{nl}　{kata}ゼンゼン{half} 意味{hira}{full}がないぞよ{half}!{full}」",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_000088",
@@ -77,7 +80,8 @@
   ],
   "jp": "そこでじゃ{half}! 王様選挙{full}の{nl}投票者は{half}、{kata}{full}ワシ{hira}の趣味で{nl}全員{half} 若{full}い女の子にしてみたぞよ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_0000C8",
@@ -97,7 +101,8 @@
   ],
   "jp": "いかに{half} 男{full}の強さと優しさを{nl}{kata}アピール{hira}するかが{half} {kata}{full}ポイント{hira}じゃ{half}!{nl}{full}せいぜい男を{half} 磨{full}くがよい",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_000108",
@@ -117,7 +122,8 @@
   ],
   "jp": "では{half}、{kata}{full}ゲームスタート{hira}じゃ{half}!",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_0001EC",
@@ -137,7 +143,8 @@
   ],
   "jp": "{c17}　{cy:00}{c18}　{cy:00}{c19}　Ｆ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "GOPEN_0001FC",
@@ -199,7 +206,8 @@
   ],
   "jp": "王子たちよ{half}、元気{full}であったかな{half}?{nl}今日{full}は{half}、{full}そちたちに{nl}重大な発表が{half} {full}あるぞよ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_000258",
@@ -219,7 +227,8 @@
   ],
   "jp": "実は{half}、次{full}の王様が決まった後に{nl}そちたちの妃も{half} {full}この際じゃ{half}、{nl}決{full}めてしまうことに{half} {full}した",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_000294",
@@ -239,7 +248,8 @@
   ],
   "jp": "考えてみれば{half}、{full}この{kata}ワシ{hira}でも務まる{nl}王様など{half}、誰{full}がなっても{half} 同{full}じじゃ{nl}生涯の伴侶こそが{half} 大切{full}ぞよ{half}!",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_0002DC",
@@ -259,7 +269,8 @@
   ],
   "jp": "想像してみい{half}?{nl}王様{full}に選ばれたは{half}、{full}いいが{nl}{kata}プロポーズ{hira}に失敗する{half} 自分{full}の姿を",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_000314",
@@ -279,7 +290,8 @@
   ],
   "jp": "こりゃ{half}、{full}す{kata}ン{hira}ごく{kata}カッコ{hira}わりぃぞよ{half}!!{nl}{full}そんな{kata}ミジメ{hira}なことに{half} {full}ならぬよう{nl}残り半年{half}、{kata}{full}バリバリ全開{hira}じゃ{half}!!",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_000360",
@@ -299,7 +311,8 @@
   ],
   "jp": "今日は{half}、{full}おまえたちにひとつ{nl}問いたいことが{half} {full}あるぞよ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_000384",
@@ -319,7 +332,8 @@
   ],
   "jp": "これから言う{half} 二{full}つの幸福のうち{half}、{nl}{full}どちらが{half} 重要{full}か{half}、難{full}しいか{half}、{nl}誇{full}れるか{half}、考{full}えてみるがよい",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_0003C8",
@@ -339,7 +353,8 @@
   ],
   "jp": "ひとつは{half}、王様{full}になって{nl}国中の民を{half} 公平{full}に愛し{half}、{nl}彼{full}らに平等の幸福を{half} 与{full}えること",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_000408",
@@ -359,7 +374,8 @@
   ],
   "jp": "もうひとつは{half}、{full}ただひとりの女性を{nl}生涯に渡り深く愛し{half}、彼女{full}にとって{nl}世界一の幸福を{half} 与{full}えること",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_000450",
@@ -379,7 +395,8 @@
   ],
   "jp": "どうじゃな{half}? 選挙{full}までには{half}、{nl}{full}まだ時間はあるゆえ{half}、{full}ゆっくりと{nl}自分なりの答を{half} 捜{full}すがよかろうぞ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_000490",
@@ -399,7 +416,8 @@
   ],
   "jp": "今日{half}、{full}おまえたちを{half} 集{full}めたのは{half}、{nl}『男子{full}たる者{half}、{full}かくあるべき{half}!』{nl}{full}という話を{half} 聞{full}かせるためだぞよ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_0004D8",
@@ -419,7 +437,8 @@
   ],
   "jp": "わしの十代前の王{half}、{full}つまりおまえたちの{nl}ひーひーひーひーひーひーひーひー{nl}爺さんの{half} 話{full}じゃ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_000510",
@@ -439,7 +458,8 @@
   ],
   "jp": "当時{half}、地底{full}の闇から{half} {full}この国をねらう{nl}四匹の魔物が{half} {full}おったそうじゃ{nl}そこで…",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_000548",
@@ -459,7 +479,8 @@
   ],
   "jp": "ひーひーひーひーひーひーひーひー{nl}爺さんは{half}、{full}その魔物たちを{nl}退治にでかけた{half}、{full}そして…",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_000580",
@@ -479,7 +500,8 @@
   ],
   "jp": "ひーひーひーひーひーひーひーひー{nl}爺さんは{half}、見事{full}に三匹の魔物を{nl}封じたそうな{half}、{full}だがしかし…",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_0005BC",
@@ -499,7 +521,8 @@
   ],
   "jp": "ひーひーひーひーひー…{nl}{half}({full}ちょっと{half}、{full}しつこかったかな{half}?)",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_0005E0",
@@ -519,7 +542,8 @@
   ],
   "jp": "ひー爺さんは{half}、残{full}りの一匹だけは{nl}逃してやったのじゃ{half}!{nl}{full}その理由が{half} {full}わかるかな{half}?",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_000618",
@@ -539,7 +563,8 @@
   ],
   "jp": "残りの一匹は{half}、{kata}{full}メス{hira}だったのじゃ{nl}それもとびきりの{half} {kata}{full}カワイコ{hira}ちゃん{half}!",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_000648",
@@ -559,7 +584,8 @@
   ],
   "jp": "で{half}、{kata}{full}ボイン{half}!",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_000654",
@@ -579,7 +605,8 @@
   ],
   "jp": "わかるな{half}、王子{full}たちよ{nl}『男子たる者{half}、{full}かくあるべき{half}!』{nl}女性{full}には{half}、{full}いつも優しくだぞよ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_000690",
@@ -599,7 +626,8 @@
   ],
   "jp": "王子たちよ{half}! {full}たいへんなことになった{half}!{nl}{kata}{full}マジョラム殿{hira}から{half} 連絡{full}があってな{half}、{nl}{kata}{full}チャービル{hira}が{half} 復活{full}したとのこと…",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_0006E0",
@@ -619,7 +647,8 @@
   ],
   "jp": "何者かの手で{half} 館{full}の地下にあった{nl}{kata}チャービル{hira}の首の入った{half} 壷{full}の封印が{nl}破られていた{half} {full}そうなのじゃ{half}!",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_000728",
@@ -639,7 +668,8 @@
   ],
   "jp": "わしは心底{half}、恐{full}ろしい…",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_00073C",
@@ -659,7 +689,8 @@
   ],
   "jp": "生身の身体であった{half} 時{full}でさえ{half}、{nl}{kata}{full}ヤツ{hira}の魔力と{half} 性格{full}の悪さは{half}、{nl}{kata}{full}マジョラム殿{hira}を{half} {full}しのぐほど…",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_000784",
@@ -679,7 +710,8 @@
   ],
   "jp": "そやつが死して{half} 悪霊{full}になったのじゃ{half}!{nl}{full}このままでは{half}、{full}その恨みの{kata}パワー{hira}は{half}、{nl}無限{full}に{half} 増殖{full}するばかり{half}!",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_0007CC",
@@ -699,7 +731,8 @@
   ],
   "jp": "王子たちよ{half}、{kata}{full}ヤツ{hira}が力を取り戻す前に{nl}捜し出し{half}、{full}そして討て{half}!{nl}国{full}の災いの元を{half} 断{full}ち切ってみせい{half}!",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  },
  {
   "id": "GOPEN_000818",
@@ -719,6 +752,7 @@
   ],
   "jp": "それが{half} 王{full}を目指す者の使命ぞよ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "GOPEN.BIN is never loaded"
  }
 ]

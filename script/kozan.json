@@ -854,7 +854,8 @@
   ],
   "jp": "丈{c10:00}蝉{color:00}台{color:00}剃{c10:00}台{color:00}蝉{color:00}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "KOZAN_000B7C",
@@ -873,7 +874,8 @@
   ],
   "jp": "倶　",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table"
  },
  {
   "id": "KOZAN_000D34",
@@ -899,7 +901,8 @@
   ],
   "jp": "Ｄぽ{color:80}Ｐぽ{color:80}ぼぽ{color:80}笥{color:80}ずぽ{color:80}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "loaded as numbers"
  },
  {
   "id": "KOZAN_000D3C",
@@ -925,7 +928,8 @@
   ],
   "jp": "ぼぽ{color:80}笥{color:80}ずぽ{color:80}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "loaded as numbers"
  },
  {
   "id": "KOZAN_000D40",
@@ -951,7 +955,8 @@
   ],
   "jp": "笥{color:80}ずぽ{color:80}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "loaded as numbers"
  },
  {
   "id": "KOZAN_000D6C",
@@ -977,7 +982,8 @@
   ],
   "jp": "８[7B]{color:80}Ｔ[7B]{color:80}[7C][7B]{color:80}悳{color:80}{delay:7B}{color:80}，[7B]{color:80}謎",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "loaded as numbers"
  },
  {
   "id": "KOZAN_000D74",
@@ -1003,7 +1009,8 @@
   ],
   "jp": "[7C][7B]{color:80}悳{color:80}{delay:7B}{color:80}，[7B]{color:80}謎",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "loaded as numbers"
  },
  {
   "id": "KOZAN_000D78",
@@ -1029,7 +1036,8 @@
   ],
   "jp": "悳{color:80}{delay:7B}{color:80}，[7B]{color:80}謎",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "loaded as numbers"
  },
  {
   "id": "KOZAN_000D84",
@@ -1055,7 +1063,8 @@
   ],
   "jp": "謎",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "loaded as numbers"
  },
  {
   "id": "KOZAN_000DD4",
@@ -1081,7 +1090,8 @@
   ],
   "jp": "ぁ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "number"
  },
  {
   "id": "KOZAN_000E00",

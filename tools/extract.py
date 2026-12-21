@@ -481,6 +481,14 @@ def extract_target(stem: str, rel_path: str, ram_base: int, data_ranges, code_ra
                 "notes": note,
             }
 
+    nontext = {}
+    for line in (SCRIPT_DIR / "nontext.txt").read_text(encoding="utf-8").splitlines():
+        if line and not line.startswith("#"):
+            sid, why, _ = line.split("\t", 2)
+            nontext[sid] = why
+    for e in entries_by_off.values():
+        if e["id"] in nontext:
+            e["status"], e["notes"] = "data", nontext[e["id"]]
     return [entries_by_off[k] for k in sorted(entries_by_off)]
 
 

@@ -78,7 +78,8 @@
   ],
   "jp": "{kata}ケ{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "MAJOR_000074",
@@ -4208,7 +4209,8 @@
   ],
   "jp": "掘{cx:00}Ｔけ{cx:00}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "MAJOR_00230C",
@@ -4227,7 +4229,8 @@
   ],
   "jp": "曄＃",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "MAJOR_00235C",
@@ -4246,7 +4249,8 @@
   ],
   "jp": "{c1e}け{delay:00}{macro:B9}{delay:00}　け{delay:00}{macro:B9}{delay:00}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "MAJOR_002370",
@@ -4265,7 +4269,8 @@
   ],
   "jp": "そ＠げ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "MAJOR_0023B0",
@@ -4284,7 +4289,8 @@
   ],
   "jp": "！け{c14}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "MAJOR_0023CC",
@@ -4303,7 +4309,8 @@
   ],
   "jp": "ろ＠２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "MAJOR_002418",
@@ -4322,7 +4329,8 @@
   ],
   "jp": "Ｑけ{cx:00}Ｐけ{choice}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: animation"
  },
  {
   "id": "MAJOR_00245C",

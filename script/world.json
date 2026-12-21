@@ -16,7 +16,8 @@
   ],
   "jp": "{wait}＄{cy:00}{page}＄{cy:00}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table"
  },
  {
   "id": "WORLD_000024",
@@ -35,7 +36,8 @@
   ],
   "jp": "{full}＄{cy:00}{choice}＄{cy:00}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table"
  },
  {
   "id": "WORLD_000044",

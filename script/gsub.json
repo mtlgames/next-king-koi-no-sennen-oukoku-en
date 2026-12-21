@@ -180,7 +180,8 @@
   ],
   "jp": "は゜ーとな異常！！{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "GSUB_0000C8",
@@ -416,7 +417,8 @@
   ],
   "jp": "＊＊＊＊＊＊　ＷＡＲＮ　＊＊＊＊＊＊＊{page}ＴぶごがべぱぶごＴがでげどづＣずどぜぐご[82][C5]選択[82][B7][82][E9][82][B1][82][C6][82][AA][82][C5][82][AB][82][DC][82][B9][82][F1][82][C5][82][B5][82][BD]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "GSUB_000290",
@@ -972,7 +974,8 @@
   ],
   "jp": "{page}女[82][CC]子（％げ）　がぐぼぜどで（％げ）",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "GSUB_00070C",

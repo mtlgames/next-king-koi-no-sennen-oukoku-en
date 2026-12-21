@@ -23,7 +23,8 @@
   ],
   "jp": "ＷＡＲＮ：転送領域[82][AA]ハミ出[82][C4][82][A2][82][DC][82][B7]．Ｘ（％げ）＜＝（％げ）{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0010F0",
@@ -49,7 +50,8 @@
   ],
   "jp": "ＷＡＲＮ：転送領域[82][AA]ハミ出[82][C4][82][A2][82][DC][82][B7]．Ｙ（％げ）＜＝（％げ）{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_001168",
@@ -90,7 +92,8 @@
   ],
   "jp": "選択位置[82][F0]登録[82][C5][82][AB][82][DC][82][B9][82][F1][82][C5][82][B5][82][BD][81][42]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0011A0",
@@ -110,7 +113,8 @@
   ],
   "jp": "ぐずどどべご：選択番号[82][AA]大[82][AB][82][B7][82][AC][82][DC][82][B7]＜％げ，％げ＞{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_001220",
@@ -130,7 +134,8 @@
   ],
   "jp": "[7F][7E]ぴぞ［Ｇ０{c18}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "SLPS_001260",
@@ -234,7 +239,8 @@
   ],
   "jp": "ＳべＶがぎＯばごでＨごがげ失敗！{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_001624",
@@ -254,7 +260,8 @@
   ],
   "jp": "ＳべＶがぎＴぶがでべＢどげぽ失敗！{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_00163C",
@@ -2478,7 +2485,8 @@
   ],
   "jp": "現在[81][41]’ＣＥＬＬ＿Ａ’[82][CD][81][41]使用[82][C5][82][AB][82][DC][82][B9][82][F1][81][42]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_002480",
@@ -2498,7 +2506,8 @@
   ],
   "jp": "現在[81][41]’ＣＥＬＬ＿Ｂ’[82][CD][81][41]使用[82][C5][82][AB][82][DC][82][B9][82][F1][81][42]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0024A4",
@@ -2518,7 +2527,8 @@
   ],
   "jp": "現在[81][41]’ＣＥＬＬ＿Ｃ’[82][CD][81][41]使用[82][C5][82][AB][82][DC][82][B9][82][F1][81][42]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0024C8",
@@ -2538,7 +2548,8 @@
   ],
   "jp": "現在[81][41]’ＣＥＬＬ＿Ｄ’[82][CD][81][41]使用[82][C5][82][AB][82][DC][82][B9][82][F1][81][42]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0024EC",
@@ -2558,7 +2569,8 @@
   ],
   "jp": "ビジュアルシ[81][5B]ケンスデ[81][5B]タ[82][C9]何等[82][A9][82][CC]異常[82][AA][82][A0][82][E8][82][DC][82][B7][81][42]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_002524",
@@ -2578,7 +2590,8 @@
   ],
   "jp": "シ[81][5B]ケンスデ[81][5B]タ[82][F0]確認[82][B5][82][C4][82][AD][82][BE][82][B3][82][A2][81][42]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0025DC",
@@ -2659,7 +2672,8 @@
   ],
   "jp": "{a0}{hira}Ｐ{kata}{hira}[7F][7F][7F]",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "SLPS_003B50",
@@ -2678,7 +2692,8 @@
   ],
   "jp": "{hira}Ｎ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table"
  },
  {
   "id": "SLPS_0041F4",
@@ -2697,7 +2712,8 @@
   ],
   "jp": "{hira}８{hira}{hira}Ｙ{hira}{hira}７{hira}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table"
  },
  {
   "id": "SLPS_004720",
@@ -2721,7 +2737,8 @@
   ],
   "jp": "{hsp}{hira}た{kata}{hira}[7F][7F][7F]",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table"
  },
  {
   "id": "SLPS_005124",
@@ -2740,7 +2757,8 @@
   ],
   "jp": "{kata}ア{hira}{kata}、{hira}{hira}Ｍ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table"
  },
  {
   "id": "SLPS_00581C",
@@ -2759,7 +2777,8 @@
   ],
   "jp": "{hira}[7B]{hira}{hira}ぽ{hira}{hira}{ellip}{hira}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table"
  },
  {
   "id": "SLPS_005830",
@@ -2778,7 +2797,8 @@
   ],
   "jp": "Ｐ{hira}み",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table"
  },
  {
   "id": "SLPS_005E60",
@@ -2797,7 +2817,8 @@
   ],
   "jp": "{hira}Ｌ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table"
  },
  {
   "id": "SLPS_005E8C",
@@ -2816,7 +2837,8 @@
   ],
   "jp": "　{hira}　{hira}{hira}[7F][7F][7F]",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table"
  },
  {
   "id": "SLPS_0063F8",
@@ -2835,7 +2857,8 @@
   ],
   "jp": "{hira}％",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table"
  },
  {
   "id": "SLPS_006410",
@@ -2854,7 +2877,8 @@
   ],
   "jp": "０{hira}ー{hira}{hira}[7F][7F][7F]",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table"
  },
  {
   "id": "SLPS_006960",
@@ -2873,7 +2897,8 @@
   ],
   "jp": "{hira}．{hira}{hira}－{hira}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table"
  },
  {
   "id": "SLPS_006978",
@@ -2892,7 +2917,8 @@
   ],
   "jp": "　{kata}　{suppress}{hira}[7F][7F][7F]",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "SLPS_006F00",
@@ -2911,7 +2937,8 @@
   ],
   "jp": "{hira}Ｐ",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table"
  },
  {
   "id": "SLPS_006F14",
@@ -3558,7 +3585,8 @@
   ],
   "jp": "{c0b}（{wait}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "SLPS_007128",
@@ -3582,7 +3610,8 @@
   ],
   "jp": "{c16:28}{cy:00}{c17}（{cy:00}{c18}（{cy:00}{c19}（{cy:00}{c1a}（{cy:00}{c1b}（{cy:00}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "SLPS_007144",
@@ -3606,7 +3635,8 @@
   ],
   "jp": "{c1d}（{wait}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "SLPS_007158",
@@ -3626,7 +3656,8 @@
   ],
   "jp": "城下町[81][69]春[81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_00716C",
@@ -3646,7 +3677,8 @@
   ],
   "jp": "城下町[81][69]春[81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007180",
@@ -3665,7 +3697,8 @@
   ],
   "jp": "{c0b}）{wait}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "SLPS_0071B8",
@@ -3689,7 +3722,8 @@
   ],
   "jp": "{c16:29}{cy:00}{c17}）{cy:00}{c18}）{cy:00}{c19}）{cy:00}{c1a}）{cy:00}{c1b}）{cy:00}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "SLPS_0071D4",
@@ -3713,7 +3747,8 @@
   ],
   "jp": "{c1d}）{wait}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "SLPS_0071E8",
@@ -3733,7 +3768,8 @@
   ],
   "jp": "城下町[81][69]夏[81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0071FC",
@@ -3753,7 +3789,8 @@
   ],
   "jp": "城下町[81][69]夏[81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007210",
@@ -3772,7 +3809,8 @@
   ],
   "jp": "{c0b}＊{wait}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "SLPS_007248",
@@ -3796,7 +3834,8 @@
   ],
   "jp": "{c16:2A}{cy:00}{c17}＊{cy:00}{c18}＊{cy:00}{c19}＊{cy:00}{c1a}＊{cy:00}{c1b}＊{cy:00}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "SLPS_007264",
@@ -3820,7 +3859,8 @@
   ],
   "jp": "{c1d}＊{wait}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "SLPS_007278",
@@ -3840,7 +3880,8 @@
   ],
   "jp": "城下町[81][69]秋[81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_00728C",
@@ -3860,7 +3901,8 @@
   ],
   "jp": "城下町[81][69]秋[81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0072A0",
@@ -3879,7 +3921,8 @@
   ],
   "jp": "{c0b}＋{wait}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "SLPS_0072D8",
@@ -3903,7 +3946,8 @@
   ],
   "jp": "{c16:2B}{cy:00}{c17}＋{cy:00}{c18}＋{cy:00}{c19}＋{cy:00}{c1a}＋{cy:00}{c1b}＋{cy:00}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "SLPS_0072F4",
@@ -3927,7 +3971,8 @@
   ],
   "jp": "{c1d}＋{wait}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "SLPS_007308",
@@ -3947,7 +3992,8 @@
   ],
   "jp": "城下町[81][69]冬[81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_00731C",
@@ -3967,7 +4013,8 @@
   ],
   "jp": "城下町[81][69]冬[81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007330",
@@ -3987,7 +4034,8 @@
   ],
   "jp": "妖精[82][CC]森[81][69]春[81][45]メインブロック[81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007358",
@@ -4007,7 +4055,8 @@
   ],
   "jp": "妖精[82][CC]森[81][69]春[81][45]ドラゴン部屋[81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_00737C",
@@ -4027,7 +4076,8 @@
   ],
   "jp": "妖精[82][CC]森[81][69]春[81][45]メインブロック[81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0073A4",
@@ -4047,7 +4097,8 @@
   ],
   "jp": "妖精[82][CC]森[81][69]春[81][45]ドラゴン部屋[81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0073C8",
@@ -4067,7 +4118,8 @@
   ],
   "jp": "妖精[82][CC]森[81][69]夏[81][45]メインブロック[81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0073F0",
@@ -4087,7 +4139,8 @@
   ],
   "jp": "妖精[82][CC]森[81][69]夏[81][45]ドラゴン部屋[81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007414",
@@ -4107,7 +4160,8 @@
   ],
   "jp": "妖精[82][CC]森[81][69]夏[81][45]メインブロック[81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_00743C",
@@ -4127,7 +4181,8 @@
   ],
   "jp": "妖精[82][CC]森[81][69]夏[81][45]ドラゴン部屋[81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007460",
@@ -4147,7 +4202,8 @@
   ],
   "jp": "妖精[82][CC]森[81][69]秋[81][45]メインブロック[81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007488",
@@ -4167,7 +4223,8 @@
   ],
   "jp": "妖精[82][CC]森[81][69]秋[81][45]ドラゴン部屋[81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0074AC",
@@ -4187,7 +4244,8 @@
   ],
   "jp": "妖精[82][CC]森[81][69]秋[81][45]メインブロック[81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0074D4",
@@ -4207,7 +4265,8 @@
   ],
   "jp": "妖精[82][CC]森[81][69]秋[81][45]ドラゴン部屋[81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0074F8",
@@ -4227,7 +4286,8 @@
   ],
   "jp": "妖精[82][CC]森[81][69]冬[81][45]メインブロック[81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007520",
@@ -4247,7 +4307,8 @@
   ],
   "jp": "妖精[82][CC]森[81][69]冬[81][45]ドラゴン部屋[81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007544",
@@ -4267,7 +4328,8 @@
   ],
   "jp": "妖精[82][CC]森[81][69]冬[81][45]メインブロック[81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_00756C",
@@ -4287,7 +4349,8 @@
   ],
   "jp": "妖精[82][CC]森[81][69]冬[81][45]ドラゴン部屋[81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007590",
@@ -4307,7 +4370,8 @@
   ],
   "jp": "天空[82][CC]塔[81][69][82][50][82][65][81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0075A8",
@@ -4327,7 +4391,8 @@
   ],
   "jp": "天空[82][CC]塔[81][69][82][51][82][65][81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0075C0",
@@ -4347,7 +4412,8 @@
   ],
   "jp": "天空[82][CC]塔[81][69][82][52][82][65][81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0075D8",
@@ -4367,7 +4433,8 @@
   ],
   "jp": "天空[82][CC]塔[81][69][82][53][82][65][81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0075F0",
@@ -4387,7 +4454,8 @@
   ],
   "jp": "天空[82][CC]塔[81][69][82][54][82][65][81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007608",
@@ -4407,7 +4475,8 @@
   ],
   "jp": "天空[82][CC]塔[81][69][82][55][82][65][81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007620",
@@ -4427,7 +4496,8 @@
   ],
   "jp": "天空[82][CC]塔[81][69][82][56][82][65][81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007638",
@@ -4447,7 +4517,8 @@
   ],
   "jp": "天空[82][CC]塔[81][69][82][57][82][65][81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007650",
@@ -4467,7 +4538,8 @@
   ],
   "jp": "天空[82][CC]塔[81][69][82][50][82][65][81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007668",
@@ -4487,7 +4559,8 @@
   ],
   "jp": "天空[82][CC]塔[81][69][82][51][82][65][81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007680",
@@ -4507,7 +4580,8 @@
   ],
   "jp": "天空[82][CC]塔[81][69][82][52][82][65][81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007698",
@@ -4527,7 +4601,8 @@
   ],
   "jp": "天空[82][CC]塔[81][69][82][53][82][65][81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0076B0",
@@ -4547,7 +4622,8 @@
   ],
   "jp": "天空[82][CC]塔[81][69][82][54][82][65][81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0076C8",
@@ -4567,7 +4643,8 @@
   ],
   "jp": "天空[82][CC]塔[81][69][82][55][82][65][81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0076E0",
@@ -4587,7 +4664,8 @@
   ],
   "jp": "天空[82][CC]塔[81][69][82][56][82][65][81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0076F8",
@@ -4607,7 +4685,8 @@
   ],
   "jp": "天空[82][CC]塔[81][69][82][57][82][65][81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007774",
@@ -4627,7 +4706,8 @@
   ],
   "jp": "サボリ[81][5B]鉱山[81][69]地上[81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007790",
@@ -4647,7 +4727,8 @@
   ],
   "jp": "サボリ[81][5B]鉱山[81][69]地下[81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0077AC",
@@ -4667,7 +4748,8 @@
   ],
   "jp": "サボリ[81][5B]鉱山[81][69]ボス[81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0077C8",
@@ -4687,7 +4769,8 @@
   ],
   "jp": "サボリ[81][5B]鉱山[81][69]地上[81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0077E4",
@@ -4707,7 +4790,8 @@
   ],
   "jp": "サボリ[81][5B]鉱山[81][69]地下[81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007800",
@@ -4727,7 +4811,8 @@
   ],
   "jp": "サボリ[81][5B]鉱山[81][69]ボス[81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_00781C",
@@ -4768,7 +4853,8 @@
   ],
   "jp": "マジョラム[82][CC]館[81][69][82][50][82][65][81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007860",
@@ -4788,7 +4874,8 @@
   ],
   "jp": "マジョラム[82][CC]館[81][69][82][51][82][65][81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007880",
@@ -4808,7 +4895,8 @@
   ],
   "jp": "マジョラム[82][CC]館[81][69]地下[81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0078A0",
@@ -4828,7 +4916,8 @@
   ],
   "jp": "マジョラム[82][CC]館[81][69][82][50][82][65][81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0078C0",
@@ -4848,7 +4937,8 @@
   ],
   "jp": "マジョラム[82][CC]館[81][69][82][51][82][65][81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0078E0",
@@ -4868,7 +4958,8 @@
   ],
   "jp": "マジョラム[82][CC]館[81][69]地下[81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007954",
@@ -4888,7 +4979,8 @@
   ],
   "jp": "アニス上水開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007968",
@@ -4908,7 +5000,8 @@
   ],
   "jp": "アニス上水開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_00797C",
@@ -4949,7 +5042,8 @@
   ],
   "jp": "灼熱[82][CC][82][D9][82][B1][82][E7][81][69]地下[82][50][82][65][81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0079C0",
@@ -4969,7 +5063,8 @@
   ],
   "jp": "灼熱[82][CC][82][D9][82][B1][82][E7][81][69]地下[82][51][82][65][81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_0079E0",
@@ -4989,7 +5084,8 @@
   ],
   "jp": "灼熱[82][CC][82][D9][82][B1][82][E7][81][69]地下[82][50][82][65][81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007A00",
@@ -5009,7 +5105,8 @@
   ],
   "jp": "灼熱[82][CC][82][D9][82][B1][82][E7][81][69]地下[82][51][82][65][81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007A2C",
@@ -5029,7 +5126,8 @@
   ],
   "jp": "人魚[82][CC]島[81][69]海岸[81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007A44",
@@ -5049,7 +5147,8 @@
   ],
   "jp": "人魚[82][CC]島[81][69]エリア[82][50][81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007A60",
@@ -5069,7 +5168,8 @@
   ],
   "jp": "人魚[82][CC]島[81][69]エリア[82][51][81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007A7C",
@@ -5089,7 +5189,8 @@
   ],
   "jp": "人魚[82][CC]島[81][69]海岸[81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007A94",
@@ -5109,7 +5210,8 @@
   ],
   "jp": "人魚[82][CC]島[81][69]エリア[82][50][81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007AB0",
@@ -5129,7 +5231,8 @@
   ],
   "jp": "人魚[82][CC]島[81][69]エリア[82][51][81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007AD4",
@@ -5149,7 +5252,8 @@
   ],
   "jp": "ステビア[82][CC]墓[81][69][82][50][82][65][81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007AF0",
@@ -5169,7 +5273,8 @@
   ],
   "jp": "ステビア[82][CC]墓[81][69][82][61][82][50][82][65][81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007B10",
@@ -5189,7 +5294,8 @@
   ],
   "jp": "ステビア[82][CC]墓[81][69][82][61][82][51][82][65][81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007B30",
@@ -5209,7 +5315,8 @@
   ],
   "jp": "ステビア[82][CC]墓[81][69]女王[82][CC]間[81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007B50",
@@ -5229,7 +5336,8 @@
   ],
   "jp": "ステビア[82][CC]墓[81][69][82][50][82][65][81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007B6C",
@@ -5249,7 +5357,8 @@
   ],
   "jp": "ステビア[82][CC]墓[81][69][82][61][82][50][82][65][81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007B8C",
@@ -5269,7 +5378,8 @@
   ],
   "jp": "ステビア[82][CC]墓[81][69][82][61][82][51][82][65][81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007BAC",
@@ -5289,7 +5399,8 @@
   ],
   "jp": "ステビア[82][CC]墓[81][69]女王[82][CC]間[81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007BCC",
@@ -5309,7 +5420,8 @@
   ],
   "jp": "呪[82][A2][82][CC]大聖堂[81][69][82][50][82][65][81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007BE8",
@@ -5329,7 +5441,8 @@
   ],
   "jp": "呪[82][A2][82][CC]大聖堂[81][69][82][51][82][65][81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007C04",
@@ -5349,7 +5462,8 @@
   ],
   "jp": "呪[82][A2][82][CC]大聖堂[81][69]地下[81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007C20",
@@ -5369,7 +5483,8 @@
   ],
   "jp": "呪[82][A2][82][CC]大聖堂[81][69][82][50][82][65][81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007C3C",
@@ -5389,7 +5504,8 @@
   ],
   "jp": "呪[82][A2][82][CC]大聖堂[81][69][82][51][82][65][81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007C58",
@@ -5409,7 +5525,8 @@
   ],
   "jp": "呪[82][A2][82][CC]大聖堂[81][69]地下[81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007C74",
@@ -5429,7 +5546,8 @@
   ],
   "jp": "海賊船[81][69]港[81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007C88",
@@ -5449,7 +5567,8 @@
   ],
   "jp": "海賊船[81][69][82][50][82][65][81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007CA0",
@@ -5469,7 +5588,8 @@
   ],
   "jp": "海賊船[81][69][82][51][82][65][81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007CB8",
@@ -5489,7 +5609,8 @@
   ],
   "jp": "海賊船[81][69]甲板[81][6A]開始[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007CD0",
@@ -5509,7 +5630,8 @@
   ],
   "jp": "海賊船[81][69]港[81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007CE4",
@@ -5529,7 +5651,8 @@
   ],
   "jp": "海賊船[81][69][82][50][82][65][81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007CFC",
@@ -5549,7 +5672,8 @@
   ],
   "jp": "海賊船[81][69][82][51][82][65][81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007D14",
@@ -5569,7 +5693,8 @@
   ],
   "jp": "海賊船[81][69]甲板[81][6A]開放[81][49]{page}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "debug log, off in retail (0x80095898)"
  },
  {
   "id": "SLPS_007D58",
@@ -6530,7 +6655,8 @@
   ],
   "jp": "{nl}ゆ２",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: halfwords"
  },
  {
   "id": "SLPS_00AB98",
@@ -6556,7 +6682,8 @@
   ],
   "jp": "{nl}り{delay:00}{color:D8}{delay:00}{c0f}り{delay:00}{color:D8}{delay:00}",
   "en": "",
-  "status": "todo"
+  "status": "data",
+  "notes": "table: unused control codes"
  },
  {
   "id": "SLPS_00ABE8",

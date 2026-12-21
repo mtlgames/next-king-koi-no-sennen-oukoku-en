@@ -5,5 +5,4 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| `fonts/helvR12.bdf` | Adobe Helvetica 12 px (75 dpi), X.Org `font-adobe-75dpi` | Adobe/DEC notice, `fonts/helvR12-COPYING.txt`: use, copy, modify, distribute without fee, keep the notice in the documentation | yes; the notice goes into the release README | all English text (`tools/en.py`, `asm/vwf.asm`) | backquote one row lower, glyphs as wide as their advance widened by 1 px, `…` and `♥` drawn for this project |

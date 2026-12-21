@@ -1,0 +1,131 @@
+# group	wrap	line_max	shot	note   (written by tools/debug/boxshots.py; pixel lint: tools/fit.py)
+NAME ENTRY	px	984	docs/boxes/304x16.png	1 rows
+battle/fighter name	px	120	docs/boxes/120x16.png	1 rows
+battle/message	px	240	docs/boxes/240x48.png	3 rows
+battle/shout	px	240	docs/boxes/240x48.png	3 rows
+credits	px	320	docs/boxes/304x16.png	1 rows
+debug	px	216	docs/boxes/216x208.png	13 rows
+dialogue	px	240	docs/boxes/240x48.png	3 rows
+game/calendar	px	240	docs/boxes/240x16.png	1 rows
+game/menu 96x48	px	96	docs/boxes/96x48.png	3 rows
+game/menu 96x64	px	96	docs/boxes/96x64.png	4 rows
+game/menu row	px	72	docs/boxes/72x16.png	1 rows
+game/stat name	px	36	docs/boxes/36x16.png	1 rows
+game/turn	px	150	docs/boxes/152x32.png	2 rows
+game/weekday	px	24	docs/boxes/24x16.png	1 rows
+gmain/town menu	px	84	docs/boxes/84x16.png	1 rows
+gsub/rival list	px	96	docs/boxes/96x32.png	2 rows
+item/description	px	240	docs/boxes/240x16.png	1 rows
+item/kind	px	48	docs/boxes/48x16.png	1 rows
+item/list row	px	96	docs/boxes/96x16.png	1 rows
+item/trait	px	96	docs/boxes/96x16.png	1 rows
+memory card title	px	252	docs/boxes/252x16.png	1 rows
+name tag	px	80	docs/boxes/80x16.png	1 rows
+name/girl	px	72	docs/boxes/72x16.png	1 rows
+name/item	px	84	docs/boxes/84x16.png	1 rows
+name/macro	px	36	docs/boxes/36x16.png	1 rows
+name/monster	px	96	docs/boxes/96x16.png	1 rows
+name/place	px	96	docs/boxes/96x16.png	1 rows
+name/place on map	px	108	docs/boxes/108x16.png	1 rows
+name/training	px	72	docs/boxes/72x16.png	1 rows
+profile/likes	px	120	docs/boxes/120x16.png	1 rows
+profile/name	px	150	docs/boxes/152x16.png	1 rows
+profile/nickname	px	150	docs/boxes/152x16.png	1 rows
+profile/origin	px	126	docs/boxes/128x16.png	1 rows
+save/file line	px	96	docs/boxes/96x16.png	1 rows
+status/levels	px	144	docs/boxes/144x16.png	1 rows
+status/prince	px	60	docs/boxes/60x16.png	1 rows
+status/rank	px	144	docs/boxes/144x16.png	1 rows
+title/girl heading	px	72	docs/boxes/72x16.png	1 rows
+title/line	px	204	docs/boxes/204x16.png	1 rows
+title/menu	px	312	docs/boxes/304x128.png	8 rows
+title/player prompt	px	180	docs/boxes/180x32.png	2 rows
+title/speech	px	148	docs/boxes/148x32.png	2 rows
+title/voice menu	px	228	docs/boxes/228x144.png	9 rows
+win100x16	px	100	docs/boxes/100x16.png	1 rows
+win100x160	px	100	docs/boxes/100x160.png	10 rows
+win100x32	px	100	docs/boxes/100x32.png	2 rows
+win112x12	px	112	docs/boxes/112x16.png	1 rows
+win112x16	px	112	docs/boxes/112x16.png	1 rows
+win112x32	px	112	docs/boxes/112x32.png	2 rows
+win112x48	px	112	docs/boxes/112x48.png	3 rows
+win120x144	px	120	docs/boxes/120x144.png	9 rows
+win120x64	px	120	docs/boxes/120x64.png	4 rows
+win124x32	px	124	docs/boxes/124x32.png	2 rows
+win124x48	px	124	docs/boxes/124x48.png	3 rows
+win128x24	px	128	docs/boxes/128x16.png	1 rows
+win128x32	px	128	docs/boxes/128x32.png	2 rows
+win128x48	px	128	docs/boxes/128x48.png	3 rows
+win132x48	px	132	docs/boxes/132x48.png	3 rows
+win136x16	px	136	docs/boxes/136x16.png	1 rows
+win136x32	px	136	docs/boxes/136x32.png	2 rows
+win140x16	px	140	docs/boxes/140x16.png	1 rows
+win140x32	px	140	docs/boxes/140x32.png	2 rows
+win140x64	px	140	docs/boxes/140x64.png	4 rows
+win144x64	px	144	docs/boxes/144x64.png	4 rows
+win148x16	px	148	docs/boxes/148x16.png	1 rows
+win148x32	px	148	docs/boxes/148x32.png	2 rows
+win148x34	px	148	docs/boxes/148x32.png	2 rows
+win148x48	px	148	docs/boxes/148x48.png	3 rows
+win160x16	px	160	docs/boxes/160x16.png	1 rows
+win160x48	px	160	docs/boxes/160x48.png	3 rows
+win168x128	px	168	docs/boxes/168x128.png	8 rows
+win168x208	px	168	docs/boxes/168x208.png	13 rows
+win168x48	px	168	docs/boxes/168x48.png	3 rows
+win168x64	px	168	docs/boxes/168x64.png	4 rows
+win16x70	px	16	docs/boxes/16x64.png	4 rows
+win172x16	px	172	docs/boxes/172x16.png	1 rows
+win172x32	px	172	docs/boxes/172x32.png	2 rows
+win172x48	px	172	docs/boxes/172x48.png	3 rows
+win180x32	px	180	docs/boxes/180x32.png	2 rows
+win180x48	px	180	docs/boxes/180x48.png	3 rows
+win184x32	px	184	docs/boxes/184x32.png	2 rows
+win184x48	px	184	docs/boxes/184x48.png	3 rows
+win192x48	px	192	docs/boxes/192x48.png	3 rows
+win196x16	px	196	docs/boxes/196x16.png	1 rows
+win196x32	px	196	docs/boxes/196x32.png	2 rows
+win196x48	px	196	docs/boxes/196x48.png	3 rows
+win208x32	px	208	docs/boxes/208x32.png	2 rows
+win208x48	px	208	docs/boxes/208x48.png	3 rows
+win216x32	px	216	docs/boxes/216x32.png	2 rows
+win216x48	px	216	docs/boxes/216x48.png	3 rows
+win220x32	px	220	docs/boxes/220x32.png	2 rows
+win220x48	px	220	docs/boxes/220x48.png	3 rows
+win232x32	px	232	docs/boxes/232x32.png	2 rows
+win240x208	px	240	docs/boxes/240x208.png	13 rows
+win240x64	px	240	docs/boxes/240x64.png	4 rows
+win240x80	px	240	docs/boxes/240x80.png	5 rows
+win256x48	px	256	docs/boxes/256x48.png	3 rows
+win272x176	px	272	docs/boxes/272x176.png	11 rows
+win280x48	px	280	docs/boxes/280x48.png	3 rows
+win288x16	px	288	docs/boxes/288x16.png	1 rows
+win28x16	px	28	docs/boxes/28x16.png	1 rows
+win304x208	px	304	docs/boxes/304x208.png	13 rows
+win36x64	px	36	docs/boxes/36x64.png	4 rows
+win40x144	px	40	docs/boxes/40x144.png	9 rows
+win40x64	px	40	docs/boxes/40x64.png	4 rows
+win48x32	px	48	docs/boxes/48x32.png	2 rows
+win48x48	px	48	docs/boxes/48x48.png	3 rows
+win52x32	px	52	docs/boxes/52x32.png	2 rows
+win52x80	px	52	docs/boxes/52x80.png	5 rows
+win56x48	px	56	docs/boxes/56x48.png	3 rows
+win56x96	px	56	docs/boxes/56x96.png	6 rows
+win60x48	px	60	docs/boxes/60x48.png	3 rows
+win64x144	px	64	docs/boxes/64x144.png	9 rows
+win64x16	px	64	docs/boxes/64x16.png	1 rows
+win64x32	px	64	docs/boxes/64x32.png	2 rows
+win64x64	px	64	docs/boxes/64x64.png	4 rows
+win72x64	px	72	docs/boxes/72x64.png	4 rows
+win80x32	px	80	docs/boxes/80x32.png	2 rows
+win80x48	px	80	docs/boxes/80x48.png	3 rows
+win80x64	px	80	docs/boxes/80x64.png	4 rows
+win80x80	px	80	docs/boxes/80x80.png	5 rows
+win84x32	px	84	docs/boxes/84x32.png	2 rows
+win84x48	px	84	docs/boxes/84x48.png	3 rows
+win88x32	px	88	docs/boxes/88x32.png	2 rows
+win96x16	px	96	docs/boxes/96x16.png	1 rows
+win96x32	px	96	docs/boxes/96x32.png	2 rows
+win96x64	px	96	docs/boxes/96x64.png	4 rows
+win96x96	px	96	docs/boxes/96x96.png	6 rows
+yaroh/announcer	px	204	docs/boxes/204x48.png	3 rows
+yaroh/score	px	288	docs/boxes/288x16.png	1 rows
