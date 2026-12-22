@@ -1994,7 +1994,7 @@
    }
   ],
   "jp": "お安くないわねぇ{ellip}{wait}",
-  "en": "Well, well, aren't we the ladies' man…{wait}",
+  "en": "Well, well, getting cozy, are we…?{wait}",
   "status": "todo"
  },
  {
@@ -2274,7 +2274,7 @@
    }
   ],
   "jp": "お兄ちゃんたら{nl}なかなか{hsp}隅に置けないわね{wait}",
-  "en": "Why, big brother, you sly dog, you!{wait}",
+  "en": "Ooh, big brother, I didn't know you had it in you!{wait}",
   "status": "todo"
  },
  {
@@ -5878,7 +5878,7 @@
    }
   ],
   "jp": "まんいち{hsp}きさまたちか{hsp}こなけれは{nl}しようおう{hsp}あるかねつとの{nl}いのちわ{hsp}ないものと{hsp}おもえ！",
-  "en": "If by sum chanse you do not kome, say gudby to the life of Kween Alkanet!",
+  "en": "If by sum chanse you do not com, say gudby to the life of Kween Alkanet!",
   "status": "todo"
  },
  {
@@ -6110,7 +6110,7 @@
    }
   ],
   "jp": "　{kata}ダンデライオン家{hira}に{hsp}代々伝わる{nl}　『楽園の小枝』を{hsp}こちらに{nl}　渡していただきたい{half}。",
-  "en": " …I must ask you to surrender to me the \"Twig of Paradise\", handed down through the Dandelion family.",
+  "en": " I must ask you to surrender to me the 'Twig of Paradise', handed down through the Dandelion family.",
   "status": "todo"
  },
  {
@@ -6470,7 +6470,7 @@
    }
   ],
   "jp": "　今回は間違いなく{hsp}{kata}アニス様{hira}の手で{nl}　『楽園の小枝』を{nl}　お届けいただきたい{half}。",
-  "en": " This time, I should like the \"Twig of Paradise\" delivered, without fail, by Lady Anise's own hand.",
+  "en": " This time, I should like the 'Twig of Paradise' delivered, without fail, by Lady Anise's own hand.",
   "status": "todo"
  },
  {
@@ -6530,7 +6530,7 @@
    }
   ],
   "jp": "　今回こそ『楽園の小枝』を{nl}　{kata}アニス様{hira}ご本人から{nl}　お渡しいただけるよう{hsp}希望する{half}。",
-  "en": " This time, I trust that Lady Anise herself will hand me the \"Twig of Paradise\".",
+  "en": " This time, I trust that Lady Anise herself will hand me the 'Twig of Paradise'.",
   "status": "todo"
  },
  {
@@ -6890,7 +6890,7 @@
    }
   ],
   "jp": "あ[7E]あ{ellip}{nl}また{half}、{kata}{full}ピョンピョン{hira}やってるわ！",
-  "en": "Oh, dear… She's going hoppity-hop again!",
+  "en": "Ugh… She's going hoppity-hop again!",
   "status": "todo"
  },
  {
@@ -6930,7 +6930,7 @@
    }
   ],
   "jp": "あ[7E]あ{ellip}{hsp}まただ！{nl}また{half}、{kata}{full}ピョンピョン{hira}やってるわ！",
-  "en": "Oh, dear… Not again! There she goes, hoppity-hop!",
+  "en": "Ugh… Not again! There she goes, hoppity-hop!",
   "status": "todo"
  },
  {
@@ -14818,7 +14818,7 @@
    }
   ],
   "jp": "どうじゃな？{hsp}選挙までには{half}、{nl}{full}まだ時間はあるゆえ{half}、{full}ゆっくりと{nl}自分なりの答を{hsp}捜すがよかろうぞ",
-  "en": "Well, what say you? There's time yet before the election, so take it slowly, and find an answer of your own, eh?",
+  "en": "Well, what say you? There's time yet before the election, so take it slowly, and find an answer of your own.",
   "status": "todo"
  },
  {
@@ -15620,7 +15620,7 @@
    }
   ],
   "jp": "「お手{kata}ッ∥」",
-  "en": "\"Gimme your paw!!\"",
+  "en": "\"Paw!!\"",
   "status": "todo"
  },
  {

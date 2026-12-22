@@ -13,13 +13,14 @@ helps most.
 
 | Part | Status |
 |---|---|
-| <Dialogue / story> | <Translated> |
-| <Menus, items, skills, system messages> | <Translated> |
-| <Title screen, logos, graphics with text> | <Translated / Left in Japanese> |
-| <Name entry> | <Translated / Japanese kana only> |
-| <Songs, voiced lines, credits roll> | <Left in Japanese> |
+| Dialogue / story | Translated |
+| Menus, items, skills, system messages | Translated |
+| Title screen and graphics with text | Translated (the Japanese logo is kept) |
+| Name entry | Translated (Latin letters) |
+| Opening movie | English captions |
+| Voice acting, the ten ending movies | Left in Japanese, no subtitles |
 
-Known issues: <none known / see [Issues](../../issues)>.
+Known issues: see [Issues](../../issues).
 
 ## What's here
 
