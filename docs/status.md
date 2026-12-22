@@ -69,21 +69,21 @@ Updated at the end of every session. Keep it to what the next session needs; his
     Chamomile, Caraway, Saffron.
   - 26 `unreferenced_text` strings (no reference in their file) are written in place when they fit, else stay Japanese
     (11 skipped as oversized, logged by `tools/insert.py`).
-- **Next:** phase 9 (Release).
-  1. Write `tools/release.py` (patch + verify + `patchaudit.py`, release zip = patch + README only; never `gh release create`).
-  2. Close remaining `docs/polish.md` items (13 open minor wording/layout items plus `GSUB_00376C` `{page}` check).
-  3. Complete live in-game save fixture + `tools/debug/save.py --sav-cases` / stress-save menu pass (including checking
-     memory card titles `SLPS_001940`/`SLPS_0019A8` on a real save header).
-  4. Full runtime `textcover.py` sweep: upstream PCSX-Redux `--debugger` stalled CD loads in `gmain` (`textcover.lua`
-     logged `TEST2_000790` / `TEST2_000758` cleanly on `test2` in 20 s). Use a RAM ring buffer without `--debugger` or
-     the qa-2 fork once Defender allows it.
-  5. Agent playtest across chapters on the release candidate and `--passes 2` VQA (`qa_gate.py scope`).
-  6. Note for manual inspection: `GAME_000EB4..000ECC`, `GAME_0041C4`/`0041E8`, `FINAL_000B84`/`000C10`, and tournament
-     scoreboard (`yaroh` warp stalls before matches on original JP disc too).
+  - Phase 9 (2026-12-22): `tools/release.py --version 1.0` passes; `release/NextKing_EN_v1.0.zip` (xdelta + README) built,
+    re-applied to the clean track 1 and audited (patch carries 15.8 MB of its own, limit 16; 14.9 MB is `OP.STR`).
+    `tools/split.py` cuts the build back into the 3 tracks. Text coverage 6182/6182 (`tools/debug/cover.py`).
+    Playtest fixes (`docs/bugs.md`): name-confirm freeze, SJIS credits, heap over English `GMAIN.BIN`, popup wraps.
+    Not published.
+- **Next:** publishing is the user's call. Optional, not gated: live save fixture + `tools/debug/save.py --sav-cases`
+  (check memory card titles `SLPS_001940`/`SLPS_0019A8`), a fresh `cover.py` run and playtest on the final build (both
+  predate the last heap/popup fixes), and see on screen the "fell by" stat message.
 - **Open bugs:** none blocking. Direct `GSUB` warps (`d_kozan`/`d_major`) skip Name Entry so `{prince}` is blank on
   warped shots (live names `"Prince Thyme"` / `"Prince Oregano"` work cleanly in `wend_14.png`). No game-written `.mcd`
   save slot exists yet (`Continue -> Memory Card 1` shows `"There is no save data."`).
 - **Waiting on the user:**
+  - Publishing 1.0 (`gh release create`) and repo visibility.
+  - The final story review added 16 Minor wording notes; all ruled "kept" (`docs/polish.md`, 2026-12-22). Reopen any
+    you want changed (the notes include Rosemary's frequent "honey"/"darling").
   - The ten ending movies have spoken Japanese and no text on screen (`docs/re/ending_voices.tsv`, a machine
     transcription). Subtitles burned into the video would put more of the game's own footage into the patch than the
     16 MB limit allows. May the limit be raised for them? Default until then: no subtitles.

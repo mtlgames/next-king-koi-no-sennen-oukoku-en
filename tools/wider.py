@@ -23,7 +23,10 @@ WIDER = [
     (GMAIN, 0x800FF554, 0x00300078, 0x003000A0),  # town menu, 120 -> 160 px
     (GMAIN, 0x800FF574, 0x00400060, 0x00400080),  # training menu, 96 -> 128 px
     (GMAIN, 0x800FFBA8, 0x00600038, 0x00600048), (GMAIN, 0x800FFBB0, 0x00400028, 0x00400030),  # Chamomile's quizzes
-    # 0x800c3ce8(columns, rows) opens a centred window of 12 * columns + 4 px: 10 -> 15 columns
+    # 0x800c3ce8(columns, rows) opens a centred window of 12 * columns + 4 px
+    # item received/obtained popups, 10 -> 12 columns: item names reach 124 px, plus quotes and "!"
+    (GAME, 0x800C4088, 0x3404000A, 0x3404000C), (GAME, 0x800C40E0, 0x3404000A, 0x3404000C),
+    # GSUB popups, 10 -> 15 columns
     (GSUB, 0x800D63E0, 0x3404000A, 0x3404000F), (GSUB, 0x800D7610, 0x3404000A, 0x3404000F),
     (GSUB, 0x800DA128, 0x3404000A, 0x3404000F),
     (YAROH, 0x800D4A40, 0x3406003C, 0x34060048),  # Myeline / Mignonette / Both, 60 -> 72 px

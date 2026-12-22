@@ -15664,7 +15664,7 @@
    }
   ],
   "jp": "{prince}{macro:01}の「{c16:06}」が{nl}{int:00}{kata}ポイントＤＯＷＮ∥{wait}",
-  "en": "Prince {prince}'s \"{c16:06}\" went DOWN by {int:00}!!{wait}",
+  "en": "Prince {prince}'s \"{c16:06}\" fell by {int:00}!!{wait}",
   "status": "todo"
  },
  {
