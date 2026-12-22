@@ -124,6 +124,21 @@ def master_card():
     save(a, rel, 16)
 
 
+def name_plate():
+    """Widen the dialogue frame's gold name-plate box from 80 px (x=64..143) to 144 px (x=0..143),
+    matching wider.py (x=0xA1, w=0x8E) so all 43 English speaker names fit cleanly inside the frame."""
+    rel = "DATA/DATAMAIN.BIN"
+    a = load(rel, 13)
+    gold = a[80, 100].copy()
+    black = a[85, 100].copy()
+    a[80, 0:144] = gold
+    a[81:95, 0] = gold
+    a[81:95, 1:143] = black
+    a[81:95, 143] = gold
+    a[95, 0:144] = gold
+    save(a, rel, 13)
+
+
 def loading():
     rel = "DATA/DATAMAIN.BIN"
     a = load(rel, 9, 11)
@@ -243,6 +258,6 @@ def tournament():
 
 
 if __name__ == "__main__":
-    for draw in (title_menu, master_card, loading, hud, day_strip, small_font, month_sheets, stat_plates, tournament):
+    for draw in (title_menu, master_card, loading, name_plate, hud, day_strip, small_font, month_sheets, stat_plates, tournament):
         draw()
         print(draw.__name__)

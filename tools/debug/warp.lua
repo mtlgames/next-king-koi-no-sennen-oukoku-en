@@ -103,7 +103,23 @@ end
 
 local phase = spec and 0 or 99
 local last
+local PRINCE_NAMES = { "Oregano", "Basil", "Mugwort", "Thyme" }
+local function fill_names()
+  -- Fill the 4 prince name slots (0x80096a28, stride 0x140) when empty, so warped dialogue
+  -- doesn't show "Prince !" with a missing name.
+  local m = PCSX.getMemPtr()
+  for i = 0, 3 do
+    local base = (0x80096a1c + i * 0x140 + 0x0c) % 0x200000
+    if m[base] == 0 then
+      local s = PRINCE_NAMES[i + 1]
+      for j = 1, #s do m[base + j - 1] = s:byte(j) end
+      m[base + #s] = 0
+    end
+  end
+end
+
 local function apply_args(s)
+  if FILL_NAMES then fill_names() end
   if s.dest ~= nil then w32(CUR_DEST, s.dest) end
   if s.heroine ~= nil then w32(END_HEROINE, s.heroine) end
   if s.variant ~= nil then w32(END_VARIANT, s.variant) end
@@ -150,7 +166,8 @@ L.on_frame(function(n)
         phase = 2
         L.log(string.format("WARP %s frame %d idx=%d slot3=%s", SCENE, n, idx, tostring(spec.slot3 == true)))
       elseif phase == 2 and n < 1500 then
-        -- Keep destination / date / ending parameters set while GAME.BIN init finishes (0x800ab534 resets date!)
+        -- Keep destination / date / ending parameters / names set while GAME.BIN init finishes (0x800ab534 resets them!)
+        if FILL_NAMES then fill_names() end
         if spec.dest ~= nil and peek(0x800d0c9c) ~= 0xe8 then
           w32(CUR_DEST, spec.dest)
         end
@@ -158,7 +175,7 @@ L.on_frame(function(n)
           poke(DATE_MONTH, spec.month)
           poke(DATE_DAY, spec.day or 1)
         end
-        if spec.heroine ~= nil and peek(0x800cac10) ~= 0xe8 then
+        if spec.heroine ~= nil and peek(0x800cabe4) ~= 0x21 then
           w32(END_HEROINE, spec.heroine)
           w32(END_VARIANT, spec.variant or 0)
         end

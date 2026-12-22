@@ -66,7 +66,7 @@ NEPTI_000000-00FFFF	dialogue	240	3	0	-
 TENKU_000000-00FFFF	dialogue	240	3	0	-
 WORLD@800cc1a0-800cc30c	name/place on map	128	1	0	centre
 WORLD_000000-00FFFF	dialogue	240	3	0	-
-WEDD_000000-000A40	credits	320	1	0	-
+WEDD_000000-000A40	credits	320	1	0	centre
 TEST2_000000-00FFFF	debug	0	0	0	-
 SLPS_001940-0019A8	memory card title	0	1	0	-
 SLPS_0019D4-001F4C	dialogue	240	3	0	-
@@ -75,8 +75,8 @@ SLPS_001FAC-001FBC	save/file line	0	1	0	-
 SLPS_001FE4-00201C	save/file line	0	1	0	-
 SLPS_002034-002214	dialogue	240	3	0	-
 SLPS_057584-057584	status/prince	110	1	0	-
-SLPS_002258-002450	name tag	148	1	0	centre
-SLPS_057598-0575D0	name tag	148	1	0	centre
+SLPS_002258-002450	name tag	142	1	0	centre
+SLPS_057598-0575D0	name tag	142	1	0	centre
 SLPS_006F14-007064	name/place	108	1	0	-
 SLPS_0575D4-0575DC	name/place	108	1	0	-
 SLPS_057338-057348	name/macro	60	1	0	-

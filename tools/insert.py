@@ -111,7 +111,7 @@ def pack(strings, pieces, tail, top):
     return places, tail, over if tail is None else tail - top
 
 
-def insert_file(stem, texts, patches, log):
+def insert_file(stem, texts, patches, log, locs=None):
     """Write the strings of one binary into patches[rel]; texts = {id: English}."""
     _, rel, base, _, _ = next(t for t in TARGETS if t[0] == stem)
     orig, buf = original(rel), patches[rel]
@@ -152,6 +152,8 @@ def insert_file(stem, texts, patches, log):
             problems.append(f"{e['id']}: {len(data)} bytes, the field holds {room}")
             continue
         put(rel, off, (data + b"\0").ljust(e["raw_len"] + 1, b"\0"), e["id"])
+        if locs is not None:
+            locs[e["id"]] = base + off
 
     # free space: the replaced strings, minus anything that stays
     free = []
@@ -197,6 +199,8 @@ def insert_file(stem, texts, patches, log):
     foreign = foreign_refs(stem)
     for off, (e, data) in moved.items():
         old, new = base + off, base + places[data]
+        if locs is not None:
+            locs[e["id"]] = new
         for path, r in [(rel, r) for r in e["refs"]] + foreign.get(off, []):
             src = original(path)
             if r["type"] == "word":
@@ -249,7 +253,7 @@ def assemble_title(buf):
     return assemble_patch("asm/title.asm", buf, "TITLE_IN", "TITLE_OUT")
 
 
-def build_files(texts):
+def build_files(texts, locs=None):
     """texts = {id: English}. Returns ({tree path: bytes}, write log)."""
     patches = {t[1]: bytearray(original(t[1])) for t in TARGETS}
     log, problems = [], []
@@ -260,7 +264,7 @@ def build_files(texts):
         struct.pack_into("<I", patches[rel], off, new)
         log.append((rel, off, struct.pack("<I", old), struct.pack("<I", new), "wider window"))
     for stem, *_ in TARGETS:
-        problems += insert_file(stem, texts, patches, log)
+        problems += insert_file(stem, texts, patches, log, locs)
     if problems:
         raise Misfit("\n".join(problems[:40]) + f"\n{len(problems)} problems")
     out = {rel: bytes(b) for rel, b in patches.items()}

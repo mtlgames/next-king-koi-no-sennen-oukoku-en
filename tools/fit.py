@@ -171,7 +171,7 @@ def layout(sid, text):
         text = "{page}".join("{nl}".join("{nl}".join(wrap(x, px + spare * x.count("{str}"))) for x in p)
                              for p in split_lines(text))
     if any(b.flags == "centre" for b in found):
-        text = re.sub(r"\{cx:..\}", "", text)
+        text = re.sub(r"\{cx:..\}", "", text).strip()
         text = "{cx:%02X}" % max((px - line_px(text)) // 8, 0) + text
     return text
 

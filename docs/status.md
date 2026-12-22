@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator.
+- **Phase:** 9. Release.
 - **Done:**
   - Phases 0 to 3 (2026-12-22): repo wired, tools fetched, RE notes (`docs/re/`), debug tool (`tools/debug/`: `warp.lua`,
     `scenes.tsv` with 26 scenes, `strview.lua`, `save.py`), byte-identical repack (`tests/test_identity.py`).
@@ -35,6 +35,30 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - `tools/romcheck.py` (in `tests/test_english.py`): runs `romdiff.py` across 22 modified / 23 target binaries,
       17,616 writes, and the `asm/vwf.asm` + `asm/title.asm` ranges. `tools/check.py` (runs `batches.py lint` + all 14
       unit tests): OK. Smoke test passes.
+  - Phase 8 (2026-12-22):
+    - Built `tools/tour.py` (EN + JP reference tours across all 26 `scenes.tsv` scenes plus 2x zoomed `_box.png` dialogue
+      crops), `tools/tour_extra.py` (opening movie, Versus Mode, Before You Play, name-entry backspace/random),
+      `tools/debug/textcover.lua` (overlay-aware tagged address hook matching `build/strings.tsv`, 6,177 rows / 6,054
+      unique keys emitted by `tools/build.py`), and `docs/visual-qa-brief.md`.
+    - Fixed real visual bugs caught by independent VQA (`vqa.py antigravity:gemini-helium-high`) and `inkbox.py`:
+      - **Dialogue name plate:** widened `DATAMAIN.BIN[13]`'s baked gold frame from 80 px (`x=64..143`) to 144 px
+        (`x=0..143`, `tools/gfx_labels.py` `name_plate()`, `tools/gfx.py` 1-byte LZSS pad tolerance) and aligned
+        `tools/wider.py` (`x=0xA1, w=0x8E`) and `script/boxes_manual.tsv` (`142 px`), fixing overflow across all 43
+        speaker names.
+      - **Centred popup clearance:** moved `GAME.BIN` `0x800C3D04` from `y=-1` (centred) to `y=0x50` (80) so 3-row
+        item-received popups clear the widened `y=144` name plate (`wend_14.png` / `wend_14_box.png`).
+      - **Wedding credits centring:** patched `MOD/WEDD.BIN` `0x800CAC10` to return `0` (`tools/wider.py`), added
+        `centre` on `WEDD_000000-000A40` (`script/boxes_manual.tsv`), and trimmed spaces in `fit.layout`; updated
+        `tools/debug/scenes.tsv` and `tools/debug/warp.lua` to check untouched `0x800cabe4=0x21`. All 12 measured credit
+        lines pass `inkbox.py --tol 8` (`work/qa/wedd_credits/f007500.png`, `f008000.png`).
+      - **`TEST2_000790` orphan word:** broke cleanly into `Yes, sir!{nl}Shiba here, sir!`.
+    - Verified `d_kozan`/`d_major` frame-1468 exception (pc `80000080`) when mashing happens identically on the original
+      JP disc (`mash=0` tours cleanly on both). OCR backstop (`ocr_jp.py work/qa/tour`): 21/24 clean, only kept-JP logo
+      (`title`/`title_all`, D5) and button punctuation (`battle`).
+    - Verified `DATA_0.png` (16 px UV slices shown individually; `Mon` renders cleanly in `d_yosei.png`), `WEDD` credits
+      centring, and ticked both in `docs/polish.md`. `scene_states.py regen`: 26/26 ok. `smoke`: ok.
+      `qa_gate.py check work/qa/manifest.tsv work/qa/verdicts`: 45/45 ok (build SHA-1
+      `F950B8813EFC12C04589D831EC2468558AE0EAE0`).
 - **Known so far:**
   - Keep `work/tree/` and `work/layout.xml` as the clean unpack; the build stages changed files in `work/build/`.
   - `script/dict.txt` was built from the text before the review fixes. If the build runs out of spill slots, run
@@ -45,16 +69,20 @@ Updated at the end of every session. Keep it to what the next session needs; his
     Chamomile, Caraway, Saffron.
   - 26 `unreferenced_text` strings (no reference in their file) are written in place when they fit, else stay Japanese
     (11 skipped as oversized, logged by `tools/insert.py`).
-- **Next:** phase 8 (QA in the emulator).
-  1. Run scene tours, dialogue box crops (`--zoom 2`), graphics-text cold-boot shots, `inkbox.py`, stress saves,
-     `textcover.py`, and visual-QA verdicts (`vqa.py` + `qa_gate.py`).
-  2. Look at in-game: `GAME_000EB4..000ECC` (verbs put into a template), `GAME_0041C4`/`0041E8` (`{str}` taken to be
-     "tournament" or "adventure"), `FINAL_000B84`/`000C10` (Coriander's ballots), the memory card titles, the tournament
-     scoreboard (the `yaroh` warp stalls before the matches, in the original too; cause not traced), name-entry backspace
-     (`<`), random names/suffixes, Versus Mode colours/durations, and save/reload round-trip.
-  3. Minor visual note from phase 7: on `TITLE_0007F0`, the fixed-width pink `{choice}` cursor shifts slightly relative
-     to proportional letters; check in phase 8 visual QA whether to keep or pad.
-- **Open bugs:** none known. No name-entry screen and no save has been tested with the English build yet.
+- **Next:** phase 9 (Release).
+  1. Write `tools/release.py` (patch + verify + `patchaudit.py`, release zip = patch + README only; never `gh release create`).
+  2. Close remaining `docs/polish.md` items (13 open minor wording/layout items plus `GSUB_00376C` `{page}` check).
+  3. Complete live in-game save fixture + `tools/debug/save.py --sav-cases` / stress-save menu pass (including checking
+     memory card titles `SLPS_001940`/`SLPS_0019A8` on a real save header).
+  4. Full runtime `textcover.py` sweep: upstream PCSX-Redux `--debugger` stalled CD loads in `gmain` (`textcover.lua`
+     logged `TEST2_000790` / `TEST2_000758` cleanly on `test2` in 20 s). Use a RAM ring buffer without `--debugger` or
+     the qa-2 fork once Defender allows it.
+  5. Agent playtest across chapters on the release candidate and `--passes 2` VQA (`qa_gate.py scope`).
+  6. Note for manual inspection: `GAME_000EB4..000ECC`, `GAME_0041C4`/`0041E8`, `FINAL_000B84`/`000C10`, and tournament
+     scoreboard (`yaroh` warp stalls before matches on original JP disc too).
+- **Open bugs:** none blocking. Direct `GSUB` warps (`d_kozan`/`d_major`) skip Name Entry so `{prince}` is blank on
+  warped shots (live names `"Prince Thyme"` / `"Prince Oregano"` work cleanly in `wend_14.png`). No game-written `.mcd`
+  save slot exists yet (`Continue -> Memory Card 1` shows `"There is no save data."`).
 - **Waiting on the user:**
   - The ten ending movies have spoken Japanese and no text on screen (`docs/re/ending_voices.tsv`, a machine
     transcription). Subtitles burned into the video would put more of the game's own footage into the patch than the

@@ -14,13 +14,13 @@ Minor findings of the reviews, for one pass before release. Tick a line as `[x]`
 
 ## Phase 6 review
 - [ ] `GAME_002720`, `GAME_002814`, `GAME_003718` - shortened for tight boxes ("Fortune-Teller's Child", "Tamer's Daughter", "Valued") - widen the profile and item-kind windows if the layout allows (D4), else waive.
-- [ ] `gfx/out/DATA_0.png` - `MonTueWed` nearly touch in the 16 px cells - judge it in phase 8's cold-boot shot.
+- [x] `gfx/out/DATA_0.png` - fixed/verified: 16 px UV slices shown one at a time inside the calendar oval; `Mon` renders cleanly centered with margins in `d_yosei.png`.
 - [ ] `GSUB_00376C` - has a `{page}` where the Japanese only waits - check in the game.
 - [ ] `WEND_00865C` - `お手ッ!!`, a command in Dill's queen voice - "Gimme your paw!!" may be too soft - `Paw!!`
 - [ ] `FINAL_001048` - `無責人間`, Saffron's word mashup - "totally irresponsible" drops the malapropism - `un-responsible-person`
 - [ ] `FINAL_001C1C` - `ミノネットでーす！` - "Mignonetteee" stretches a silent e - `Mignonette, heeere!`
 - [ ] `FINAL_001820`, `FINAL_001520` - lines shared with Caraway, who avoids contractions - `Let us begin as friends.` / `I am sorry!`, if they still suit the other voices.
-- [ ] `WEDD_000080`..`WEDD_0009B4` - credits keep the Japanese alignment spaces - check the centring in phase 8's credits shots.
+- [x] `WEDD_000080`..`WEDD_0009B4` - fixed: `MOD/WEDD.BIN` `0x800cac10` returns `0` (`tools/wider.py`), `WEDD_000000-000A40` uses `centre` (`script/boxes_manual.tsv`), and `fit.layout` trims leading/trailing spaces on centred lines. All 12 measured credit lines pass `inkbox.py --tol 8` (`work/qa/wedd_credits/f007500.png`, `f008000.png`).
 - [x] `WEND_001C98` - waived: the code gives the line to Chamomile, who quotes Saffron's fortune; the English says so.
 - [x] `GMAIN_01746C` - waived: "have {c14} heart and soul" is the idiom, no possessive is missing.
 - [x] `GMAIN_012964` - waived: the review wanted a remark on Anise's bust made plainer. Anise is 16 and Ginger 13, so the mild wording stays (D9).

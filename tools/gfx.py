@@ -174,8 +174,9 @@ def pixels(chunk):
     while len(out) < w * h * 2:
         part, pos = unlzss(chunk, pos)
         out += part
-    assert len(out) == w * h * 2 and 0 <= len(chunk) - pos <= 3, "bad image chunk"
-    return w, h, out
+    pad = len(out) - w * h * 2
+    assert 0 <= pad <= 1 and 0 <= len(chunk) - pos <= 3, "bad image chunk"
+    return w, h, out[:w * h * 2]
 
 
 def repack(chunk, raw):
