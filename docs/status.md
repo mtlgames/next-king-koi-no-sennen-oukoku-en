@@ -21,14 +21,20 @@ Updated at the end of every session. Keep it to what the next session needs; his
       were in the wrong girl's voice rewritten; scoreboard header aligned; `docs/polish.md` holds the open Minor findings.
   - Phase 7 (2026-12-22):
     - Latin ASCII name entry (`asm/title.asm`, `asm/vwf.asm` `sub_enter`, `en.RAW_ASCII_IDS`, `en.ASM_OWNED_IDS`): up to
-      10 typed ASCII chars (12 with random suffix), proportional cursor & hopping sprite target x, 72 -> 96 px centred
-      confirm-screen labels (`docs/re/english.md`).
-    - All 86 name/suffix/color/month strings translated in `script/title.json`; `TITLE_001018` and `TITLE_001030` listed
-      in `script/keep_jp.txt` (replaced directly by `asm/title.asm`). `batches.py lint`: 6,197 entries, 0 problems.
-    - Verified in cold-boot runs (`work/qa/name_test3`, `work/qa/name_confirm3`): typed `ABCDEttTTT`, auto-jumped cursor
-      to `^`, displayed `ABCDEttTTT  Oregano  Basil  Mugwort` on confirm screen.
-    - `tools/romcheck.py` (in `tests/test_english.py`): runs `romdiff.py` across all 22 binaries, 17,616 writes, and the
-      `asm/vwf.asm` + `asm/title.asm` ranges. `tools/check.py`: 14/14 OK. Smoke test passes.
+      10 typed ASCII chars (12 with random suffix), capped to `MAX_PX = 60` Helvetica 12 pixels (matching `tools/fit.py`
+      `INSERTS["prince"]`/`c14`/`C16_PRINCE` and 64 px confirm-screen label spacing). Rapid typing measures a shadow
+      buffer at `$s2 + 0x2c`; `suffix_trim_px` trims duplicate-name bases so `base[:s0] + suffix <= 12 B` and `<= 60 px`;
+      confirm-screen labels stay at original `72 px` (`0x48`) width so adjacent 60 px names keep >= 4 px gap.
+    - All 86 name/suffix/color/month strings translated in `script/title.json`; `TITLE_001018` (unreachable after
+      `asm/title.asm` replaced its caller at `0x800a7f34`) and `TITLE_001030` (replaced by `GRID_ASCII`) listed in
+      `script/keep_jp.txt`. `batches.py lint`: 6,197 entries, 0 problems.
+    - Verified in cold-boot runs (`work/qa/name_pxcap`, `work/qa/name_confirm4`, `work/qa/nc_visual`, `work/qa/nc_probe3`):
+      `AWWWW` (53 px) rejects 5th/6th `W` (64 px > 60) and accepts `i` (56 px); `ABCDEttT` (59 px) auto-jumps cursor to
+      `^`, renders cleanly beside `Oregano` / `Basil` / `Mugwort` on the confirm screen, and trims duplicate suffix `tto`
+      to `ABCDEtto` (58 px).
+    - `tools/romcheck.py` (in `tests/test_english.py`): runs `romdiff.py` across 22 modified / 23 target binaries,
+      17,616 writes, and the `asm/vwf.asm` + `asm/title.asm` ranges. `tools/check.py` (runs `batches.py lint` + all 14
+      unit tests): OK. Smoke test passes.
 - **Known so far:**
   - Keep `work/tree/` and `work/layout.xml` as the clean unpack; the build stages changed files in `work/build/`.
   - `script/dict.txt` was built from the text before the review fixes. If the build runs out of spill slots, run
@@ -37,7 +43,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - `GAME.BIN` table[3] and table[8] are empty stubs. `GAME.BIN` ends at `0x800c912c`, slot 2 starts at `0x800ca000`.
   - Official spellings from the opening: Fennel, Anise, Chicory, Myeline, Rosemary, Cumin, Ginger, Coriander, Dill,
     Chamomile, Caraway, Saffron.
-  - 26 `unreferenced_text` strings (no reference in their file) are written in place when they fit, else stay Japanese.
+  - 26 `unreferenced_text` strings (no reference in their file) are written in place when they fit, else stay Japanese
+    (11 skipped as oversized, logged by `tools/insert.py`).
 - **Next:** phase 8 (QA in the emulator).
   1. Run scene tours, dialogue box crops (`--zoom 2`), graphics-text cold-boot shots, `inkbox.py`, stress saves,
      `textcover.py`, and visual-QA verdicts (`vqa.py` + `qa_gate.py`).

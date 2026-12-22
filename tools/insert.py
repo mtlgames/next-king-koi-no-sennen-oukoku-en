@@ -121,7 +121,7 @@ def insert_file(stem, texts, patches, log):
         log.append((path, off, src[off:off + len(data)], bytes(data), by))
         patches[path][off:off + len(data)] = data
 
-    moved, kept, problems = {}, [], []
+    moved, kept, problems, skipped_unref = {}, [], [], 0
     for e in entries(stem):
         off = int(e["offset"], 16)
         span = (off, off + e["raw_len"] + 1)
@@ -146,6 +146,7 @@ def insert_file(stem, texts, patches, log):
         kept.append(span)
         room = e["max"] if e["kind"] == "inline" else e["raw_len"]
         if len(data) > room and e["kind"] == "unreferenced_text":
+            skipped_unref += 1
             continue  # nothing in the code points at it, so it is never drawn: leave the Japanese
         if len(data) > room:
             problems.append(f"{e['id']}: {len(data)} bytes, the field holds {room}")
@@ -210,6 +211,8 @@ def insert_file(stem, texts, patches, log):
             high = (new + (0x8000 if signed else 0)) >> 16
             put(path, hi_off, struct.pack("<I", hi & 0xFFFF0000 | high), e["id"])
             put(path, lo_off, struct.pack("<I", lo & 0xFFFF0000 | new & 0xFFFF), e["id"])
+    if skipped_unref:
+        print(f"insert: {stem}: skipped {skipped_unref} oversized unreferenced_text entries")
     return problems
 
 

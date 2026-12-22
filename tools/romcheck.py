@@ -1,7 +1,6 @@
 """Check every write made by insert.build_files() and asm/*.asm via the skill's romdiff.py.
 
     python -X utf8 tools/romcheck.py          # checks in-memory build against work/tree/
-    python -X utf8 tools/romcheck.py --save   # also checks build/next-king_en.writes.txt
 
 Verifies:
 - Every logged write matches work/tree/ original bytes (no stale address / wrong revision).

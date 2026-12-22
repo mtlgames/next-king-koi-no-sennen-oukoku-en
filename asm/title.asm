@@ -9,6 +9,9 @@
 
 MAX_CHARS    equ 10
 MAX_NAME     equ 12
+MAX_PX       equ 60            ; matches tools/fit.py INSERTS["prince"]/c14/C16_PRINCE & 64 px confirm spacing
+MIN_ADV      equ 3             ; narrowest glyph in GRID_ASCII (! ' . : ; I i j l)
+PENDING_BUF  equ 0x2c          ; $s2 + 0x2c: 10-byte pending ASCII shadow buffer (zeroed at 0x800a7f1c)
 HALF_FONT    equ 0x80067058    ; pointer to DATAMAIN.BIN[2]
 F_WIDTH      equ 0xc00         ; 97 advances for ASCII 0x20..0x80
 NAME_STATE   equ 0x800bb458    ; pointer to name-entry UI state (+0x2c = edit buffer)
@@ -70,6 +73,17 @@ GRID_SJIS    equ 0x800a4084    ; 83 u16 Shift-JIS codes for the hopping sprite
     bnez a2, @@fill
     addiu a0, a0, 1
     sb zero, 0(a0)
+    j 0x800a7f78
+    nop
+
+; suffix_trim_loop_a: if s0==0 done, else cursor_x(t4, s0) + t6 <= MAX_PX -> done, else s0 -= 1
+suffix_trim_loop:
+    beqz s0, suffix_trim_done
+    move a0, t4
+    jal cursor_x
+    move a1, s0
+    j suffix_trim_chk
+    addu v0, v0, t6
 .endarea
 
 ; clamp copied length from current_name to MAX_CHARS, then scan backward for last non-space byte
@@ -103,24 +117,47 @@ GRID_SJIS    equ 0x800a4084    ; 83 u16 Shift-JIS codes for the hopping sprite
     addiu t0, t0, 1
 @@found:
     sw t0, 0x14(s2)
+    move a1, a0                    ; NAME_STATE + 0x2c
+    addiu a0, s2, PENDING_BUF      ; $s2 + 0x2c
+    jal 0x80036bcc                 ; memcpy
+    move a2, t0
+    addiu a0, s2, PENDING_BUF
     jal cursor_x
-    move a1, t0
+    lw a1, 0x14(s2)
     lui v1, hi(NAME_STATE)
     lw v1, lo(NAME_STATE)(v1)
     nop
     sh v0, 0x1c(v1)
 .endarea
 
-; ---- Backspace: skip dead prince+0x20 write, update cursor_x from buf[0..pos-1] ------------------
-.org 0x800a82d0
+; ---- Backspace: replace dead u32/prince+0x20 code with try_add_char_2, update cursor_x --------
+.org 0x800a8298
+.area 0x800a82d4-., 0
+    j 0x800a82d4
     nop
+
+; try_add_char_2: t4 = new_ascii, v0 = cur_px; accept iff cur_px + adv(t4) <= MAX_PX
+try_add_char_2:
+    lui t0, hi(HALF_FONT)
+    lw t0, lo(HALF_FONT)(t0)
+    lw t3, 0x14(s2)                ; fills load delay of t0
+    addiu t1, t4, -0x20
+    addu t1, t0, t1
+    lbu t1, F_WIDTH(t1)
+    nop
+    addu t0, v0, t1
+    slti t2, t0, MAX_PX + 1
+    beqz t2, reject_add
+    addu t3, s2, t3                ; t3 already loaded above
+    j 0x800a8390                   ; original SFX + sprite launch
+    sb t4, PENDING_BUF(t3)
+.endarea
+
 .org 0x800a82d4
 .area 0x800a8300-., 0
-    lui a0, hi(NAME_STATE)
-    lw a0, lo(NAME_STATE)(a0)
     lw a1, 0x14(s2)
     jal cursor_x
-    addiu a0, a0, 0x2c
+    addiu a0, s2, PENDING_BUF
     lui v1, hi(NAME_STATE)
     lw v1, lo(NAME_STATE)(v1)
     sra a2, s0, 0x10
@@ -128,9 +165,15 @@ GRID_SJIS    equ 0x800a4084    ; 83 u16 Shift-JIS codes for the hopping sprite
     lhu a1, 8(v1)
 .endarea
 
-; ---- Add-char limit & hopping sprite target x ----------------------------------------------------
-.org 0x800a8384
-    slti v0, v0, MAX_CHARS
+; ---- Add-char limit (MAX_CHARS & MAX_PX) & hopping sprite target x -------------------------------
+.org 0x800a837c
+.area 0x800a8390-., 0
+    j try_add_char
+    nop
+reject_add:
+    j 0x800a844c
+    nop
+.endarea
 
 .org 0x800a83c4
 .area 0x800a83e8-., 0
@@ -145,26 +188,45 @@ GRID_SJIS    equ 0x800a4084    ; 83 u16 Shift-JIS codes for the hopping sprite
     addiu v1, v1, 0x42
 .endarea
 
-; skip dead prince+0x20 write on add-char
-.org 0x800a8438
+; replace dead s2+0x2c u32 array + prince+0x20 write with try_add_char (checks MAX_CHARS & MAX_PX)
+.org 0x800a83f8
+.area 0x800a843c-., 0
+    j 0x800a843c
     nop
+
+try_add_char:
+    lw v0, 0x14(s2)
+    lui t1, hi(GRID_ASCII)         ; fills load delay of v0
+    slti t0, v0, MAX_CHARS
+    beqz t0, reject_add
+    lw t0, 0x1c(s2)
+    addiu t1, t1, lo(GRID_ASCII)   ; fills load delay of t0
+    addu t1, t1, t0
+    lbu t4, 0(t1)                  ; new_ascii (preserved across cursor_x)
+    move a1, v0
+    jal cursor_x
+    addiu a0, s2, PENDING_BUF
+    j try_add_char_2
+    nop
+.endarea
 
 ; ---- After add/delete: update cursor_x and jump to confirm button ^ (0x54) when full -------------
 .org 0x800a844c
 .area 0x800a8494-., 0
-    lui a0, hi(NAME_STATE)
-    lw a0, lo(NAME_STATE)(a0)
     lw a1, 0x14(s2)
     jal cursor_x
-    addiu a0, a0, 0x2c
+    addiu a0, s2, PENDING_BUF
     lui v1, hi(NAME_STATE)
     lw v1, lo(NAME_STATE)(v1)
     nop
     sh v0, 0x1c(v1)
+    slti t0, v0, MAX_PX - MIN_ADV + 1
+    beqz t0, @@jump_ok
     lw v1, 0x14(s2)
     ori v0, zero, MAX_CHARS
     bne v1, v0, @@not_full
     nop
+@@jump_ok:
     ori v0, zero, 0x54
     sw v0, 0x1c(s2)
 @@not_full:
@@ -194,6 +256,18 @@ GRID_SJIS    equ 0x800a4084    ; 83 u16 Shift-JIS codes for the hopping sprite
     addiu t0, t0, 1
 @@got_len:
     sw t0, 0x20(s2)
+    j 0x800a851c
+    nop
+
+suffix_trim_chk:
+    slti t2, v0, MAX_PX + 1
+    bnez t2, suffix_trim_done
+    nop
+    j suffix_trim_loop
+    addiu s0, s0, -1
+suffix_trim_done:
+    jr t7
+    nop
 .endarea
 
 ; ---- Hopping sprite lands: write 1-byte ASCII into buf[pos], update cursor_x ---------------------
@@ -226,15 +300,13 @@ GRID_SJIS    equ 0x800a4084    ; 83 u16 Shift-JIS codes for the hopping sprite
     j 0x800a7a8c
     nop
 
-; cur_x_state(): returns cursor_x([NAME_STATE]+0x2c, [s2+0x14]); preserves a0 (u16 glyph at 0x800a83c4)
+; cur_x_state(): returns cursor_x($s2+PENDING_BUF, [s2+0x14]); preserves a0 (u16 glyph at 0x800a83c4)
 cur_x_state:
     move t4, a0
     move t5, ra
-    lui a0, hi(NAME_STATE)
-    lw a0, lo(NAME_STATE)(a0)
     lw a1, 0x14(s2)
     jal cursor_x
-    addiu a0, a0, 0x2c
+    addiu a0, s2, PENDING_BUF
     move a0, t4
     jr t5
     nop
@@ -321,7 +393,19 @@ sjis_to_ascii:
     nop
 .endarea
 
-; ---- Confirm-screen prince labels: centre by real pixel width and widen 72 -> 96 px --------------
+; ---- Dead kana lookup (0x800a6e70, 0 live callers) holds suffix_trim_px --------------------------
+.org 0x800a6e70
+.area 0x800a6e8c-., 0
+; suffix_trim_px(a0 = suffix_ptr, t4 = base_ptr, s0 = clamped base_len) -> trims s0 to fit MAX_PX
+suffix_trim_px:
+    move t7, ra
+    jal cursor_x
+    li a1, MAX_NAME
+    j suffix_trim_loop
+    move t6, v0
+.endarea
+
+; ---- Confirm-screen prince labels: centre by real pixel width (keep original 72 px window) -------
 .org 0x800aafd4
 .area 0x800aaff8-., 0
     addiu sp, sp, -0x18
@@ -335,16 +419,7 @@ sjis_to_ascii:
     addiu sp, sp, 0x18
 .endarea
 
-.org 0x800ab058
-    ori a2, zero, 0x60
-.org 0x800ab09c
-    ori a2, zero, 0x60
-.org 0x800ab0e0
-    ori a2, zero, 0x60
-.org 0x800ab124
-    ori a2, zero, 0x60
-
-; ---- Random suffix (0x800ab20c): scan byte length up to MAX_CHARS, clamp to MAX_NAME ---------
+; ---- Random suffix (0x800ab20c): clamp s0 <= MAX_NAME-suffix_len and pixel width <= MAX_PX -------
 .org 0x800ab20c
 .area 0x800ab2a0-., 0
     lhu v1, 2(s1)
@@ -356,7 +431,8 @@ sjis_to_ascii:
     sll v0, v0, 2
     addu a0, s1, v0
     lhu s2, 0x32(a0)
-    addiu t0, a0, 0x0e
+    addiu t4, a0, 0x0e             ; base_ptr (preserved across cursor_x)
+    move t0, t4
 @@len:
     lbu t1, 0(t0)
     slti t2, s0, MAX_CHARS
@@ -371,19 +447,21 @@ sjis_to_ascii:
     lui at, 0x800b
     addiu at, at, 0x6afc
     addu at, at, t2
-    lw t2, 0(at)
-    li t3, -1
+    lw a0, 0(at)                   ; suffix_ptr
+    li t3, MAX_NAME + 1            ; decrements to MAX_NAME - suffix_len
+    move t2, a0
 @@slen:
     lbu t1, 0(t2)
     addiu t2, t2, 1
     bnez t1, @@slen
-    addiu t3, t3, 1
-    addu t1, s0, t3
-    slti t2, t1, MAX_NAME + 1
-    bnez t2, @@ok
-    li t2, MAX_NAME
-    subu s0, t2, t3                ; all suffixes are <= 5 B, so s0 >= 7
-@@ok:
+    addiu t3, t3, -1
+    slt t1, t3, s0
+    beqz t1, @@len_ok
+    move t1, s0
+    move t1, t3
+@@len_ok:
+    jal suffix_trim_px
+    move s0, t1
 .endarea
 
 .close
