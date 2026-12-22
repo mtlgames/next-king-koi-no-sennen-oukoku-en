@@ -28,9 +28,9 @@ TITLE = "MOD/TITLE.BIN"
 FONT = "DATA/DATAMAIN.BIN"
 
 # First RAM address an overlay must not reach (docs/re/disc.md section 4). GMAIN shares no time with slot 3, and
-# above slot 3 only the heap follows.
-SLOT2, SLOT3, HEAP = 0x800CA000, 0x800E7000, 0x80120000
-LIMIT = {"slps": None, "game": SLOT2, "title": SLOT2, "gopen": 0x800BD000, "gmain": HEAP}
+# above slot 3 only the heap follows. HEAP_BASE is where asm/vwf.asm moves the heap (originally 0x80102000).
+SLOT2, SLOT3, HEAP, HEAP_BASE = 0x800CA000, 0x800E7000, 0x80120000, 0x80105000
+LIMIT = {"slps": None, "game": SLOT2, "title": SLOT2, "gopen": 0x800BD000, "gmain": HEAP_BASE}
 BSS_MARGIN = 0x80  # past the last variable the code addresses behind the file
 
 

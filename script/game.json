@@ -2328,7 +2328,7 @@
    }
   ],
   "jp": "{choice}{cx:01}{kata}ナウ{hira}な{macro:01}たち{nl}{choice}{cx:01}女の子の秘密■{nl}{choice}{cx:01}{kata}{half}うきうき・かれん[6B]ー{nl}{choice}{cx:01}{full}マップ{hira}を見渡す",
-  "en": "{choice}{cx:01}Hot Princes{nl}{choice}{cx:01}Girls' Secrets♥{nl}{choice}{cx:01}Fun Calendar{nl}{choice}{cx:01}View the Map",
+  "en": "{choice}{cx:01}Hip Princes{nl}{choice}{cx:01}Girls' Secrets♥{nl}{choice}{cx:01}Fun Calendar{nl}{choice}{cx:01}View the Map",
   "status": "todo"
  },
  {
@@ -7734,7 +7734,7 @@
    }
   ],
   "jp": "隣国の王女",
-  "en": "Princess",
+  "en": "Foreign Princess",
   "status": "todo"
  },
  {
@@ -7886,7 +7886,7 @@
    }
   ],
   "jp": "職人の娘",
-  "en": "Artisan Girl",
+  "en": "Artisan's Girl",
   "status": "todo"
  },
  {
@@ -8020,7 +8020,7 @@
    }
   ],
   "jp": "商人の娘",
-  "en": "Merchant Girl",
+  "en": "Merchant's Girl",
   "status": "todo"
  },
  {
@@ -8192,7 +8192,7 @@
    }
   ],
   "jp": "酒場の娘",
-  "en": "Barman Girl",
+  "en": "Barman's Girl",
   "status": "todo"
  },
  {
@@ -8344,7 +8344,7 @@
    }
   ],
   "jp": "{kata}ニンジャ{hira}の娘",
-  "en": "Ninja Girl",
+  "en": "Ninja's Girl",
   "status": "todo"
  },
  {
@@ -8516,7 +8516,7 @@
    }
   ],
   "jp": "占い師の娘",
-  "en": "Diviner Girl",
+  "en": "Seer's Girl",
   "status": "todo"
  },
  {
@@ -8650,7 +8650,7 @@
    }
   ],
   "jp": "武闘家の娘",
-  "en": "Fighter Girl",
+  "en": "Fighter's Girl",
   "status": "todo"
  },
  {
@@ -8783,7 +8783,7 @@
    }
   ],
   "jp": "僧侶の娘",
-  "en": "Priest Girl",
+  "en": "Priest's Girl",
   "status": "todo"
  },
  {
@@ -8935,7 +8935,7 @@
    }
   ],
   "jp": "魔物使いの娘",
-  "en": "Tamer Girl",
+  "en": "Tamer's Girl",
   "status": "todo"
  },
  {
@@ -9092,7 +9092,7 @@
    }
   ],
   "jp": "貴族の娘",
-  "en": "Noble Girl",
+  "en": "Noble's Girl",
   "status": "todo"
  },
  {
@@ -9274,7 +9274,7 @@
    }
   ],
   "jp": "音楽家の娘",
-  "en": "Musician Girl",
+  "en": "Musician's Girl",
   "status": "todo"
  },
  {
@@ -9451,7 +9451,7 @@
    }
   ],
   "jp": "騎士の娘",
-  "en": "Knight Girl",
+  "en": "Knight's Girl",
   "status": "todo"
  },
  {
@@ -9648,7 +9648,7 @@
    }
   ],
   "jp": "学者の娘",
-  "en": "Scholar Girl",
+  "en": "Scholar's Girl",
   "status": "todo"
  },
  {

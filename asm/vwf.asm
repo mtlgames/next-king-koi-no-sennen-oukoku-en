@@ -567,4 +567,13 @@ spread:
     .halfword 0x000f, 0xf00f, 0x0f0f, 0xff0f, 0x00ff, 0xf0ff, 0x0fff, 0xffff
 .endarea
 
+; Heap base: the English GMAIN.BIN ends past the original 0x80102000, and heap writes clobbered its last strings.
+; Must match HEAP_BASE in tools/insert.py.
+.org 0x8001e064                    ; heap init
+    lui a0, 0x8010
+    ori a0, a0, 0x5000
+.org 0x8001e884                    ; heap reset
+    lui v0, 0x8010
+    ori v0, v0, 0x5000
+
 .close

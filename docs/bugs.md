@@ -1,0 +1,12 @@
+# Bugs
+
+Playtest findings (phase 9, 2026-12-22) and their rulings. `[x]` = fixed or ruled.
+
+- [x] fixed: New Game froze after the final name-entry confirm (`asm/title.asm` suffix patch dropped `sw ra`/`sw s2`; test `test_suffix_patch_keeps_saves`).
+- [x] fixed: credits song titles, copyright and `・` separators were never extracted and drew flush left.
+- [x] fixed: girls' profiles - long nickname wrapped to a lone "r"; family labels ran under the ribbon.
+- [x] fixed: "Before You Play" wedding question wrapped into the name line; "With-It Princes" label.
+- [x] known, kept: name-entry grid up/down move by pixel position, so some presses do nothing, and the cursor can rest on the blank cell after `-`. Every character is reachable with left/right. The grid is the engine's own menu cursor.
+- [x] known, kept: backspace and confirm on the name grid are `<` and `^`, as in the Japanese (`◁` `△`-style symbols, no labels).
+- [x] waived: battle messages pad one-digit numbers (`{int:02}`, the game's own format) and name enemies without an article.
+- [x] not ours: empty name plate on narration, black screen after the warped intro, `d_kozan` "Sally Forth" exception: identical on the Japanese disc.
