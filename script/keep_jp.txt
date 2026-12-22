@@ -1,0 +1,3 @@
+# Strings intentionally left without English in script/*.json: <id> <reason>
+TITLE_001018 replaced by asm/title.asm (fills the 10-char ASCII name-entry buffer directly)
+TITLE_001030 replaced by asm/title.asm (83-byte ASCII grid table matching TITLE_0007F0)

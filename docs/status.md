@@ -2,15 +2,15 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check. The English is in and builds; the Latin name entry is the open job.
+- **Phase:** 8. QA in the emulator.
 - **Done:**
   - Phases 0 to 3 (2026-12-22): repo wired, tools fetched, RE notes (`docs/re/`), debug tool (`tools/debug/`: `warp.lua`,
     `scenes.tsv` with 26 scenes, `strview.lua`, `save.py`), byte-identical repack (`tests/test_identity.py`).
   - Phase 4: `tools/extract.py` + `tools/codec.py`; 7,870 entries in `script/*.json`, round trip byte-exact.
   - Phase 5: proportional font, dictionary, relocation, width gate, all in `docs/re/english.md`.
   - Phase 6 (2026-12-22):
-    - All 6,197 strings that need a translation have one, except the name entry (below). 61 batches translated, each
-      reviewed by the review agent, fixes judged and applied (`work/review/fix_*.tsv`, `work/review/apply/`).
+    - All 6,197 strings that need a translation have one, except the name entry (done in phase 7). 61 batches translated,
+      each reviewed by the review agent, fixes judged and applied (`work/review/fix_*.tsv`, `work/review/apply/`).
     - Story pass: 19 chapters reviewed, fixes applied, verdicts in `work/qa/story/verdicts/`.
     - Graphics text: every row of `docs/re/graphics.md` redrawn (`tools/gfx.py`, `tools/gfx_labels.py`), all image chunks
       swept for leftovers. The logo stays Japanese (D5).
@@ -19,6 +19,16 @@ Updated at the end of every session. Keep it to what the next session needs; his
     - The build boots, 26/26 scenes load, spilled strings verified in the test room.
     - Phase review fixes: speakers proven from the code (`tools/debug/speakers.py`, in the tests) and 20-odd lines that
       were in the wrong girl's voice rewritten; scoreboard header aligned; `docs/polish.md` holds the open Minor findings.
+  - Phase 7 (2026-12-22):
+    - Latin ASCII name entry (`asm/title.asm`, `asm/vwf.asm` `sub_enter`, `en.RAW_ASCII_IDS`, `en.ASM_OWNED_IDS`): up to
+      10 typed ASCII chars (12 with random suffix), proportional cursor & hopping sprite target x, 72 -> 96 px centred
+      confirm-screen labels (`docs/re/english.md`).
+    - All 86 name/suffix/color/month strings translated in `script/title.json`; `TITLE_001018` and `TITLE_001030` listed
+      in `script/keep_jp.txt` (replaced directly by `asm/title.asm`). `batches.py lint`: 6,197 entries, 0 problems.
+    - Verified in cold-boot runs (`work/qa/name_test3`, `work/qa/name_confirm3`): typed `ABCDEttTTT`, auto-jumped cursor
+      to `^`, displayed `ABCDEttTTT  Oregano  Basil  Mugwort` on confirm screen.
+    - `tools/romcheck.py` (in `tests/test_english.py`): runs `romdiff.py` across all 22 binaries, 17,616 writes, and the
+      `asm/vwf.asm` + `asm/title.asm` ranges. `tools/check.py`: 14/14 OK. Smoke test passes.
 - **Known so far:**
   - Keep `work/tree/` and `work/layout.xml` as the clean unpack; the build stages changed files in `work/build/`.
   - `script/dict.txt` was built from the text before the review fixes. If the build runs out of spill slots, run
@@ -28,15 +38,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Official spellings from the opening: Fennel, Anise, Chicory, Myeline, Rosemary, Cumin, Ginger, Coriander, Dill,
     Chamomile, Caraway, Saffron.
   - 26 `unreferenced_text` strings (no reference in their file) are written in place when they fit, else stay Japanese.
-- **Next:** phase 7.
-  1. Latin name entry: grid, random names, default princes' names, colours. Notes in `docs/re/english.md`, Hazards.
-     `batches.py lint` lists the 88 strings and fails until each has English or a `script/keep_jp.txt` line with a reason.
-     Then `en.encode` must not be used for strings that go into the name buffer.
-  2. The one-command check: phase 7's `check` in `docs/status.json` has `batches.py lint` and `tools/check.py`; add
-     `romdiff.py` on the build's `build/*.writes.txt`.
-  3. Phase 8, look at in-game: `GAME_000EB4..000ECC` (verbs put into a template), `GAME_0041C4`/`0041E8` (`{str}` taken to be
+- **Next:** phase 8 (QA in the emulator).
+  1. Run scene tours, dialogue box crops (`--zoom 2`), graphics-text cold-boot shots, `inkbox.py`, stress saves,
+     `textcover.py`, and visual-QA verdicts (`vqa.py` + `qa_gate.py`).
+  2. Look at in-game: `GAME_000EB4..000ECC` (verbs put into a template), `GAME_0041C4`/`0041E8` (`{str}` taken to be
      "tournament" or "adventure"), `FINAL_000B84`/`000C10` (Coriander's ballots), the memory card titles, the tournament
-     scoreboard (the `yaroh` warp stalls before the matches, in the original too; cause not traced).
+     scoreboard (the `yaroh` warp stalls before the matches, in the original too; cause not traced), name-entry backspace
+     (`<`), random names/suffixes, Versus Mode colours/durations, and save/reload round-trip.
+  3. Minor visual note from phase 7: on `TITLE_0007F0`, the fixed-width pink `{choice}` cursor shifts slightly relative
+     to proportional letters; check in phase 8 visual QA whether to keep or pad.
 - **Open bugs:** none known. No name-entry screen and no save has been tested with the English build yet.
 - **Waiting on the user:**
   - The ten ending movies have spoken Japanese and no text on screen (`docs/re/ending_voices.tsv`, a machine

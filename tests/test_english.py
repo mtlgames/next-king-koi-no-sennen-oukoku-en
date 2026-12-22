@@ -38,6 +38,23 @@ class English(unittest.TestCase):
     def test_insert(self):
         files, _ = insert.build_files(insert.english())
         self.assertIn(insert.EXE, files)
+        self.assertIn(insert.TITLE, files)
+
+    def test_name_entry_strings(self):
+        """TITLE.BIN name/suffix/color/month strings are pure ASCII and fit the 14 B prince struct."""
+        title = {e["id"]: e for e in insert.entries("title")}
+        for sid in en.RAW_ASCII_IDS:
+            text = title[sid]["en"]
+            self.assertTrue(text, sid)
+            raw = text.encode("ascii")
+            self.assertTrue(all(0x20 <= b < 0x80 for b in raw), (sid, text))
+            if 0x112C <= int(sid.split("_")[1], 16) <= 0x11A4:
+                self.assertLessEqual(len(raw), 5, (sid, text))
+            else:
+                self.assertLessEqual(len(raw), 12, (sid, text))
+
+    def test_romcheck(self):
+        self.run_tool("romcheck.py")
 
     def test_spill(self):
         """The two bytes left behind find the string the way asm/vwf.asm does."""

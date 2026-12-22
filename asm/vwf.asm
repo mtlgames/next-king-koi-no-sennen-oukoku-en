@@ -52,6 +52,16 @@ F_DICT       equ 0x157c       ; 316 u16 offsets from F_DICT, then the strings
 .org 0x80027e38
     jal text_yield
 
+; ---- sub-string handlers: keep mode 3 when an English line inserts plain ASCII -------------------
+.org 0x800286c0                    ; {str}
+    j sub_enter_str
+.org 0x800286d8                    ; {c14}
+    j sub_enter
+.org 0x800286f8                    ; {prince}
+    j sub_enter
+.org 0x8002871c                    ; {c16}
+    j sub_enter
+
 ; ---- string loop ---------------------------------------------------------------------------------
 .org 0x80028a88
     jal str_start
@@ -511,6 +521,40 @@ text_yield:
     nop
     jr ra
     addiu sp, sp, 0x60
+
+; Keep mode 3 when a mode-3 caller enters a sub-string starting with 0x17 or plain ASCII (0x20..0x7f).
+; Mode-2 callers (scoreboard numbers) and >= 0x80 / other control codes (old JP saves) stay in mode 2.
+sub_enter:
+    move v0, s1
+sub_enter_str:
+    beqz v0, @@done
+    lui t0, hi(STR_DEPTH)
+    lw t0, lo(STR_DEPTH)(t0)
+    nop
+    blez t0, @@done
+    addiu t0, t0, -1
+    sll t0, t0, 3
+    lui t1, hi(STR_STACK)
+    addiu t1, t1, lo(STR_STACK)
+    addu t0, t0, t1
+    lbu t1, 6(t0)
+    li t2, 3
+    bne t1, t2, @@done
+    lbu t1, 0(v0)
+    li t2, 0x17
+    beq t1, t2, @@vwf
+    sltiu t2, t1, 0x20
+    bnez t2, @@done
+    sltiu t2, t1, 0x80
+    beqz t2, @@done
+    nop
+@@vwf:
+    li t1, 3
+    lui t0, hi(MODE)
+    sb t1, lo(MODE)(t0)
+@@done:
+    j 0x8002874c
+    nop
 
 .align 4
 ; +0 ctx, +4 cursor x, +5 cursor y, +6 pixels used in the column at x, +7 typing toggle,

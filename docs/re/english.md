@@ -50,16 +50,23 @@ the patched engine without English (title, gmain, yaroh, test2, nepti, wend scen
 ## Hazards for phases 6 and 7
 - **Fixed buffers.** The girl profile copies each field into 32 B (`0x800b2b54..`), the prince status screen into 32 B slots
   (`0x800b37b4`), with `王子` and the two level lines copied by constant length (5, 21, 21 B). Byte limits are in `boxes_manual.tsv`.
-- **Name entry: open, the first job of phase 7** (`TITLE_001018`, `TITLE_001030`, `TITLE_001100..001560`, 88 strings;
-  `batches.py lint` fails until they are done). It needs a Latin grid and new lists, not a translation. `fit.INSERTS`
-  assumes names up to 60 px. Known so far (`TITLE.BIN`, base `0x800a3000`):
-  - `0x800a6e70(i)` returns the grid's character i as a one-byte kana code from `TITLE_001030`. Each letter is a sprite that
-    hops into its 12 px cell (`0x800a7208`), and the name is kept as Shift-JIS pairs at `[0x800bb458] + 0x2c`.
-  - `0x80028004` clears and `0x80028014(str)` appends to the name buffer. The random names are built with it:
-    `0x800acd84` surname of 33 (`0x800b6c14`), `0x800ab7dc` princes' names (`0x800b6ca4`) with the suffixes,
-    `0x800abd1c` colour + 右/左 (`0x800b6bf4`, `0x800b6c04`). So `en.encode` (mode code, dictionary) is wrong for all of them.
-  - Idea: store full-width Latin letters (`0x82xx`, the engine draws them already) and let `str_char` in `asm/vwf.asm`
-    map them to the proportional glyphs in mode 3.
+- **Name entry (`asm/title.asm`, `asm/vwf.asm` `sub_enter`, `en.RAW_ASCII_IDS`, `en.ASM_OWNED_IDS`) — verified:**
+  - `TITLE.BIN` stores plain 1-byte ASCII (up to `MAX_CHARS = 10` typed chars, `MAX_NAME = 12` with random suffix) in
+    the preview buffer `[0x800bb458] + 0x2c`, `prince + 0x0e` (16 B), and main game struct `0x80096a28` (14 B = 13 + NUL,
+    followed by a live byte at `0x80096a36`).
+  - `0x800a4030` (`TITLE_001030`) holds the 83 ASCII chars matching `TITLE_0007F0`, and `0x800a4084` holds the 83
+    matching Shift-JIS `u16` glyphs for the hopping sprite (`0x8166`/`0x8168` for quotes). `0x800a38b4` and `0x800a38bc`
+    start with `0x17` so both the preview and the confirm-screen labels draw in VWF mode 3.
+  - `cursor_x` (in the dead hiragana loop at `0x800aad8c`) computes exact Helvetica 12 pixel advances for the `_`
+    cursor, hopping sprite target x, and confirm-screen centring (`0x800aafd4`); confirm-screen label windows
+    (`0x800ab058/09c/0e0/124`) are widened from 72 to 96 px so 10-letter names do not wrap/scroll.
+  - `sub_enter` in `asm/vwf.asm` keeps mode 3 when a mode-3 caller enters `{str}`/`{c14}`/`{prince}`/`{c16}` whose
+    first byte is `0x17` or printable ASCII (`0x20..0x7f`). Mode-2 callers (e.g. `YAROH_000E40`) and `>= 0x80` strings
+    (old JP saves) stay in mode 2.
+  - Verified in cold-boot runs (`work/qa/name_test3`, `work/qa/name_confirm3`): typing `ABCDEttTTT` auto-advances the
+    cursor to `^` and displays `ABCDEttTTT  Oregano  Basil  Mugwort` on the confirm screen.
+  - Minor note for phase 8: `TITLE_0007F0`'s pink `{choice}` cursor shifts slightly relative to proportional letters;
+    also verify backspace (`<`), random names/suffixes, Versus Mode colours/durations, and save/reload in-game.
 - **Memory-card titles** (`SLPS_001940`, `SLPS_0019A8`): full-width Shift-JIS, `en.card_title`.
 - Windows sized by constants (`WIN` calls, `0x800c3ce8(columns, rows)`) can be widened by patching the constant.
 - Profile name window: x = 194, so only 126 of its 150 px are on screen.

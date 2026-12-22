@@ -24,6 +24,7 @@ from wider import WIDER
 ROOT = Path(__file__).resolve().parents[1]
 ARMIPS = ROOT / "tools/armips/armips.exe"
 EXE = "SLPS_008.58"
+TITLE = "MOD/TITLE.BIN"
 FONT = "DATA/DATAMAIN.BIN"
 
 # First RAM address an overlay must not reach (docs/re/disc.md section 4). GMAIN shares no time with slot 3, and
@@ -125,11 +126,16 @@ def insert_file(stem, texts, patches, log):
         off = int(e["offset"], 16)
         span = (off, off + e["raw_len"] + 1)
         text = texts.get(e["id"])
-        if not text or e["status"] == "data":
+        if not text or e["status"] == "data" or e["id"] in en.ASM_OWNED_IDS:
             kept.append(span)
             continue
         try:
-            data = en.card_title(text) if e["id"] in en.CARD_TITLES else en.encode(text)
+            if e["id"] in en.CARD_TITLES:
+                data = en.card_title(text)
+            elif e["id"] in en.RAW_ASCII_IDS:
+                data = text.encode("ascii")
+            else:
+                data = en.encode(text)
         except ValueError as err:
             problems.append(f"{e['id']}: {err}")
             kept.append(span)
@@ -220,16 +226,24 @@ def patch_font(archive):
     return bytes(out + b"".join(chunks))
 
 
-def assemble(exe):
+def assemble_patch(asm_path, data, in_key, out_key):
     with tempfile.TemporaryDirectory() as tmp:
-        src, dst = Path(tmp, "in.exe"), Path(tmp, "out.exe")
-        src.write_bytes(exe)
-        r = subprocess.run([ARMIPS, ROOT / "asm/vwf.asm", "-erroronwarning", "-definelabel", "UNUSED", "0",
-                            "-strequ", "EXE_IN", src.as_posix(), "-strequ", "EXE_OUT", dst.as_posix()],
+        src, dst = Path(tmp, "in.bin"), Path(tmp, "out.bin")
+        src.write_bytes(data)
+        r = subprocess.run([ARMIPS, ROOT / asm_path, "-erroronwarning", "-definelabel", "UNUSED", "0",
+                            "-strequ", in_key, src.as_posix(), "-strequ", out_key, dst.as_posix()],
                            cwd=tmp, capture_output=True, text=True)
         if r.returncode or not dst.is_file():
-            raise Misfit("armips: " + r.stdout + r.stderr)
+            raise Misfit(f"armips ({asm_path}): " + r.stdout + r.stderr)
         return dst.read_bytes()
+
+
+def assemble(exe):
+    return assemble_patch("asm/vwf.asm", exe, "EXE_IN", "EXE_OUT")
+
+
+def assemble_title(buf):
+    return assemble_patch("asm/title.asm", buf, "TITLE_IN", "TITLE_OUT")
 
 
 def build_files(texts):
@@ -248,6 +262,7 @@ def build_files(texts):
         raise Misfit("\n".join(problems[:40]) + f"\n{len(problems)} problems")
     out = {rel: bytes(b) for rel, b in patches.items()}
     out[EXE] = assemble(out[EXE])
+    out[TITLE] = assemble_title(out[TITLE])
     out[FONT] = patch_font(original(FONT))
     out = gfx.files(out)
     return {rel: b for rel, b in out.items() if b != original(rel)}, log
