@@ -423,6 +423,7 @@ suffix_trim_px:
 .org 0x800ab20c
 .area 0x800ab2a0-., 0
     lhu v1, 2(s1)
+    sw s2, 0x28(sp)                ; this patch covers the original's saves at 0x800ab210/214
     li s0, 0
     sll v0, v1, 1
     addu v0, v0, v1
@@ -437,17 +438,16 @@ suffix_trim_px:
     lbu t1, 0(t0)
     slti t2, s0, MAX_CHARS
     beqz t1, @@done
-    addiu t0, t0, 1
+    sw ra, 0x2c(sp)                ; the other covered save (this delay slot always runs)
     beqz t2, @@done
-    nop
+    addiu t0, t0, 1
     b @@len
     addiu s0, s0, 1
 @@done:
     sll t2, s2, 2
     lui at, 0x800b
-    addiu at, at, 0x6afc
     addu at, at, t2
-    lw a0, 0(at)                   ; suffix_ptr
+    lw a0, 0x6afc(at)              ; suffix_ptr
     li t3, MAX_NAME + 1            ; decrements to MAX_NAME - suffix_len
     move t2, a0
 @@slen:

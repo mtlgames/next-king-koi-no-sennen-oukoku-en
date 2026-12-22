@@ -19,6 +19,44 @@
   "status": "todo"
  },
  {
+  "id": "WEDD_000018",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000018",
+  "addr": "0x800ca018",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0036c4",
+    "addr": "0x800cd6c4"
+   }
+  ],
+  "jp": "[81][69][82][62][81][6A][82][61][82][60][82][6D][82][63][82][60][82][68][81][45][82][6C][82][60][82][71][82][72][81][40][82][50][82][58][82][58][82][56]",
+  "en": "(C)BANDAI / MARS 1997",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000040",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000040",
+  "addr": "0x800ca040",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x0036c0",
+    "addr": "0x800cd6c0"
+   }
+  ],
+  "jp": "[81][69][82][62][81][6A][82][6F][82][6B][82][64][82][77][81][40][81][40][81][40][81][40][81][40][81][40][81][40][81][40][81][40][81][40][81][40][81][40]",
+  "en": "(C)PLEX ",
+  "status": "todo"
+ },
+ {
   "id": "WEDD_000068",
   "file": "MOD/WEDD.BIN",
   "offset": "0x000068",
@@ -111,6 +149,25 @@
   ],
   "jp": "[81][40][81][40]作詞[81][46]浅井[81][40]雪[81][40][81][40]",
   "en": " Lyrics: Yuki Asai ",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_0000E0",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x0000e0",
+  "addr": "0x800ca0e0",
+  "raw_len": 26,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003690",
+    "addr": "0x800cd690"
+   }
+  ],
+  "jp": "[81][75][82][A0][82][E8][82][AA][82][C6][82][A4][81][41][82][B3][82][E6][82][A4][82][C8][82][E7][81][76]",
+  "en": "\"Thank You, Goodbye\"",
   "status": "todo"
  },
  {
@@ -282,6 +339,25 @@
   ],
   "jp": "作詞[81][46][82][A6][82][D1][82][CB][81][40]遊子[81][41]庄野[81][40]賢一",
   "en": "Lyrics: Yuko Ebine, Kenichi Shono",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000214",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000214",
+  "addr": "0x800ca214",
+  "raw_len": 14,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x00365c",
+    "addr": "0x800cd65c"
+   }
+  ],
+  "jp": "[81][75][82][AA][82][F1][82][CE][82][C1][82][C4][81][76]",
+  "en": "\"Do Your Best\"",
   "status": "todo"
  },
  {
@@ -2030,6 +2106,40 @@
   ],
   "jp": "川元[81][40]利華",
   "en": "Rika Kawamoto",
+  "status": "todo"
+ },
+ {
+  "id": "WEDD_000710",
+  "file": "MOD/WEDD.BIN",
+  "offset": "0x000710",
+  "addr": "0x800ca710",
+  "raw_len": 10,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "word",
+    "off": "0x003414",
+    "addr": "0x800cd414"
+   },
+   {
+    "type": "word",
+    "off": "0x003430",
+    "addr": "0x800cd430"
+   },
+   {
+    "type": "word",
+    "off": "0x003444",
+    "addr": "0x800cd444"
+   },
+   {
+    "type": "word",
+    "off": "0x00344c",
+    "addr": "0x800cd44c"
+   }
+  ],
+  "jp": "[81][40][81][40][81][45][81][40][81][40]",
+  "en": " * ",
   "status": "todo"
  },
  {

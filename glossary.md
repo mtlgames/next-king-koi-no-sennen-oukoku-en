@@ -168,7 +168,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | ミス・ワガママ | Miss Selfish | | girl's nickname | |
 | 沈黙の歌姫 | Silent Songstress | | girl's nickname | |
 | 仮面の美女 | Masked Beauty | | girl's nickname | |
-| 恐怖の人体実験娘 | Human Experiment Terror | | girl's nickname | |
+| 恐怖の人体実験娘 | Human Test Terror | | girl's nickname; "Experiment" overflows the profile window | |
 | タラゴソ船長 | Captain Tarragom | | monster | |
 | タラゴン船長 | Captain Tarragon | | monster | |
 | コーン＆コックル | Corn & Cockle | | monster | |

@@ -40,6 +40,12 @@ class English(unittest.TestCase):
         self.assertIn(insert.EXE, files)
         self.assertIn(insert.TITLE, files)
 
+    def test_suffix_patch_keeps_saves(self):
+        """The patch at 0x800ab20c must still save ra and s2, else New Game freezes after the name confirm."""
+        title = insert.build_files(insert.english())[0][insert.TITLE]
+        words = {w for (w,) in struct.iter_unpack("<I", title[0x800AB20C - 0x800A3000: 0x800AB2A0 - 0x800A3000])}
+        self.assertLessEqual({0xAFBF002C, 0xAFB20028}, words)
+
     def test_name_entry_strings(self):
         """TITLE.BIN name/suffix/color/month strings are pure ASCII and fit the 14 B prince struct."""
         title = {e["id"]: e for e in insert.entries("title")}

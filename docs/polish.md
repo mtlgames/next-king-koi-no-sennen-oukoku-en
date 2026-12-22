@@ -13,14 +13,14 @@ Minor findings of the reviews, for one pass before release. Tick a line as `[x]`
 - [x] `WEND_007FE0` - fixed: final "eh?" dropped.
 
 ## Phase 6 review
-- [x] `GAME_002720`, `GAME_002814` - fixed: "Fortune Teller's Girl", "Monster Tamer's Girl" (both fit 126 px).
+- [x] `GAME_002720` - fixed: "Diviner's Daughter". `GAME_002814` - waived: "Tamer's Daughter" ("Monster Tamer's Daughter" is over 126 px).
 - [x] `GAME_003718` - waived: "Key Item" is 50 px in a 48 px window; "Valued" reads well and widening needs new window code.
 - [x] `gfx/out/DATA_0.png` - fixed/verified: 16 px UV slices shown one at a time inside the calendar oval; `Mon` renders cleanly centered with margins in `d_yosei.png`.
 - [x] `GSUB_00376C` - waived: `{wait}{page}` is the game's own new-page sequence (446 uses in the Japanese): one press, then the item name on a fresh page.
 - [x] `WEND_00865C` - fixed: "Paw!!" (and the GMAIN copy).
-- [x] `FINAL_001048` - fixed: "so un-responsible-person".
-- [x] `FINAL_001C1C` - fixed: "Mignonette, heeere!" (and the GMAIN copy).
-- [x] `FINAL_001820`, `FINAL_001520` - fixed: "Let us begin as friends." / "I am sorry!"
+- [x] `FINAL_001048` - fixed: "irresponsi-person".
+- [x] `FINAL_001C1C` - fixed: "Mignonette! Hellooo!" (and the GMAIN copy).
+- [x] `FINAL_001820`, `FINAL_001520` - waived: each line is shared by many speakers; the review agent prefers "Let's" / "I'm".
 - [x] `WEDD_000080`..`WEDD_0009B4` - fixed: `MOD/WEDD.BIN` `0x800cac10` returns `0` (`tools/wider.py`), `WEDD_000000-000A40` uses `centre` (`script/boxes_manual.tsv`), and `fit.layout` trims leading/trailing spaces on centred lines. All 12 measured credit lines pass `inkbox.py --tol 8` (`work/qa/wedd_credits/f007500.png`, `f008000.png`).
 - [x] `WEND_001C98` - waived: the code gives the line to Chamomile, who quotes Saffron's fortune; the English says so.
 - [x] `GMAIN_01746C` - waived: "have {c14} heart and soul" is the idiom, no possessive is missing.

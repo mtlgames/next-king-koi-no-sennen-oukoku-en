@@ -133,7 +133,9 @@ def make_patch(scripts, orig, built, out):
         # -C: a deeper match search (large_look,large_step,small_look,small_chain,small_lchain,max_lazy,long_enough).
         # At the -9 default a patch can store blocks of redrawn tilemaps and tiles inline although the original holds
         # the same 512 bytes elsewhere, and patchaudit.py refuses it; this finds them (minutes, not seconds).
-        cmd = [xdelta(), "-f", "-e", "-9", "-B", str(max(orig.stat().st_size, 1 << 20)), "-C", "8,1,4,65536,8192,1024,1024",
+        # this disc: the template's search ran 25+ CPU-min without finishing, and moderate ones left a repetitive black-movie
+        # sector stored inline; a 64-byte source match finds it (3 min, patchaudit ok)
+        cmd = [xdelta(), "-f", "-e", "-9", "-B", str(max(orig.stat().st_size, 1 << 20)), "-C", "64,1,4,16,64,64,128",
                "-s", str(orig), str(built), str(out)]
     return subprocess.run(cmd, cwd=ROOT).returncode and "patch tool failed"
 

@@ -267,6 +267,10 @@ def looks_like_text(raw: bytes, codec, stem: str, off: int) -> tuple[bool, str, 
         # Single katakana/hiragana with no controls can still be a real button/label, keep it!
         return True, "todo", ""
 
+    # The credits draw raw Shift-JIS (quotes, ・, （Ｃ）) that the game codec only shows as escapes
+    if stem == "wedd" and raw[0] in range(0x81, 0x99) and raw.decode("shift_jis", "replace").strip("\u3000"):
+        return True, "todo", ""
+
     # Contains only controls/spaces/digits/punctuation (e.g. "%s" with control prefix, "0", etc.)
     if escapes and not has_jp:
         return False, "data", "escapes_only"
