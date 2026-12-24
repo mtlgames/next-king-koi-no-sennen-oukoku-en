@@ -208,6 +208,10 @@ GMAIN_018BFC	GMAIN_018BFC	Chicory	popularity advice
 GMAIN_018C64	GMAIN_018C64	Ginger	popularity advice
 GMAIN_018CF0	GMAIN_018CF0	Cumin	popularity advice
 GMAIN_018D80	GMAIN_018D80	Saffron	popularity advice
+GMAIN_035504	GMAIN_035534	system	girl's house menu
+GMAIN_035640	GMAIN_0356C8	system	Coriander passes memo
+GMAIN_0357C4	GMAIN_0357F8	Dill	date replies, John-kun
+GMAIN_035BB4	GMAIN_035BB4	Coriander	Betony aftermath, remembers her mother
 GSUB_000000	GSUB_0000A4	system	battle, item, rest menus
 GSUB_0002A0	GSUB_00037C	Angelica	adventure tutorial
 GSUB_000434	GSUB_000D74	system	chest, card and status messages
@@ -280,6 +284,12 @@ GSUB_006ACC	GSUB_006B1C	system	Nigella taunts
 GSUB_006B38	GSUB_006B74	Nigella	challenge
 GSUB_006BA0	GSUB_006C04	system	Nigella flees
 GSUB_006C20	GSUB_006C70	Nigella	parting lines
+GSUB_01C660	GSUB_01C660	Chamomile	offers untested medicine
+GSUB_01C6D4	GSUB_01C724	Caraway	advance
+GSUB_01C904	GSUB_01C974	Saffron	walking
+GSUB_01C9CC	GSUB_01CA6C	Chicory	running
+GSUB_01CB24	GSUB_01CB24	Ginger	proverbs
+GSUB_01CB74	GSUB_01CB74	Cumin	ninja pills
 WEDD_000000	WEDD_000A40	system	staff and cast credits
 WEDD_000B80	WEDD_000B80	system	closing wish
 WEND_0000E0	WEND_0001D8	King Henry	Ginger missing at Anise Waterworks

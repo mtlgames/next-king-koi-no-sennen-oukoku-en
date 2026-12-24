@@ -29,7 +29,8 @@ C16_PRINCE = {"00", "01", "04", "0A", "0D"}
 PRINTF_IDS = {"SLPS_001940", "SLPS_00200C", "SLPS_00201C", "SLPS_057584"}  # sprintf formats
 # What {str} holds where 100 px is too pessimistic: a colour code, a match number, a name, a training course
 STR_PX = {"GAME_000D78": 0, "YAROH_000D4C": 8, "YAROH_000DA8": 62, "YAROH_000DE4": 62, "GSUB_001EC0": 62,
-          "GSUB_00070C": 62, "GSUB_000A34": 62, "GMAIN_000378": 108}
+          "GSUB_00070C": 62, "GSUB_000A34": 62, "GMAIN_000378": 108,
+          "GMAIN_035504": 0}
 MACRO = {"00": "王子様", "01": "王子", "02": "冒険"}
 SPEECH = re.compile(r"dialogue|title/speech|battle/(shout|message)|yaroh/announcer|win\d+x\d+")
 

@@ -10284,7 +10284,7 @@
    }
   ],
   "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}ていねいに{hsp}こう書かれていた{wait}",
-  "en": "Coriander handed over a memo. In careful writing, it said:{wait}",
+  "en": "Coriander handed over a memo. In careful handwriting, it said:{wait}",
   "status": "todo"
  },
  {
@@ -12709,6 +12709,342 @@
   ],
   "jp": "生まれて初めて{hsp}負けてしまったぞ{nl}油断は{hsp}禁物だな{nl}{kata}ウヒャヒャヒャ{ellip}",
   "en": "I have lost for the first time in my life! One must never be careless! Uhyahyahya…",
+  "status": "todo"
+ },
+ {
+  "id": "GSUB_01C660",
+  "file": "MOD/GSUB.BIN",
+  "offset": "0x01c660",
+  "addr": "0x800e6660",
+  "raw_len": 58,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0160ac",
+    "lo_off": "0x0160b0",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x0160ec",
+    "lo_off": "0x0160f0",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x016200",
+    "lo_off": "0x016204",
+    "op": "addiu"
+   }
+  ],
+  "jp": "先週{half}、調合{full}したばかりの{nl}薬なんだけど{hsp}まだ試してないんです{nl}試してみましょ？{hsp}{kata}ムフフ{hira}の{kata}フ{ellip}{wait}",
+  "en": "I mixed this medicine just last week, but I haven't tested it yet. Shall we give it a try? Muhuhu, hu…{wait}",
+  "status": "todo"
+ },
+ {
+  "id": "GSUB_01C6D4",
+  "file": "MOD/GSUB.BIN",
+  "offset": "0x01c6d4",
+  "addr": "0x800e66d4",
+  "raw_len": 79,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0162b0",
+    "lo_off": "0x0162b4",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x016378",
+    "lo_off": "0x01637c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "先へ進めば{hsp}進むにつれて{nl}私をあの世に{hsp}送ってくれるほどの{nl}手ごわい怪物が{hsp}増えましょうな{wait}{page}{kata}ウフフフ{ellip}{nl}{hira}さ{kata}ッ{half}、{hira}{full}もっと先へ{wait}",
+  "en": "The farther we press on, the more we shall meet fearsome monsters fit to send me to the next world.{wait}{page}Ufufufu… Come, farther still.{wait}",
+  "status": "todo"
+ },
+ {
+  "id": "GSUB_01C724",
+  "file": "MOD/GSUB.BIN",
+  "offset": "0x01c724",
+  "addr": "0x800e6724",
+  "raw_len": 71,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x0162b8",
+    "lo_off": "0x0162bc",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x016380",
+    "lo_off": "0x016384",
+    "op": "addiu"
+   }
+  ],
+  "jp": "もう少し進めば{half}、天国{full}か地獄が{nl}見えてきそうな{hsp}気がいたします{wait}{page}さあ{half}、{full}いずれが見えるか{nl}確かめに{hsp}参りましょう{wait}",
+  "en": "Just a little farther, and I feel that heaven or hell may come into view.{wait}{page}Come, let us go and find out which of the two it is.{wait}",
+  "status": "todo"
+ },
+ {
+  "id": "GSUB_01C904",
+  "file": "MOD/GSUB.BIN",
+  "offset": "0x01c904",
+  "addr": "0x800e6904",
+  "raw_len": 60,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x017d64",
+    "lo_off": "0x017d68",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x017d90",
+    "lo_off": "0x017d94",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{macro:02}とは{hsp}いっても{kata}サ{nl}一応{half}、{full}デート{hira}みたいな{kata}モン{hira}なんだし{kata}ィ{nl}気分出{hira}して{hsp}ゆっくり歩こうよ{kata}ォ{wait}",
+  "en": "I mean, it's an adventure and all, but it's, like, kinda a date too, y'know? So let's get in the mood and walk nice and slow!{wait}",
+  "status": "todo"
+ },
+ {
+  "id": "GSUB_01C944",
+  "file": "MOD/GSUB.BIN",
+  "offset": "0x01c944",
+  "addr": "0x800e6944",
+  "raw_len": 45,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x017d6c",
+    "lo_off": "0x017d70",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x017d98",
+    "lo_off": "0x017d9c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "なるべく{hsp}ゆっくり歩こうよ{kata}ォ{nl}{hira}あまり{hsp}早く歩くと{nl}足が{hsp}太くなっちゃうから{wait}",
+  "en": "Let's walk as slow as we can, 'kay? If I walk too fast, my legs'll get, like, totally fat!{wait}",
+  "status": "todo"
+ },
+ {
+  "id": "GSUB_01C974",
+  "file": "MOD/GSUB.BIN",
+  "offset": "0x01c974",
+  "addr": "0x800e6974",
+  "raw_len": 22,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x017d50",
+    "lo_off": "0x017d54",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x017da4",
+    "lo_off": "0x017da8",
+    "op": "addiu"
+   }
+  ],
+  "jp": "痛あい！{nl}{kata}クツ{hira}ずれしちゃったみたい{ellip}{wait}",
+  "en": "Owww! My shoes are, like, totally giving me blisters…{wait}",
+  "status": "todo"
+ },
+ {
+  "id": "GSUB_01C9CC",
+  "file": "MOD/GSUB.BIN",
+  "offset": "0x01c9cc",
+  "addr": "0x800e69cc",
+  "raw_len": 51,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x018238",
+    "lo_off": "0x01823c",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01853c",
+    "lo_off": "0x018540",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さあ{half}、{prince}{macro:01}{full}！{nl}{kata}ボク{hira}と{hsp}あの太陽に向かって{nl}どこまでも{hsp}走るんだ！{wait}{page}{ellip}なんちゃって{wait}",
+  "en": "Come on, Prince {prince}! You and me, we'll run toward that sun, on and on forever!{wait}{page}…Just kidding!{wait}",
+  "status": "todo"
+ },
+ {
+  "id": "GSUB_01CA00",
+  "file": "MOD/GSUB.BIN",
+  "offset": "0x01ca00",
+  "addr": "0x800e6a00",
+  "raw_len": 35,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x018240",
+    "lo_off": "0x018244",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x018454",
+    "lo_off": "0x018458",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x018544",
+    "lo_off": "0x018548",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}ボク{half}、手{hira}{full}も{hsp}はやいけど{nl}足のほうは{hsp}もっとはやいんだよ！{wait}",
+  "en": "I've got quick hands, but my feet are even quicker!{wait}",
+  "status": "todo"
+ },
+ {
+  "id": "GSUB_01CA24",
+  "file": "MOD/GSUB.BIN",
+  "offset": "0x01ca24",
+  "addr": "0x800e6a24",
+  "raw_len": 71,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x018248",
+    "lo_off": "0x01824c",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01845c",
+    "lo_off": "0x018460",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01854c",
+    "lo_off": "0x018550",
+    "op": "addiu"
+   }
+  ],
+  "jp": "他人より{hsp}たくさんお宝を{nl}つかもうと{hsp}思ったら{half}、{nl}他人{full}より{hsp}たくさん汗をかくこと{wait}{page}簡単よ！{hsp}走ればいいんだ{kata}モン！{wait}",
+  "en": "If you wanna grab more treasure than everybody else, you've gotta sweat more than everybody else!{wait}{page}It's easy! All you've gotta do is run!{wait}",
+  "status": "todo"
+ },
+ {
+  "id": "GSUB_01CA6C",
+  "file": "MOD/GSUB.BIN",
+  "offset": "0x01ca6c",
+  "addr": "0x800e6a6c",
+  "raw_len": 34,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01822c",
+    "lo_off": "0x018230",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x018440",
+    "lo_off": "0x018444",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x018530",
+    "lo_off": "0x018534",
+    "op": "addiu"
+   }
+  ],
+  "jp": "さっ{half}、{prince}{macro:01}{full}！{nl}今日も元気に{hsp}かけ足{half}、{full}かけ足！{wait}",
+  "en": "All right, Prince {prince}! Let's keep our spirits up today, too! On the double, on the double!{wait}",
+  "status": "todo"
+ },
+ {
+  "id": "GSUB_01CB24",
+  "file": "MOD/GSUB.BIN",
+  "offset": "0x01cb24",
+  "addr": "0x800e6b24",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01976c",
+    "lo_off": "0x019770",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x019808",
+    "lo_off": "0x01980c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "昔の人は{hsp}いいことを言います{kata}ナ{wait}",
+  "en": "Folks in the old days sure knew what they were talkin' about.{wait}",
+  "status": "todo"
+ },
+ {
+  "id": "GSUB_01CB74",
+  "file": "MOD/GSUB.BIN",
+  "offset": "0x01cb74",
+  "addr": "0x800e6b74",
+  "raw_len": 44,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x019bdc",
+    "lo_off": "0x019be0",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x019d74",
+    "lo_off": "0x019d78",
+    "op": "addiu"
+   }
+  ],
+  "jp": "あの{kata}ォ{ellip}{half} {prince}{macro:00}、{nl}{full}ニンジャ{hira}の丸薬です{nl}あの{kata}ォ{ellip}{hsp}{hira}よろしければ{hsp}どうぞ{wait}",
+  "en": "Um… Prince {prince}, these are ninja pills. Um… Please have some, if you'd like.{wait}",
   "status": "todo"
  }
 ]

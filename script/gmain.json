@@ -47273,5 +47273,415 @@
   "jp": "あのさあ{half}、私{full}の占いじゃーね{nl}{prince}{macro:00}は{half}、{kata}{full}ゼッタイ{nl}王様{hira}になれないって{hsp}出たわよ{wait}{page}でも大丈夫∥{half} {str}{macro:00}{full}に{nl}『{str}』を[82][53]つほど{nl}ぶつければ{half}、未来{full}も変わるって∥{wait}",
   "en": "So, like, Saffron's fortune-telling says there's no way you're ever gonna be king, Prince {prince}.{wait}{page}But it's totally okay!!{wait}{page}Just hit Prince {str} with, like, four of \"{str},\" and the future's gonna change!!{wait}",
   "status": "todo"
+ },
+ {
+  "id": "GMAIN_035504",
+  "file": "MOD/GMAIN.BIN",
+  "offset": "0x035504",
+  "addr": "0x800ff504",
+  "raw_len": 36,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01a960",
+    "lo_off": "0x01a964",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01a9d4",
+    "lo_off": "0x01a9d8",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01aa44",
+    "lo_off": "0x01aa48",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{choice}{cx:03}{str}{kata}プレゼント{hira}を渡す{nl}{choice}{cx:03}{str}週末の{macro:02}に誘う{nl}{color:01}{str}{str}",
+  "en": "{choice}{cx:03}{str}Give a Gift{nl}{choice}{cx:03}{str}Invite to Adventure{nl}{color:01}{str}{str}",
+  "status": "todo"
+ },
+ {
+  "id": "GMAIN_035534",
+  "file": "MOD/GMAIN.BIN",
+  "offset": "0x035534",
+  "addr": "0x800ff534",
+  "raw_len": 15,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01a988",
+    "lo_off": "0x01a98c",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01a9f8",
+    "lo_off": "0x01a9fc",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01aa60",
+    "lo_off": "0x01aa64",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{choice}{cx:03}{kata}バイバイ{half}、{hira}{full}またね",
+  "en": "{choice}{cx:03}Bye, See You!",
+  "status": "todo"
+ },
+ {
+  "id": "GMAIN_035640",
+  "file": "MOD/GMAIN.BIN",
+  "offset": "0x035640",
+  "addr": "0x800ff640",
+  "raw_len": 38,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01cc14",
+    "lo_off": "0x01cc18",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01cc34",
+    "lo_off": "0x01cc38",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01cfb0",
+    "lo_off": "0x01cfb4",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01d028",
+    "lo_off": "0x01d02c",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01d1b8",
+    "lo_off": "0x01d1bc",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01d2d4",
+    "lo_off": "0x01d2d8",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01d4ec",
+    "lo_off": "0x01d4f0",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01d514",
+    "lo_off": "0x01d518",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01d790",
+    "lo_off": "0x01d794",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x02a3bc",
+    "lo_off": "0x02a3c0",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x02a45c",
+    "lo_off": "0x02a460",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x02a4f4",
+    "lo_off": "0x02a4f8",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x02a574",
+    "lo_off": "0x02a578",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x02a5fc",
+    "lo_off": "0x02a600",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x02a864",
+    "lo_off": "0x02a868",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}美しい字で{hsp}こう書かれていた{wait}",
+  "en": "Coriander handed over a memo. In beautiful handwriting, it said:{wait}",
+  "status": "todo"
+ },
+ {
+  "id": "GMAIN_035668",
+  "file": "MOD/GMAIN.BIN",
+  "offset": "0x035668",
+  "addr": "0x800ff668",
+  "raw_len": 30,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01cd78",
+    "lo_off": "0x01cd7c",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01cda0",
+    "lo_off": "0x01cda4",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01cdc8",
+    "lo_off": "0x01cdcc",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01ce5c",
+    "lo_off": "0x01ce60",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01d2ac",
+    "lo_off": "0x01d2b0",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01d400",
+    "lo_off": "0x01d404",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01d6ec",
+    "lo_off": "0x01d6f0",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01d714",
+    "lo_off": "0x01d718",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}コリアンダー{hira}は{hsp}急いで{nl}{kata}メモ{hira}を{hsp}書いて渡した{wait}",
+  "en": "Coriander hurriedly wrote a memo and handed it over.{wait}",
+  "status": "todo"
+ },
+ {
+  "id": "GMAIN_035688",
+  "file": "MOD/GMAIN.BIN",
+  "offset": "0x035688",
+  "addr": "0x800ff688",
+  "raw_len": 36,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01cfd8",
+    "lo_off": "0x01cfdc",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01d000",
+    "lo_off": "0x01d004",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01d4c4",
+    "lo_off": "0x01d4c8",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01d7c0",
+    "lo_off": "0x01d7c4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{nl}ていねいに{hsp}こう書かれていた{wait}",
+  "en": "Coriander handed over a memo. In careful handwriting, it said:{wait}",
+  "status": "todo"
+ },
+ {
+  "id": "GMAIN_0356B0",
+  "file": "MOD/GMAIN.BIN",
+  "offset": "0x0356b0",
+  "addr": "0x800ff6b0",
+  "raw_len": 20,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01d1f0",
+    "lo_off": "0x01d1f4",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01d25c",
+    "lo_off": "0x01d260",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01d284",
+    "lo_off": "0x01d288",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}コリアンダー{hira}は{hsp}{kata}メモ{hira}を渡した{wait}",
+  "en": "Coriander handed over a memo.{wait}",
+  "status": "todo"
+ },
+ {
+  "id": "GMAIN_0356C8",
+  "file": "MOD/GMAIN.BIN",
+  "offset": "0x0356c8",
+  "addr": "0x800ff6c8",
+  "raw_len": 31,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02a3e4",
+    "lo_off": "0x02a3e8",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x02a484",
+    "lo_off": "0x02a488",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x02a594",
+    "lo_off": "0x02a598",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x02a61c",
+    "lo_off": "0x02a620",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{kata}コリアンダー{hira}は{half}、{nl}２枚目{full}の{kata}メモ{hira}を{hsp}渡した{wait}",
+  "en": "Coriander handed over a second memo.{wait}",
+  "status": "todo"
+ },
+ {
+  "id": "GMAIN_0357C4",
+  "file": "MOD/GMAIN.BIN",
+  "offset": "0x0357c4",
+  "addr": "0x800ff7c4",
+  "raw_len": 50,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01f5e8",
+    "lo_off": "0x01f5ec",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01f618",
+    "lo_off": "0x01f61c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "どうしよう{half}、{kata}{full}ジョン君？{wait}{page}{c16:00}{macro:00}{hira}を{nl}お誘いしたのに{hsp}他の{macro:00}が{nl}来ちゃったよ{kata}ォ{wait}",
+  "en": "What do we do, John-kun?{wait}{page}I invited Prince {c16:00}, but a different prince showed up…{wait}",
+  "status": "todo"
+ },
+ {
+  "id": "GMAIN_0357F8",
+  "file": "MOD/GMAIN.BIN",
+  "offset": "0x0357f8",
+  "addr": "0x800ff7f8",
+  "raw_len": 43,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x01f648",
+    "lo_off": "0x01f64c",
+    "op": "addiu"
+   },
+   {
+    "type": "lui",
+    "lui_off": "0x01f668",
+    "lo_off": "0x01f66c",
+    "op": "addiu"
+   }
+  ],
+  "jp": "今週末は{hsp}調教の予約が{nl}ひとり{hsp}入ってまして{ellip}{nl}す{half}、{full}すいません{ellip}{wait}",
+  "en": "Um… I already have somebody booked in for training this weekend… S-Sorry…{wait}",
+  "status": "todo"
+ },
+ {
+  "id": "GMAIN_035BB4",
+  "file": "MOD/GMAIN.BIN",
+  "offset": "0x035bb4",
+  "addr": "0x800ffbb4",
+  "raw_len": 49,
+  "max": null,
+  "kind": "ptr",
+  "refs": [
+   {
+    "type": "lui",
+    "lui_off": "0x02a7e0",
+    "lo_off": "0x02a7e4",
+    "op": "addiu"
+   }
+  ],
+  "jp": "{prince}{macro:00}の{hsp}おかげで{nl}近頃少しずつだけど{hsp}お母さんの{nl}いろんなこと{half}、思{full}い出すんですよ",
+  "en": "Thanks to you, Prince {prince}, I've been remembering more about my mother lately, bit by bit.",
+  "status": "todo"
  }
 ]

@@ -117,6 +117,23 @@ class TestExtract(unittest.TestCase):
         self.assertGreater(total_entries, 7000)
         self.assertGreater(total_refs, 5000)
 
+    def test_no_text_missed_behind_code(self):
+        """Strings the code points at (lui + addiu) must be extracted wherever they sit, also outside data_ranges."""
+        missed = []
+        for stem, entries in self.by_stem.items():
+            _, ram_base, _, code_ranges, buf = self.bins[stem]
+            known = {int(e["offset"], 16) for e in entries}
+            refs = extract.scan_refs(buf, ram_base, extract.non_code_ranges(len(buf), code_ranges), code_ranges,
+                                     word_ref_ranges=[])
+            for off, rs in refs.items():
+                if off in known or not any(r["op"] == "addiu" for r in rs) \
+                        or extract.in_ranges(off, extract.NON_TEXT_RANGES.get(stem, [])):
+                    continue
+                res = extract.read_cstr_with_ctrl(buf, off, len(buf), self.codec)
+                if res and len(res[0]) >= 8 and extract.is_clean_unreferenced_jp(res[0], self.codec):
+                    missed.append(f"{stem} {off:#x} {self.codec.decode(res[0])[:60]}")
+        self.assertEqual(missed, [])
+
     def test_data_ranges_fully_covered_for_text(self):
         """Every valid translatable text string targeted by a ref or clean JP run in .data/.sdata must be extracted."""
         for stem, entries in self.by_stem.items():

@@ -9,5 +9,7 @@ One line each: the reference file it belongs in, then the fact.
 - `references/emulator-qa.md` §PCSX-Redux: `L.shot(name)` writes the filename literally without adding `.png` if omitted; pass `foo.png`.
 - `references/emulator-qa.md` §PCSX-Redux: `emu.py` reports `shots 0` for screenshots saved via `L.shot()` inside Lua (only counts `--shot-every`/`--shots`).
 - `references/emulator-qa.md` §PCSX-Redux: upstream PCSX-Redux `--debugger` stalled CD loading on `gmain` (`textcover.lua` worked on `test2` in 20 s, then hung on `gmain` > 3.5 min).
+- `references/pipeline.md` §Extract: PS1 overlays can keep strings behind `.text`, between tables. "Ranges fully covered" and `textcover.py` only see the ranges the extractor lists, so test the reverse too: every `lui`+`addiu` target outside the code that decodes as Japanese must be an entry (22 lines and a core menu were missed here).
+- `references/human-qa.md` §Start a session: with `--hook`, PCSX-Redux runs its debugger at 4-20 fps in this game's main scenes; play without the hook and find the strings from the shot.
 - `references/emulator-qa.md` §Visual QA: `qa_gate.py init` defaults to `--glob '*sheet*.png'`; pass `--glob '*.png'` when sheets are named `<scene>.png`.
 - `references/emulator-qa.md` §Visual QA: `vqa.py` does not auto-zoom 640×480 2×2 sheets once paired beside their JP twin (1280×480); add zoomed 2× bottom text-box crops (`<scene>_box.png`) for readable dialogue verdicts.

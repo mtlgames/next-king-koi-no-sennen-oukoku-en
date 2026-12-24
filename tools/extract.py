@@ -33,8 +33,14 @@ TARGETS = [
     ("title",  "MOD/TITLE.BIN", 0x800A3000, [(0x000000, 0x002D50)], [(0x002D50, 0x01393C)]),
     ("gopen",  "MOD/GOPEN.BIN", 0x800B6000, [(0x000000, 0x000830)], [(0x000830, 0x000DD0)]),
     ("final",  "MOD/FINAL.BIN", 0x800CA000, [(0x000000, 0x00292C)], [(0x00292C, 0x00ACDC)]),
-    ("gmain",  "MOD/GMAIN.BIN", 0x800CA000, [(0x000000, 0x018E08)], [(0x018E08, 0x035404)]),
-    ("gsub",   "MOD/GSUB.BIN",  0x800CA000, [(0x000000, 0x006C9C)], [(0x006C9C, 0x01B498)]),
+    # GMAIN and GSUB keep a few more strings between the tables behind .text. Only the strings are listed: read as
+    # text, the tables around them give false hits. The other overlays have none there (GAME's are unused leftovers).
+    ("gmain",  "MOD/GMAIN.BIN", 0x800CA000,
+     [(0x000000, 0x018E08), (0x035504, 0x035529), (0x035534, 0x035544), (0x035640, 0x0356E8), (0x0357C4, 0x035824),
+      (0x035BB4, 0x035BE6)], [(0x018E08, 0x035404)]),
+    ("gsub",   "MOD/GSUB.BIN",  0x800CA000,
+     [(0x000000, 0x006C9C), (0x01C660, 0x01C76C), (0x01C904, 0x01C98B), (0x01C9CC, 0x01CA8F), (0x01CB24, 0x01CB39),
+      (0x01CB74, 0x01CBA1)], [(0x006C9C, 0x01B498)]),
     ("test2",  "MOD/TEST2.BIN", 0x800CA000, [(0x000000, 0x000B44)], [(0x000B44, 0x0046D0)]),
     ("wedd",   "MOD/WEDD.BIN",  0x800CA000, [(0x000000, 0x000BE4)], [(0x000BE4, 0x00332C)]),
     ("wend",   "MOD/WEND.BIN",  0x800CA000, [(0x000000, 0x008990)], [(0x008990, 0x015F40)]),
@@ -68,6 +74,8 @@ NON_TEXT_RANGES = {
         (0x000800, 0x0010B0),  # jump tables / lookup tables / font offset tables
         (0x040AC8, 0x0502E0),  # EXE rodata pointer tables (scan targets, not entries)
     ],
+    # Work buffers (0x800b8bf4 clears the first). The file holds stray copies of GMAIN lines there, never drawn.
+    "game": [(0x0258A8, 0x02612C)],
 }
 
 # Extra pointer-table scan ranges: for MOD/*.BIN, we automatically scan all non-code bytes
