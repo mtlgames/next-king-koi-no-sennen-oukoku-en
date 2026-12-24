@@ -180,7 +180,8 @@ def insert_file(stem, texts, patches, log, locs=None):
     # Not macros, which hold macros themselves: the engine keeps three levels of nesting over a wait.
     spillable = sorted({d for e, d in moved.values()
                         if d[0] == en.VWF and not re.search(r"\{(macro|str)|%", texts[e["id"]])}
-                       - {d for e, d in moved.values() if re.search(r"\{(macro|str)|%", texts[e["id"]])}, key=len)
+                       - {d for e, d in moved.values() if re.search(r"\{(macro|str)|%", texts[e["id"]])},
+                       key=lambda d: (len(d), d))  # by content on ties: set order would change with every build
     while True:
         places, end, over = pack({d for _, d in moved.values()}, pieces, tail, None if top is None else top - base)
         if over <= 0:
