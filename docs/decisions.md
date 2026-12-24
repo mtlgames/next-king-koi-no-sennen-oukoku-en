@@ -17,3 +17,4 @@ D1-D6 and D8 come from the owner's harness prompt; D7 and D9 were made by the ag
 | D7 | 2026-12-22 | Emulator build | qa-2 fork (fetch_emu.py default), upstream nightly | Upstream nightly build 1047: Windows Defender blocks qa-2's `pcsx-redux.exe` as `Trojan:Script/Wacatac.C!ml`. Probably a false positive, but clearing it is the owner's call. Costs speed, and Lua hooks need `--debugger` |
 | D8 | 2026-12-22 | Review agent | any `agent:model:effort` | `antigravity:gemini-helium-high` |
 | D9 | 2026-12-22 | Bust joke in `GMAIN_012964` (Ginger, 13, about Anise, 16) | restore it plainly (phase 6 review), keep it mild | Keep it mild: both are minors. Made by the agent; the owner's to overrule |
+| D10 | 2026-12-25 | Publish 1.0 and make the repo public | publish, hold | Publish both, after the owner's QA session. For 1.0 only: D6 still holds for later releases |

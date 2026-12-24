@@ -73,18 +73,17 @@ Updated at the end of every session. Keep it to what the next session needs; his
     re-applied to the clean track 1 and audited (patch carries 15.8 MB of its own, limit 16; 14.9 MB is `OP.STR`).
     `tools/split.py` cuts the build back into the 3 tracks. Text coverage 6182/6182 (`tools/debug/cover.py`).
     Playtest fixes (`docs/bugs.md`): name-confirm freeze, SJIS credits, heap over English `GMAIN.BIN`, popup wraps.
-    Not published.
   - 2026-12-25: human QA session (no reports). Replaying playtest `d` on the release build found the girls' house menu
     in Japanese: 22 lines behind the code of `GMAIN.BIN`/`GSUB.BIN` were never extracted (`docs/bugs.md`). Translated,
     1.0 rebuilt, all gates pass, text coverage 6204/6204 on that build. Run `cover.py` with 4 jobs: with 7, one
     emulator never started and four stalled (no text at fault, redrawn cleanly).
-- **Next:** publishing is the user's call. Optional, not gated: live save fixture + `tools/debug/save.py --sav-cases`
+    Published as v1.0 the same day (D10).
+- **Next:** player bug reports (GitHub issues). Optional, not gated: live save fixture + `tools/debug/save.py --sav-cases`
   (check memory card titles `SLPS_001940`/`SLPS_0019A8`), and see on screen the "fell by" stat message.
 - **Open bugs:** none blocking. Direct `GSUB` warps (`d_kozan`/`d_major`) skip Name Entry so `{prince}` is blank on
   warped shots (live names `"Prince Thyme"` / `"Prince Oregano"` work cleanly in `wend_14.png`). No game-written `.mcd`
   save slot exists yet (`Continue -> Memory Card 1` shows `"There is no save data."`).
 - **Waiting on the user:**
-  - Publishing 1.0 (`gh release create`) and repo visibility.
   - The final story review added 16 Minor wording notes; all ruled "kept" (`docs/polish.md`, 2026-12-22). Reopen any
     you want changed (the notes include Rosemary's frequent "honey"/"darling").
   - The ten ending movies have spoken Japanese and no text on screen (`docs/re/ending_voices.tsv`, a machine
