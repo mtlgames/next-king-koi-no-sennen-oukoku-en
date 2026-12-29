@@ -78,6 +78,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     1.0 rebuilt, all gates pass, text coverage 6204/6204 on that build. Run `cover.py` with 4 jobs: with 7, one
     emulator never started and four stalled (no text at fault, redrawn cleanly).
     Published as v1.0 the same day (D10).
+  - **1.1** (2026-12-29, D12): the #1 name-entry fix only, no text changes; every gate passed.
 - **Next:** player bug reports (GitHub issues). Optional, not gated: live save fixture + `tools/debug/save.py --sav-cases`
   (check memory card titles `SLPS_001940`/`SLPS_0019A8`), and see on screen the "fell by" stat message.
 - **Open bugs:** GitHub #1, freeze on PSP (POPS) after the "t" of "Tell me your name, too.": name-entry init runs in that
@@ -87,9 +88,6 @@ Updated at the end of every session. Keep it to what the next session needs; his
   warped shots (live names `"Prince Thyme"` / `"Prince Oregano"` work cleanly in `wend_14.png`). No game-written `.mcd`
   save slot exists yet (`Continue -> Memory Card 1` shows `"There is no save data."`).
 - **Waiting on the user:**
-  - Release 1.1 (the #1 fix) is a candidate: every gate passes except the visual one, held by one sheet (`name_random`):
-    the name grid's highlight covers two narrow characters, as in 1.0 (`docs/bugs.md`). Accept it for 1.1, or have it fixed?
-    Then rerun `tools/release.py --version 1.1 --force` without `--skip-tour`. Publishing is a separate yes (D6, D10).
   - The final story review added 16 Minor wording notes; all ruled "kept" (`docs/polish.md`, 2026-12-22). Reopen any
     you want changed (the notes include Rosemary's frequent "honey"/"darling").
   - The ten ending movies have spoken Japanese and no text on screen (`docs/re/ending_voices.tsv`, a machine
