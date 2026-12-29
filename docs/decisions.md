@@ -18,3 +18,5 @@ D1-D6 and D8 come from the owner's harness prompt; D7 and D9 were made by the ag
 | D8 | 2026-12-22 | Review agent | any `agent:model:effort` | `antigravity:gemini-helium-high` |
 | D9 | 2026-12-22 | Bust joke in `GMAIN_012964` (Ginger, 13, about Anise, 16) | restore it plainly (phase 6 review), keep it mild | Keep it mild: both are minors. Made by the agent; the owner's to overrule |
 | D10 | 2026-12-25 | Publish 1.0 and make the repo public | publish, hold | Publish both, after the owner's QA session. For 1.0 only: D6 still holds for later releases |
+| D11 | 2026-12-29 | Name-entry grid: the 8 px highlight also covers the next narrow character (on `(` it covers `)`) | accept, fix it | Accept: cosmetic, same in 1.0, and a fix means changing the name-entry code again |
+| D12 | 2026-12-29 | Publish 1.1 (the #1 fix) | publish, hold | Publish, with notes saying the PSP freeze fix is not confirmed on a PSP. For 1.1 only: D6 still holds for later releases |

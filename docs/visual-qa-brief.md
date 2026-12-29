@@ -46,6 +46,7 @@ Standing non-bugs, `ok` (the controller adds the game's own below):
 - **Tournament (`yaroh`) stalling before matches**: known to happen in the original JP game too when warped directly; compare against the JP twin.
 - **Developer menus (`test2` / `battle`)**: leftover retail debug menus; judge text legibility/overflow/Japanese, not their plain developer layout.
 - **Official spellings from the opening movie**: Fennel, Anise, Chicory, Myeline, Rosemary, Cumin, Ginger, Coriander, Dill, Chamomile, Caraway, Saffron.
+- **Name-entry grid highlight covering two narrow characters** (`(` and `)`): accepted by the owner (D11).
 
 ## Verdicts
 Write your verdict file once you have read every sheet, one line per id in the chunk:
