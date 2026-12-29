@@ -64,8 +64,8 @@ GRID_SJIS    equ 0x800a4084    ; 83 u16 Shift-JIS codes for the hopping sprite
 ; ---- Name-entry init: fill buffer with MAX_CHARS ASCII spaces, copy current name, find cursor ----
 .org 0x800a7f34
 .area 0x800a7f78-., 0
+    li a1, 0x20                    ; fills load delay of v0 (loaded at 0x800a7f30, outside this patch)
     addiu a0, v0, 0x2c
-    li a1, 0x20
     li a2, MAX_CHARS
 @@fill:
     sb a1, 0(a0)

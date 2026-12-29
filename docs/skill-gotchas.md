@@ -13,3 +13,4 @@ One line each: the reference file it belongs in, then the fact.
 - `references/human-qa.md` §Start a session: with `--hook`, PCSX-Redux runs its debugger at 4-20 fps in this game's main scenes; play without the hook and find the strings from the shot.
 - `references/emulator-qa.md` §Visual QA: `qa_gate.py init` defaults to `--glob '*sheet*.png'`; pass `--glob '*.png'` when sheets are named `<scene>.png`.
 - `references/emulator-qa.md` §Visual QA: `vqa.py` does not auto-zoom 640×480 2×2 sheets once paired beside their JP twin (1280×480); add zoomed 2× bottom text-box crops (`<scene>_box.png`) for readable dialogue verdicts.
+- `references/platform-ps1.md` §load delay: `armips -erroronwarning` also misses a load just before a patch's first instruction (original `lw v0`, patched `addiu a0, v0`). Scan the assembled binary against the original instead (`test_load_delay` in `tests/test_english.py`).
