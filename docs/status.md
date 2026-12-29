@@ -80,7 +80,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
     Published as v1.0 the same day (D10).
 - **Next:** player bug reports (GitHub issues). Optional, not gated: live save fixture + `tools/debug/save.py --sav-cases`
   (check memory card titles `SLPS_001940`/`SLPS_0019A8`), and see on screen the "fell by" stat message.
-- **Open bugs:** none blocking. Direct `GSUB` warps (`d_kozan`/`d_major`) skip Name Entry so `{prince}` is blank on
+- **Open bugs:** GitHub #1, freeze on PSP (POPS) after the "t" of "Tell me your name, too.": name-entry init runs in that
+  frame and had a load-delay bug at `0x800a7f30` (ten spaces written to `0x800c002c`), now fixed (`asm/title.asm`,
+  `test_load_delay`). That this was the freeze is **not verified**: POPS can't run here, so it needs a retest on a PSP.
+  None blocking otherwise. Direct `GSUB` warps (`d_kozan`/`d_major`) skip Name Entry so `{prince}` is blank on
   warped shots (live names `"Prince Thyme"` / `"Prince Oregano"` work cleanly in `wend_14.png`). No game-written `.mcd`
   save slot exists yet (`Continue -> Memory Card 1` shows `"There is no save data."`).
 - **Waiting on the user:**

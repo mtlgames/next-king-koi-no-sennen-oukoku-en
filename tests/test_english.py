@@ -1,4 +1,5 @@
 """The English side: encoder, box widths, and a full insertion of the current script."""
+import functools
 import struct
 import subprocess
 import sys
@@ -10,6 +11,44 @@ sys.path.insert(0, str(ROOT / "tools"))
 import en  # noqa: E402
 import fit  # noqa: E402
 import insert  # noqa: E402
+from extract import TARGETS  # noqa: E402
+
+
+def reads(w):
+    """Registers a MIPS I instruction needs (lwl/lwr may merge into a register still being loaded)."""
+    op, rs, rt, fn = w >> 26, w >> 21 & 31, w >> 16 & 31, w & 63
+    if op == 0:
+        return {rt} if fn < 4 else {rs} if fn in (8, 9, 17, 19) else set() if fn in (12, 13, 16, 18) else {rs, rt}
+    if op in (2, 3, 15):  # j, jal, lui
+        return set()
+    if op in (16, 18):  # coprocessor moves
+        return {rt} if rs in (4, 6) else set()
+    return {rs, rt} if op in (4, 5) or 40 <= op <= 46 else {rs}
+
+
+def load_delay_hazards(data, base, ranges):
+    """Addresses of loads whose register the next executed instruction reads, jumps and branches followed."""
+    found = set()
+    for lo, hi in ranges:
+        for off in range(lo + 4, hi - 4, 4):
+            prev, w = struct.unpack_from("<2I", data, off - 4)
+            rt = w >> 16 & 31
+            if w >> 26 not in (32, 33, 35, 36, 37) or not rt:
+                continue
+            after = [off + 4]
+            if prev >> 26 in (2, 3):
+                after = [((prev & 0x3FFFFFF) << 2 | 0x80000000) - base]
+            elif prev >> 26 in (1, 4, 5, 6, 7):
+                target = off + 4 * ((prev & 0x7FFF) - (prev & 0x8000))
+                after = [target] if prev >> 16 == 0x1000 else [off + 4, target]
+            if any(0 <= a <= len(data) - 4 and rt in reads(struct.unpack_from("<I", data, a)[0]) for a in after):
+                found.add(base + off)
+    return found
+
+
+@functools.cache
+def built():
+    return insert.build_files(insert.english())[0]  # ~100 s
 
 
 class English(unittest.TestCase):
@@ -36,15 +75,23 @@ class English(unittest.TestCase):
         self.assertTrue(fit.problems(sid, "W" * 40))
 
     def test_insert(self):
-        files, _ = insert.build_files(insert.english())
-        self.assertIn(insert.EXE, files)
-        self.assertIn(insert.TITLE, files)
+        self.assertIn(insert.EXE, built())
+        self.assertIn(insert.TITLE, built())
 
     def test_suffix_patch_keeps_saves(self):
         """The patch at 0x800ab20c must still save ra and s2, else New Game freezes after the name confirm."""
-        title = insert.build_files(insert.english())[0][insert.TITLE]
+        title = built()[insert.TITLE]
         words = {w for (w,) in struct.iter_unpack("<I", title[0x800AB20C - 0x800A3000: 0x800AB2A0 - 0x800A3000])}
         self.assertLessEqual({0xAFBF002C, 0xAFB20028}, words)
+
+    def test_load_delay(self):
+        """No patched code uses a register in the instruction after its load: the R3000 still has the old value there.
+        armips only sees pairs inside one patch, not across its edge (GitHub #1) or a jump."""
+        for rel in (insert.EXE, insert.TITLE):
+            base, code = next((t[2], t[4]) for t in TARGETS if t[1] == rel)
+            new, old = built()[rel], (ROOT / "work/tree" / rel).read_bytes()
+            added = load_delay_hazards(new, base, code) - load_delay_hazards(old, base, code)
+            self.assertEqual([hex(a) for a in sorted(added)], [], rel)
 
     def test_name_entry_strings(self):
         """TITLE.BIN name/suffix/color/month strings are pure ASCII and fit the 14 B prince struct."""
